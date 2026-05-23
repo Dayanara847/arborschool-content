@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q22_v8" title="Q22_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q22_v8" title="Q22_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,26 +13,26 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>La diagonal de un prisma recto de base rectangular se calcula como 
-      <m:math>
-        <m:mi>d</m:mi>
-        <m:mo>=</m:mo>
-        <m:msqrt>
-          <m:mrow>
-            <m:msup><m:mi>a</m:mi><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:msup><m:mi>b</m:mi><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup>
-          </m:mrow>
-        </m:msqrt>
-      </m:math>, con a, b y c las medidas de sus aristas.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>d</mi>
+        <mo>=</mo>
+        <msqrt>
+          <mrow>
+            <msup><mi>a</mi><mn>2</mn></msup>
+            <mo>+</mo>
+            <msup><mi>b</mi><mn>2</mn></msup>
+            <mo>+</mo>
+            <msup><mi>c</mi><mn>2</mn></msup>
+          </mrow>
+        </msqrt>
+      </math>, con a, b y c las medidas de sus aristas.</p>
     <p>En un almacén de forma de prisma recto de base rectangular, una barra rígida atraviesa el interior desde una esquina inferior frontal hasta la esquina superior posterior. Se sabe que la barra mide 23 cm en total, pero 14 cm de ella sobresalen por un orificio en la pared posterior. Además, dos de las aristas interiores del almacén miden 3 cm y 6 cm.</p>
     <p>¿Cuánto mide la arista faltante del almacén?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
-      <qti-simple-choice identifier="ChoiceA">22 cm<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La parte de la barra que queda dentro del almacén mide <m:math><m:mrow><m:mn>23</m:mn><m:mo>−</m:mo><m:mn>14</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow></m:math> cm. Entonces la diagonal interior del prisma es 9 cm. Si la arista faltante fuera 22 cm, se tendría <m:math><m:mrow><m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>22</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>9</m:mn><m:mo>+</m:mo><m:mn>36</m:mn><m:mo>+</m:mo><m:mn>484</m:mn><m:mo>=</m:mo><m:mn>529</m:mn></m:mrow></m:math>, y su diagonal sería <m:math><m:mrow><m:msqrt><m:mn>529</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>23</m:mn></m:mrow></m:math> cm, no 9 cm.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">6 cm<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La parte interior de la barra mide <m:math><m:mrow><m:mn>23</m:mn><m:mo>−</m:mo><m:mn>14</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow></m:math> cm. Entonces se cumple <m:math><m:mrow><m:msqrt><m:mrow><m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:msqrt><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow></m:math>. Al elevar al cuadrado: <m:math><m:mrow><m:mn>9</m:mn><m:mo>+</m:mo><m:mn>36</m:mn><m:mo>+</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>81</m:mn></m:mrow></m:math>, por lo que <m:math><m:mrow><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>36</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>. La arista faltante mide 6 cm.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">7 cm<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La parte de la barra que queda dentro del almacén mide <m:math><m:mrow><m:mn>23</m:mn><m:mo>−</m:mo><m:mn>14</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow></m:math> cm. Si la arista faltante fuera 7 cm, la diagonal interior sería <m:math><m:mrow><m:msqrt><m:mrow><m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>7</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:msqrt><m:mo>=</m:mo><m:msqrt><m:mrow><m:mn>9</m:mn><m:mo>+</m:mo><m:mn>36</m:mn><m:mo>+</m:mo><m:mn>49</m:mn></m:mrow></m:msqrt><m:mo>=</m:mo><m:msqrt><m:mn>94</m:mn></m:msqrt></m:mrow></m:math>. Como <m:math><m:mrow><m:mn>94</m:mn><m:mo>≠</m:mo><m:mn>81</m:mn></m:mrow></m:math>, se tiene <m:math><m:mrow><m:msqrt><m:mn>94</m:mn></m:msqrt><m:mo>≠</m:mo><m:mn>9</m:mn></m:mrow></m:math>, así que 7 cm no satisface el problema.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">9 cm<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La parte de la barra que queda dentro del almacén mide <m:math><m:mrow><m:mn>23</m:mn><m:mo>−</m:mo><m:mn>14</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow></m:math> cm. Si la arista faltante fuera 9 cm, la diagonal interior sería <m:math><m:mrow><m:msqrt><m:mrow><m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>9</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:msqrt><m:mo>=</m:mo><m:msqrt><m:mrow><m:mn>9</m:mn><m:mo>+</m:mo><m:mn>36</m:mn><m:mo>+</m:mo><m:mn>81</m:mn></m:mrow></m:msqrt><m:mo>=</m:mo><m:msqrt><m:mn>126</m:mn></m:msqrt></m:mrow></m:math>. Como <m:math><m:mrow><m:mn>126</m:mn><m:mo>≠</m:mo><m:mn>81</m:mn></m:mrow></m:math>, se tiene <m:math><m:mrow><m:msqrt><m:mn>126</m:mn></m:msqrt><m:mo>≠</m:mo><m:mn>9</m:mn></m:mrow></m:math>, así que 9 cm no satisface el problema.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">22 cm<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La parte de la barra que queda dentro del almacén mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>23</mn><mo>−</mo><mn>14</mn><mo>=</mo><mn>9</mn></mrow></math> cm. Entonces la diagonal interior del prisma es 9 cm. Si la arista faltante fuera 22 cm, se tendría <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><msup><mn>22</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn><mo>+</mo><mn>36</mn><mo>+</mo><mn>484</mn><mo>=</mo><mn>529</mn></mrow></math>, y su diagonal sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mn>529</mn></msqrt><mo>=</mo><mn>23</mn></mrow></math> cm, no 9 cm.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">6 cm<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La parte interior de la barra mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>23</mn><mo>−</mo><mn>14</mn><mo>=</mo><mn>9</mn></mrow></math> cm. Entonces se cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>9</mn></mrow></math>. Al elevar al cuadrado: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>+</mo><mn>36</mn><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>81</mn></mrow></math>, por lo que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>36</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>6</mn></mrow></math>. La arista faltante mide 6 cm.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">7 cm<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La parte de la barra que queda dentro del almacén mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>23</mn><mo>−</mo><mn>14</mn><mo>=</mo><mn>9</mn></mrow></math> cm. Si la arista faltante fuera 7 cm, la diagonal interior sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><msup><mn>7</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>9</mn><mo>+</mo><mn>36</mn><mo>+</mo><mn>49</mn></mrow></msqrt><mo>=</mo><msqrt><mn>94</mn></msqrt></mrow></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>94</mn><mo>≠</mo><mn>81</mn></mrow></math>, se tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mn>94</mn></msqrt><mo>≠</mo><mn>9</mn></mrow></math>, así que 7 cm no satisface el problema.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">9 cm<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La parte de la barra que queda dentro del almacén mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>23</mn><mo>−</mo><mn>14</mn><mo>=</mo><mn>9</mn></mrow></math> cm. Si la arista faltante fuera 9 cm, la diagonal interior sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><msup><mn>9</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>9</mn><mo>+</mo><mn>36</mn><mo>+</mo><mn>81</mn></mrow></msqrt><mo>=</mo><msqrt><mn>126</mn></msqrt></mrow></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>126</mn><mo>≠</mo><mn>81</mn></mrow></math>, se tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mn>126</mn></msqrt><mo>≠</mo><mn>9</mn></mrow></math>, así que 9 cm no satisface el problema.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -42,114 +42,114 @@
             <p><strong>Paso 1: Determinar cuánto mide la parte de la barra que está dentro del almacén</strong></p>
             <p>La barra completa mide 23 cm y 14 cm sobresalen fuera del almacén.</p>
             <p>Entonces, la parte interior mide:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>23</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>14</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>9</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>23</mn>
+                <mo>−</mo>
+                <mn>14</mn>
+                <mo>=</mo>
+                <mn>9</mn>
+              </mrow>
+            </math>
             <p>Por lo tanto, la diagonal interior del prisma mide 9 cm.</p>
           </li>
           <li>
             <p><strong>Paso 2: Aplicar la fórmula de la diagonal del prisma</strong></p>
             <p>Dos aristas interiores miden 3 cm y 6 cm. Sea <strong>x</strong> la arista faltante.</p>
             <p>Usamos la fórmula:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>d</m:mi>
-                <m:mo>=</m:mo>
-                <m:msqrt>
-                  <m:mrow>
-                    <m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup>
-                    <m:mo>+</m:mo>
-                    <m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup>
-                    <m:mo>+</m:mo>
-                    <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  </m:mrow>
-                </m:msqrt>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>d</mi>
+                <mo>=</mo>
+                <msqrt>
+                  <mrow>
+                    <msup><mn>3</mn><mn>2</mn></msup>
+                    <mo>+</mo>
+                    <msup><mn>6</mn><mn>2</mn></msup>
+                    <mo>+</mo>
+                    <msup><mi>x</mi><mn>2</mn></msup>
+                  </mrow>
+                </msqrt>
+              </mrow>
+            </math>
             <p>Como la diagonal interior es 9 cm, queda:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>9</m:mn>
-                <m:mo>=</m:mo>
-                <m:msqrt>
-                  <m:mrow>
-                    <m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup>
-                    <m:mo>+</m:mo>
-                    <m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup>
-                    <m:mo>+</m:mo>
-                    <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  </m:mrow>
-                </m:msqrt>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>9</mn>
+                <mo>=</mo>
+                <msqrt>
+                  <mrow>
+                    <msup><mn>3</mn><mn>2</mn></msup>
+                    <mo>+</mo>
+                    <msup><mn>6</mn><mn>2</mn></msup>
+                    <mo>+</mo>
+                    <msup><mi>x</mi><mn>2</mn></msup>
+                  </mrow>
+                </msqrt>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 3: Elevar al cuadrado y despejar</strong></p>
             <p>Al elevar ambos lados al cuadrado:</p>
-            <m:math>
-              <m:mrow>
-                <m:msup><m:mn>9</m:mn><m:mn>2</m:mn></m:msup>
-                <m:mo>=</m:mo>
-                <m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup>
-                <m:mo>+</m:mo>
-                <m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup>
-                <m:mo>+</m:mo>
-                <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup><mn>9</mn><mn>2</mn></msup>
+                <mo>=</mo>
+                <msup><mn>3</mn><mn>2</mn></msup>
+                <mo>+</mo>
+                <msup><mn>6</mn><mn>2</mn></msup>
+                <mo>+</mo>
+                <msup><mi>x</mi><mn>2</mn></msup>
+              </mrow>
+            </math>
             <p>Calculamos los cuadrados:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>81</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>9</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>36</m:mn>
-                <m:mo>+</m:mo>
-                <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>81</mn>
+                <mo>=</mo>
+                <mn>9</mn>
+                <mo>+</mo>
+                <mn>36</mn>
+                <mo>+</mo>
+                <msup><mi>x</mi><mn>2</mn></msup>
+              </mrow>
+            </math>
             <p>Sumamos 9 + 36:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>81</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>45</m:mn>
-                <m:mo>+</m:mo>
-                <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>81</mn>
+                <mo>=</mo>
+                <mn>45</mn>
+                <mo>+</mo>
+                <msup><mi>x</mi><mn>2</mn></msup>
+              </mrow>
+            </math>
             <p>Restamos 45 en ambos lados:</p>
-            <m:math>
-              <m:mrow>
-                <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>81</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>45</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>36</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup><mi>x</mi><mn>2</mn></msup>
+                <mo>=</mo>
+                <mn>81</mn>
+                <mo>−</mo>
+                <mn>45</mn>
+                <mo>=</mo>
+                <mn>36</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 4: Hallar la medida de la arista</strong></p>
             <p>Como una arista es una longitud, tomamos la raíz positiva:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>x</m:mi>
-                <m:mo>=</m:mo>
-                <m:msqrt><m:mn>36</m:mn></m:msqrt>
-                <m:mo>=</m:mo>
-                <m:mn>6</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>x</mi>
+                <mo>=</mo>
+                <msqrt><mn>36</mn></msqrt>
+                <mo>=</mo>
+                <mn>6</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

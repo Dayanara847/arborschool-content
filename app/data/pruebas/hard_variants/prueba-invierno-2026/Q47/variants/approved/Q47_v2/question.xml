@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q47_v2" title="Q47_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q47_v2" title="Q47_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -21,53 +21,53 @@
       
       <qti-simple-choice identifier="ChoiceA">
         La superficie a pintar mide 
-        <m:math>
-          <m:mn>42000</m:mn>
-          <m:mo> </m:mo>
-          <m:msup>
-            <m:mi>cm</m:mi>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>, porque solo se consideraron las cuatro caras laterales del mueble.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Las cuatro caras laterales sí suman <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mrow><m:mn>150</m:mn><m:mo>×</m:mo><m:mn>90</m:mn></m:mrow><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mrow><m:mn>150</m:mn><m:mo>×</m:mo><m:mn>50</m:mn></m:mrow><m:mo>=</m:mo><m:mn>27&#160;000</m:mn><m:mo>+</m:mo><m:mn>15&#160;000</m:mn><m:mo>=</m:mo><m:mn>42&#160;000</m:mn></m:mrow></m:math>, pero el desarrollo tiene cinco rectángulos y también incluye la tapa superior, cuya área es <m:math><m:mrow><m:mn>90</m:mn><m:mo>×</m:mo><m:mn>50</m:mn><m:mo>=</m:mo><m:mn>4&#160;500</m:mn></m:mrow></m:math>. Entonces la superficie total pintada es <m:math><m:mrow><m:mn>42&#160;000</m:mn><m:mo>+</m:mo><m:mn>4&#160;500</m:mn><m:mo>=</m:mo><m:mn>46&#160;500</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>cm</m:mi><m:mn>2</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>42000</mn>
+          <mo> </mo>
+          <msup>
+            <mi>cm</mi>
+            <mn>2</mn>
+          </msup>
+        </math>, porque solo se consideraron las cuatro caras laterales del mueble.
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Las cuatro caras laterales sí suman <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mrow><mn>150</mn><mo>×</mo><mn>90</mn></mrow><mo>+</mo><mn>2</mn><mo>×</mo><mrow><mn>150</mn><mo>×</mo><mn>50</mn></mrow><mo>=</mo><mn>27&#160;000</mn><mo>+</mo><mn>15&#160;000</mn><mo>=</mo><mn>42&#160;000</mn></mrow></math>, pero el desarrollo tiene cinco rectángulos y también incluye la tapa superior, cuya área es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>90</mn><mo>×</mo><mn>50</mn><mo>=</mo><mn>4&#160;500</mn></mrow></math>. Entonces la superficie total pintada es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>42&#160;000</mn><mo>+</mo><mn>4&#160;500</mn><mo>=</mo><mn>46&#160;500</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>cm</mi><mn>2</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         La superficie a pintar mide 
-        <m:math>
-          <m:mn>46500</m:mn>
-          <m:mo> </m:mo>
-          <m:msup>
-            <m:mi>cm</m:mi>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>, porque se suman las áreas de las cuatro caras laterales y de la tapa superior, sin incluir ninguna base inferior.
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Las caras frontal y posterior miden cada una <m:math><m:mrow><m:mn>150</m:mn><m:mo>×</m:mo><m:mn>90</m:mn><m:mo>=</m:mo><m:mn>13&#160;500</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>cm</m:mi><m:mn>2</m:mn></m:msup></m:math>, por lo que juntas suman <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>13&#160;500</m:mn><m:mo>=</m:mo><m:mn>27&#160;000</m:mn></m:mrow></m:math>. Las dos caras laterales miden cada una <m:math><m:mrow><m:mn>150</m:mn><m:mo>×</m:mo><m:mn>50</m:mn><m:mo>=</m:mo><m:mn>7&#160;500</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>cm</m:mi><m:mn>2</m:mn></m:msup></m:math>, por lo que juntas suman <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>7&#160;500</m:mn><m:mo>=</m:mo><m:mn>15&#160;000</m:mn></m:mrow></m:math>. La tapa superior mide <m:math><m:mrow><m:mn>90</m:mn><m:mo>×</m:mo><m:mn>50</m:mn><m:mo>=</m:mo><m:mn>4&#160;500</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>cm</m:mi><m:mn>2</m:mn></m:msup></m:math>. Entonces, <m:math><m:mrow><m:mn>27&#160;000</m:mn><m:mo>+</m:mo><m:mn>15&#160;000</m:mn><m:mo>+</m:mo><m:mn>4&#160;500</m:mn><m:mo>=</m:mo><m:mn>46&#160;500</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>cm</m:mi><m:mn>2</m:mn></m:msup></m:math>, sin incluir base inferior.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>46500</mn>
+          <mo> </mo>
+          <msup>
+            <mi>cm</mi>
+            <mn>2</mn>
+          </msup>
+        </math>, porque se suman las áreas de las cuatro caras laterales y de la tapa superior, sin incluir ninguna base inferior.
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Las caras frontal y posterior miden cada una <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>150</mn><mo>×</mo><mn>90</mn><mo>=</mo><mn>13&#160;500</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>cm</mi><mn>2</mn></msup></math>, por lo que juntas suman <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>13&#160;500</mn><mo>=</mo><mn>27&#160;000</mn></mrow></math>. Las dos caras laterales miden cada una <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>150</mn><mo>×</mo><mn>50</mn><mo>=</mo><mn>7&#160;500</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>cm</mi><mn>2</mn></msup></math>, por lo que juntas suman <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>7&#160;500</mn><mo>=</mo><mn>15&#160;000</mn></mrow></math>. La tapa superior mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>90</mn><mo>×</mo><mn>50</mn><mo>=</mo><mn>4&#160;500</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>cm</mi><mn>2</mn></msup></math>. Entonces, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>27&#160;000</mn><mo>+</mo><mn>15&#160;000</mn><mo>+</mo><mn>4&#160;500</mn><mo>=</mo><mn>46&#160;500</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>cm</mi><mn>2</mn></msup></math>, sin incluir base inferior.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         La superficie a pintar mide 
-        <m:math>
-          <m:mn>51000</m:mn>
-          <m:mo> </m:mo>
-          <m:msup>
-            <m:mi>cm</m:mi>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>, porque se consideraron las cuatro caras laterales, la tapa superior y además una base inferior que no se fabricará.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si se suman las cuatro caras laterales y la tapa superior, se obtiene <m:math><m:mrow><m:mn>42&#160;000</m:mn><m:mo>+</m:mo><m:mn>4&#160;500</m:mn><m:mo>=</m:mo><m:mn>46&#160;500</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>cm</m:mi><m:mn>2</m:mn></m:msup></m:math>. El valor <m:math><m:mn>51&#160;000</m:mn></m:math> <m:math><m:msup><m:mi>cm</m:mi><m:mn>2</m:mn></m:msup></m:math> aparece solo si además se agrega una base inferior de área <m:math><m:mrow><m:mn>90</m:mn><m:mo>×</m:mo><m:mn>50</m:mn><m:mo>=</m:mo><m:mn>4&#160;500</m:mn></m:mrow></m:math>, pues <m:math><m:mrow><m:mn>46&#160;500</m:mn><m:mo>+</m:mo><m:mn>4&#160;500</m:mn><m:mo>=</m:mo><m:mn>51&#160;000</m:mn></m:mrow></m:math>. Pero el enunciado dice explícitamente que la base inferior no forma parte de la lámina.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>51000</mn>
+          <mo> </mo>
+          <msup>
+            <mi>cm</mi>
+            <mn>2</mn>
+          </msup>
+        </math>, porque se consideraron las cuatro caras laterales, la tapa superior y además una base inferior que no se fabricará.
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si se suman las cuatro caras laterales y la tapa superior, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>42&#160;000</mn><mo>+</mo><mn>4&#160;500</mn><mo>=</mo><mn>46&#160;500</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>cm</mi><mn>2</mn></msup></math>. El valor <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>51&#160;000</mn></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>cm</mi><mn>2</mn></msup></math> aparece solo si además se agrega una base inferior de área <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>90</mn><mo>×</mo><mn>50</mn><mo>=</mo><mn>4&#160;500</mn></mrow></math>, pues <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>46&#160;500</mn><mo>+</mo><mn>4&#160;500</mn><mo>=</mo><mn>51&#160;000</mn></mrow></math>. Pero el enunciado dice explícitamente que la base inferior no forma parte de la lámina.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         La superficie a pintar mide 
-        <m:math>
-          <m:mn>36000</m:mn>
-          <m:mo> </m:mo>
-          <m:msup>
-            <m:mi>cm</m:mi>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>, porque se tomaron dos rectángulos de 150 cm por 90 cm y dos de 90 cm por 50 cm, sin considerar el resto.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Dos rectángulos de <m:math><m:mrow><m:mn>150</m:mn><m:mo>×</m:mo><m:mn>90</m:mn></m:mrow></m:math> suman <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>13&#160;500</m:mn><m:mo>=</m:mo><m:mn>27&#160;000</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>cm</m:mi><m:mn>2</m:mn></m:msup></m:math> y dos rectángulos de <m:math><m:mrow><m:mn>90</m:mn><m:mo>×</m:mo><m:mn>50</m:mn></m:mrow></m:math> suman <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>4&#160;500</m:mn><m:mo>=</m:mo><m:mn>9&#160;000</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>cm</m:mi><m:mn>2</m:mn></m:msup></m:math>. Por eso, <m:math><m:mrow><m:mn>27&#160;000</m:mn><m:mo>+</m:mo><m:mn>9&#160;000</m:mn><m:mo>=</m:mo><m:mn>36&#160;000</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>cm</m:mi><m:mn>2</m:mn></m:msup></m:math>, pero ese cálculo no corresponde a los cinco rectángulos del desarrollo, porque faltan las dos caras laterales de <m:math><m:mrow><m:mn>150</m:mn><m:mo>×</m:mo><m:mn>50</m:mn></m:mrow></m:math> y además se usaron dos rectángulos de <m:math><m:mrow><m:mn>90</m:mn><m:mo>×</m:mo><m:mn>50</m:mn></m:mrow></m:math> cuando solo hay una tapa superior.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>36000</mn>
+          <mo> </mo>
+          <msup>
+            <mi>cm</mi>
+            <mn>2</mn>
+          </msup>
+        </math>, porque se tomaron dos rectángulos de 150 cm por 90 cm y dos de 90 cm por 50 cm, sin considerar el resto.
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Dos rectángulos de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>150</mn><mo>×</mo><mn>90</mn></mrow></math> suman <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>13&#160;500</mn><mo>=</mo><mn>27&#160;000</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>cm</mi><mn>2</mn></msup></math> y dos rectángulos de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>90</mn><mo>×</mo><mn>50</mn></mrow></math> suman <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>4&#160;500</mn><mo>=</mo><mn>9&#160;000</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>cm</mi><mn>2</mn></msup></math>. Por eso, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>27&#160;000</mn><mo>+</mo><mn>9&#160;000</mn><mo>=</mo><mn>36&#160;000</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>cm</mi><mn>2</mn></msup></math>, pero ese cálculo no corresponde a los cinco rectángulos del desarrollo, porque faltan las dos caras laterales de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>150</mn><mo>×</mo><mn>50</mn></mrow></math> y además se usaron dos rectángulos de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>90</mn><mo>×</mo><mn>50</mn></mrow></math> cuando solo hay una tapa superior.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -89,126 +89,126 @@
             <p><strong>Paso 2: Calcular el área de la cara frontal y de la cara posterior</strong></p>
             <p>Cada una mide 150 cm de alto por 90 cm de ancho.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>150</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>90</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>13&#160;500</m:mn>
-                </m:mrow>
-              </m:math>
-              <m:math>
-                <m:msup>
-                  <m:mi>cm</m:mi>
-                  <m:mn>2</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>150</mn>
+                  <mo>×</mo>
+                  <mn>90</mn>
+                  <mo>=</mo>
+                  <mn>13&#160;500</mn>
+                </mrow>
+              </math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mi>cm</mi>
+                  <mn>2</mn>
+                </msup>
+              </math>
             </p>
             <p>Como son dos caras:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>13&#160;500</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>27&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
-              <m:math>
-                <m:msup>
-                  <m:mi>cm</m:mi>
-                  <m:mn>2</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn>
+                  <mo>×</mo>
+                  <mn>13&#160;500</mn>
+                  <mo>=</mo>
+                  <mn>27&#160;000</mn>
+                </mrow>
+              </math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mi>cm</mi>
+                  <mn>2</mn>
+                </msup>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular el área de las dos caras laterales</strong></p>
             <p>Cada lateral mide 150 cm de alto por 50 cm de profundidad.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>150</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>50</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>7&#160;500</m:mn>
-                </m:mrow>
-              </m:math>
-              <m:math>
-                <m:msup>
-                  <m:mi>cm</m:mi>
-                  <m:mn>2</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>150</mn>
+                  <mo>×</mo>
+                  <mn>50</mn>
+                  <mo>=</mo>
+                  <mn>7&#160;500</mn>
+                </mrow>
+              </math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mi>cm</mi>
+                  <mn>2</mn>
+                </msup>
+              </math>
             </p>
             <p>Como son dos laterales:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>7&#160;500</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>15&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
-              <m:math>
-                <m:msup>
-                  <m:mi>cm</m:mi>
-                  <m:mn>2</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn>
+                  <mo>×</mo>
+                  <mn>7&#160;500</mn>
+                  <mo>=</mo>
+                  <mn>15&#160;000</mn>
+                </mrow>
+              </math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mi>cm</mi>
+                  <mn>2</mn>
+                </msup>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Calcular el área de la tapa superior</strong></p>
             <p>La tapa mide 90 cm por 50 cm.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>90</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>50</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>4&#160;500</m:mn>
-                </m:mrow>
-              </m:math>
-              <m:math>
-                <m:msup>
-                  <m:mi>cm</m:mi>
-                  <m:mn>2</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>90</mn>
+                  <mo>×</mo>
+                  <mn>50</mn>
+                  <mo>=</mo>
+                  <mn>4&#160;500</mn>
+                </mrow>
+              </math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mi>cm</mi>
+                  <mn>2</mn>
+                </msup>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 5: Sumar las áreas de los cinco rectángulos</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>27&#160;000</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>15&#160;000</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>4&#160;500</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>46&#160;500</m:mn>
-                </m:mrow>
-              </m:math>
-              <m:math>
-                <m:msup>
-                  <m:mi>cm</m:mi>
-                  <m:mn>2</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>27&#160;000</mn>
+                  <mo>+</mo>
+                  <mn>15&#160;000</mn>
+                  <mo>+</mo>
+                  <mn>4&#160;500</mn>
+                  <mo>=</mo>
+                  <mn>46&#160;500</mn>
+                </mrow>
+              </math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mi>cm</mi>
+                  <mn>2</mn>
+                </msup>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La superficie total a pintar es <m:math><m:mn>46&#160;500</m:mn></m:math> <m:math><m:msup><m:mi>cm</m:mi><m:mn>2</m:mn></m:msup></m:math>, porque se suman las cuatro caras laterales y la tapa superior, sin incluir la base inferior. La alternativa correcta es la <strong>B</strong>.</p>
+            <p>La superficie total a pintar es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>46&#160;500</mn></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>cm</mi><mn>2</mn></msup></math>, porque se suman las cuatro caras laterales y la tapa superior, sin incluir la base inferior. La alternativa correcta es la <strong>B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

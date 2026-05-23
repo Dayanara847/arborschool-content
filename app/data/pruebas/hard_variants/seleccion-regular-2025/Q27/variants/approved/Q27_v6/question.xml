@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v6" title="Q27_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v6" title="Q27_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -11,13 +11,13 @@
     <p>
       Sea <em>P</em> el dinero, en pesos, cargado inicialmente en una tarjeta de transporte, y <em>M</em> el costo, en pesos, de un viaje en transporte público.
       Se considera la siguiente expresión:
-      <m:math>
-        <m:mi>P</m:mi>
-        <m:mo>-</m:mo>
-        <m:mn>18</m:mn>
-        <m:mo>·</m:mo>
-        <m:mi>M</m:mi>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>P</mi>
+        <mo>-</mo>
+        <mn>18</mn>
+        <mo>·</mo>
+        <mi>M</mi>
+      </math>.
       
       ¿Cuál de las siguientes descripciones corresponde al significado de esta expresión en este contexto?
     </p>
@@ -43,24 +43,24 @@
             <p><strong>Paso 2: Interpretar el producto</strong></p>
             <p>Si un viaje cuesta <em>M</em> pesos, entonces 18 viajes cuestan:</p>
             <p>
-              <m:math>
-                <m:mn>18</m:mn>
-                <m:mo>·</m:mo>
-                <m:mi>M</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>18</mn>
+                <mo>·</mo>
+                <mi>M</mi>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Interpretar la resta completa</strong></p>
             <p>La expresión dada es:</p>
             <p>
-              <m:math>
-                <m:mi>P</m:mi>
-                <m:mo>-</m:mo>
-                <m:mn>18</m:mn>
-                <m:mo>·</m:mo>
-                <m:mi>M</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>P</mi>
+                <mo>-</mo>
+                <mn>18</mn>
+                <mo>·</mo>
+                <mi>M</mi>
+              </math>
             </p>
             <p>Esto significa: dinero inicial menos el costo de 18 viajes.</p>
           </li>

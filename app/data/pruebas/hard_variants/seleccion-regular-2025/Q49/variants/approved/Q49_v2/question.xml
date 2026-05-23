@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:m="http://www.w3.org/1998/Math/MathML" identifier="Q49_v2" title="Q49_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q49_v2" title="Q49_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -47,10 +47,10 @@
     </div>
     <p>¿Cuál de las siguientes afirmaciones es falsa?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
-      <qti-simple-choice identifier="ChoiceA">El rango de la cantidad de horas de estudio es 5, porque se obtiene al restar la menor cantidad de horas (1) a la mayor (6).<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La afirmación es verdadera, no falsa. En efecto, el rango se calcula como <m:math><m:mrow><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:mrow></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">El rango de la cantidad de horas de estudio es 5, porque se obtiene al restar la menor cantidad de horas (1) a la mayor (6).<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La afirmación es verdadera, no falsa. En efecto, el rango se calcula como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>5</mn></mrow></math>.</qti-feedback-inline></qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">La moda de la cantidad de horas de estudio es 3,5, porque se obtiene promediando la mayor y la menor cantidad de horas (6 y 1).<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta es la afirmación falsa. La moda es el valor, o los valores, con mayor frecuencia. En la tabla, la frecuencia máxima es 12 y se presenta en 2 horas y en 5 horas, por lo que la distribución es bimodal. Entonces, la moda no es 3,5, sino 2 y 5.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">El promedio de la cantidad de horas de estudio es 3,5, porque, al sumar todas las horas de estudio de los estudiantes y dividir por el número total de estudiantes, se obtiene ese valor.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La afirmación es verdadera, no falsa. La suma ponderada de horas es <m:math><m:mrow><m:mn>1</m:mn><m:mo>×</m:mo><m:mn>6</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>8</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>×</m:mo><m:mn>8</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>×</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>182</m:mn></m:mrow></m:math> y el total de estudiantes es <m:math><m:mrow><m:mn>6</m:mn><m:mo>+</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>+</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>52</m:mn></m:mrow></m:math>. Por tanto, <m:math><m:mrow><m:mn>182</m:mn><m:mo>÷</m:mo><m:mn>52</m:mn><m:mo>=</m:mo><m:mn>3,5</m:mn></m:mrow></m:math>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">El promedio de la cantidad de horas de estudio es 3,5, porque la distribución es simétrica: las frecuencias de 1 y 6 horas son iguales, las de 2 y 5 también, y las de 3 y 4 son iguales entre sí.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La afirmación es verdadera, no falsa. La justificación correcta es que la distribución es simétrica respecto de 3,5: los pares <m:math><m:mrow><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>6</m:mn><m:mo>)</m:mo></m:mrow></m:math>, <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math> y <m:math><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:math> tienen frecuencias iguales, y cada par tiene como punto medio <m:math><m:mn>3,5</m:mn></m:math>. Por esa simetría completa, el promedio es <m:math><m:mn>3,5</m:mn></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">El promedio de la cantidad de horas de estudio es 3,5, porque, al sumar todas las horas de estudio de los estudiantes y dividir por el número total de estudiantes, se obtiene ese valor.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La afirmación es verdadera, no falsa. La suma ponderada de horas es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>×</mo><mn>6</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>12</mn><mo>+</mo><mn>3</mn><mo>×</mo><mn>8</mn><mo>+</mo><mn>4</mn><mo>×</mo><mn>8</mn><mo>+</mo><mn>5</mn><mo>×</mo><mn>12</mn><mo>+</mo><mn>6</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>182</mn></mrow></math> y el total de estudiantes es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>+</mo><mn>12</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>12</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>52</mn></mrow></math>. Por tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>182</mn><mo>÷</mo><mn>52</mn><mo>=</mo><mn>3,5</mn></mrow></math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">El promedio de la cantidad de horas de estudio es 3,5, porque la distribución es simétrica: las frecuencias de 1 y 6 horas son iguales, las de 2 y 5 también, y las de 3 y 4 son iguales entre sí.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La afirmación es verdadera, no falsa. La justificación correcta es que la distribución es simétrica respecto de 3,5: los pares <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>1</mn><mo>,</mo><mn>6</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math> tienen frecuencias iguales, y cada par tiene como punto medio <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3,5</mn></math>. Por esa simetría completa, el promedio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3,5</mn></math>.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="FB_NoResponse" outcome-identifier="FEEDBACK" show-hide="show">
       <qti-content-body>
@@ -64,13 +64,13 @@
           <li>
             <p><strong>Paso 1: Identificar el total de estudiantes</strong></p>
             <p>Se suman las frecuencias:</p>
-            <p><m:math><m:mrow><m:mn>6</m:mn><m:mo>+</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>+</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>52</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>+</mo><mn>12</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>12</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>52</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 2: Revisar el rango</strong></p>
             <p>El menor valor es 1 y el mayor valor es 6.</p>
             <p>Entonces, el rango es:</p>
-            <p><m:math><m:mrow><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>5</mn></mrow></math></p>
             <p>Por lo tanto, la alternativa A es verdadera.</p>
           </li>
           <li>
@@ -84,16 +84,16 @@
           <li>
             <p><strong>Paso 4: Calcular el promedio con suma ponderada</strong></p>
             <p>Se multiplica cada cantidad de horas por su frecuencia:</p>
-            <p><m:math><m:mrow><m:mn>1</m:mn><m:mo>×</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>24</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>24</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mn>4</m:mn><m:mo>×</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>32</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mn>5</m:mn><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mn>6</m:mn><m:mo>×</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>36</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>6</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>12</mn><mo>=</mo><mn>24</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>24</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>32</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>×</mo><mn>12</mn><mo>=</mo><mn>60</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>36</mn></mrow></math></p>
             <p>Ahora se suman esos resultados:</p>
-            <p><m:math><m:mrow><m:mn>6</m:mn><m:mo>+</m:mo><m:mn>24</m:mn><m:mo>+</m:mo><m:mn>24</m:mn><m:mo>+</m:mo><m:mn>32</m:mn><m:mo>+</m:mo><m:mn>60</m:mn><m:mo>+</m:mo><m:mn>36</m:mn><m:mo>=</m:mo><m:mn>182</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>+</mo><mn>24</mn><mo>+</mo><mn>24</mn><mo>+</mo><mn>32</mn><mo>+</mo><mn>60</mn><mo>+</mo><mn>36</mn><mo>=</mo><mn>182</mn></mrow></math></p>
             <p>Finalmente, se divide por el total de estudiantes:</p>
-            <p><m:math><m:mrow><m:mn>182</m:mn><m:mo>÷</m:mo><m:mn>52</m:mn><m:mo>=</m:mo><m:mn>3,5</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>182</mn><mo>÷</mo><mn>52</mn><mo>=</mo><mn>3,5</mn></mrow></math></p>
             <p>Por lo tanto, la alternativa C es verdadera.</p>
           </li>
           <li>
@@ -102,9 +102,9 @@
             <p>1 y 6 tienen frecuencia 6.</p>
             <p>2 y 5 tienen frecuencia 12.</p>
             <p>3 y 4 tienen frecuencia 8.</p>
-            <p>Cada uno de esos pares tiene como punto medio <m:math><m:mn>3,5</m:mn></m:math>:</p>
-            <p><m:math><m:mrow><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>6</m:mn><m:mo>)</m:mo></m:mrow></m:math>, <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math> y <m:math><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</p>
-            <p>Como todos los pares simétricos aportan equilibradamente alrededor de <m:math><m:mn>3,5</m:mn></m:math>, el promedio también es <m:math><m:mn>3,5</m:mn></m:math>.</p>
+            <p>Cada uno de esos pares tiene como punto medio <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3,5</mn></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>1</mn><mo>,</mo><mn>6</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math>.</p>
+            <p>Como todos los pares simétricos aportan equilibradamente alrededor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3,5</mn></math>, el promedio también es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3,5</mn></math>.</p>
             <p>Entonces, la alternativa D es verdadera.</p>
           </li>
           <li>

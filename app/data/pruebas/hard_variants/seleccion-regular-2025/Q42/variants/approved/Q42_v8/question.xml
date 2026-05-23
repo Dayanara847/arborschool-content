@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q42_v8" title="Q42_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q42_v8" title="Q42_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -6,15 +6,15 @@
   </qti-response-declaration>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>Considera la función cuadrática
-      <m:math>
-        <m:mi>f</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-        <m:mo>=</m:mo>
-        <m:mi>a</m:mi><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-        <m:mo>+</m:mo>
-        <m:mi>b</m:mi><m:mi>x</m:mi>
-        <m:mo>+</m:mo>
-        <m:mi>c</m:mi>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+        <mo>=</mo>
+        <mi>a</mi><msup><mi>x</mi><mn>2</mn></msup>
+        <mo>+</mo>
+        <mi>b</mi><mi>x</mi>
+        <mo>+</mo>
+        <mi>c</mi>
+      </math>,
       donde a, b y c son números reales.</p>
     <p>En la siguiente figura se muestran dos sistemas de ejes cartesianos alineados verticalmente. En el sistema superior aparece la gráfica de y = f(x), que es una parábola que corta al eje y en un punto por encima del origen (por ejemplo, en y = 3). En el sistema inferior aparece la misma parábola trasladada verticalmente hacia abajo, de modo que ahora corta al eje y exactamente en el origen.</p>
     <p>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q45_v9" title="Q45_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q45_v9" title="Q45_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -23,253 +23,253 @@
     <qti-choice-interaction response-identifier="RESPONSE" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
         El volumen total V(x) se puede calcular como
-        <m:math>
-          <m:mrow>
-            <m:mrow>
-              <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mi>x</m:mi>
-            </m:mrow>
-            <m:mo> </m:mo>
-            <m:msup>
-              <m:mrow><m:mi>c</m:mi><m:mi>m</m:mi></m:mrow>
-              <m:mn>3</m:mn>
-            </m:msup>
-          </m:mrow>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mrow>
+              <mn>3</mn><mi>x</mi><mo>·</mo>
+              <mn>2</mn><mi>x</mi><mo>·</mo>
+              <mi>x</mi>
+            </mrow>
+            <mo> </mo>
+            <msup>
+              <mrow><mi>c</mi><mi>m</mi></mrow>
+              <mn>3</mn>
+            </msup>
+          </mrow>
+        </math>.
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">
           Incorrecto. Esa expresión solo calcula el volumen de la mesada:
-          <m:math>
-            <m:mrow>
-              <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mi>x</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>6</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-            </m:mrow>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mn>3</mn><mi>x</mi><mo>·</mo>
+              <mn>2</mn><mi>x</mi><mo>·</mo>
+              <mi>x</mi>
+              <mo>=</mo>
+              <mn>6</mn><msup><mi>x</mi><mn>3</mn></msup>
+            </mrow>
+          </math>.
           Falta sumar la repisa, cuyo volumen es
-          <m:math>
-            <m:mrow>
-              <m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>1,5</m:mn><m:mi>x</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>3</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-            </m:mrow>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>x</mi><mo>·</mo>
+              <mn>2</mn><mi>x</mi><mo>·</mo>
+              <mn>1,5</mn><mi>x</mi>
+              <mo>=</mo>
+              <mn>3</mn><msup><mi>x</mi><mn>3</mn></msup>
+            </mrow>
+          </math>.
           Por lo tanto, el volumen total no es
-          <m:math>
-            <m:mrow><m:mn>6</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup></m:mrow>
-          </m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow><mn>6</mn><msup><mi>x</mi><mn>3</mn></msup></mrow>
+          </math>,
           sino
-          <m:math>
-            <m:mrow><m:mn>9</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup></m:mrow>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow><mn>9</mn><msup><mi>x</mi><mn>3</mn></msup></mrow>
+          </math>.
         </qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         El volumen total V(x) se puede calcular como
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mrow>
-              <m:mrow>
-                <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-                <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-                <m:mi>x</m:mi>
-              </m:mrow>
-              <m:mo>+</m:mo>
-              <m:mrow>
-                <m:mi>x</m:mi><m:mo>·</m:mo>
-                <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-                <m:mn>1,5</m:mn><m:mi>x</m:mi>
-              </m:mrow>
-            </m:mrow>
-            <m:mo>)</m:mo>
-            <m:mo> </m:mo>
-            <m:msup>
-              <m:mrow><m:mi>c</m:mi><m:mi>m</m:mi></m:mrow>
-              <m:mn>3</m:mn>
-            </m:msup>
-          </m:mrow>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mrow>
+              <mrow>
+                <mn>3</mn><mi>x</mi><mo>·</mo>
+                <mn>2</mn><mi>x</mi><mo>·</mo>
+                <mi>x</mi>
+              </mrow>
+              <mo>+</mo>
+              <mrow>
+                <mi>x</mi><mo>·</mo>
+                <mn>2</mn><mi>x</mi><mo>·</mo>
+                <mn>1,5</mn><mi>x</mi>
+              </mrow>
+            </mrow>
+            <mo>)</mo>
+            <mo> </mo>
+            <msup>
+              <mrow><mi>c</mi><mi>m</mi></mrow>
+              <mn>3</mn>
+            </msup>
+          </mrow>
+        </math>.
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">
           ¡Correcto! El mueble está formado por dos prismas rectangulares. La mesada tiene volumen
-          <m:math>
-            <m:mrow>
-              <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mi>x</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>6</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mn>3</mn><mi>x</mi><mo>·</mo>
+              <mn>2</mn><mi>x</mi><mo>·</mo>
+              <mi>x</mi>
+              <mo>=</mo>
+              <mn>6</mn><msup><mi>x</mi><mn>3</mn></msup>
+            </mrow>
+          </math>
           y la repisa tiene volumen
-          <m:math>
-            <m:mrow>
-              <m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>1,5</m:mn><m:mi>x</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>3</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-            </m:mrow>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>x</mi><mo>·</mo>
+              <mn>2</mn><mi>x</mi><mo>·</mo>
+              <mn>1,5</mn><mi>x</mi>
+              <mo>=</mo>
+              <mn>3</mn><msup><mi>x</mi><mn>3</mn></msup>
+            </mrow>
+          </math>.
           Al sumar ambos volúmenes se obtiene
-          <m:math>
-            <m:mrow>
-              <m:mi>V</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-              <m:mo>=</m:mo>
-              <m:mn>9</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-            </m:mrow>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>V</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+              <mo>=</mo>
+              <mn>9</mn><msup><mi>x</mi><mn>3</mn></msup>
+            </mrow>
+          </math>.
         </qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         El volumen total V(x) se puede calcular como
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mrow>
-              <m:mrow>
-                <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-                <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-                <m:mn>1,5</m:mn><m:mi>x</m:mi>
-              </m:mrow>
-              <m:mo>+</m:mo>
-              <m:mrow>
-                <m:mi>x</m:mi><m:mo>·</m:mo>
-                <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-                <m:mi>x</m:mi>
-              </m:mrow>
-            </m:mrow>
-            <m:mo>)</m:mo>
-            <m:mo> </m:mo>
-            <m:msup>
-              <m:mrow><m:mi>c</m:mi><m:mi>m</m:mi></m:mrow>
-              <m:mn>3</m:mn>
-            </m:msup>
-          </m:mrow>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mrow>
+              <mrow>
+                <mn>3</mn><mi>x</mi><mo>·</mo>
+                <mn>2</mn><mi>x</mi><mo>·</mo>
+                <mn>1,5</mn><mi>x</mi>
+              </mrow>
+              <mo>+</mo>
+              <mrow>
+                <mi>x</mi><mo>·</mo>
+                <mn>2</mn><mi>x</mi><mo>·</mo>
+                <mi>x</mi>
+              </mrow>
+            </mrow>
+            <mo>)</mo>
+            <mo> </mo>
+            <msup>
+              <mrow><mi>c</mi><mi>m</mi></mrow>
+              <mn>3</mn>
+            </msup>
+          </mrow>
+        </math>.
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">
           Incorrecto. En esa suma se intercambian las alturas de los dos cuerpos. La mesada mide
-          <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math>
           de altura, no
-          <m:math><m:mrow><m:mn>1,5</m:mn><m:mi>x</m:mi></m:mrow></m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,5</mn><mi>x</mi></mrow></math>,
           así que su volumen correcto es
-          <m:math>
-            <m:mrow>
-              <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mi>x</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>6</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-            </m:mrow>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mn>3</mn><mi>x</mi><mo>·</mo>
+              <mn>2</mn><mi>x</mi><mo>·</mo>
+              <mi>x</mi>
+              <mo>=</mo>
+              <mn>6</mn><msup><mi>x</mi><mn>3</mn></msup>
+            </mrow>
+          </math>.
           La repisa mide
-          <m:math><m:mrow><m:mn>1,5</m:mn><m:mi>x</m:mi></m:mrow></m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,5</mn><mi>x</mi></mrow></math>
           de altura, no
-          <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math>,
           así que su volumen correcto es
-          <m:math>
-            <m:mrow>
-              <m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>1,5</m:mn><m:mi>x</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>3</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-            </m:mrow>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>x</mi><mo>·</mo>
+              <mn>2</mn><mi>x</mi><mo>·</mo>
+              <mn>1,5</mn><mi>x</mi>
+              <mo>=</mo>
+              <mn>3</mn><msup><mi>x</mi><mn>3</mn></msup>
+            </mrow>
+          </math>.
           La expresión propuesta en la alternativa, en cambio, calcula
-          <m:math>
-            <m:mrow>
-              <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>1,5</m:mn><m:mi>x</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>9</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mn>3</mn><mi>x</mi><mo>·</mo>
+              <mn>2</mn><mi>x</mi><mo>·</mo>
+              <mn>1,5</mn><mi>x</mi>
+              <mo>=</mo>
+              <mn>9</mn><msup><mi>x</mi><mn>3</mn></msup>
+            </mrow>
+          </math>
           y
-          <m:math>
-            <m:mrow>
-              <m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mi>x</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>2</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-            </m:mrow>
-          </m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>x</mi><mo>·</mo>
+              <mn>2</mn><mi>x</mi><mo>·</mo>
+              <mi>x</mi>
+              <mo>=</mo>
+              <mn>2</mn><msup><mi>x</mi><mn>3</mn></msup>
+            </mrow>
+          </math>,
           por lo que da
-          <m:math>
-            <m:mrow>
-              <m:mn>11</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-            </m:mrow>
-          </m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mn>11</mn><msup><mi>x</mi><mn>3</mn></msup>
+            </mrow>
+          </math>,
           que no corresponde al mueble.
         </qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
         El volumen total V(x) se puede calcular como
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mrow>
-              <m:mrow>
-                <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-                <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-                <m:mi>x</m:mi>
-              </m:mrow>
-              <m:mo>+</m:mo>
-              <m:mrow>
-                <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-                <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-                <m:mn>1,5</m:mn><m:mi>x</m:mi>
-              </m:mrow>
-            </m:mrow>
-            <m:mo>)</m:mo>
-            <m:mo> </m:mo>
-            <m:msup>
-              <m:mrow><m:mi>c</m:mi><m:mi>m</m:mi></m:mrow>
-              <m:mn>3</m:mn>
-            </m:msup>
-          </m:mrow>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mrow>
+              <mrow>
+                <mn>3</mn><mi>x</mi><mo>·</mo>
+                <mn>2</mn><mi>x</mi><mo>·</mo>
+                <mi>x</mi>
+              </mrow>
+              <mo>+</mo>
+              <mrow>
+                <mn>3</mn><mi>x</mi><mo>·</mo>
+                <mn>2</mn><mi>x</mi><mo>·</mo>
+                <mn>1,5</mn><mi>x</mi>
+              </mrow>
+            </mrow>
+            <mo>)</mo>
+            <mo> </mo>
+            <msup>
+              <mrow><mi>c</mi><mi>m</mi></mrow>
+              <mn>3</mn>
+            </msup>
+          </mrow>
+        </math>.
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">
           Incorrecto. La repisa no tiene largo
-          <m:math><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi></m:mrow></m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mi>x</mi></mrow></math>,
           sino
-          <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math>.
           Por eso su volumen correcto es
-          <m:math>
-            <m:mrow>
-              <m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>1,5</m:mn><m:mi>x</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>3</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-            </m:mrow>
-          </m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>x</mi><mo>·</mo>
+              <mn>2</mn><mi>x</mi><mo>·</mo>
+              <mn>1,5</mn><mi>x</mi>
+              <mo>=</mo>
+              <mn>3</mn><msup><mi>x</mi><mn>3</mn></msup>
+            </mrow>
+          </math>,
           no
-          <m:math>
-            <m:mrow>
-              <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>1,5</m:mn><m:mi>x</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>9</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-            </m:mrow>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mn>3</mn><mi>x</mi><mo>·</mo>
+              <mn>2</mn><mi>x</mi><mo>·</mo>
+              <mn>1,5</mn><mi>x</mi>
+              <mo>=</mo>
+              <mn>9</mn><msup><mi>x</mi><mn>3</mn></msup>
+            </mrow>
+          </math>.
           La expresión propuesta suma
-          <m:math>
-            <m:mrow>
-              <m:mn>6</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-              <m:mo>+</m:mo>
-              <m:mn>9</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-              <m:mo>=</m:mo>
-              <m:mn>15</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-            </m:mrow>
-          </m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mn>6</mn><msup><mi>x</mi><mn>3</mn></msup>
+              <mo>+</mo>
+              <mn>9</mn><msup><mi>x</mi><mn>3</mn></msup>
+              <mo>=</mo>
+              <mn>15</mn><msup><mi>x</mi><mn>3</mn></msup>
+            </mrow>
+          </math>,
           que es mayor que el volumen real del mueble.
         </qti-feedback-inline>
       </qti-simple-choice>
@@ -288,67 +288,67 @@
             <p><strong>Paso 2: Calcular el volumen de la mesada</strong></p>
             <p>El volumen de un prisma rectangular se calcula multiplicando largo, ancho y altura.</p>
             <p>Para la mesada:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>V</m:mi><m:mo>=</m:mo>
-                <m:mn>3</m:mn><m:mi>x</m:mi>
-                <m:mo>·</m:mo>
-                <m:mn>2</m:mn><m:mi>x</m:mi>
-                <m:mo>·</m:mo>
-                <m:mi>x</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>6</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>V</mi><mo>=</mo>
+                <mn>3</mn><mi>x</mi>
+                <mo>·</mo>
+                <mn>2</mn><mi>x</mi>
+                <mo>·</mo>
+                <mi>x</mi>
+                <mo>=</mo>
+                <mn>6</mn><msup><mi>x</mi><mn>3</mn></msup>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 3: Calcular el volumen de la repisa</strong></p>
-            <p>La repisa tiene largo <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math>, ancho <m:math><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow></m:math> y altura <m:math><m:mrow><m:mn>1,5</m:mn><m:mi>x</m:mi></m:mrow></m:math>.</p>
+            <p>La repisa tiene largo <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math>, ancho <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>x</mi></mrow></math> y altura <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,5</mn><mi>x</mi></mrow></math>.</p>
             <p>Entonces:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>V</m:mi><m:mo>=</m:mo>
-                <m:mi>x</m:mi>
-                <m:mo>·</m:mo>
-                <m:mn>2</m:mn><m:mi>x</m:mi>
-                <m:mo>·</m:mo>
-                <m:mn>1,5</m:mn><m:mi>x</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>3</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>V</mi><mo>=</mo>
+                <mi>x</mi>
+                <mo>·</mo>
+                <mn>2</mn><mi>x</mi>
+                <mo>·</mo>
+                <mn>1,5</mn><mi>x</mi>
+                <mo>=</mo>
+                <mn>3</mn><msup><mi>x</mi><mn>3</mn></msup>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 4: Sumar los volúmenes</strong></p>
             <p>Como el mueble está compuesto por estas dos partes, el volumen total es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>V</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mn>6</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-                <m:mo>+</m:mo>
-                <m:mn>3</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>9</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>V</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+                <mo>=</mo>
+                <mn>6</mn><msup><mi>x</mi><mn>3</mn></msup>
+                <mo>+</mo>
+                <mn>3</mn><msup><mi>x</mi><mn>3</mn></msup>
+                <mo>=</mo>
+                <mn>9</mn><msup><mi>x</mi><mn>3</mn></msup>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
             <p>La afirmación correcta es la alternativa B, porque suma el volumen de la mesada y el volumen de la repisa:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>V</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mo>(</m:mo>
-                <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>1,5</m:mn><m:mi>x</m:mi>
-                <m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mn>9</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>V</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+                <mo>=</mo>
+                <mo>(</mo>
+                <mn>3</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>·</mo><mi>x</mi>
+                <mo>+</mo>
+                <mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>·</mo><mn>1,5</mn><mi>x</mi>
+                <mo>)</mo>
+                <mo>=</mo>
+                <mn>9</mn><msup><mi>x</mi><mn>3</mn></msup>
+              </mrow>
+            </math>
           </li>
         </ol>
       </qti-content-body>

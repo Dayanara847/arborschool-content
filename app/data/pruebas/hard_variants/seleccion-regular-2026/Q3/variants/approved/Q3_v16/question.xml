@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q3_v16" title="Proporcionalidad directa - caminata y agua" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q3_v16" title="Proporcionalidad directa - caminata y agua" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,8 +13,8 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>Registro del caso:</p><p>Un grupo de excursionistas parte desde el refugio R, pasa por el mirador M y llega a la laguna L siguiendo siempre el mismo sendero.</p>
-    <p>Desde R hasta M hay <m:math><m:mn>5</m:mn></m:math> km y desde M hasta L hay <m:math><m:mn>15</m:mn></m:math> km. Ese mismo día regresan desde la laguna L al refugio R por el mismo camino.</p>
-    <p>El guía sabe que <m:math><m:mn>1</m:mn></m:math> litro de agua alcanza para recorrer <m:math><m:mn>8</m:mn></m:math> km.</p>
+    <p>Desde R hasta M hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> km y desde M hasta L hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15</mn></math> km. Ese mismo día regresan desde la laguna L al refugio R por el mismo camino.</p>
+    <p>El guía sabe que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> litro de agua alcanza para recorrer <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> km.</p>
     <p>El guía propone las siguientes opciones para la cantidad total de agua que debe llevar el grupo, de manera que el agua alcance exactamente para todo el recorrido (ida y vuelta), sin que sobre ni falte:</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
@@ -44,61 +44,61 @@
         <ol>
           <li>
             <p><strong>Paso 1: Calcular la distancia de ida</strong></p>
-            <p>Desde R hasta M hay <m:math><m:mn>5</m:mn></m:math> km y desde M hasta L hay <m:math><m:mn>15</m:mn></m:math> km.</p>
+            <p>Desde R hasta M hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> km y desde M hasta L hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15</mn></math> km.</p>
             <p>Entonces, la distancia desde R hasta L es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>15</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>20</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn>
+                  <mo>+</mo>
+                  <mn>15</mn>
+                  <mo>=</mo>
+                  <mn>20</mn>
+                </mrow>
+              </math>
               km
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular la distancia total de ida y vuelta</strong></p>
-            <p>El grupo regresa por el mismo camino, así que recorre nuevamente <m:math><m:mn>20</m:mn></m:math> km.</p>
+            <p>El grupo regresa por el mismo camino, así que recorre nuevamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math> km.</p>
             <p>La distancia total es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>20</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>20</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>40</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>20</mn>
+                  <mo>+</mo>
+                  <mn>20</mn>
+                  <mo>=</mo>
+                  <mn>40</mn>
+                </mrow>
+              </math>
               km
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Relacionar distancia y litros de agua</strong></p>
-            <p>Se sabe que <m:math><m:mn>1</m:mn></m:math> litro alcanza para <m:math><m:mn>8</m:mn></m:math> km.</p>
-            <p>Para saber cuántos litros se necesitan para <m:math><m:mn>40</m:mn></m:math> km, dividimos:</p>
+            <p>Se sabe que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> litro alcanza para <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> km.</p>
+            <p>Para saber cuántos litros se necesitan para <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn></math> km, dividimos:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>40</m:mn>
-                  <m:mo>÷</m:mo>
-                  <m:mn>8</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>40</mn>
+                  <mo>÷</mo>
+                  <mn>8</mn>
+                  <mo>=</mo>
+                  <mn>5</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Por lo tanto, se necesitan <m:math><m:mn>5</m:mn></m:math> litros de agua.</p>
+            <p>Por lo tanto, se necesitan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> litros de agua.</p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar con las opciones</strong></p>
-            <p>Opción A: <m:math><m:mn>2</m:mn></m:math> litros, no alcanza.</p>
-            <p>Opción B: <m:math><m:mn>5</m:mn></m:math> litros, coincide exactamente.</p>
-            <p>Opción C: <m:math><m:mn>3</m:mn></m:math> litros, no alcanza.</p>
-            <p>Opción D: <m:math><m:mn>4</m:mn></m:math> litros, no alcanza.</p>
+            <p>Opción A: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> litros, no alcanza.</p>
+            <p>Opción B: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> litros, coincide exactamente.</p>
+            <p>Opción C: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> litros, no alcanza.</p>
+            <p>Opción D: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> litros, no alcanza.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

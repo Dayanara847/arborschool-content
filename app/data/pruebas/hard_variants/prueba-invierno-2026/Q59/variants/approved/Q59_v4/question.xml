@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q59_v4" title="Q59_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q59_v4" title="Q59_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -11,20 +11,20 @@
     <p>En cierta ciudad se registraron las siguientes precipitaciones mensuales (en milímetros), desde enero a diciembre, respectivamente: 0, 1, 2, 13, 42, 54, 47, 36, 16, 7, 2, 30.</p>
     <div>
       <p>Considerando solo los meses en que la precipitación fue estrictamente mayor que 30 mm (
-        <m:math>
-          <m:mo>&gt;</m:mo>
-          <m:mn>30</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>&gt;</mo>
+          <mn>30</mn>
+        </math>
         mm), ¿cuál fue el promedio de precipitaciones de esos meses?</p>
     </div>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
-      <qti-simple-choice identifier="ChoiceA">14,92 mm<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Los meses con precipitación estrictamente mayor que 30 mm son 42, 54, 47 y 36. Su suma es <m:math><m:mrow><m:mn>42</m:mn><m:mo>+</m:mo><m:mn>54</m:mn><m:mo>+</m:mo><m:mn>47</m:mn><m:mo>+</m:mo><m:mn>36</m:mn><m:mo>=</m:mo><m:mn>179</m:mn></m:mrow></m:math> y hay 4 meses, por lo que el promedio es <m:math><m:mrow><m:mn>179</m:mn><m:mo>÷</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>44,75</m:mn></m:mrow></m:math> mm. Entonces 14,92 mm no corresponde al promedio pedido.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">44,75 mm<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Los únicos meses con precipitación estrictamente mayor que 30 mm son 42, 54, 47 y 36. Al sumar se obtiene <m:math><m:mrow><m:mn>42</m:mn><m:mo>+</m:mo><m:mn>54</m:mn><m:mo>+</m:mo><m:mn>47</m:mn><m:mo>+</m:mo><m:mn>36</m:mn><m:mo>=</m:mo><m:mn>179</m:mn></m:mrow></m:math>. Como son 4 meses, el promedio es <m:math><m:mrow><m:mn>179</m:mn><m:mo>÷</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>44,75</m:mn></m:mrow></m:math> mm.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">14,92 mm<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Los meses con precipitación estrictamente mayor que 30 mm son 42, 54, 47 y 36. Su suma es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>42</mn><mo>+</mo><mn>54</mn><mo>+</mo><mn>47</mn><mo>+</mo><mn>36</mn><mo>=</mo><mn>179</mn></mrow></math> y hay 4 meses, por lo que el promedio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>179</mn><mo>÷</mo><mn>4</mn><mo>=</mo><mn>44,75</mn></mrow></math> mm. Entonces 14,92 mm no corresponde al promedio pedido.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">44,75 mm<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Los únicos meses con precipitación estrictamente mayor que 30 mm son 42, 54, 47 y 36. Al sumar se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>42</mn><mo>+</mo><mn>54</mn><mo>+</mo><mn>47</mn><mo>+</mo><mn>36</mn><mo>=</mo><mn>179</mn></mrow></math>. Como son 4 meses, el promedio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>179</mn><mo>÷</mo><mn>4</mn><mo>=</mo><mn>44,75</mn></mrow></math> mm.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceC">41,80 mm<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Considerando solo los meses con más de 30 mm, los datos son 42, 54, 47 y 36. La suma es <m:math><m:mrow><m:mn>42</m:mn><m:mo>+</m:mo><m:mn>54</m:mn><m:mo>+</m:mo><m:mn>47</m:mn><m:mo>+</m:mo><m:mn>36</m:mn><m:mo>=</m:mo><m:mn>179</m:mn></m:mrow></m:math>. Luego, el promedio correcto es <m:math><m:mrow><m:mn>179</m:mn><m:mo>÷</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>44,75</m:mn></m:mrow></m:math> mm, que no es 41,80 mm.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">41,80 mm<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Considerando solo los meses con más de 30 mm, los datos son 42, 54, 47 y 36. La suma es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>42</mn><mo>+</mo><mn>54</mn><mo>+</mo><mn>47</mn><mo>+</mo><mn>36</mn><mo>=</mo><mn>179</mn></mrow></math>. Luego, el promedio correcto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>179</mn><mo>÷</mo><mn>4</mn><mo>=</mo><mn>44,75</mn></mrow></math> mm, que no es 41,80 mm.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">47,25 mm<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Los meses que cumplen <m:math><m:mrow><m:mo>&gt;</m:mo><m:mn>30</m:mn></m:mrow></m:math> mm son 42, 54, 47 y 36. Su suma es <m:math><m:mrow><m:mn>42</m:mn><m:mo>+</m:mo><m:mn>54</m:mn><m:mo>+</m:mo><m:mn>47</m:mn><m:mo>+</m:mo><m:mn>36</m:mn><m:mo>=</m:mo><m:mn>179</m:mn></m:mrow></m:math>. Al dividir por 4 meses se obtiene <m:math><m:mrow><m:mn>179</m:mn><m:mo>÷</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>44,75</m:mn></m:mrow></m:math> mm. Por lo tanto, 47,25 mm no satisface el problema.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">47,25 mm<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Los meses que cumplen <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>&gt;</mo><mn>30</mn></mrow></math> mm son 42, 54, 47 y 36. Su suma es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>42</mn><mo>+</mo><mn>54</mn><mo>+</mo><mn>47</mn><mo>+</mo><mn>36</mn><mo>=</mo><mn>179</mn></mrow></math>. Al dividir por 4 meses se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>179</mn><mo>÷</mo><mn>4</mn><mo>=</mo><mn>44,75</mn></mrow></math> mm. Por lo tanto, 47,25 mm no satisface el problema.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -39,19 +39,19 @@
           <li>
             <p><strong>Paso 2: Sumar las precipitaciones de esos meses</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>42</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>54</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>47</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>36</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>179</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>42</mn>
+                  <mo>+</mo>
+                  <mn>54</mn>
+                  <mo>+</mo>
+                  <mn>47</mn>
+                  <mo>+</mo>
+                  <mn>36</mn>
+                  <mo>=</mo>
+                  <mn>179</mn>
+                </mrow>
+              </math>
             </p>
             <p>La suma total es 179 mm.</p>
           </li>
@@ -63,15 +63,15 @@
             <p><strong>Paso 4: Calcular el promedio</strong></p>
             <p>Promedio = suma de los datos dividida por la cantidad de datos.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>179</m:mn>
-                  <m:mo>÷</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>44,75</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>179</mn>
+                  <mo>÷</mo>
+                  <mn>4</mn>
+                  <mo>=</mo>
+                  <mn>44,75</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

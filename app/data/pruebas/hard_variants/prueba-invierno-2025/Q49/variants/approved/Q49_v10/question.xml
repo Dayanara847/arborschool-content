@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q49_v10" title="Q49_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q49_v10" title="Q49_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -10,16 +10,16 @@
     <p>
       En un ejercicio se pide calcular el perímetro de un triángulo rectángulo isósceles cuya área es 50 cm².
       Un estudiante, después de hacer sus cálculos, escribe como resultado final para el perímetro la expresión
-      <m:math>
-        <m:mrow>
-          <m:mn>2</m:mn>
-          <m:msqrt>
-            <m:mn>50</m:mn>
-          </m:msqrt>
-          <m:mo>+</m:mo>
-          <m:mn>50</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>2</mn>
+          <msqrt>
+            <mn>50</mn>
+          </msqrt>
+          <mo>+</mo>
+          <mn>50</mn>
+        </mrow>
+      </math>
       cm.
       El profesor quiere que el estudiante llegue al perímetro correcto usando la relación entre el área y los catetos,
       y la relación entre cateto e hipotenusa de este tipo de triángulo.
@@ -29,84 +29,84 @@
       
       <qti-simple-choice identifier="ChoiceA">
         Decirle que la fórmula del área de un triángulo rectángulo isósceles es
-        <m:math>
-          <m:mrow>
-            <m:mi>A</m:mi>
-            <m:mo>=</m:mo>
-            <m:mn>2</m:mn>
-            <m:mo>·</m:mo>
-            <m:msup>
-              <m:mi>lado</m:mi>
-              <m:mn>2</m:mn>
-            </m:msup>
-          </m:mrow>
-        </m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>A</mi>
+            <mo>=</mo>
+            <mn>2</mn>
+            <mo>·</mo>
+            <msup>
+              <mi>lado</mi>
+              <mn>2</mn>
+            </msup>
+          </mrow>
+        </math>,
         por lo que debe obtener primero el cateto resolviendo
-        <m:math>
-          <m:mrow>
-            <m:mn>2</m:mn>
-            <m:mo>·</m:mo>
-            <m:msup>
-              <m:mi>lado</m:mi>
-              <m:mn>2</m:mn>
-            </m:msup>
-            <m:mo>=</m:mo>
-            <m:mn>50</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>2</mn>
+            <mo>·</mo>
+            <msup>
+              <mi>lado</mi>
+              <mn>2</mn>
+            </msup>
+            <mo>=</mo>
+            <mn>50</mn>
+          </mrow>
+        </math>
         antes de calcular el perímetro.
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si se usa esa relación, se obtiene 2·lado² = 50, luego lado² = 25 y, como lado &gt; 0, lado = 5. Entonces el perímetro sería 2·5 + 5√2 = 10 + 5√2 cm. Pero con área 50 cm² el cateto correcto debe cumplir lado²/2 = 50, de donde lado = 10 y el perímetro correcto es 20 + 10√2 cm.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         Recordarle que la fórmula correcta que relaciona el área con el cateto es
-        <m:math>
-          <m:mrow>
-            <m:mi>A</m:mi>
-            <m:mo>=</m:mo>
-            <m:mfrac>
-              <m:msup>
-                <m:mi>lado</m:mi>
-                <m:mn>2</m:mn>
-              </m:msup>
-              <m:mn>2</m:mn>
-            </m:mfrac>
-          </m:mrow>
-        </m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>A</mi>
+            <mo>=</mo>
+            <mfrac>
+              <msup>
+                <mi>lado</mi>
+                <mn>2</mn>
+              </msup>
+              <mn>2</mn>
+            </mfrac>
+          </mrow>
+        </math>,
         por lo que primero debe resolver
-        <m:math>
-          <m:mrow>
-            <m:mfrac>
-              <m:msup>
-                <m:mi>lado</m:mi>
-                <m:mn>2</m:mn>
-              </m:msup>
-              <m:mn>2</m:mn>
-            </m:mfrac>
-            <m:mo>=</m:mo>
-            <m:mn>50</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mfrac>
+              <msup>
+                <mi>lado</mi>
+                <mn>2</mn>
+              </msup>
+              <mn>2</mn>
+            </mfrac>
+            <mo>=</mo>
+            <mn>50</mn>
+          </mrow>
+        </math>
         para hallar el cateto, y luego usar que en un triángulo rectángulo isósceles la hipotenusa mide
-        <m:math>
-          <m:mrow>
-            <m:mi>lado</m:mi>
-            <m:msqrt>
-              <m:mn>2</m:mn>
-            </m:msqrt>
-          </m:mrow>
-        </m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>lado</mi>
+            <msqrt>
+              <mn>2</mn>
+            </msqrt>
+          </mrow>
+        </math>,
         de modo que el perímetro se expresa como
-        <m:math>
-          <m:mrow>
-            <m:mn>2</m:mn>
-            <m:mi>lado</m:mi>
-            <m:mo>+</m:mo>
-            <m:mi>lado</m:mi>
-            <m:msqrt>
-              <m:mn>2</m:mn>
-            </m:msqrt>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>2</mn>
+            <mi>lado</mi>
+            <mo>+</mo>
+            <mi>lado</mi>
+            <msqrt>
+              <mn>2</mn>
+            </msqrt>
+          </mrow>
+        </math>
         centímetros.
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! De lado²/2 = 50 se obtiene lado² = 100 y, como lado &gt; 0, lado = 10. Luego la hipotenusa mide 10√2. Por tanto, el perímetro es 2·10 + 10√2 = 20 + 10√2 cm, que corrige adecuadamente el procedimiento.</qti-feedback-inline>
       </qti-simple-choice>
@@ -114,34 +114,34 @@
       <qti-simple-choice identifier="ChoiceC">
         Indicarle que, como se trata de un triángulo isósceles, los tres lados son iguales, por lo que basta con
         calcular la raíz cuadrada del área y multiplicarla por 3, de modo que el perímetro sería
-        <m:math>
-          <m:mrow>
-            <m:mn>3</m:mn>
-            <m:msqrt>
-              <m:mn>50</m:mn>
-            </m:msqrt>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>3</mn>
+            <msqrt>
+              <mn>50</mn>
+            </msqrt>
+          </mrow>
+        </math>
         cm.
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. En un triángulo rectángulo isósceles solo dos lados son iguales: los catetos. Con área 50 cm² se cumple lado²/2 = 50, luego lado = 10 y los lados son 10, 10 y 10√2. No son los tres iguales. Además, 3√50 = 3·5√2 = 15√2 cm, mientras que el perímetro correcto es 20 + 10√2 cm.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         Señalarle que su resultado ya es correcto, porque para cualquier triángulo rectángulo isósceles de área
-        <m:math>
-          <m:mi>A</m:mi>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>A</mi>
+        </math>
         el perímetro siempre se puede escribir como
-        <m:math>
-          <m:mrow>
-            <m:mn>2</m:mn>
-            <m:msqrt>
-              <m:mi>A</m:mi>
-            </m:msqrt>
-            <m:mo>+</m:mo>
-            <m:mi>A</m:mi>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>2</mn>
+            <msqrt>
+              <mi>A</mi>
+            </msqrt>
+            <mo>+</mo>
+            <mi>A</mi>
+          </mrow>
+        </math>
         centímetros.
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La afirmación universal es falsa. Un contraejemplo es A = 50. Entonces esa expresión entrega 2√50 + 50 = 10√2 + 50 cm. Pero con área 50 cm² el cateto correcto es 10, la hipotenusa es 10√2 y el perímetro real es 20 + 10√2 cm. Como 10√2 + 50 ≠ 20 + 10√2, esa forma no sirve para cualquier área.</qti-feedback-inline>
       </qti-simple-choice>
@@ -152,136 +152,136 @@
         <ol>
           <li>
             <p><strong>Paso 1: Relacionar el área con el cateto</strong></p>
-            <p>Si el triángulo rectángulo isósceles tiene catetos iguales de medida <m:math><m:mi>lado</m:mi></m:math>, entonces su área es:</p>
+            <p>Si el triángulo rectángulo isósceles tiene catetos iguales de medida <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>lado</mi></math>, entonces su área es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>A</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mi>base</m:mi>
-                      <m:mo>·</m:mo>
-                      <m:mi>altura</m:mi>
-                    </m:mrow>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mi>lado</m:mi>
-                      <m:mo>·</m:mo>
-                      <m:mi>lado</m:mi>
-                    </m:mrow>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:msup>
-                      <m:mi>lado</m:mi>
-                      <m:mn>2</m:mn>
-                    </m:msup>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>A</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mi>base</mi>
+                      <mo>·</mo>
+                      <mi>altura</mi>
+                    </mrow>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mi>lado</mi>
+                      <mo>·</mo>
+                      <mi>lado</mi>
+                    </mrow>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <msup>
+                      <mi>lado</mi>
+                      <mn>2</mn>
+                    </msup>
+                    <mn>2</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Como el área vale 50 cm², se cumple:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:msup>
-                      <m:mi>lado</m:mi>
-                      <m:mn>2</m:mn>
-                    </m:msup>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>50</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <msup>
+                      <mi>lado</mi>
+                      <mn>2</mn>
+                    </msup>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>50</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Hallar la medida del cateto</strong></p>
             <p>Multiplicando ambos lados por 2:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mi>lado</m:mi>
-                    <m:mn>2</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>100</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mi>lado</mi>
+                    <mn>2</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <mn>100</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Como una longitud es positiva, <m:math><m:mi>lado</m:mi></m:math> &gt; 0, entonces:</p>
+            <p>Como una longitud es positiva, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>lado</mi></math> &gt; 0, entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>lado</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:msqrt>
-                    <m:mn>100</m:mn>
-                  </m:msqrt>
-                  <m:mo>=</m:mo>
-                  <m:mn>10</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>lado</mi>
+                  <mo>=</mo>
+                  <msqrt>
+                    <mn>100</mn>
+                  </msqrt>
+                  <mo>=</mo>
+                  <mn>10</mn>
+                </mrow>
+              </math>
             </p>
             <p>Cada cateto mide 10 cm.</p>
           </li>
           <li>
             <p><strong>Paso 3: Hallar la hipotenusa</strong></p>
-            <p>En un triángulo rectángulo isósceles, la hipotenusa es el cateto multiplicado por <m:math><m:msqrt><m:mn>2</m:mn></m:msqrt></m:math>. Entonces:</p>
+            <p>En un triángulo rectángulo isósceles, la hipotenusa es el cateto multiplicado por <math xmlns="http://www.w3.org/1998/Math/MathML"><msqrt><mn>2</mn></msqrt></math>. Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>hipotenusa</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>10</m:mn>
-                  <m:msqrt>
-                    <m:mn>2</m:mn>
-                  </m:msqrt>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>hipotenusa</mi>
+                  <mo>=</mo>
+                  <mn>10</mn>
+                  <msqrt>
+                    <mn>2</mn>
+                  </msqrt>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Calcular el perímetro</strong></p>
             <p>El perímetro es la suma de los tres lados:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>P</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>10</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>10</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>10</m:mn>
-                  <m:msqrt>
-                    <m:mn>2</m:mn>
-                  </m:msqrt>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>P</mi>
+                  <mo>=</mo>
+                  <mn>10</mn>
+                  <mo>+</mo>
+                  <mn>10</mn>
+                  <mo>+</mo>
+                  <mn>10</mn>
+                  <msqrt>
+                    <mn>2</mn>
+                  </msqrt>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>P</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>20</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>10</m:mn>
-                  <m:msqrt>
-                    <m:mn>2</m:mn>
-                  </m:msqrt>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>P</mi>
+                  <mo>=</mo>
+                  <mn>20</mn>
+                  <mo>+</mo>
+                  <mn>10</mn>
+                  <msqrt>
+                    <mn>2</mn>
+                  </msqrt>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
@@ -289,16 +289,16 @@
             <p>La indicación correcta es la alternativa B, porque usa la relación correcta entre el área y el cateto, y después la relación entre el cateto y la hipotenusa.</p>
             <p>El perímetro correcto del triángulo es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>20</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>10</m:mn>
-                  <m:msqrt>
-                    <m:mn>2</m:mn>
-                  </m:msqrt>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>20</mn>
+                  <mo>+</mo>
+                  <mn>10</mn>
+                  <msqrt>
+                    <mn>2</mn>
+                  </msqrt>
+                </mrow>
+              </math>
               cm.
             </p>
           </li>

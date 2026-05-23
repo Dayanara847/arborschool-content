@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q12_v13" title="Q12_v13" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q12_v13" title="Q12_v13" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -22,38 +22,38 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
         Ha completado aproximadamente 
-        <m:math>
-          <m:mn>11,1</m:mn><m:mo>%</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>11,1</mn><mo>%</mo>
+        </math>
         del curso.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! El gráfico muestra 1 módulo completado de un total de 9 módulos iguales, es decir, <m:math><m:mfrac><m:mn>1</m:mn><m:mn>9</m:mn></m:mfrac></m:math>. Al convertir a porcentaje, <m:math><m:mfrac><m:mn>1</m:mn><m:mn>9</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>0,111…</m:mn></m:math> y <m:math><m:mn>0,111…</m:mn><m:mo>×</m:mo><m:mn>100</m:mn><m:mo>=</m:mo><m:mn>11,1…</m:mn><m:mo>%</m:mo></m:math>. Por lo tanto, aproximadamente ha completado 11,1 % del curso.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! El gráfico muestra 1 módulo completado de un total de 9 módulos iguales, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>9</mn></mfrac></math>. Al convertir a porcentaje, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>9</mn></mfrac><mo>=</mo><mn>0,111…</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,111…</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>11,1…</mn><mo>%</mo></math>. Por lo tanto, aproximadamente ha completado 11,1 % del curso.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
         Ha completado aproximadamente 
-        <m:math>
-          <m:mn>12,5</m:mn><m:mo>%</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>12,5</mn><mo>%</mo>
+        </math>
         del curso.
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. El gráfico muestra 1 módulo completado de 9, no de 8. Eso corresponde a <m:math><m:mfrac><m:mn>1</m:mn><m:mn>9</m:mn></m:mfrac></m:math> del curso. Al convertir, <m:math><m:mfrac><m:mn>1</m:mn><m:mn>9</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>0,111…</m:mn></m:math> y <m:math><m:mn>0,111…</m:mn><m:mo>×</m:mo><m:mn>100</m:mn><m:mo>=</m:mo><m:mn>11,1…</m:mn><m:mo>%</m:mo></m:math>. En cambio, 12,5 % corresponde a <m:math><m:mfrac><m:mn>1</m:mn><m:mn>8</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>100</m:mn><m:mo>=</m:mo><m:mn>12,5</m:mn><m:mo>%</m:mo></m:math>, que no es la fracción representada.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. El gráfico muestra 1 módulo completado de 9, no de 8. Eso corresponde a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>9</mn></mfrac></math> del curso. Al convertir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>9</mn></mfrac><mo>=</mo><mn>0,111…</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,111…</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>11,1…</mn><mo>%</mo></math>. En cambio, 12,5 % corresponde a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>8</mn></mfrac><mo>×</mo><mn>100</mn><mo>=</mo><mn>12,5</mn><mo>%</mo></math>, que no es la fracción representada.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         Ha completado aproximadamente 
-        <m:math>
-          <m:mn>80</m:mn><m:mo>%</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>80</mn><mo>%</mo>
+        </math>
         del curso.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El gráfico muestra solo 1 de 9 módulos completados. Eso es <m:math><m:mfrac><m:mn>1</m:mn><m:mn>9</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>100</m:mn><m:mo>=</m:mo><m:mn>11,1…</m:mn><m:mo>%</m:mo></m:math>, no 80 %. Además, 80 % equivale a <m:math><m:mfrac><m:mn>80</m:mn><m:mn>100</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>0,8</m:mn></m:math>, que representa 8 de cada 10 partes aproximadamente, muy distinto de 1 de 9 partes.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El gráfico muestra solo 1 de 9 módulos completados. Eso es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>9</mn></mfrac><mo>×</mo><mn>100</mn><mo>=</mo><mn>11,1…</mn><mo>%</mo></math>, no 80 %. Además, 80 % equivale a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>80</mn><mn>100</mn></mfrac><mo>=</mo><mn>0,8</mn></math>, que representa 8 de cada 10 partes aproximadamente, muy distinto de 1 de 9 partes.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         Ha completado aproximadamente 
-        <m:math>
-          <m:mn>88,8</m:mn><m:mo>%</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>88,8</mn><mo>%</mo>
+        </math>
         del curso.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El gráfico muestra 1 módulo completado y 8 pendientes, por lo que la parte completada es <m:math><m:mfrac><m:mn>1</m:mn><m:mn>9</m:mn></m:mfrac></m:math>, no <m:math><m:mfrac><m:mn>8</m:mn><m:mn>9</m:mn></m:mfrac></m:math>. Al convertir, <m:math><m:mfrac><m:mn>1</m:mn><m:mn>9</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>100</m:mn><m:mo>=</m:mo><m:mn>11,1…</m:mn><m:mo>%</m:mo></m:math>. En cambio, <m:math><m:mfrac><m:mn>8</m:mn><m:mn>9</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>100</m:mn><m:mo>=</m:mo><m:mn>88,8…</m:mn><m:mo>%</m:mo></m:math> corresponde a la parte pendiente, no a la completada.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El gráfico muestra 1 módulo completado y 8 pendientes, por lo que la parte completada es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>9</mn></mfrac></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>8</mn><mn>9</mn></mfrac></math>. Al convertir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>9</mn></mfrac><mo>×</mo><mn>100</mn><mo>=</mo><mn>11,1…</mn><mo>%</mo></math>. En cambio, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>8</mn><mn>9</mn></mfrac><mo>×</mo><mn>100</mn><mo>=</mo><mn>88,8…</mn><mo>%</mo></math> corresponde a la parte pendiente, no a la completada.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -63,28 +63,28 @@
           <li>
             <p><strong>Paso 1: Identificar la fracción completada</strong></p>
             <p>El círculo está dividido en 9 módulos iguales y solo 1 aparece como completado.</p>
-            <p>Entonces, la parte completada es <m:math><m:mfrac><m:mn>1</m:mn><m:mn>9</m:mn></m:mfrac></m:math>.</p>
+            <p>Entonces, la parte completada es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>9</mn></mfrac></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Convertir la fracción a número decimal</strong></p>
             <p>Dividimos 1 entre 9:</p>
-            <p><m:math><m:mfrac><m:mn>1</m:mn><m:mn>9</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>0,111…</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>9</mn></mfrac><mo>=</mo><mn>0,111…</mn></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Convertir a porcentaje</strong></p>
             <p>Para obtener el porcentaje, multiplicamos por 100:</p>
-            <p><m:math><m:mn>0,111…</m:mn><m:mo>×</m:mo><m:mn>100</m:mn><m:mo>=</m:mo><m:mn>11,1…</m:mn><m:mo>%</m:mo></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,111…</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>11,1…</mn><mo>%</mo></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar con las alternativas</strong></p>
             <p>La alternativa A dice 11,1 %, que coincide con el cálculo.</p>
-            <p>La alternativa B, 12,5 %, corresponde a <m:math><m:mfrac><m:mn>1</m:mn><m:mn>8</m:mn></m:mfrac></m:math>, no a <m:math><m:mfrac><m:mn>1</m:mn><m:mn>9</m:mn></m:mfrac></m:math>.</p>
+            <p>La alternativa B, 12,5 %, corresponde a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>8</mn></mfrac></math>, no a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>9</mn></mfrac></math>.</p>
             <p>La alternativa C, 80 %, es mucho mayor que la parte representada.</p>
-            <p>La alternativa D, 88,8 %, corresponde a <m:math><m:mfrac><m:mn>8</m:mn><m:mn>9</m:mn></m:mfrac></m:math>, que es la parte pendiente.</p>
+            <p>La alternativa D, 88,8 %, corresponde a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>8</mn><mn>9</mn></mfrac></math>, que es la parte pendiente.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>Ana ha completado aproximadamente <m:math><m:mn>11,1</m:mn><m:mo>%</m:mo></m:math> del curso.</p>
+            <p>Ana ha completado aproximadamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11,1</mn><mo>%</mo></math> del curso.</p>
             <p>La respuesta correcta es la alternativa A.</p>
           </li>
         </ol>

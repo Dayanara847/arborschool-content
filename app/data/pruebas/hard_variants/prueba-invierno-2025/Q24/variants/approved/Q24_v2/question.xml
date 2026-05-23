@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q24_v2" title="Q24_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q24_v2" title="Q24_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,64 +14,64 @@
   <qti-item-body>
     <p>
       Se desea escribir la expresión
-      <m:math>
-        <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-        <m:mo>+</m:mo>
-        <m:mn>7</m:mn><m:mi>x</m:mi>
-        <m:mo>+</m:mo>
-        <m:mn>12</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup><mi>x</mi><mn>2</mn></msup>
+        <mo>+</mo>
+        <mn>7</mn><mi>x</mi>
+        <mo>+</mo>
+        <mn>12</mn>
+      </math>
       en la forma
-      <m:math>
-        <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>m</m:mi><m:mo>)</m:mo>
-        <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>)</m:mo>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mo>(</mo><mi>x</mi><mo>+</mo><mi>m</mi><mo>)</mo>
+        <mo>(</mo><mi>x</mi><mo>+</mo><mi>n</mi><mo>)</mo>
+      </math>.
       Se recuerda que al multiplicar
-      <m:math>
-        <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>m</m:mi><m:mo>)</m:mo>
-        <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>)</m:mo>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mo>(</mo><mi>x</mi><mo>+</mo><mi>m</mi><mo>)</mo>
+        <mo>(</mo><mi>x</mi><mo>+</mo><mi>n</mi><mo>)</mo>
+      </math>
       se obtiene
-      <m:math>
-        <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-        <m:mo>+</m:mo>
-        <m:mo>(</m:mo><m:mi>m</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>)</m:mo><m:mi>x</m:mi>
-        <m:mo>+</m:mo>
-        <m:mi>m</m:mi><m:mi>n</m:mi>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup><mi>x</mi><mn>2</mn></msup>
+        <mo>+</mo>
+        <mo>(</mo><mi>m</mi><mo>+</mo><mi>n</mi><mo>)</mo><mi>x</mi>
+        <mo>+</mo>
+        <mi>m</mi><mi>n</mi>
+      </math>.
       ¿Cuál de las siguientes parejas ordenadas (m, n) permite que la factorización sea igual a
-      <m:math>
-        <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-        <m:mo>+</m:mo>
-        <m:mn>7</m:mn><m:mi>x</m:mi>
-        <m:mo>+</m:mo>
-        <m:mn>12</m:mn>
-      </m:math>?
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup><mi>x</mi><mn>2</mn></msup>
+        <mo>+</mo>
+        <mn>7</mn><mi>x</mi>
+        <mo>+</mo>
+        <mn>12</mn>
+      </math>?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>m</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:math> y <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>5</m:mn></m:math>, entonces <m:math><m:mi>m</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>7</m:mn></m:math>, pero <m:math><m:mi>m</m:mi><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>10</m:mn></m:math> y no <m:math><m:mn>12</m:mn></m:math>. Por eso <m:math><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:math> no es igual a <m:math><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>7</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>12</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mn>2</mn><mo>,</mo><mn>5</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>=</mo><mn>2</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>5</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>+</mo><mi>n</mi><mo>=</mo><mn>2</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>7</mn></math>, pero <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mi>n</mi><mo>=</mo><mn>2</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>10</mn></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math>. Por eso <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo></math> no es igual a <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>12</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si <m:math><m:mi>m</m:mi><m:mo>=</m:mo><m:mn>3</m:mn></m:math> y <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:math>, entonces <m:math><m:mi>m</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>7</m:mn></m:math> y <m:math><m:mi>m</m:mi><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:math>. Por lo tanto, <m:math><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:math> genera <m:math><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>7</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>12</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>=</mo><mn>3</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>4</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>+</mo><mi>n</mi><mo>=</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>7</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mi>n</mi><mo>=</mo><mn>3</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>12</mn></math>. Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></math> genera <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>12</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>6</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>m</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:math> y <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>6</m:mn></m:math>, entonces <m:math><m:mi>m</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:math> y no <m:math><m:mn>7</m:mn></m:math>. Además, <m:math><m:mi>m</m:mi><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:math>. Aunque el producto sí coincide, la suma no coincide, así que la factorización no sirve.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mn>2</mn><mo>,</mo><mn>6</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>=</mo><mn>2</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>6</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>+</mo><mi>n</mi><mo>=</mo><mn>2</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>8</mn></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math>. Además, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mi>n</mi><mo>=</mo><mn>2</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>12</mn></math>. Aunque el producto sí coincide, la suma no coincide, así que la factorización no sirve.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>m</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:math> y <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>5</m:mn></m:math>, entonces <m:math><m:mi>m</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:math> y no <m:math><m:mn>7</m:mn></m:math>. Además, <m:math><m:mi>m</m:mi><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>1</m:mn><m:mo>×</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:math> y no <m:math><m:mn>12</m:mn></m:math>. Por eso esta pareja no permite obtener la expresión dada.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>=</mo><mn>1</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>5</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>+</mo><mi>n</mi><mo>=</mo><mn>1</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>6</mn></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math>. Además, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mi>n</mi><mo>=</mo><mn>1</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>5</mn></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math>. Por eso esta pareja no permite obtener la expresión dada.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -82,104 +82,104 @@
             <p><strong>Paso 1: Comparar la forma general con la expresión dada</strong></p>
             <p>Se sabe que</p>
             <p>
-              <m:math>
-                <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>m</m:mi><m:mo>)</m:mo>
-                <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                <m:mo>+</m:mo>
-                <m:mo>(</m:mo><m:mi>m</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>)</m:mo><m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mi>m</m:mi><m:mi>n</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mo>(</mo><mi>x</mi><mo>+</mo><mi>m</mi><mo>)</mo>
+                <mo>(</mo><mi>x</mi><mo>+</mo><mi>n</mi><mo>)</mo>
+                <mo>=</mo>
+                <msup><mi>x</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mo>(</mo><mi>m</mi><mo>+</mo><mi>n</mi><mo>)</mo><mi>x</mi>
+                <mo>+</mo>
+                <mi>m</mi><mi>n</mi>
+              </math>
             </p>
             <p>Queremos que esta expresión sea igual a</p>
             <p>
-              <m:math>
-                <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                <m:mo>+</m:mo>
-                <m:mn>7</m:mn><m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mn>12</m:mn>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup><mi>x</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mn>7</mn><mi>x</mi>
+                <mo>+</mo>
+                <mn>12</mn>
+              </math>.
             </p>
             <p>Entonces deben cumplirse simultáneamente estas dos condiciones:</p>
             <p>
-              <m:math>
-                <m:mi>m</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>7</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>m</mi><mo>+</mo><mi>n</mi><mo>=</mo><mn>7</mn>
+              </math>
               y
-              <m:math>
-                <m:mi>m</m:mi><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>12</m:mn>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>m</mi><mi>n</mi><mo>=</mo><mn>12</mn>
+              </math>.
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Revisar cada alternativa</strong></p>
-            <p><em>Opción A:</em> <m:math><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:math></p>
+            <p><em>Opción A:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>2</mn><mo>,</mo><mn>5</mn><mo>)</mo></math></p>
             <p>
-              <m:math>
-                <m:mn>2</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>7</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>2</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>7</mn>
+              </math>
               , pero
-              <m:math>
-                <m:mn>2</m:mn><m:mo>×</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>10</m:mn>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>2</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>10</mn>
+              </math>.
             </p>
             <p>No sirve porque el producto no es 12.</p>
-            <p><em>Opción B:</em> <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:math></p>
+            <p><em>Opción B:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo></math></p>
             <p>
-              <m:math>
-                <m:mn>3</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>7</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>7</mn>
+              </math>
               y
-              <m:math>
-                <m:mn>3</m:mn><m:mo>×</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>12</m:mn>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>3</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>12</mn>
+              </math>.
             </p>
             <p>Esta sí cumple ambas condiciones.</p>
-            <p><em>Opción C:</em> <m:math><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>6</m:mn><m:mo>)</m:mo></m:math></p>
+            <p><em>Opción C:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>2</mn><mo>,</mo><mn>6</mn><mo>)</mo></math></p>
             <p>
-              <m:math>
-                <m:mn>2</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>8</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>2</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>8</mn>
+              </math>
               y
-              <m:math>
-                <m:mn>2</m:mn><m:mo>×</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>12</m:mn>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>2</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>12</mn>
+              </math>.
             </p>
             <p>No sirve porque la suma no es 7.</p>
-            <p><em>Opción D:</em> <m:math><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:math></p>
+            <p><em>Opción D:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo>)</mo></math></p>
             <p>
-              <m:math>
-                <m:mn>1</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>6</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>1</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>6</mn>
+              </math>
               y
-              <m:math>
-                <m:mn>1</m:mn><m:mo>×</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>5</m:mn>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>1</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>5</mn>
+              </math>.
             </p>
             <p>No sirve porque no cumple ninguna de las dos condiciones.</p>
           </li>
           <li>
             <p><strong>Paso 3: Escribir la factorización correcta</strong></p>
-            <p>Como la pareja correcta es <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:math>, se obtiene</p>
+            <p>Como la pareja correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo></math>, se obtiene</p>
             <p>
-              <m:math>
-                <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                <m:mo>+</m:mo>
-                <m:mn>7</m:mn><m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mn>12</m:mn>
-                <m:mo>=</m:mo>
-                <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-                <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>)</m:mo>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup><mi>x</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mn>7</mn><mi>x</mi>
+                <mo>+</mo>
+                <mn>12</mn>
+                <mo>=</mo>
+                <mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo>
+                <mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo>
+              </math>.
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La alternativa correcta es la <strong>B</strong>, correspondiente a la pareja ordenada <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:math>.</p>
+            <p>La alternativa correcta es la <strong>B</strong>, correspondiente a la pareja ordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo></math>.</p>
           </li>
         </ol>
       </qti-content-body>

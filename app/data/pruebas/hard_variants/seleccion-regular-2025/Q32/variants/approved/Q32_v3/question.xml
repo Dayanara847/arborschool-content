@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q32_v3" title="Q32_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q32_v3" title="Q32_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,11 +14,11 @@
   <qti-item-body>
     <p>
       La figura corresponde a una recta numérica en la que se marcan tres puntos A, B y C en ese orden. Se indica que la distancia de A a B es de 
-      <m:math><m:mn>5</m:mn></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>
       unidades, la de B a C es de 
-      <m:math><m:mi>x</m:mi></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>
       unidades y la distancia total de A a C es de 
-      <m:math><m:mn>17</m:mn></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>17</mn></math>
       unidades. Además, se establece que la distancia total de A a C es la suma de las dos distancias parciales.
     </p>
     <p>
@@ -29,7 +29,7 @@
     </p>
     <p>
       En otra recta numérica, la distancia de P a Q es de 
-      <m:math><m:mn>2</m:mn></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>
       unidades y la de Q a R es de 3 unidades; entonces la distancia de P a R es de 5 unidades, porque se suman los dos tramos parciales.
       <br />
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/seleccion-regular-2025/Q32-Q32_v3-img1.png" alt="Recta horizontal más corta con tres puntos P, Q y R de izquierda a derecha. Entre P y Q hay un segmento etiquetado '2' y entre Q y R hay un segmento etiquetado '3'. Un corchete largo desde P hasta R está etiquetado '5', indicando que 2 + 3 = 5." />
@@ -40,22 +40,22 @@
       </qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math><m:mn>10</m:mn></m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si el tramo entre B y C midiera <m:math><m:mn>10</m:mn></m:math>, entonces la distancia total sería <m:math><m:mrow><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>15</m:mn></m:mrow></m:math>. Pero el enunciado dice que de A a C hay <m:math><m:mn>17</m:mn></m:math> unidades, y <m:math><m:mn>15</m:mn></m:math> es distinto de <m:math><m:mn>17</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si el tramo entre B y C midiera <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math>, entonces la distancia total sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>15</mn></mrow></math>. Pero el enunciado dice que de A a C hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>17</mn></math> unidades, y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15</mn></math> es distinto de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>17</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math><m:mn>12</m:mn></m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Como la distancia total es la suma de los dos tramos, se cumple <m:math><m:mrow><m:mn>5</m:mn><m:mo>+</m:mo><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>17</m:mn></m:mrow></m:math>. Restando <m:math><m:mn>5</m:mn></m:math> a ambos lados, resulta <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>17</m:mn><m:mo>−</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Como la distancia total es la suma de los dos tramos, se cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>+</mo><mi>x</mi><mo>=</mo><mn>17</mn></mrow></math>. Restando <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> a ambos lados, resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>17</mn><mo>−</mo><mn>5</mn><mo>=</mo><mn>12</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math><m:mn>11</m:mn></m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si el tramo entre B y C midiera <m:math><m:mn>11</m:mn></m:math>, entonces la distancia total sería <m:math><m:mrow><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>11</m:mn><m:mo>=</m:mo><m:mn>16</m:mn></m:mrow></m:math>. Pero la distancia de A a C es <m:math><m:mn>17</m:mn></m:math> unidades, así que <m:math><m:mn>11</m:mn></m:math> no satisface la información dada.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11</mn></math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si el tramo entre B y C midiera <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11</mn></math>, entonces la distancia total sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>+</mo><mn>11</mn><mo>=</mo><mn>16</mn></mrow></math>. Pero la distancia de A a C es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>17</mn></math> unidades, así que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11</mn></math> no satisface la información dada.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math><m:mn>22</m:mn></m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si el tramo entre B y C midiera <m:math><m:mn>22</m:mn></m:math>, entonces la distancia total sería <m:math><m:mrow><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>22</m:mn><m:mo>=</m:mo><m:mn>27</m:mn></m:mrow></m:math>. Pero el total entre A y C es <m:math><m:mn>17</m:mn></m:math> unidades, no <m:math><m:mn>27</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>22</mn></math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si el tramo entre B y C midiera <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>22</mn></math>, entonces la distancia total sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>+</mo><mn>22</mn><mo>=</mo><mn>27</mn></mrow></math>. Pero el total entre A y C es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>17</mn></math> unidades, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>27</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -68,24 +68,24 @@
           </li>
           <li>
             <p><strong>Paso 2: Escribir la ecuación</strong></p>
-            <p>Como de A a B hay <m:math><m:mn>5</m:mn></m:math> unidades, de B a C hay <m:math><m:mi>x</m:mi></m:math> unidades y de A a C hay <m:math><m:mn>17</m:mn></m:math> unidades, se cumple:</p>
-            <p><m:math><m:mrow><m:mn>5</m:mn><m:mo>+</m:mo><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>17</m:mn></m:mrow></m:math></p>
+            <p>Como de A a B hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> unidades, de B a C hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> unidades y de A a C hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>17</mn></math> unidades, se cumple:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>+</mo><mi>x</mi><mo>=</mo><mn>17</mn></mrow></math></p>
           </li>
           <li>
-            <p><strong>Paso 3: Despejar el valor de <m:math><m:mi>x</m:mi></m:math></strong></p>
-            <p>Restamos <m:math><m:mn>5</m:mn></m:math> a ambos lados de la igualdad:</p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>17</m:mn><m:mo>−</m:mo><m:mn>5</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math></p>
+            <p><strong>Paso 3: Despejar el valor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math></strong></p>
+            <p>Restamos <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> a ambos lados de la igualdad:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>17</mn><mo>−</mo><mn>5</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>12</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar</strong></p>
             <p>Comprobamos el resultado sumando los dos tramos:</p>
-            <p><m:math><m:mrow><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>17</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>+</mo><mn>12</mn><mo>=</mo><mn>17</mn></mrow></math></p>
             <p>La suma coincide con la distancia total dada.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El tramo entre B y C debe medir <m:math><m:mn>12</m:mn></m:math> unidades. La alternativa correcta es la <strong>B</strong>.</p>
+            <p>El tramo entre B y C debe medir <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math> unidades. La alternativa correcta es la <strong>B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

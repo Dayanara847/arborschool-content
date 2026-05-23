@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q52_v3" title="Probabilidad carrera no salud" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q52_v3" title="Probabilidad carrera no salud" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -23,63 +23,63 @@
     <p>Se considera que las carreras del área de la salud son Medicina y Enfermería. Si se escoge al azar a una de estas personas, ¿cuál de las siguientes expresiones permite determinar la probabilidad de que esta persona NO prefiera una carrera del área de la salud?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mfrac>
-            <m:mrow>
-              <m:mtext>Frecuencia ingeniería civil</m:mtext>
-              <m:mo>+</m:mo>
-              <m:mtext>Frecuencia periodismo</m:mtext>
-            </m:mrow>
-            <m:mn>1500</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mrow>
+              <mtext>Frecuencia ingeniería civil</mtext>
+              <mo>+</mo>
+              <mtext>Frecuencia periodismo</mtext>
+            </mrow>
+            <mn>1500</mn>
+          </mfrac>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Las personas que NO prefieren carreras del área de la salud son las que prefieren Ingeniería civil o Periodismo: 1000 + 500 = 1500. Pero la probabilidad se calcula dividiendo los casos favorables por el total de personas encuestadas, que es 2400, no por 1500. Esta opción representa 1500 dividido por 1500, es decir, 1, y eso no corresponde a la situación.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mfrac>
-            <m:mrow>
-              <m:mtext>Frecuencia ingeniería civil</m:mtext>
-              <m:mo>+</m:mo>
-              <m:mtext>Frecuencia periodismo</m:mtext>
-            </m:mrow>
-            <m:mn>2400</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mrow>
+              <mtext>Frecuencia ingeniería civil</mtext>
+              <mo>+</mo>
+              <mtext>Frecuencia periodismo</mtext>
+            </mrow>
+            <mn>2400</mn>
+          </mfrac>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Las carreras que NO son del área de la salud son Ingeniería civil y Periodismo. Sus frecuencias suman 1000 + 500 = 1500. Como el total de personas encuestadas es 2400, la probabilidad se determina con la expresión 1500 dividido por 2400, que corresponde exactamente a esta opción.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>1</m:mn>
-            <m:mo>−</m:mo>
-            <m:mfrac>
-              <m:mrow>
-                <m:mtext>Frecuencia ingeniería civil</m:mtext>
-                <m:mo>+</m:mo>
-                <m:mtext>Frecuencia periodismo</m:mtext>
-              </m:mrow>
-              <m:mn>2400</m:mn>
-            </m:mfrac>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>1</mn>
+            <mo>−</mo>
+            <mfrac>
+              <mrow>
+                <mtext>Frecuencia ingeniería civil</mtext>
+                <mo>+</mo>
+                <mtext>Frecuencia periodismo</mtext>
+              </mrow>
+              <mn>2400</mn>
+            </mfrac>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. En esta opción se calcula 1 menos la probabilidad de preferir Ingeniería civil o Periodismo. Como 1000 + 500 = 1500, esta expresión es 1 menos 1500 dividido por 2400, o sea la probabilidad complementaria. Esa probabilidad corresponde a preferir una carrera del área de la salud, no a NO preferirla.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>1</m:mn>
-            <m:mo>−</m:mo>
-            <m:mfrac>
-              <m:mrow>
-                <m:mtext>Frecuencia ingeniería civil</m:mtext>
-                <m:mo>+</m:mo>
-                <m:mtext>Frecuencia periodismo</m:mtext>
-              </m:mrow>
-              <m:mn>1500</m:mn>
-            </m:mfrac>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>1</mn>
+            <mo>−</mo>
+            <mfrac>
+              <mrow>
+                <mtext>Frecuencia ingeniería civil</mtext>
+                <mo>+</mo>
+                <mtext>Frecuencia periodismo</mtext>
+              </mrow>
+              <mn>1500</mn>
+            </mfrac>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Aquí se usa 1 menos 1500 dividido por 1500. Como 1000 + 500 = 1500, esa fracción es 1, y entonces la expresión completa vale 0. Sin embargo, sí hay personas que no prefieren carreras del área de la salud: son 1500 de 2400. Por eso esta opción no determina la probabilidad pedida.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -99,15 +99,15 @@
             <p><strong>Paso 3: Sumar las frecuencias favorables</strong></p>
             <p>Las personas que NO prefieren una carrera del área de la salud son:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1000</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>500</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>1500</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1000</mn>
+                  <mo>+</mo>
+                  <mn>500</mn>
+                  <mo>=</mo>
+                  <mn>1500</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
@@ -118,29 +118,29 @@
             <p><strong>Paso 5: Formar la probabilidad</strong></p>
             <p>La probabilidad se calcula como:</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mtext>casos favorables</m:mtext>
-                  </m:mrow>
-                  <m:mrow>
-                    <m:mtext>casos posibles</m:mtext>
-                  </m:mrow>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mrow>
+                    <mtext>casos favorables</mtext>
+                  </mrow>
+                  <mrow>
+                    <mtext>casos posibles</mtext>
+                  </mrow>
+                </mfrac>
+              </math>
             </p>
             <p>Entonces, la expresión pedida es:</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mn>1500</m:mn>
-                  </m:mrow>
-                  <m:mrow>
-                    <m:mn>2400</m:mn>
-                  </m:mrow>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mrow>
+                    <mn>1500</mn>
+                  </mrow>
+                  <mrow>
+                    <mn>2400</mn>
+                  </mrow>
+                </mfrac>
+              </math>
             </p>
           </li>
           <li>

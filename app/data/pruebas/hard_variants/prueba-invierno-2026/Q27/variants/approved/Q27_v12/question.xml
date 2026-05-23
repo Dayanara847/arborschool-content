@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v12" title="Q27_v12" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v12" title="Q27_v12" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -9,58 +9,58 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration>
   <qti-item-body>
     <p>El trinomio 
-      <m:math>
-        <m:mrow>
-          <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-          <m:mo>+</m:mo>
-          <m:mn>10</m:mn><m:mi>x</m:mi>
-          <m:mo>+</m:mo>
-          <m:mn>25</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <msup><mi>x</mi><mn>2</mn></msup>
+          <mo>+</mo>
+          <mn>10</mn><mi>x</mi>
+          <mo>+</mo>
+          <mn>25</mn>
+        </mrow>
+      </math>
       se quiere escribir como producto de dos binomios de la forma (x + a)(x + b). Para que la factorización sea correcta, a y b deben cumplir simultáneamente que su suma es 10 y su producto es 25.
     </p>
     <p>¿Cuál de las siguientes descomposiciones en factores es coherente con este trinomio?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Esta opción es <strong>(x + 5)(x + 5)</strong>, por lo que <strong>a = 5</strong> y <strong>b = 5</strong>. Entonces su suma es <strong>5 + 5 = 10</strong> y su producto es <strong>5 × 5 = 25</strong>. Además, al desarrollar se obtiene <strong>x² + 10x + 25</strong>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-            <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo>
+            <mo>(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo>)</mo>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Aquí <strong>a = 2</strong> y <strong>b = 8</strong>. Su suma es <strong>2 + 8 = 10</strong>, pero su producto es <strong>2 × 8 = 16</strong>, no <strong>25</strong>. Por eso, al desarrollar resulta <strong>x² + 10x + 16</strong>, que no coincide con el trinomio dado.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-            <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>25</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo>
+            <mo>(</mo><mi>x</mi><mo>+</mo><mn>25</mn><mo>)</mo>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Aquí <strong>a = 1</strong> y <strong>b = 25</strong>. Su producto es <strong>1 × 25 = 25</strong>, pero su suma es <strong>1 + 25 = 26</strong>, no <strong>10</strong>. Por eso, al desarrollar resulta <strong>x² + 26x + 25</strong>, que no coincide con el trinomio dado.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-            <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo>
+            <mo>(</mo><mi>x</mi><mo>+</mo><mn>7</mn><mo>)</mo>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Aquí <strong>a = 3</strong> y <strong>b = 7</strong>. Su suma es <strong>3 + 7 = 10</strong>, pero su producto es <strong>3 × 7 = 21</strong>, no <strong>25</strong>. Por eso, al desarrollar resulta <strong>x² + 10x + 21</strong>, que no coincide con el trinomio dado.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -72,101 +72,101 @@
             <p><strong>Paso 1: Usar la forma general de la factorización</strong></p>
             <p>Si un trinomio se escribe como producto de dos binomios de la forma</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>a</m:mi><m:mo>)</m:mo>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mi>a</mi><mo>)</mo>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mi>b</mi><mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>al desarrollar se obtiene</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo>
-                  <m:mo>(</m:mo><m:mi>a</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mi>a</m:mi><m:mi>b</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                  <mo>+</mo>
+                  <mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo><mi>x</mi>
+                  <mo>+</mo>
+                  <mi>a</mi><mi>b</mi>
+                </mrow>
+              </math>
             </p>
-            <p>Entonces, para el trinomio dado, los valores <m:math><m:mi>a</m:mi></m:math> y <m:math><m:mi>b</m:mi></m:math> deben cumplir simultáneamente:</p>
+            <p>Entonces, para el trinomio dado, los valores <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi></math> deben cumplir simultáneamente:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>a</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>10</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>a</mi><mo>+</mo><mi>b</mi><mo>=</mo><mn>10</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>a</m:mi><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>25</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>a</mi><mi>b</mi><mo>=</mo><mn>25</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Revisar cada alternativa</strong></p>
-            <p><em>Opción A:</em> <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math></p>
+            <p><em>Opción A:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo></mrow></math></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>10</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>10</mn>
+                </mrow>
+              </math>
               y
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn><m:mo>×</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>25</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>25</mn>
+                </mrow>
+              </math>
             </p>
             <p>Cumple ambas condiciones.</p>
-            <p><em>Opción B:</em> <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>)</m:mo></m:mrow></m:math></p>
+            <p><em>Opción B:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo>)</mo></mrow></math></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>10</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>10</mn>
+                </mrow>
+              </math>
               pero
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mo>×</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>16</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>16</mn>
+                </mrow>
+              </math>
             </p>
             <p>No cumple el producto.</p>
-            <p><em>Opción C:</em> <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>25</m:mn><m:mo>)</m:mo></m:mrow></m:math></p>
+            <p><em>Opción C:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>25</mn><mo>)</mo></mrow></math></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1</m:mn><m:mo>×</m:mo><m:mn>25</m:mn><m:mo>=</m:mo><m:mn>25</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1</mn><mo>×</mo><mn>25</mn><mo>=</mo><mn>25</mn>
+                </mrow>
+              </math>
               pero
-              <m:math>
-                <m:mrow>
-                  <m:mn>1</m:mn><m:mo>+</m:mo><m:mn>25</m:mn><m:mo>=</m:mo><m:mn>26</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1</mn><mo>+</mo><mn>25</mn><mo>=</mo><mn>26</mn>
+                </mrow>
+              </math>
             </p>
             <p>No cumple la suma.</p>
-            <p><em>Opción D:</em> <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>)</m:mo></m:mrow></m:math></p>
+            <p><em>Opción D:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>7</mn><mo>)</mo></mrow></math></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>10</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>10</mn>
+                </mrow>
+              </math>
               pero
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mo>×</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>21</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mo>×</mo><mn>7</mn><mo>=</mo><mn>21</mn>
+                </mrow>
+              </math>
             </p>
             <p>No cumple el producto.</p>
           </li>
@@ -174,49 +174,49 @@
             <p><strong>Paso 3: Verificar desarrollando la opción correcta</strong></p>
             <p>La opción A es</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mrow>
-                      <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-                    </m:mrow>
-                    <m:mn>2</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-                    <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-                  </m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mrow>
+                      <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+                    </mrow>
+                    <mn>2</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <mrow>
+                    <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+                    <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+                  </mrow>
+                </mrow>
+              </math>
             </p>
             <p>Desarrollando:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo>
-                  <m:mn>5</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>5</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>25</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+                  <mo>=</mo>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                  <mo>+</mo>
+                  <mn>5</mn><mi>x</mi>
+                  <mo>+</mo>
+                  <mn>5</mn><mi>x</mi>
+                  <mo>+</mo>
+                  <mn>25</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo>
-                  <m:mn>10</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>25</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                  <mo>+</mo>
+                  <mn>10</mn><mi>x</mi>
+                  <mo>+</mo>
+                  <mn>25</mn>
+                </mrow>
+              </math>
             </p>
             <p>Coincide exactamente con el trinomio del enunciado.</p>
           </li>

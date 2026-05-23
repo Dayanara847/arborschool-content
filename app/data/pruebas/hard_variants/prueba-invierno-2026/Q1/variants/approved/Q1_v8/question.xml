@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q1_v8" title="Q1_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q1_v8" title="Q1_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,39 +14,39 @@
   <qti-item-body>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>En su cuaderno, Diego anotó la operación 
-        <m:math>
-          <m:mrow>
-            <m:mn>2</m:mn>
-            <m:mo>+</m:mo>
-            <m:mo>(</m:mo>
-            <m:mo>−</m:mo>
-            <m:mn>5</m:mn>
-            <m:mo>)</m:mo>
-            <m:mo>(</m:mo>
-            <m:mo>−</m:mo>
-            <m:mn>4</m:mn>
-            <m:mo>−</m:mo>
-            <m:mn>9</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>2</mn>
+            <mo>+</mo>
+            <mo>(</mo>
+            <mo>−</mo>
+            <mn>5</mn>
+            <mo>)</mo>
+            <mo>(</mo>
+            <mo>−</mo>
+            <mn>4</mn>
+            <mo>−</mo>
+            <mn>9</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
         para resolver un ejercicio. ¿Cuál es el valor de 
-        <m:math>
-          <m:mrow>
-            <m:mn>2</m:mn>
-            <m:mo>+</m:mo>
-            <m:mo>(</m:mo>
-            <m:mo>−</m:mo>
-            <m:mn>5</m:mn>
-            <m:mo>)</m:mo>
-            <m:mo>(</m:mo>
-            <m:mo>−</m:mo>
-            <m:mn>4</m:mn>
-            <m:mo>−</m:mo>
-            <m:mn>9</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>2</mn>
+            <mo>+</mo>
+            <mo>(</mo>
+            <mo>−</mo>
+            <mn>5</mn>
+            <mo>)</mo>
+            <mo>(</mo>
+            <mo>−</mo>
+            <mn>4</mn>
+            <mo>−</mo>
+            <mn>9</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
         ?
       </qti-prompt>
       
@@ -64,88 +64,88 @@
           <li>
             <p><strong>Paso 1: Resolver el segundo paréntesis</strong></p>
             <p>La operación es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>2</m:mn>
-                <m:mo>+</m:mo>
-                <m:mo>(</m:mo>
-                <m:mo>−</m:mo>
-                <m:mn>5</m:mn>
-                <m:mo>)</m:mo>
-                <m:mo>(</m:mo>
-                <m:mo>−</m:mo>
-                <m:mn>4</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>9</m:mn>
-                <m:mo>)</m:mo>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>2</mn>
+                <mo>+</mo>
+                <mo>(</mo>
+                <mo>−</mo>
+                <mn>5</mn>
+                <mo>)</mo>
+                <mo>(</mo>
+                <mo>−</mo>
+                <mn>4</mn>
+                <mo>−</mo>
+                <mn>9</mn>
+                <mo>)</mo>
+              </mrow>
+            </math>
             <p>Primero calculamos:</p>
-            <m:math>
-              <m:mrow>
-                <m:mo>−</m:mo>
-                <m:mn>4</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>9</m:mn>
-                <m:mo>=</m:mo>
-                <m:mo>−</m:mo>
-                <m:mn>13</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mo>−</mo>
+                <mn>4</mn>
+                <mo>−</mo>
+                <mn>9</mn>
+                <mo>=</mo>
+                <mo>−</mo>
+                <mn>13</mn>
+              </mrow>
+            </math>
             <p>Entonces la expresión queda:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>2</m:mn>
-                <m:mo>+</m:mo>
-                <m:mo>(</m:mo>
-                <m:mo>−</m:mo>
-                <m:mn>5</m:mn>
-                <m:mo>)</m:mo>
-                <m:mo>(</m:mo>
-                <m:mo>−</m:mo>
-                <m:mn>13</m:mn>
-                <m:mo>)</m:mo>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>2</mn>
+                <mo>+</mo>
+                <mo>(</mo>
+                <mo>−</mo>
+                <mn>5</mn>
+                <mo>)</mo>
+                <mo>(</mo>
+                <mo>−</mo>
+                <mn>13</mn>
+                <mo>)</mo>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 2: Resolver la multiplicación</strong></p>
             <p>Calculamos:</p>
-            <m:math>
-              <m:mrow>
-                <m:mo>(</m:mo>
-                <m:mo>−</m:mo>
-                <m:mn>5</m:mn>
-                <m:mo>)</m:mo>
-                <m:mo>(</m:mo>
-                <m:mo>−</m:mo>
-                <m:mn>13</m:mn>
-                <m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mn>65</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mo>(</mo>
+                <mo>−</mo>
+                <mn>5</mn>
+                <mo>)</mo>
+                <mo>(</mo>
+                <mo>−</mo>
+                <mn>13</mn>
+                <mo>)</mo>
+                <mo>=</mo>
+                <mn>65</mn>
+              </mrow>
+            </math>
             <p>Esto ocurre porque el producto de dos números negativos es positivo.</p>
             <p>Ahora la expresión queda:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>2</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>65</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>2</mn>
+                <mo>+</mo>
+                <mn>65</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 3: Resolver la suma final</strong></p>
-            <m:math>
-              <m:mrow>
-                <m:mn>2</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>65</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>67</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>2</mn>
+                <mo>+</mo>
+                <mn>65</mn>
+                <mo>=</mo>
+                <mn>67</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

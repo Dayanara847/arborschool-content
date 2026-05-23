@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q43_v7" title="Q43_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q43_v7" title="Q43_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,19 +14,19 @@
     </p>
     <p>
       En el gráfico, el eje horizontal indica la distancia horizontal desde la base de la torre izquierda y el eje vertical indica la altura del cable sobre el suelo. Además, se sabe que:<br />
-      - La distancia entre las bases de las dos torres es de <m:math><m:mn>80</m:mn></m:math> m.<br />
-      - La altura de cada torre es de <m:math><m:mn>30</m:mn></m:math> m sobre el suelo.<br />
+      - La distancia entre las bases de las dos torres es de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>80</mn></math> m.<br />
+      - La altura de cada torre es de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> m sobre el suelo.<br />
       - En el cable se han marcado tres puntos A, B y C, como se muestra en la figura.
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-prompt>¿Cuál de las siguientes afirmaciones es verdadera respecto al gráfico?</qti-prompt>
       
-      <qti-simple-choice identifier="ChoiceA">Los puntos A y C están a distinta altura sobre el suelo.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En la figura se observan los puntos <m:math><m:mrow><m:mo>(</m:mo><m:mn>20</m:mn><m:mo>,</m:mo><m:mn>18</m:mn><m:mo>)</m:mo></m:mrow></m:math> y <m:math><m:mrow><m:mo>(</m:mo><m:mn>60</m:mn><m:mo>,</m:mo><m:mn>18</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Como ambos tienen coordenada vertical <m:math><m:mn>18</m:mn></m:math>, están a la misma altura sobre el suelo, no a distinta altura.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">Los puntos A y C están a la misma altura sobre el suelo.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En el gráfico, <m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>20</m:mn><m:mo>,</m:mo><m:mn>18</m:mn><m:mo>)</m:mo></m:mrow></m:math> y <m:math><m:mrow><m:mi>C</m:mi><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>60</m:mn><m:mo>,</m:mo><m:mn>18</m:mn><m:mo>)</m:mo></m:mrow></m:math>. La altura corresponde a la coordenada vertical, y en ambos casos es <m:math><m:mn>18</m:mn></m:math> m. Por eso A y C están a la misma altura sobre el suelo.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">Los puntos A y C están a distinta altura sobre el suelo.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En la figura se observan los puntos <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>20</mn><mo>,</mo><mn>18</mn><mo>)</mo></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>60</mn><mo>,</mo><mn>18</mn><mo>)</mo></mrow></math>. Como ambos tienen coordenada vertical <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn></math>, están a la misma altura sobre el suelo, no a distinta altura.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">Los puntos A y C están a la misma altura sobre el suelo.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En el gráfico, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mo>(</mo><mn>20</mn><mo>,</mo><mn>18</mn><mo>)</mo></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>=</mo><mo>(</mo><mn>60</mn><mo>,</mo><mn>18</mn><mo>)</mo></mrow></math>. La altura corresponde a la coordenada vertical, y en ambos casos es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn></math> m. Por eso A y C están a la misma altura sobre el suelo.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceC">El punto más bajo del cable se encuentra en la base de la torre derecha.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El punto más bajo del cable es el vértice B, ubicado en <m:math><m:mrow><m:mo>(</m:mo><m:mn>40</m:mn><m:mo>,</m:mo><m:mn>10</m:mn><m:mo>)</m:mo></m:mrow></m:math>, cuya altura es <m:math><m:mn>10</m:mn></m:math> m. La base de la torre derecha está en <m:math><m:mrow><m:mo>(</m:mo><m:mn>80</m:mn><m:mo>,</m:mo><m:mn>0</m:mn><m:mo>)</m:mo></m:mrow></m:math>, pero ese punto no pertenece al cable. Por lo tanto, la afirmación es falsa.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">El punto más bajo del cable se encuentra en la base de la torre derecha.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El punto más bajo del cable es el vértice B, ubicado en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>40</mn><mo>,</mo><mn>10</mn><mo>)</mo></mrow></math>, cuya altura es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> m. La base de la torre derecha está en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>80</mn><mo>,</mo><mn>0</mn><mo>)</mo></mrow></math>, pero ese punto no pertenece al cable. Por lo tanto, la afirmación es falsa.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">El punto B está a mayor altura que el punto A.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. En la figura, el punto B está en <m:math><m:mrow><m:mo>(</m:mo><m:mn>40</m:mn><m:mo>,</m:mo><m:mn>10</m:mn><m:mo>)</m:mo></m:mrow></m:math> y el punto A en <m:math><m:mrow><m:mo>(</m:mo><m:mn>20</m:mn><m:mo>,</m:mo><m:mn>18</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Como <m:math><m:mrow><m:mn>10</m:mn><m:mo>&lt;</m:mo><m:mn>18</m:mn></m:mrow></m:math>, B está a menor altura que A, no a mayor altura.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">El punto B está a mayor altura que el punto A.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. En la figura, el punto B está en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>40</mn><mo>,</mo><mn>10</mn><mo>)</mo></mrow></math> y el punto A en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>20</mn><mo>,</mo><mn>18</mn><mo>)</mo></mrow></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>&lt;</mo><mn>18</mn></mrow></math>, B está a menor altura que A, no a mayor altura.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -34,25 +34,25 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar qué representa la altura</strong></p>
-            <p>En un plano cartesiano, la altura sobre el suelo corresponde a la coordenada vertical del punto, es decir, su valor en el eje <m:math><m:mi>y</m:mi></m:math>.</p>
+            <p>En un plano cartesiano, la altura sobre el suelo corresponde a la coordenada vertical del punto, es decir, su valor en el eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Leer las coordenadas de los puntos marcados</strong></p>
             <p>Según la figura y su descripción:</p>
-            <p><m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>20</m:mn><m:mo>,</m:mo><m:mn>18</m:mn><m:mo>)</m:mo></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mi>B</m:mi><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>40</m:mn><m:mo>,</m:mo><m:mn>10</m:mn><m:mo>)</m:mo></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mi>C</m:mi><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>60</m:mn><m:mo>,</m:mo><m:mn>18</m:mn><m:mo>)</m:mo></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mo>(</mo><mn>20</mn><mo>,</mo><mn>18</mn><mo>)</mo></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>B</mi><mo>=</mo><mo>(</mo><mn>40</mn><mo>,</mo><mn>10</mn><mo>)</mo></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>=</mo><mo>(</mo><mn>60</mn><mo>,</mo><mn>18</mn><mo>)</mo></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Comparar las alturas de A y C</strong></p>
-            <p>La altura de A es <m:math><m:mn>18</m:mn></m:math> m y la altura de C también es <m:math><m:mn>18</m:mn></m:math> m.</p>
-            <p>Entonces, <m:math><m:mrow><m:mn>18</m:mn><m:mo>=</m:mo><m:mn>18</m:mn></m:mrow></m:math>, por lo que A y C están a la misma altura sobre el suelo.</p>
+            <p>La altura de A es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn></math> m y la altura de C también es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn></math> m.</p>
+            <p>Entonces, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>18</mn><mo>=</mo><mn>18</mn></mrow></math>, por lo que A y C están a la misma altura sobre el suelo.</p>
           </li>
           <li>
             <p><strong>Paso 4: Revisar por qué las otras afirmaciones son falsas</strong></p>
-            <p>La opción A es falsa porque dice que A y C están a distinta altura, pero ambas alturas son <m:math><m:mn>18</m:mn></m:math> m.</p>
-            <p>La opción C es falsa porque el punto más bajo del cable es el vértice B, que está en <m:math><m:mrow><m:mo>(</m:mo><m:mn>40</m:mn><m:mo>,</m:mo><m:mn>10</m:mn><m:mo>)</m:mo></m:mrow></m:math>, no en la base de la torre derecha.</p>
-            <p>La opción D es falsa porque B tiene altura <m:math><m:mn>10</m:mn></m:math> m y A tiene altura <m:math><m:mn>18</m:mn></m:math> m; como <m:math><m:mrow><m:mn>10</m:mn><m:mo>&lt;</m:mo><m:mn>18</m:mn></m:mrow></m:math>, B no está más alto que A.</p>
+            <p>La opción A es falsa porque dice que A y C están a distinta altura, pero ambas alturas son <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn></math> m.</p>
+            <p>La opción C es falsa porque el punto más bajo del cable es el vértice B, que está en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>40</mn><mo>,</mo><mn>10</mn><mo>)</mo></mrow></math>, no en la base de la torre derecha.</p>
+            <p>La opción D es falsa porque B tiene altura <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> m y A tiene altura <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn></math> m; como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>&lt;</mo><mn>18</mn></mrow></math>, B no está más alto que A.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

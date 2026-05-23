@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q32_v9" title="Q32_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q32_v9" title="Q32_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -20,30 +20,30 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mi>p</m:mi><m:mo>-</m:mo><m:mn>20</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Según la regla, la caja con <m:math><m:mi>p</m:mi></m:math> es la suma de <m:math><m:mn>12</m:mn></m:math> y <m:math><m:mi>x</m:mi></m:math>, es decir, <m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mi>x</m:mi></m:math>. Al despejar, resulta <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>12</m:mn></m:math>, no <m:math><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>20</m:mn></m:math>. Por ejemplo, si <m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>17</m:mn></m:math>, entonces <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>17</m:mn><m:mo>-</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:math>, mientras que <m:math><m:mn>17</m:mn><m:mo>-</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>-3</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>p</mi><mo>-</mo><mn>20</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Según la regla, la caja con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> es la suma de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mn>12</mn><mo>+</mo><mi>x</mi></math>. Al despejar, resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mi>p</mi><mo>-</mo><mn>12</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>-</mo><mn>20</mn></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mn>17</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>17</mn><mo>-</mo><mn>12</mn><mo>=</mo><mn>5</mn></math>, mientras que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>17</mn><mo>-</mo><mn>20</mn><mo>=</mo><mn>-3</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mi>p</m:mi><m:mo>-</m:mo><m:mn>12</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La caja con <m:math><m:mi>p</m:mi></m:math> representa la suma de las cajas superiores <m:math><m:mn>12</m:mn></m:math> y <m:math><m:mi>x</m:mi></m:math>, por lo tanto <m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mi>x</m:mi></m:math>. Al despejar <m:math><m:mi>x</m:mi></m:math>, se obtiene <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>12</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>p</mi><mo>-</mo><mn>12</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La caja con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> representa la suma de las cajas superiores <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, por lo tanto <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mn>12</mn><mo>+</mo><mi>x</mi></math>. Al despejar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mi>p</mi><mo>-</mo><mn>12</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mi>p</m:mi><m:mo>+</m:mo><m:mn>12</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La relación correcta es <m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mi>x</m:mi></m:math>. Para obtener <m:math><m:mi>x</m:mi></m:math> hay que restar <m:math><m:mn>12</m:mn></m:math> a ambos lados, y queda <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>12</m:mn></m:math>, no <m:math><m:mi>p</m:mi><m:mo>+</m:mo><m:mn>12</m:mn></m:math>. Por ejemplo, si <m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>17</m:mn></m:math>, entonces <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>17</m:mn><m:mo>-</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:math>, pero <m:math><m:mn>17</m:mn><m:mo>+</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>29</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>p</mi><mo>+</mo><mn>12</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La relación correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mn>12</mn><mo>+</mo><mi>x</mi></math>. Para obtener <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> hay que restar <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math> a ambos lados, y queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mi>p</mi><mo>-</mo><mn>12</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>+</mo><mn>12</mn></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mn>17</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>17</mn><mo>-</mo><mn>12</mn><mo>=</mo><mn>5</mn></math>, pero <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>17</mn><mo>+</mo><mn>12</mn><mo>=</mo><mn>29</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mi>p</m:mi><m:mo>+</m:mo><m:mn>20</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La caja con <m:math><m:mi>20</m:mi></m:math> corresponde a la suma de <m:math><m:mi>x</m:mi></m:math> y <m:math><m:mn>7</m:mn></m:math>, o sea <m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:math>. Además, la caja con <m:math><m:mi>p</m:mi></m:math> cumple <m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mi>x</m:mi></m:math>. De esta segunda igualdad se despeja <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>12</m:mn></m:math>, no <m:math><m:mi>p</m:mi><m:mo>+</m:mo><m:mn>20</m:mn></m:math>. Por ejemplo, si de <m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:math> se obtiene <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>13</m:mn></m:math>, entonces <m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>13</m:mn><m:mo>=</m:mo><m:mn>25</m:mn></m:math>. Así, <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>25</m:mn><m:mo>-</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>13</m:mn></m:math>, mientras que <m:math><m:mn>25</m:mn><m:mo>+</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>45</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>p</mi><mo>+</mo><mn>20</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La caja con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>20</mi></math> corresponde a la suma de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math>, o sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mn>7</mn><mo>=</mo><mn>20</mn></math>. Además, la caja con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mn>12</mn><mo>+</mo><mi>x</mi></math>. De esta segunda igualdad se despeja <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mi>p</mi><mo>-</mo><mn>12</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>+</mo><mn>20</mn></math>. Por ejemplo, si de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mn>7</mn><mo>=</mo><mn>20</mn></math> se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>13</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mn>12</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>25</mn></math>. Así, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>25</mn><mo>-</mo><mn>12</mn><mo>=</mo><mn>13</mn></math>, mientras que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn><mo>+</mo><mn>20</mn><mo>=</mo><mn>45</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -56,31 +56,31 @@
           </li>
           <li>
             <p><strong>Escribir la igualdad que relaciona 12, x y p</strong></p>
-            <p>La caja con <m:math><m:mi>p</m:mi></m:math> está debajo de <m:math><m:mn>12</m:mn></m:math> y <m:math><m:mi>x</m:mi></m:math>, entonces:</p>
-            <p><m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mi>x</m:mi></m:math></p>
+            <p>La caja con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> está debajo de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, entonces:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mn>12</mn><mo>+</mo><mi>x</mi></math></p>
           </li>
           <li>
             <p><strong>Despejar x</strong></p>
-            <p>Restamos <m:math><m:mn>12</m:mn></m:math> en ambos lados de la igualdad:</p>
-            <p><m:math><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>12</m:mn></m:math></p>
+            <p>Restamos <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math> en ambos lados de la igualdad:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>-</mo><mn>12</mn><mo>=</mo><mn>12</mn><mo>+</mo><mi>x</mi><mo>-</mo><mn>12</mn></math></p>
             <p>Por lo tanto:</p>
-            <p><m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>12</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mi>p</mi><mo>-</mo><mn>12</mn></math></p>
           </li>
           <li>
             <p><strong>Verificación con la otra suma</strong></p>
-            <p>La caja con <m:math><m:mn>20</m:mn></m:math> está debajo de <m:math><m:mi>x</m:mi></m:math> y <m:math><m:mn>7</m:mn></m:math>, así que:</p>
-            <p><m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:math></p>
+            <p>La caja con <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math> está debajo de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math>, así que:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mn>7</mn><mo>=</mo><mn>20</mn></math></p>
             <p>De aquí se obtiene:</p>
-            <p><m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>20</m:mn><m:mo>-</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>13</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>20</mn><mo>-</mo><mn>7</mn><mo>=</mo><mn>13</mn></math></p>
             <p>Entonces:</p>
-            <p><m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>13</m:mn><m:mo>=</m:mo><m:mn>25</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mn>12</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>25</mn></math></p>
             <p>Y al reemplazar en la expresión encontrada:</p>
-            <p><m:math><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>25</m:mn><m:mo>-</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>13</m:mn></m:math></p>
-            <p>Coincide con el valor de <m:math><m:mi>x</m:mi></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>-</mo><mn>12</mn><mo>=</mo><mn>25</mn><mo>-</mo><mn>12</mn><mo>=</mo><mn>13</mn></math></p>
+            <p>Coincide con el valor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La expresión correcta para representar el número de canicas de la caja marcada con <m:math><m:mi>x</m:mi></m:math> en términos de <m:math><m:mi>p</m:mi></m:math> es <m:math><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>12</m:mn></m:math>. La alternativa correcta es la B.</p>
+            <p>La expresión correcta para representar el número de canicas de la caja marcada con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> en términos de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>-</mo><mn>12</mn></math>. La alternativa correcta es la B.</p>
           </li>
         </ol>
       </qti-content-body>

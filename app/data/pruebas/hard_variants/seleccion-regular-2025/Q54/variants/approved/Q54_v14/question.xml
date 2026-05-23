@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q54_v14" title="Q54_v14" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q54_v14" title="Q54_v14" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -25,42 +25,42 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mfrac>
-            <m:mn>80</m:mn>
-            <m:mn>100</m:mn>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La probabilidad de preferir Pop o Rock se obtiene sumando solo esas dos cantidades: <m:math><m:mrow><m:mn>35</m:mn><m:mo>+</m:mo><m:mn>25</m:mn><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math>. Por eso la probabilidad es <m:math><m:mfrac><m:mn>60</m:mn><m:mn>100</m:mn></m:mfrac></m:math>, no <m:math><m:mfrac><m:mn>80</m:mn><m:mn>100</m:mn></m:mfrac></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>80</mn>
+            <mn>100</mn>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La probabilidad de preferir Pop o Rock se obtiene sumando solo esas dos cantidades: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>35</mn><mo>+</mo><mn>25</mn><mo>=</mo><mn>60</mn></mrow></math>. Por eso la probabilidad es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>60</mn><mn>100</mn></mfrac></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>80</mn><mn>100</mn></mfrac></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mfrac>
-            <m:mn>60</m:mn>
-            <m:mn>100</m:mn>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Los jóvenes que prefieren Pop o Rock son <m:math><m:mrow><m:mn>35</m:mn><m:mo>+</m:mo><m:mn>25</m:mn><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math>. Como el total encuestado es 100, la probabilidad es <m:math><m:mfrac><m:mn>60</m:mn><m:mn>100</m:mn></m:mfrac></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>60</mn>
+            <mn>100</mn>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Los jóvenes que prefieren Pop o Rock son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>35</mn><mo>+</mo><mn>25</mn><mo>=</mo><mn>60</mn></mrow></math>. Como el total encuestado es 100, la probabilidad es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>60</mn><mn>100</mn></mfrac></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mfrac>
-            <m:mn>35</m:mn>
-            <m:mn>100</m:mn>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. <m:math><m:mfrac><m:mn>35</m:mn><m:mn>100</m:mn></m:mfrac></m:math> representa solo a quienes prefieren Pop. Pero el problema pide Pop o Rock, así que se debe sumar <m:math><m:mrow><m:mn>35</m:mn><m:mo>+</m:mo><m:mn>25</m:mn><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math>. La probabilidad correcta es <m:math><m:mfrac><m:mn>60</m:mn><m:mn>100</m:mn></m:mfrac></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>35</mn>
+            <mn>100</mn>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>35</mn><mn>100</mn></mfrac></math> representa solo a quienes prefieren Pop. Pero el problema pide Pop o Rock, así que se debe sumar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>35</mn><mo>+</mo><mn>25</mn><mo>=</mo><mn>60</mn></mrow></math>. La probabilidad correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>60</mn><mn>100</mn></mfrac></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mfrac>
-            <m:mn>25</m:mn>
-            <m:mn>100</m:mn>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. <m:math><m:mfrac><m:mn>25</m:mn><m:mn>100</m:mn></m:mfrac></m:math> representa solo a quienes prefieren Rock. Pero el problema pide Pop o Rock, así que se debe sumar <m:math><m:mrow><m:mn>35</m:mn><m:mo>+</m:mo><m:mn>25</m:mn><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math>. La probabilidad correcta es <m:math><m:mfrac><m:mn>60</m:mn><m:mn>100</m:mn></m:mfrac></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>25</mn>
+            <mn>100</mn>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>25</mn><mn>100</mn></mfrac></math> representa solo a quienes prefieren Rock. Pero el problema pide Pop o Rock, así que se debe sumar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>35</mn><mo>+</mo><mn>25</mn><mo>=</mo><mn>60</mn></mrow></math>. La probabilidad correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>60</mn><mn>100</mn></mfrac></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -71,24 +71,24 @@
             <p><strong>Paso 1: Identificar los casos favorables</strong></p>
             <p>El problema pide la probabilidad de que un joven prefiera Pop o Rock.</p>
             <p>Cantidad que prefiere Pop:
-              <m:math><m:mn>35</m:mn></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>35</mn></math>
             </p>
             <p>Cantidad que prefiere Rock:
-              <m:math><m:mn>25</m:mn></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn></math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Sumar las cantidades favorables</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>35</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>25</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>60</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>35</mn>
+                  <mo>+</mo>
+                  <mn>25</mn>
+                  <mo>=</mo>
+                  <mn>60</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, 60 jóvenes prefieren Pop o Rock.</p>
           </li>
@@ -99,20 +99,20 @@
           <li>
             <p><strong>Paso 4: Formar la probabilidad</strong></p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mn>60</m:mn>
-                  <m:mn>100</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>60</mn>
+                  <mn>100</mn>
+                </mfrac>
+              </math>
             </p>
             <p>La probabilidad de elegir al azar a un joven que prefiera Pop o Rock es
-              <m:math>
-                <m:mfrac>
-                  <m:mn>60</m:mn>
-                  <m:mn>100</m:mn>
-                </m:mfrac>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>60</mn>
+                  <mn>100</mn>
+                </mfrac>
+              </math>.
             </p>
           </li>
           <li>

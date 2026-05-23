@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q22_v7" title="Prisma_recto_diagonal_espacial_Q22_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q22_v7" title="Prisma_recto_diagonal_espacial_Q22_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,38 +14,38 @@
   <qti-item-body>
     <p>
       La diagonal espacial d de un prisma recto de base rectangular se calcula con la fórmula
-      <m:math>
-        <m:mrow>
-          <m:mi>d</m:mi>
-          <m:mo>=</m:mo>
-          <m:msqrt>
-            <m:mrow>
-              <m:msup><m:mi>a</m:mi><m:mn>2</m:mn></m:msup>
-              <m:mo>+</m:mo>
-              <m:msup><m:mi>b</m:mi><m:mn>2</m:mn></m:msup>
-              <m:mo>+</m:mo>
-              <m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup>
-            </m:mrow>
-          </m:msqrt>
-        </m:mrow>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mi>d</mi>
+          <mo>=</mo>
+          <msqrt>
+            <mrow>
+              <msup><mi>a</mi><mn>2</mn></msup>
+              <mo>+</mo>
+              <msup><mi>b</mi><mn>2</mn></msup>
+              <mo>+</mo>
+              <msup><mi>c</mi><mn>2</mn></msup>
+            </mrow>
+          </msqrt>
+        </mrow>
+      </math>,
       donde a, b y c son las medidas de sus aristas.
     </p>
     <p>
       Considera que la diagonal espacial de un prisma recto de base rectangular mide
-      <m:math>
-        <m:msqrt>
-          <m:mn>133</m:mn>
-        </m:msqrt>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msqrt>
+          <mn>133</mn>
+        </msqrt>
+      </math>
       cm y que dos de sus aristas miden
-      <m:math>
-        <m:mn>4</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>4</mn>
+      </math>
       cm y
-      <m:math>
-        <m:mn>6</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>6</mn>
+      </math>
       cm.
       ¿Cuál de las siguientes afirmaciones usa correctamente esta relación para determinar la longitud de la arista que falta?
     </p>
@@ -53,63 +53,63 @@
       <qti-prompt>Selecciona la afirmación cuyo razonamiento y valor numérico sean coherentes con la fórmula dada.</qti-prompt>
       <qti-simple-choice identifier="ChoiceA">
         La arista faltante mide 9 cm porque
-        <m:math>
-          <m:mrow>
-            <m:mn>133</m:mn>
-            <m:mo>=</m:mo>
-            <m:mn>4</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>6</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>9</m:mn>
-          </m:mrow>
-        </m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La fórmula dada usa cuadrados de las aristas, no la suma directa de sus medidas. Con 4, 6 y 9 se debe verificar <m:math><m:mrow><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>9</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>16</m:mn><m:mo>+</m:mo><m:mn>36</m:mn><m:mo>+</m:mo><m:mn>81</m:mn><m:mo>=</m:mo><m:mn>133</m:mn></m:mrow></m:math>. En cambio, la igualdad escrita en la opción da <m:math><m:mrow><m:mn>4</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>+</m:mo><m:mn>9</m:mn><m:mo>=</m:mo><m:mn>19</m:mn></m:mrow></m:math>, y <m:math><m:mrow><m:mn>19</m:mn><m:mo>≠</m:mo><m:mn>133</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>133</mn>
+            <mo>=</mo>
+            <mn>4</mn>
+            <mo>+</mo>
+            <mn>6</mn>
+            <mo>+</mo>
+            <mn>9</mn>
+          </mrow>
+        </math>.
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La fórmula dada usa cuadrados de las aristas, no la suma directa de sus medidas. Con 4, 6 y 9 se debe verificar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>4</mn><mn>2</mn></msup><mo>+</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><msup><mn>9</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn><mo>+</mo><mn>36</mn><mo>+</mo><mn>81</mn><mo>=</mo><mn>133</mn></mrow></math>. En cambio, la igualdad escrita en la opción da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>+</mo><mn>6</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>19</mn></mrow></math>, y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>19</mn><mo>≠</mo><mn>133</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         La arista faltante mide 9 cm porque
-        <m:math>
-          <m:mrow>
-            <m:mn>133</m:mn>
-            <m:mo>=</m:mo>
-            <m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:msup><m:mn>9</m:mn><m:mn>2</m:mn></m:msup>
-          </m:mrow>
-        </m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si <m:math><m:mrow><m:mi>d</m:mi><m:mo>=</m:mo><m:msqrt><m:mn>133</m:mn></m:msqrt></m:mrow></m:math>, entonces al elevar al cuadrado ambos lados se obtiene <m:math><m:mrow><m:msup><m:mi>d</m:mi><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>133</m:mn></m:mrow></m:math>. Con aristas 4, 6 y 9 se verifica que <m:math><m:mrow><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>9</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>16</m:mn><m:mo>+</m:mo><m:mn>36</m:mn><m:mo>+</m:mo><m:mn>81</m:mn><m:mo>=</m:mo><m:mn>133</m:mn></m:mrow></m:math>. Por lo tanto, la afirmación usa correctamente la relación y la arista faltante mide 9 cm.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>133</mn>
+            <mo>=</mo>
+            <msup><mn>4</mn><mn>2</mn></msup>
+            <mo>+</mo>
+            <msup><mn>6</mn><mn>2</mn></msup>
+            <mo>+</mo>
+            <msup><mn>9</mn><mn>2</mn></msup>
+          </mrow>
+        </math>.
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>d</mi><mo>=</mo><msqrt><mn>133</mn></msqrt></mrow></math>, entonces al elevar al cuadrado ambos lados se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>d</mi><mn>2</mn></msup><mo>=</mo><mn>133</mn></mrow></math>. Con aristas 4, 6 y 9 se verifica que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>4</mn><mn>2</mn></msup><mo>+</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><msup><mn>9</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn><mo>+</mo><mn>36</mn><mo>+</mo><mn>81</mn><mo>=</mo><mn>133</mn></mrow></math>. Por lo tanto, la afirmación usa correctamente la relación y la arista faltante mide 9 cm.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         La arista faltante mide 11 cm porque
-        <m:math>
-          <m:mrow>
-            <m:mn>133</m:mn>
-            <m:mo>=</m:mo>
-            <m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>11</m:mn>
-          </m:mrow>
-        </m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La igualdad escrita en la opción no aplica la fórmula, porque el último término también debe estar al cuadrado. Además, el cálculo mostrado no da 133: <m:math><m:mrow><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>11</m:mn><m:mo>=</m:mo><m:mn>16</m:mn><m:mo>+</m:mo><m:mn>36</m:mn><m:mo>+</m:mo><m:mn>11</m:mn><m:mo>=</m:mo><m:mn>63</m:mn></m:mrow></m:math>, y <m:math><m:mrow><m:mn>63</m:mn><m:mo>≠</m:mo><m:mn>133</m:mn></m:mrow></m:math>. Si se probara realmente con 11 cm, correspondería verificar <m:math><m:mrow><m:mn>16</m:mn><m:mo>+</m:mo><m:mn>36</m:mn><m:mo>+</m:mo><m:mn>121</m:mn><m:mo>=</m:mo><m:mn>173</m:mn></m:mrow></m:math>, y tampoco resulta 133.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>133</mn>
+            <mo>=</mo>
+            <msup><mn>4</mn><mn>2</mn></msup>
+            <mo>+</mo>
+            <msup><mn>6</mn><mn>2</mn></msup>
+            <mo>+</mo>
+            <mn>11</mn>
+          </mrow>
+        </math>.
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La igualdad escrita en la opción no aplica la fórmula, porque el último término también debe estar al cuadrado. Además, el cálculo mostrado no da 133: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>4</mn><mn>2</mn></msup><mo>+</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><mn>11</mn><mo>=</mo><mn>16</mn><mo>+</mo><mn>36</mn><mo>+</mo><mn>11</mn><mo>=</mo><mn>63</mn></mrow></math>, y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>63</mn><mo>≠</mo><mn>133</mn></mrow></math>. Si se probara realmente con 11 cm, correspondería verificar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><mo>+</mo><mn>36</mn><mo>+</mo><mn>121</mn><mo>=</mo><mn>173</mn></mrow></math>, y tampoco resulta 133.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
         La arista faltante mide 5 cm porque
-        <m:math>
-          <m:mrow>
-            <m:mn>133</m:mn>
-            <m:mo>=</m:mo>
-            <m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:msup><m:mn>5</m:mn><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup>
-          </m:mrow>
-        </m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta opción sí usa cuadrados, pero el valor numérico no satisface la relación. Al reemplazar 4, 5 y 6 se obtiene <m:math><m:mrow><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>5</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>16</m:mn><m:mo>+</m:mo><m:mn>25</m:mn><m:mo>+</m:mo><m:mn>36</m:mn><m:mo>=</m:mo><m:mn>77</m:mn></m:mrow></m:math>, y <m:math><m:mrow><m:mn>77</m:mn><m:mo>≠</m:mo><m:mn>133</m:mn></m:mrow></m:math>. Por lo tanto, 5 cm no puede ser la arista faltante.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>133</mn>
+            <mo>=</mo>
+            <msup><mn>4</mn><mn>2</mn></msup>
+            <mo>+</mo>
+            <msup><mn>5</mn><mn>2</mn></msup>
+            <mo>+</mo>
+            <msup><mn>6</mn><mn>2</mn></msup>
+          </mrow>
+        </math>.
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta opción sí usa cuadrados, pero el valor numérico no satisface la relación. Al reemplazar 4, 5 y 6 se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>4</mn><mn>2</mn></msup><mo>+</mo><msup><mn>5</mn><mn>2</mn></msup><mo>+</mo><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn><mo>+</mo><mn>25</mn><mo>+</mo><mn>36</mn><mo>=</mo><mn>77</mn></mrow></math>, y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>77</mn><mo>≠</mo><mn>133</mn></mrow></math>. Por lo tanto, 5 cm no puede ser la arista faltante.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -120,157 +120,157 @@
             <p><strong>Paso 1: Escribir la fórmula con los datos del problema</strong></p>
             <p>La diagonal espacial de un prisma recto de base rectangular cumple:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>d</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:msqrt>
-                    <m:mrow>
-                      <m:msup><m:mi>a</m:mi><m:mn>2</m:mn></m:msup>
-                      <m:mo>+</m:mo>
-                      <m:msup><m:mi>b</m:mi><m:mn>2</m:mn></m:msup>
-                      <m:mo>+</m:mo>
-                      <m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup>
-                    </m:mrow>
-                  </m:msqrt>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>d</mi>
+                  <mo>=</mo>
+                  <msqrt>
+                    <mrow>
+                      <msup><mi>a</mi><mn>2</mn></msup>
+                      <mo>+</mo>
+                      <msup><mi>b</mi><mn>2</mn></msup>
+                      <mo>+</mo>
+                      <msup><mi>c</mi><mn>2</mn></msup>
+                    </mrow>
+                  </msqrt>
+                </mrow>
+              </math>
             </p>
-            <p>Como la diagonal mide <m:math><m:msqrt><m:mn>133</m:mn></m:msqrt></m:math> cm y dos aristas miden 4 cm y 6 cm, si la arista faltante es <m:math><m:mi>x</m:mi></m:math>, entonces:</p>
+            <p>Como la diagonal mide <math xmlns="http://www.w3.org/1998/Math/MathML"><msqrt><mn>133</mn></msqrt></math> cm y dos aristas miden 4 cm y 6 cm, si la arista faltante es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msqrt><m:mn>133</m:mn></m:msqrt>
-                  <m:mo>=</m:mo>
-                  <m:msqrt>
-                    <m:mrow>
-                      <m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup>
-                      <m:mo>+</m:mo>
-                      <m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup>
-                      <m:mo>+</m:mo>
-                      <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                    </m:mrow>
-                  </m:msqrt>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msqrt><mn>133</mn></msqrt>
+                  <mo>=</mo>
+                  <msqrt>
+                    <mrow>
+                      <msup><mn>4</mn><mn>2</mn></msup>
+                      <mo>+</mo>
+                      <msup><mn>6</mn><mn>2</mn></msup>
+                      <mo>+</mo>
+                      <msup><mi>x</mi><mn>2</mn></msup>
+                    </mrow>
+                  </msqrt>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Elevar al cuadrado ambos lados</strong></p>
             <p>Al cuadrar ambos lados, se obtiene:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>133</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo>
-                  <m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>133</mn>
+                  <mo>=</mo>
+                  <msup><mn>4</mn><mn>2</mn></msup>
+                  <mo>+</mo>
+                  <msup><mn>6</mn><mn>2</mn></msup>
+                  <mo>+</mo>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                </mrow>
+              </math>
             </p>
             <p>Ahora calculamos los cuadrados conocidos:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>133</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>16</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>36</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>133</mn>
+                  <mo>=</mo>
+                  <mn>16</mn>
+                  <mo>+</mo>
+                  <mn>36</mn>
+                  <mo>+</mo>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Despejar el cuadrado de la arista faltante</strong></p>
             <p>Sumamos los términos conocidos:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>16</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>36</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>52</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>16</mn>
+                  <mo>+</mo>
+                  <mn>36</mn>
+                  <mo>=</mo>
+                  <mn>52</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>133</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>52</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>133</mn>
+                  <mo>=</mo>
+                  <mn>52</mn>
+                  <mo>+</mo>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                </mrow>
+              </math>
             </p>
             <p>Restamos 52 a ambos lados:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>133</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>52</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>81</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                  <mo>=</mo>
+                  <mn>133</mn>
+                  <mo>−</mo>
+                  <mn>52</mn>
+                  <mo>=</mo>
+                  <mn>81</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Hallar la medida de la arista</strong></p>
             <p>Como una arista representa una longitud, debe ser positiva. Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:msqrt><m:mn>81</m:mn></m:msqrt>
-                  <m:mo>=</m:mo>
-                  <m:mn>9</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <msqrt><mn>81</mn></msqrt>
+                  <mo>=</mo>
+                  <mn>9</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 5: Verificar la alternativa correcta</strong></p>
             <p>La alternativa correcta debe usar la relación:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>133</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo>
-                  <m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo>
-                  <m:msup><m:mn>9</m:mn><m:mn>2</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>133</mn>
+                  <mo>=</mo>
+                  <msup><mn>4</mn><mn>2</mn></msup>
+                  <mo>+</mo>
+                  <msup><mn>6</mn><mn>2</mn></msup>
+                  <mo>+</mo>
+                  <msup><mn>9</mn><mn>2</mn></msup>
+                </mrow>
+              </math>
             </p>
             <p>Y se verifica porque:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>16</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>36</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>81</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>133</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>16</mn>
+                  <mo>+</mo>
+                  <mn>36</mn>
+                  <mo>+</mo>
+                  <mn>81</mn>
+                  <mo>=</mo>
+                  <mn>133</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, la respuesta correcta es la alternativa B.</p>
           </li>

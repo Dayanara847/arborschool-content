@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q14_v3" title="Q14_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q14_v3" title="Q14_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -8,8 +8,8 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>Un gimnasio ofrece la siguiente promoción en sus pases diarios:<br />
-      <strong>Pase diario:</strong> $<m:math><m:mi>X</m:mi></m:math> cada uno.<br />
-      <strong>Promo grupo de </strong><m:math><m:mn>3</m:mn></m:math>: pagan solo <m:math><m:mn>2</m:mn></m:math> pases (<m:math><m:mn>1</m:mn></m:math> pase gratis).<br />
+      <strong>Pase diario:</strong> $<math xmlns="http://www.w3.org/1998/Math/MathML"><mi>X</mi></math> cada uno.<br />
+      <strong>Promo grupo de </strong><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>: pagan solo <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> pases (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> pase gratis).<br />
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q14-Q14_v3-img0.png" alt="Afiche de un gimnasio dentro de un recuadro. En la parte superior se lee en letras grandes: 'Gimnasio EnergíaFit'. Más abajo, en formato de lista con viñetas, aparecen dos líneas: 1) 'Pase diario: $X cada uno'. 2) 'Promo grupo de 3: pagan solo 2 pases (1 pase gratis)'. A la derecha hay un dibujo en blanco y negro de tres personas haciendo ejercicio. No se muestra ningún valor numérico específico para X." />
     </p>
     <p>Un grupo de tres amigas compra esta promoción. Cada una utiliza un pase diario y dividen el costo total en partes iguales.</p>
@@ -29,26 +29,26 @@
         <ol>
           <li>
             <p><strong>Paso 1: Calcular el costo total de la promoción</strong></p>
-            <p>Un pase cuesta <m:math><m:mi>X</m:mi></m:math>. Como en un grupo de 3 se pagan solo 2 pases, el total pagado por las 3 amigas es:</p>
-            <p><m:math><m:mrow><m:mn>2</m:mn><m:mi>X</m:mi></m:mrow></m:math></p>
+            <p>Un pase cuesta <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>X</mi></math>. Como en un grupo de 3 se pagan solo 2 pases, el total pagado por las 3 amigas es:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>X</mi></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 2: Dividir el costo total en partes iguales</strong></p>
             <p>Como las 3 amigas dividen el costo total en partes iguales, cada una paga:</p>
-            <p><m:math><m:mfrac><m:mrow><m:mn>2</m:mn><m:mi>X</m:mi></m:mrow><m:mn>3</m:mn></m:mfrac></m:math></p>
-            <p>Es decir, cada una paga <m:math><m:mfrac><m:mrow><m:mn>2</m:mn><m:mi>X</m:mi></m:mrow><m:mn>3</m:mn></m:mfrac></m:math> en vez de <m:math><m:mi>X</m:mi></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>2</mn><mi>X</mi></mrow><mn>3</mn></mfrac></math></p>
+            <p>Es decir, cada una paga <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>2</mn><mi>X</mi></mrow><mn>3</mn></mfrac></math> en vez de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>X</mi></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular cuánto descuenta cada amiga</strong></p>
             <p>El descuento por persona es la diferencia entre el precio normal y lo que realmente paga:</p>
-            <p><m:math><m:mrow><m:mi>X</m:mi><m:mo>−</m:mo><m:mfrac><m:mrow><m:mn>2</m:mn><m:mi>X</m:mi></m:mrow><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mi>X</m:mi><m:mn>3</m:mn></m:mfrac></m:mrow></m:math></p>
-            <p>Entonces cada amiga descuenta <m:math><m:mfrac><m:mi>X</m:mi><m:mn>3</m:mn></m:mfrac></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>X</mi><mo>−</mo><mfrac><mrow><mn>2</mn><mi>X</mi></mrow><mn>3</mn></mfrac><mo>=</mo><mfrac><mi>X</mi><mn>3</mn></mfrac></mrow></math></p>
+            <p>Entonces cada amiga descuenta <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mi>X</mi><mn>3</mn></mfrac></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Expresar el descuento como porcentaje del precio normal</strong></p>
-            <p>Comparando con el precio normal <m:math><m:mi>X</m:mi></m:math>, el porcentaje de descuento es:</p>
-            <p><m:math><m:mrow><m:mfrac><m:mrow><m:mfrac><m:mi>X</m:mi><m:mn>3</m:mn></m:mfrac></m:mrow><m:mi>X</m:mi></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow></m:math></p>
-            <p>Y <m:math><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac></m:math> corresponde aproximadamente a 33%.</p>
+            <p>Comparando con el precio normal <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>X</mi></math>, el porcentaje de descuento es:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mfrac><mi>X</mi><mn>3</mn></mfrac></mrow><mi>X</mi></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow></math></p>
+            <p>Y <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>3</mn></mfrac></math> corresponde aproximadamente a 33%.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

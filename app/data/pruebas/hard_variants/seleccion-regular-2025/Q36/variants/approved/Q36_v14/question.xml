@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q36_v14" title="Q36_v14" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q36_v14" title="Q36_v14" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceD</qti-value>
@@ -13,53 +13,53 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mn>12</m:mn><m:mo>·</m:mo><m:mn>15&#160;000</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>19&#160;000</m:mn>
-            <m:mo>≤</m:mo>
-            <m:mn>350&#160;000</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>12</mn><mo>·</mo><mn>15&#160;000</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>19&#160;000</mn>
+            <mo>≤</mo>
+            <mn>350&#160;000</mn>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta inecuación multiplica 12 · 15 000 por x y deja 19 000 como valor fijo, pero los 12 encargos ya realizados valen exactamente 12 · 15 000 = 180 000, sin depender de x. Además, el objetivo es conseguir al menos 350 000, por lo que la comparación debe ser con ≥, no con ≤.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mn>12</m:mn><m:mo>·</m:mo><m:mn>15&#160;000</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>19&#160;000</m:mn>
-            <m:mo>≥</m:mo>
-            <m:mn>350&#160;000</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>12</mn><mo>·</mo><mn>15&#160;000</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>19&#160;000</mn>
+            <mo>≥</mo>
+            <mn>350&#160;000</mn>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Aunque usa el signo ≥, esta expresión sigue asignando mal el valor de x. Los 12 encargos anteriores aportan un monto fijo de 12 · 15 000 = 180 000, mientras que los nuevos encargos son los que dependen de x y aportan 19 000x. Por eso no corresponde escribir 12 · 15 000x + 19 000.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>12</m:mn><m:mo>·</m:mo><m:mn>15&#160;000</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>19&#160;000</m:mn><m:mi>x</m:mi>
-            <m:mo>≤</m:mo>
-            <m:mn>350&#160;000</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>12</mn><mo>·</mo><mn>15&#160;000</mn>
+            <mo>+</mo>
+            <mn>19&#160;000</mn><mi>x</mi>
+            <mo>≤</mo>
+            <mn>350&#160;000</mn>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Aquí la suma de dinero está bien representada como 12 · 15 000 + 19 000x, porque 12 · 15 000 = 180 000 es lo ya ganado y 19 000x es lo que aportan los nuevos encargos. Sin embargo, “al menos 350 000” significa 350 000 o más, es decir, se debe usar ≥ y no ≤.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>12</m:mn><m:mo>·</m:mo><m:mn>15&#160;000</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>19&#160;000</m:mn><m:mi>x</m:mi>
-            <m:mo>≥</m:mo>
-            <m:mn>350&#160;000</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>12</mn><mo>·</mo><mn>15&#160;000</mn>
+            <mo>+</mo>
+            <mn>19&#160;000</mn><mi>x</mi>
+            <mo>≥</mo>
+            <mn>350&#160;000</mn>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">¡Correcto! Los 12 encargos ya entregados aportan 12 · 15 000 = 180 000. Si x es la cantidad de nuevos encargos a 19 000 cada uno, entonces esos nuevos ingresos son 19 000x. Como quiere reunir al menos 350 000 en total, la inecuación correcta es 180 000 + 19 000x ≥ 350 000.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -72,15 +72,15 @@
             <p>La ilustradora ya entregó 12 encargos, y cada uno fue cobrado a $15 000.</p>
             <p>Entonces, el dinero ya ganado es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>15&#160;000</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>180&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12</mn>
+                  <mo>·</mo>
+                  <mn>15&#160;000</mn>
+                  <mo>=</mo>
+                  <mn>180&#160;000</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
@@ -88,28 +88,28 @@
             <p>Desde ahora cobrará $19 000 por cada nuevo paquete de iconos.</p>
             <p>Si recibe <strong>x</strong> nuevos encargos, el dinero correspondiente a esos nuevos trabajos es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>19&#160;000</m:mn>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>19&#160;000</mn>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Plantear el total de dinero del mes</strong></p>
             <p>El total será la suma entre lo ya ganado y lo que ganará con los nuevos encargos:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>15&#160;000</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>19&#160;000</m:mn>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12</mn>
+                  <mo>·</mo>
+                  <mn>15&#160;000</mn>
+                  <mo>+</mo>
+                  <mn>19&#160;000</mn>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
@@ -117,29 +117,29 @@
             <p>La expresión “al menos $350 000” significa que el total debe ser mayor o igual que $350 000.</p>
             <p>Por eso se usa el signo:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>≥</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>≥</mo>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Escribir la inecuación</strong></p>
             <p>La inecuación que modela la situación es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>15&#160;000</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>19&#160;000</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>≥</m:mo>
-                  <m:mn>350&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12</mn>
+                  <mo>·</mo>
+                  <mn>15&#160;000</mn>
+                  <mo>+</mo>
+                  <mn>19&#160;000</mn>
+                  <mi>x</mi>
+                  <mo>≥</mo>
+                  <mn>350&#160;000</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

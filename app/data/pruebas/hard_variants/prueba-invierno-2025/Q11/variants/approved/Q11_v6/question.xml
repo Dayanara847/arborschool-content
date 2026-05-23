@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q11_v6" title="Q11_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q11_v6" title="Q11_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,21 +14,21 @@
   <qti-item-body>
     <p>En una tarjeta de receta se indica la siguiente regla para calcular el volumen total de agua en mililitros:</p>
     <div>
-      <m:math>
-        <m:mi>V</m:mi>
-        <m:mo>=</m:mo>
-        <m:mn>250</m:mn>
-        <m:mo>·</m:mo>
-        <m:mi>t</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>V</mi>
+        <mo>=</mo>
+        <mn>250</mn>
+        <mo>·</mo>
+        <mi>t</mi>
+      </math>
     </div>
-    <p>En la tarjeta se aclara que <m:math><m:mi>t</m:mi></m:math> es el número de tazas de agua y <m:math><m:mi>V</m:mi></m:math> es el volumen total en mililitros.</p>
-    <p>Si se llenan 7 tazas de agua y se sabe que <m:math><m:mrow><m:mn>1</m:mn><m:mtext> litro</m:mtext><m:mo>=</m:mo><m:mn>1000</m:mn><m:mtext> mililitros</m:mtext></m:mrow></m:math>, ¿cuántos litros de agua se usan en total?</p>
+    <p>En la tarjeta se aclara que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi></math> es el número de tazas de agua y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi></math> es el volumen total en mililitros.</p>
+    <p>Si se llenan 7 tazas de agua y se sabe que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mtext> litro</mtext><mo>=</mo><mn>1000</mn><mtext> mililitros</mtext></mrow></math>, ¿cuántos litros de agua se usan en total?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
-      <qti-simple-choice identifier="ChoiceA">1750 litros<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Con 7 tazas se obtiene <m:math><m:mrow><m:mn>250</m:mn><m:mo>·</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>1750</m:mn></m:mrow></m:math> mililitros. Como <m:math><m:mrow><m:mn>1000</m:mn><m:mtext> mililitros</m:mtext><m:mo>=</m:mo><m:mn>1</m:mn><m:mtext> litro</m:mtext></m:mrow></m:math>, entonces <m:math><m:mrow><m:mn>1750</m:mn><m:mtext> mililitros</m:mtext><m:mo>=</m:mo><m:mn>1,75</m:mn><m:mtext> litros</m:mtext></m:mrow></m:math>, no 1750 litros.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">1,75 litros<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Con 7 tazas se obtiene <m:math><m:mrow><m:mn>250</m:mn><m:mo>·</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>1750</m:mn></m:mrow></m:math> mililitros. Luego, como <m:math><m:mrow><m:mn>1000</m:mn><m:mtext> mililitros</m:mtext><m:mo>=</m:mo><m:mn>1</m:mn><m:mtext> litro</m:mtext></m:mrow></m:math>, se convierte <m:math><m:mrow><m:mn>1750</m:mn><m:mtext> mililitros</m:mtext></m:mrow></m:math> a litros: <m:math><m:mrow><m:mn>1750</m:mn><m:mo>÷</m:mo><m:mn>1000</m:mn><m:mo>=</m:mo><m:mn>1,75</m:mn></m:mrow></m:math> litros.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">0,175 litros<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Con 7 tazas se obtiene <m:math><m:mrow><m:mn>250</m:mn><m:mo>·</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>1750</m:mn></m:mrow></m:math> mililitros. Al convertir a litros, <m:math><m:mrow><m:mn>1750</m:mn><m:mo>÷</m:mo><m:mn>1000</m:mn><m:mo>=</m:mo><m:mn>1,75</m:mn></m:mrow></m:math> litros. Por lo tanto, <m:math><m:mrow><m:mn>0,175</m:mn><m:mtext> litros</m:mtext></m:mrow></m:math> no corresponde a <m:math><m:mrow><m:mn>1750</m:mn><m:mtext> mililitros</m:mtext></m:mrow></m:math>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">0,25 litros<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El valor <m:math><m:mrow><m:mn>0,25</m:mn><m:mtext> litros</m:mtext></m:mrow></m:math> corresponde a <m:math><m:mrow><m:mn>250</m:mn><m:mtext> mililitros</m:mtext></m:mrow></m:math>, es decir, a 1 taza. Pero el problema indica 7 tazas, y <m:math><m:mrow><m:mn>250</m:mn><m:mo>·</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>1750</m:mn></m:mrow></m:math> mililitros, que equivalen a <m:math><m:mrow><m:mn>1,75</m:mn><m:mtext> litros</m:mtext></m:mrow></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">1750 litros<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Con 7 tazas se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>250</mn><mo>·</mo><mn>7</mn><mo>=</mo><mn>1750</mn></mrow></math> mililitros. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mtext> mililitros</mtext><mo>=</mo><mn>1</mn><mtext> litro</mtext></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1750</mn><mtext> mililitros</mtext><mo>=</mo><mn>1,75</mn><mtext> litros</mtext></mrow></math>, no 1750 litros.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">1,75 litros<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Con 7 tazas se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>250</mn><mo>·</mo><mn>7</mn><mo>=</mo><mn>1750</mn></mrow></math> mililitros. Luego, como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mtext> mililitros</mtext><mo>=</mo><mn>1</mn><mtext> litro</mtext></mrow></math>, se convierte <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1750</mn><mtext> mililitros</mtext></mrow></math> a litros: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1750</mn><mo>÷</mo><mn>1000</mn><mo>=</mo><mn>1,75</mn></mrow></math> litros.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">0,175 litros<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Con 7 tazas se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>250</mn><mo>·</mo><mn>7</mn><mo>=</mo><mn>1750</mn></mrow></math> mililitros. Al convertir a litros, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1750</mn><mo>÷</mo><mn>1000</mn><mo>=</mo><mn>1,75</mn></mrow></math> litros. Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,175</mn><mtext> litros</mtext></mrow></math> no corresponde a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1750</mn><mtext> mililitros</mtext></mrow></math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">0,25 litros<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El valor <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,25</mn><mtext> litros</mtext></mrow></math> corresponde a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>250</mn><mtext> mililitros</mtext></mrow></math>, es decir, a 1 taza. Pero el problema indica 7 tazas, y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>250</mn><mo>·</mo><mn>7</mn><mo>=</mo><mn>1750</mn></mrow></math> mililitros, que equivalen a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,75</mn><mtext> litros</mtext></mrow></math>.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -38,43 +38,43 @@
             <p><strong>Paso 1: Reemplazar el número de tazas en la regla</strong></p>
             <p>La regla dada es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>250</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mi>t</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi>
+                  <mo>=</mo>
+                  <mn>250</mn>
+                  <mo>·</mo>
+                  <mi>t</mi>
+                </mrow>
+              </math>
             </p>
             <p>Como se llenan 7 tazas, entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>250</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi>
+                  <mo>=</mo>
+                  <mn>250</mn>
+                  <mo>·</mo>
+                  <mn>7</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular el volumen en mililitros</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>250</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>7</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>1750</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi>
+                  <mo>=</mo>
+                  <mn>250</mn>
+                  <mo>·</mo>
+                  <mn>7</mn>
+                  <mo>=</mo>
+                  <mn>1750</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, el volumen total es 1750 mililitros.</p>
           </li>
@@ -82,27 +82,27 @@
             <p><strong>Paso 3: Convertir mililitros a litros</strong></p>
             <p>Se sabe que:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1</m:mn>
-                  <m:mtext> litro</m:mtext>
-                  <m:mo>=</m:mo>
-                  <m:mn>1000</m:mn>
-                  <m:mtext> mililitros</m:mtext>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1</mn>
+                  <mtext> litro</mtext>
+                  <mo>=</mo>
+                  <mn>1000</mn>
+                  <mtext> mililitros</mtext>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, para pasar de mililitros a litros, se divide por 1000:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1750</m:mn>
-                  <m:mo>÷</m:mo>
-                  <m:mn>1000</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>1,75</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1750</mn>
+                  <mo>÷</mo>
+                  <mn>1000</mn>
+                  <mo>=</mo>
+                  <mn>1,75</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q30_v3" title="Q30_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q30_v3" title="Q30_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -9,12 +9,12 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       Tres compañeras, Flor, Gabriela e Isidora, juntan dinero para comprar materiales y hacer pulseras que luego venderán en una feria. La información se registra de la siguiente manera:<br />
-      - Costo total de los materiales: $<m:math><m:mn>30&#160;000</m:mn></m:math>.<br />
-      - Aporte de Flor: $<m:math><m:mn>12&#160;000</m:mn></m:math>.<br />
-      - Aporte de Gabriela: $<m:math><m:mn>6000</m:mn></m:math>.<br />
+      - Costo total de los materiales: $<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30&#160;000</mn></math>.<br />
+      - Aporte de Flor: $<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12&#160;000</mn></math>.<br />
+      - Aporte de Gabriela: $<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6000</mn></math>.<br />
       - Aporte de Isidora: el resto del dinero.<br />
-      - Cantidad total de pulseras que elaboran: <m:math><m:mn>50</m:mn></m:math> pulseras.<br />
-      - Precio de venta de cada pulsera: $<m:math><m:mn>1500</m:mn></m:math>.
+      - Cantidad total de pulseras que elaboran: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math> pulseras.<br />
+      - Precio de venta de cada pulsera: $<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1500</mn></math>.
     </p>
     <p>
       Se indica que, al vender todas las pulseras, repartirán el dinero obtenido de forma proporcional a lo que cada una aportó en la compra de los materiales.
@@ -39,42 +39,42 @@
             <p><strong>Paso 1: Calcular cuánto aporta Isidora</strong></p>
             <p>El costo total de los materiales es $30 000. Flor aporta $12 000 y Gabriela aporta $6 000.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12&#160;000</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>6000</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>18&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12&#160;000</mn>
+                  <mo>+</mo>
+                  <mn>6000</mn>
+                  <mo>=</mo>
+                  <mn>18&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces Isidora aporta el resto:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>30&#160;000</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>18&#160;000</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>12&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>30&#160;000</mn>
+                  <mo>−</mo>
+                  <mn>18&#160;000</mn>
+                  <mo>=</mo>
+                  <mn>12&#160;000</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular el dinero total obtenido en la venta</strong></p>
             <p>Elaboran 50 pulseras y cada una se vende a $1 500.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>50</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>1500</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>75&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>50</mn>
+                  <mo>×</mo>
+                  <mn>1500</mn>
+                  <mo>=</mo>
+                  <mn>75&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, el dinero total recaudado es $75 000.</p>
           </li>
@@ -82,35 +82,35 @@
             <p><strong>Paso 3: Determinar la fracción que le corresponde a Flor</strong></p>
             <p>Flor aportó $12 000 de un total de $30 000.</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mn>12&#160;000</m:mn>
-                  <m:mn>30&#160;000</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mn>2</m:mn>
-                  <m:mn>5</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>12&#160;000</mn>
+                  <mn>30&#160;000</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mfrac>
+                  <mn>2</mn>
+                  <mn>5</mn>
+                </mfrac>
+              </math>
             </p>
-            <p>Entonces a Flor le corresponde <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math> del dinero obtenido.</p>
+            <p>Entonces a Flor le corresponde <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math> del dinero obtenido.</p>
           </li>
           <li>
             <p><strong>Paso 4: Calcular cuánto recibe Flor</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                  <m:mo>×</m:mo>
-                  <m:mn>75&#160;000</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>30&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                  <mo>×</mo>
+                  <mn>75&#160;000</mn>
+                  <mo>=</mo>
+                  <mn>30&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Flor recibirá $30 000.</p>
           </li>

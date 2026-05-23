@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q23_v8" title="Q23_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q23_v8" title="Q23_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -9,204 +9,204 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En un estudio sobre cierto insecticida, se observó que al final de cada semana de aplicación la cantidad de insectos se reduce a 2/5 de la que había al inicio de esa semana.</p>
     <p>Si se parte de una plaga de 1000 insectos, un modelo posible para representar la cantidad de insectos que quedan después de 4 semanas de aplicación es:
-      <m:math>
-        <m:mrow>
-          <m:mn>1000</m:mn>
-          <m:mo>·</m:mo>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac>
-                <m:mn>2</m:mn>
-                <m:mn>5</m:mn>
-              </m:mfrac>
-            </m:mrow>
-            <m:mn>4</m:mn>
-          </m:msup>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>1000</mn>
+          <mo>·</mo>
+          <msup>
+            <mrow>
+              <mfrac>
+                <mn>2</mn>
+                <mn>5</mn>
+              </mfrac>
+            </mrow>
+            <mn>4</mn>
+          </msup>
+        </mrow>
+      </math>
       ¿Cuál de las siguientes explicaciones justifica correctamente por qué el exponente de la potencia es 4?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
-      <qti-simple-choice identifier="ChoiceA">Porque cada semana se pierden 3/5 de los insectos y, como 4·(3/5) = 12/5, se toma ese total de fracción perdida y se representa con el exponente 4 en <m:math><m:msup><m:mrow><m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced></m:mrow><m:mn>4</m:mn></m:msup></m:math>.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El modelo dado usa el factor que queda cada semana, que es <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math>. Después de 4 semanas se repite la multiplicación 4 veces:
-<m:math>
-  <m:mrow>
-    <m:mn>1000</m:mn>
-    <m:mo>×</m:mo>
-    <m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced>
-    <m:mo>×</m:mo>
-    <m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced>
-    <m:mo>×</m:mo>
-    <m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced>
-    <m:mo>×</m:mo>
-    <m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced>
-  </m:mrow>
-</m:math>.
+      <qti-simple-choice identifier="ChoiceA">Porque cada semana se pierden 3/5 de los insectos y, como 4·(3/5) = 12/5, se toma ese total de fracción perdida y se representa con el exponente 4 en <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced></mrow><mn>4</mn></msup></math>.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El modelo dado usa el factor que queda cada semana, que es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math>. Después de 4 semanas se repite la multiplicación 4 veces:
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow>
+    <mn>1000</mn>
+    <mo>×</mo>
+    <mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced>
+    <mo>×</mo>
+    <mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced>
+    <mo>×</mo>
+    <mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced>
+    <mo>×</mo>
+    <mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced>
+  </mrow>
+</math>.
 El exponente 4 cuenta esas 4 multiplicaciones del mismo factor; no representa la suma
-<m:math>
-  <m:mrow>
-    <m:mn>4</m:mn>
-    <m:mo>×</m:mo>
-    <m:mfenced><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced>
-    <m:mo>=</m:mo>
-    <m:mfrac><m:mn>12</m:mn><m:mn>5</m:mn></m:mfrac>
-  </m:mrow>
-</m:math>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">Porque en cada una de las 4 semanas la cantidad de insectos se multiplica por el mismo factor <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math>, y repetir cuatro veces esa misma multiplicación se representa con la potencia <m:math><m:msup><m:mrow><m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced></m:mrow><m:mn>4</m:mn></m:msup></m:math>.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al final de cada semana queda <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math> de la cantidad inicial de esa semana. Entonces la secuencia es: semana 1,
-<m:math><m:mrow><m:mn>1000</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow></m:math>;
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow>
+    <mn>4</mn>
+    <mo>×</mo>
+    <mfenced><mfrac><mn>3</mn><mn>5</mn></mfrac></mfenced>
+    <mo>=</mo>
+    <mfrac><mn>12</mn><mn>5</mn></mfrac>
+  </mrow>
+</math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">Porque en cada una de las 4 semanas la cantidad de insectos se multiplica por el mismo factor <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math>, y repetir cuatro veces esa misma multiplicación se representa con la potencia <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced></mrow><mn>4</mn></msup></math>.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al final de cada semana queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math> de la cantidad inicial de esa semana. Entonces la secuencia es: semana 1,
+<math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mo>×</mo><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow></math>;
 semana 2,
-<m:math><m:mrow><m:mn>1000</m:mn><m:mo>×</m:mo><m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced><m:mo>×</m:mo><m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced></m:mrow></m:math>;
+<math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mo>×</mo><mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced><mo>×</mo><mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced></mrow></math>;
 semana 3,
-<m:math><m:mrow><m:mn>1000</m:mn><m:mo>×</m:mo><m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced><m:mo>×</m:mo><m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced><m:mo>×</m:mo><m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced></m:mrow></m:math>;
+<math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mo>×</mo><mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced><mo>×</mo><mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced><mo>×</mo><mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced></mrow></math>;
 semana 4,
-<m:math><m:mrow><m:mn>1000</m:mn><m:mo>×</m:mo><m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced><m:mo>×</m:mo><m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced><m:mo>×</m:mo><m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced><m:mo>×</m:mo><m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>×</m:mo><m:msup><m:mrow><m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced></m:mrow><m:mn>4</m:mn></m:msup></m:mrow></m:math>.
+<math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mo>×</mo><mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced><mo>×</mo><mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced><mo>×</mo><mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced><mo>×</mo><mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced><mo>=</mo><mn>1000</mn><mo>×</mo><msup><mrow><mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced></mrow><mn>4</mn></msup></mrow></math>.
 Por eso el exponente es 4.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceC">Porque como han pasado 4 semanas, se divide 1000 entre <m:math><m:msup><m:mn>5</m:mn><m:mn>4</m:mn></m:msup></m:math> y sólo se multiplica una vez por 2, y por eso se escribe <m:math><m:mrow><m:mn>1000</m:mn><m:mo>·</m:mo><m:msup><m:mrow><m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced></m:mrow><m:mn>4</m:mn></m:msup></m:mrow></m:math>.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Escribir
-<m:math>
-  <m:mrow>
-    <m:mn>1000</m:mn>
-    <m:mo>·</m:mo>
-    <m:msup>
-      <m:mrow>
-        <m:mfenced>
-          <m:mfrac>
-            <m:mn>2</m:mn>
-            <m:mn>5</m:mn>
-          </m:mfrac>
-        </m:mfenced>
-      </m:mrow>
-      <m:mn>4</m:mn>
-    </m:msup>
-  </m:mrow>
-</m:math>
+      <qti-simple-choice identifier="ChoiceC">Porque como han pasado 4 semanas, se divide 1000 entre <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>5</mn><mn>4</mn></msup></math> y sólo se multiplica una vez por 2, y por eso se escribe <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mo>·</mo><msup><mrow><mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced></mrow><mn>4</mn></msup></mrow></math>.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Escribir
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow>
+    <mn>1000</mn>
+    <mo>·</mo>
+    <msup>
+      <mrow>
+        <mfenced>
+          <mfrac>
+            <mn>2</mn>
+            <mn>5</mn>
+          </mfrac>
+        </mfenced>
+      </mrow>
+      <mn>4</mn>
+    </msup>
+  </mrow>
+</math>
 significa
-<m:math>
-  <m:mrow>
-    <m:mn>1000</m:mn>
-    <m:mo>×</m:mo>
-    <m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced>
-    <m:mo>×</m:mo>
-    <m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced>
-    <m:mo>×</m:mo>
-    <m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced>
-    <m:mo>×</m:mo>
-    <m:mfenced><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mfenced>
-    <m:mo>=</m:mo>
-    <m:mn>1000</m:mn>
-    <m:mo>×</m:mo>
-    <m:mfrac>
-      <m:msup><m:mn>2</m:mn><m:mn>4</m:mn></m:msup>
-      <m:msup><m:mn>5</m:mn><m:mn>4</m:mn></m:msup>
-    </m:mfrac>
-  </m:mrow>
-</m:math>.
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow>
+    <mn>1000</mn>
+    <mo>×</mo>
+    <mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced>
+    <mo>×</mo>
+    <mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced>
+    <mo>×</mo>
+    <mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced>
+    <mo>×</mo>
+    <mfenced><mfrac><mn>2</mn><mn>5</mn></mfrac></mfenced>
+    <mo>=</mo>
+    <mn>1000</mn>
+    <mo>×</mo>
+    <mfrac>
+      <msup><mn>2</mn><mn>4</mn></msup>
+      <msup><mn>5</mn><mn>4</mn></msup>
+    </mfrac>
+  </mrow>
+</math>.
 Aquí el 2 también se multiplica 4 veces, no una sola vez. De hecho,
-<m:math>
-  <m:mrow>
-    <m:msup>
-      <m:mrow>
-        <m:mfenced>
-          <m:mfrac>
-            <m:mn>2</m:mn>
-            <m:mn>5</m:mn>
-          </m:mfrac>
-        </m:mfenced>
-      </m:mrow>
-      <m:mn>4</m:mn>
-    </m:msup>
-    <m:mo>=</m:mo>
-    <m:mfrac>
-      <m:msup><m:mn>2</m:mn><m:mn>4</m:mn></m:msup>
-      <m:msup><m:mn>5</m:mn><m:mn>4</m:mn></m:msup>
-    </m:mfrac>
-    <m:mo>=</m:mo>
-    <m:mfrac><m:mn>16</m:mn><m:mn>625</m:mn></m:mfrac>
-  </m:mrow>
-</m:math>,
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow>
+    <msup>
+      <mrow>
+        <mfenced>
+          <mfrac>
+            <mn>2</mn>
+            <mn>5</mn>
+          </mfrac>
+        </mfenced>
+      </mrow>
+      <mn>4</mn>
+    </msup>
+    <mo>=</mo>
+    <mfrac>
+      <msup><mn>2</mn><mn>4</mn></msup>
+      <msup><mn>5</mn><mn>4</mn></msup>
+    </mfrac>
+    <mo>=</mo>
+    <mfrac><mn>16</mn><mn>625</mn></mfrac>
+  </mrow>
+</math>,
 no
-<m:math>
-  <m:mrow>
-    <m:mfrac>
-      <m:mn>2</m:mn>
-      <m:msup><m:mn>5</m:mn><m:mn>4</m:mn></m:msup>
-    </m:mfrac>
-  </m:mrow>
-</m:math>.</qti-feedback-inline></qti-simple-choice>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow>
+    <mfrac>
+      <mn>2</mn>
+      <msup><mn>5</mn><mn>4</mn></msup>
+    </mfrac>
+  </mrow>
+</math>.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">Porque primero se multiplica 1000 por <m:math><m:msup><m:mn>2</m:mn><m:mn>4</m:mn></m:msup></m:math> y luego se divide entre 5, representando así que en total se ha multiplicado por 4 el número de semanas transcurridas.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El modelo
-<m:math>
-  <m:mrow>
-    <m:mn>1000</m:mn>
-    <m:mo>·</m:mo>
-    <m:msup>
-      <m:mrow>
-        <m:mfenced>
-          <m:mfrac>
-            <m:mn>2</m:mn>
-            <m:mn>5</m:mn>
-          </m:mfrac>
-        </m:mfenced>
-      </m:mrow>
-      <m:mn>4</m:mn>
-    </m:msup>
-  </m:mrow>
-</m:math>
+      <qti-simple-choice identifier="ChoiceD">Porque primero se multiplica 1000 por <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>4</mn></msup></math> y luego se divide entre 5, representando así que en total se ha multiplicado por 4 el número de semanas transcurridas.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El modelo
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow>
+    <mn>1000</mn>
+    <mo>·</mo>
+    <msup>
+      <mrow>
+        <mfenced>
+          <mfrac>
+            <mn>2</mn>
+            <mn>5</mn>
+          </mfrac>
+        </mfenced>
+      </mrow>
+      <mn>4</mn>
+    </msup>
+  </mrow>
+</math>
 equivale a
-<m:math>
-  <m:mrow>
-    <m:mn>1000</m:mn>
-    <m:mo>×</m:mo>
-    <m:mfrac>
-      <m:msup><m:mn>2</m:mn><m:mn>4</m:mn></m:msup>
-      <m:msup><m:mn>5</m:mn><m:mn>4</m:mn></m:msup>
-    </m:mfrac>
-  </m:mrow>
-</m:math>,
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow>
+    <mn>1000</mn>
+    <mo>×</mo>
+    <mfrac>
+      <msup><mn>2</mn><mn>4</mn></msup>
+      <msup><mn>5</mn><mn>4</mn></msup>
+    </mfrac>
+  </mrow>
+</math>,
 es decir, se divide entre
-<m:math><m:msup><m:mn>5</m:mn><m:mn>4</m:mn></m:msup></m:math>,
+<math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>5</mn><mn>4</mn></msup></math>,
 no entre 5. Numéricamente,
-<m:math>
-  <m:mrow>
-    <m:mn>1000</m:mn>
-    <m:mo>×</m:mo>
-    <m:msup>
-      <m:mrow>
-        <m:mfenced>
-          <m:mfrac>
-            <m:mn>2</m:mn>
-            <m:mn>5</m:mn>
-          </m:mfrac>
-        </m:mfenced>
-      </m:mrow>
-      <m:mn>4</m:mn>
-    </m:msup>
-    <m:mo>=</m:mo>
-    <m:mn>1000</m:mn>
-    <m:mo>×</m:mo>
-    <m:mfrac><m:mn>16</m:mn><m:mn>625</m:mn></m:mfrac>
-    <m:mo>=</m:mo>
-    <m:mn>25,6</m:mn>
-  </m:mrow>
-</m:math>.
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow>
+    <mn>1000</mn>
+    <mo>×</mo>
+    <msup>
+      <mrow>
+        <mfenced>
+          <mfrac>
+            <mn>2</mn>
+            <mn>5</mn>
+          </mfrac>
+        </mfenced>
+      </mrow>
+      <mn>4</mn>
+    </msup>
+    <mo>=</mo>
+    <mn>1000</mn>
+    <mo>×</mo>
+    <mfrac><mn>16</mn><mn>625</mn></mfrac>
+    <mo>=</mo>
+    <mn>25,6</mn>
+  </mrow>
+</math>.
 En cambio, “multiplicar por
-<m:math><m:msup><m:mn>2</m:mn><m:mn>4</m:mn></m:msup></m:math>
+<math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>4</mn></msup></math>
 y dividir entre 5” da
-<m:math>
-  <m:mrow>
-    <m:mn>1000</m:mn>
-    <m:mo>×</m:mo>
-    <m:mfrac>
-      <m:msup><m:mn>2</m:mn><m:mn>4</m:mn></m:msup>
-      <m:mn>5</m:mn>
-    </m:mfrac>
-    <m:mo>=</m:mo>
-    <m:mn>1000</m:mn>
-    <m:mo>×</m:mo>
-    <m:mfrac><m:mn>16</m:mn><m:mn>5</m:mn></m:mfrac>
-    <m:mo>=</m:mo>
-    <m:mn>3200</m:mn>
-  </m:mrow>
-</m:math>,
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow>
+    <mn>1000</mn>
+    <mo>×</mo>
+    <mfrac>
+      <msup><mn>2</mn><mn>4</mn></msup>
+      <mn>5</mn>
+    </mfrac>
+    <mo>=</mo>
+    <mn>1000</mn>
+    <mo>×</mo>
+    <mfrac><mn>16</mn><mn>5</mn></mfrac>
+    <mo>=</mo>
+    <mn>3200</mn>
+  </mrow>
+</math>,
 que no coincide con el modelo dado.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -215,170 +215,170 @@ que no coincide con el modelo dado.</qti-feedback-inline></qti-simple-choice>
         <ol>
           <li>
             <p><strong>Paso 1: Identificar el factor de cambio semanal</strong></p>
-            <p>El enunciado dice que al final de cada semana la cantidad de insectos se reduce a <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math> de la que había al inicio de esa semana.</p>
-            <p>Eso significa que cada semana la cantidad se multiplica por <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math>.</p>
+            <p>El enunciado dice que al final de cada semana la cantidad de insectos se reduce a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math> de la que había al inicio de esa semana.</p>
+            <p>Eso significa que cada semana la cantidad se multiplica por <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Aplicar el factor semana a semana</strong></p>
             <p>Si al inicio hay 1000 insectos, entonces:</p>
             <p>Después de 1 semana:
-              <m:math>
-                <m:mrow>
-                  <m:mn>1000</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1000</mn>
+                  <mo>·</mo>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Después de 2 semanas:
-              <m:math>
-                <m:mrow>
-                  <m:mn>1000</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                  <m:mo>·</m:mo>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1000</mn>
+                  <mo>·</mo>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                  <mo>·</mo>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Después de 3 semanas:
-              <m:math>
-                <m:mrow>
-                  <m:mn>1000</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                  <m:mo>·</m:mo>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                  <m:mo>·</m:mo>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1000</mn>
+                  <mo>·</mo>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                  <mo>·</mo>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                  <mo>·</mo>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Después de 4 semanas:
-              <m:math>
-                <m:mrow>
-                  <m:mn>1000</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                  <m:mo>·</m:mo>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                  <m:mo>·</m:mo>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                  <m:mo>·</m:mo>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1000</mn>
+                  <mo>·</mo>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                  <mo>·</mo>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                  <mo>·</mo>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                  <mo>·</mo>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Escribir la multiplicación repetida como potencia</strong></p>
-            <p>Multiplicar 4 veces por el mismo factor <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math> se escribe como:</p>
+            <p>Multiplicar 4 veces por el mismo factor <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math> se escribe como:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1000</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:msup>
-                    <m:mrow>
-                      <m:mfrac>
-                        <m:mn>2</m:mn>
-                        <m:mn>5</m:mn>
-                      </m:mfrac>
-                    </m:mrow>
-                    <m:mn>4</m:mn>
-                  </m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1000</mn>
+                  <mo>·</mo>
+                  <msup>
+                    <mrow>
+                      <mfrac>
+                        <mn>2</mn>
+                        <mn>5</mn>
+                      </mfrac>
+                    </mrow>
+                    <mn>4</mn>
+                  </msup>
+                </mrow>
+              </math>
             </p>
             <p>Por eso el exponente es 4: representa las 4 semanas en las que se aplica el mismo factor multiplicativo.</p>
           </li>
           <li>
             <p><strong>Paso 4: Verificación numérica del modelo</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mrow>
-                      <m:mfrac>
-                        <m:mn>2</m:mn>
-                        <m:mn>5</m:mn>
-                      </m:mfrac>
-                    </m:mrow>
-                    <m:mn>4</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:msup>
-                      <m:mn>2</m:mn>
-                      <m:mn>4</m:mn>
-                    </m:msup>
-                    <m:msup>
-                      <m:mn>5</m:mn>
-                      <m:mn>4</m:mn>
-                    </m:msup>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>16</m:mn>
-                    <m:mn>625</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mrow>
+                      <mfrac>
+                        <mn>2</mn>
+                        <mn>5</mn>
+                      </mfrac>
+                    </mrow>
+                    <mn>4</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <mfrac>
+                    <msup>
+                      <mn>2</mn>
+                      <mn>4</mn>
+                    </msup>
+                    <msup>
+                      <mn>5</mn>
+                      <mn>4</mn>
+                    </msup>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>16</mn>
+                    <mn>625</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1000</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mfrac>
-                    <m:mn>16</m:mn>
-                    <m:mn>625</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>16&#160;000</m:mn>
-                    <m:mn>625</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>25,6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1000</mn>
+                  <mo>·</mo>
+                  <mfrac>
+                    <mn>16</mn>
+                    <mn>625</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>16&#160;000</mn>
+                    <mn>625</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>25,6</mn>
+                </mrow>
+              </math>
             </p>
-            <p>El valor numérico no cambia la justificación pedida: el exponente 4 aparece porque el factor <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math> se aplica 4 veces.</p>
+            <p>El valor numérico no cambia la justificación pedida: el exponente 4 aparece porque el factor <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math> se aplica 4 veces.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La explicación correcta es la <strong>opción B</strong>: en cada una de las 4 semanas la cantidad de insectos se multiplica por el mismo factor <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math>, y repetir cuatro veces esa misma multiplicación se representa con la potencia <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>4</m:mn></m:msup></m:math>.</p>
+            <p>La explicación correcta es la <strong>opción B</strong>: en cada una de las 4 semanas la cantidad de insectos se multiplica por el mismo factor <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math>, y repetir cuatro veces esa misma multiplicación se representa con la potencia <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>4</mn></msup></math>.</p>
           </li>
         </ol>
       </qti-content-body>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q62_v5" title="Q62_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q62_v5" title="Q62_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -12,41 +12,41 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mfrac>
-            <m:mn>8</m:mn>
-            <m:mn>12</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>8</mn>
+            <mn>12</mn>
+          </mfrac>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esa fracción corresponde a la situación inicial, antes de que Carla y Diego saquen pelotas. Después de sacar 2 pelotas verdes, ya no quedan 8 verdes de 12, sino 6 verdes de 10 pelotas en total.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mfrac>
-            <m:mn>6</m:mn>
-            <m:mn>10</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>6</mn>
+            <mn>10</mn>
+          </mfrac>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al comienzo hay 8 pelotas verdes y 12 pelotas en total. Como Carla saca 1 verde y Diego saca otra verde, quedan 6 verdes y 10 pelotas en total. Por eso la probabilidad de que Elena obtenga premio es 6 de 10.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mfrac>
-            <m:mn>6</m:mn>
-            <m:mn>12</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>6</mn>
+            <mn>12</mn>
+          </mfrac>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Después de que Carla y Diego se quedan con 2 pelotas verdes, la cantidad total de pelotas ya no es 12. En la caja quedan 10 pelotas, de las cuales 6 son verdes. Por eso 6 de 12 no representa la probabilidad pedida.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mfrac>
-            <m:mn>8</m:mn>
-            <m:mn>10</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>8</mn>
+            <mn>10</mn>
+          </mfrac>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Después de que Carla y Diego sacan 2 pelotas verdes, no siguen quedando 8 pelotas verdes. Quedan 6 verdes y 10 pelotas en total. Por eso 8 de 10 no corresponde a la situación descrita.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -67,27 +67,27 @@
             <p><strong>Paso 3: Calcular cuántas pelotas quedan</strong></p>
             <p>Pelotas verdes que quedan:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>8</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>8</mn>
+                  <mo>−</mo>
+                  <mn>2</mn>
+                  <mo>=</mo>
+                  <mn>6</mn>
+                </mrow>
+              </math>
             </p>
             <p>Pelotas totales que quedan:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>10</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12</mn>
+                  <mo>−</mo>
+                  <mn>2</mn>
+                  <mo>=</mo>
+                  <mn>10</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
@@ -97,28 +97,28 @@
             <p>Casos favorables: sacar una pelota verde de premio, y quedan 6.</p>
             <p>Casos posibles: sacar cualquiera de las pelotas que quedan, y quedan 10.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mtext>Probabilidad</m:mtext>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>6</m:mn>
-                    <m:mn>10</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mtext>Probabilidad</mtext>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>6</mn>
+                    <mn>10</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
             <p>La fracción que representa la probabilidad de que Elena obtenga una pelota de premio es:</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mn>6</m:mn>
-                  <m:mn>10</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>6</mn>
+                  <mn>10</mn>
+                </mfrac>
+              </math>
             </p>
             <p>Por lo tanto, la alternativa correcta es la <strong>B</strong>.</p>
           </li>

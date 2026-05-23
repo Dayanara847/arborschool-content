@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q9_v10" title="Q9_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q9_v10" title="Q9_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -15,50 +15,50 @@
     <p>Un taxi cobra $900 por cada kilómetro recorrido dentro de la ciudad, $1200 por cada kilómetro en carretera y $150 por cada minuto de espera. En un recorrido, una pasajera viaja 3,5 km en la ciudad, 7,2 km en carretera y el taxi espera 4,5 minutos antes de continuar el viaje.</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mn>3,5</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>1200</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>7,2</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>900</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>4,5</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>150</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión calcula <m:math><m:mrow><m:mn>3,5</m:mn><m:mo>·</m:mo><m:mn>1200</m:mn><m:mo>=</m:mo><m:mn>4200</m:mn></m:mrow></m:math>, <m:math><m:mrow><m:mn>7,2</m:mn><m:mo>·</m:mo><m:mn>900</m:mn><m:mo>=</m:mo><m:mn>6480</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>4,5</m:mn><m:mo>·</m:mo><m:mn>150</m:mn><m:mo>=</m:mo><m:mn>675</m:mn></m:mrow></m:math>, por lo que da <m:math><m:mrow><m:mn>4200</m:mn><m:mo>+</m:mo><m:mn>6480</m:mn><m:mo>+</m:mo><m:mn>675</m:mn><m:mo>=</m:mo><m:mn>11&#160;355</m:mn></m:mrow></m:math>. Pero el viaje descrito se representa con ciudad a $900 por km y carretera a $1200 por km, no al revés.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>3,5</mn><mo>·</mo><mo>$</mo><mn>1200</mn>
+            <mo>+</mo>
+            <mn>7,2</mn><mo>·</mo><mo>$</mo><mn>900</mn>
+            <mo>+</mo>
+            <mn>4,5</mn><mo>·</mo><mo>$</mo><mn>150</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3,5</mn><mo>·</mo><mn>1200</mn><mo>=</mo><mn>4200</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7,2</mn><mo>·</mo><mn>900</mn><mo>=</mo><mn>6480</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4,5</mn><mo>·</mo><mn>150</mn><mo>=</mo><mn>675</mn></mrow></math>, por lo que da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4200</mn><mo>+</mo><mn>6480</mn><mo>+</mo><mn>675</mn><mo>=</mo><mn>11&#160;355</mn></mrow></math>. Pero el viaje descrito se representa con ciudad a $900 por km y carretera a $1200 por km, no al revés.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mn>3,5</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>900</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>7,2</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>1200</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>4,5</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>150</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta expresión usa exactamente las tarifas del enunciado: ciudad <m:math><m:mrow><m:mn>3,5</m:mn><m:mo>·</m:mo><m:mn>900</m:mn><m:mo>=</m:mo><m:mn>3150</m:mn></m:mrow></m:math>, carretera <m:math><m:mrow><m:mn>7,2</m:mn><m:mo>·</m:mo><m:mn>1200</m:mn><m:mo>=</m:mo><m:mn>8640</m:mn></m:mrow></m:math> y espera <m:math><m:mrow><m:mn>4,5</m:mn><m:mo>·</m:mo><m:mn>150</m:mn><m:mo>=</m:mo><m:mn>675</m:mn></m:mrow></m:math>. Entonces el costo total es <m:math><m:mrow><m:mn>3150</m:mn><m:mo>+</m:mo><m:mn>8640</m:mn><m:mo>+</m:mo><m:mn>675</m:mn><m:mo>=</m:mo><m:mn>12&#160;465</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>3,5</mn><mo>·</mo><mo>$</mo><mn>900</mn>
+            <mo>+</mo>
+            <mn>7,2</mn><mo>·</mo><mo>$</mo><mn>1200</mn>
+            <mo>+</mo>
+            <mn>4,5</mn><mo>·</mo><mo>$</mo><mn>150</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta expresión usa exactamente las tarifas del enunciado: ciudad <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3,5</mn><mo>·</mo><mn>900</mn><mo>=</mo><mn>3150</mn></mrow></math>, carretera <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7,2</mn><mo>·</mo><mn>1200</mn><mo>=</mo><mn>8640</mn></mrow></math> y espera <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4,5</mn><mo>·</mo><mn>150</mn><mo>=</mo><mn>675</mn></mrow></math>. Entonces el costo total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3150</mn><mo>+</mo><mn>8640</mn><mo>+</mo><mn>675</mn><mo>=</mo><mn>12&#160;465</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo><m:mn>3,5</m:mn><m:mo>+</m:mo><m:mn>7,2</m:mn><m:mo>)</m:mo><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>900</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>4,5</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>150</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión suma primero los kilómetros <m:math><m:mrow><m:mn>3,5</m:mn><m:mo>+</m:mo><m:mn>7,2</m:mn><m:mo>=</m:mo><m:mn>10,7</m:mn></m:mrow></m:math> y luego cobra todos a $900 por km: <m:math><m:mrow><m:mn>10,7</m:mn><m:mo>·</m:mo><m:mn>900</m:mn><m:mo>=</m:mo><m:mn>9630</m:mn></m:mrow></m:math>. La espera vale <m:math><m:mrow><m:mn>4,5</m:mn><m:mo>·</m:mo><m:mn>150</m:mn><m:mo>=</m:mo><m:mn>675</m:mn></m:mrow></m:math>. En total da <m:math><m:mrow><m:mn>9630</m:mn><m:mo>+</m:mo><m:mn>675</m:mn><m:mo>=</m:mo><m:mn>10&#160;305</m:mn></m:mrow></m:math>, pero los 7,2 km en carretera deben cobrarse a $1200 por km.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo><mn>3,5</mn><mo>+</mo><mn>7,2</mn><mo>)</mo><mo>·</mo><mo>$</mo><mn>900</mn>
+            <mo>+</mo>
+            <mn>4,5</mn><mo>·</mo><mo>$</mo><mn>150</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión suma primero los kilómetros <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3,5</mn><mo>+</mo><mn>7,2</mn><mo>=</mo><mn>10,7</mn></mrow></math> y luego cobra todos a $900 por km: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10,7</mn><mo>·</mo><mn>900</mn><mo>=</mo><mn>9630</mn></mrow></math>. La espera vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4,5</mn><mo>·</mo><mn>150</mn><mo>=</mo><mn>675</mn></mrow></math>. En total da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9630</mn><mo>+</mo><mn>675</mn><mo>=</mo><mn>10&#160;305</mn></mrow></math>, pero los 7,2 km en carretera deben cobrarse a $1200 por km.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>3,5</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>900</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>7,2</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>1200</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>4,5</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>1200</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Los dos primeros términos sí corresponden al viaje: <m:math><m:mrow><m:mn>3,5</m:mn><m:mo>·</m:mo><m:mn>900</m:mn><m:mo>=</m:mo><m:mn>3150</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>7,2</m:mn><m:mo>·</m:mo><m:mn>1200</m:mn><m:mo>=</m:mo><m:mn>8640</m:mn></m:mrow></m:math>. Pero la espera debe cobrarse a $150 por minuto, no a $1200. Esta opción calcula <m:math><m:mrow><m:mn>4,5</m:mn><m:mo>·</m:mo><m:mn>1200</m:mn><m:mo>=</m:mo><m:mn>5400</m:mn></m:mrow></m:math>, y por eso obtiene <m:math><m:mrow><m:mn>3150</m:mn><m:mo>+</m:mo><m:mn>8640</m:mn><m:mo>+</m:mo><m:mn>5400</m:mn><m:mo>=</m:mo><m:mn>17&#160;190</m:mn></m:mrow></m:math>, que no representa el cobro descrito.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>3,5</mn><mo>·</mo><mo>$</mo><mn>900</mn>
+            <mo>+</mo>
+            <mn>7,2</mn><mo>·</mo><mo>$</mo><mn>1200</mn>
+            <mo>+</mo>
+            <mn>4,5</mn><mo>·</mo><mo>$</mo><mn>1200</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Los dos primeros términos sí corresponden al viaje: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3,5</mn><mo>·</mo><mn>900</mn><mo>=</mo><mn>3150</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7,2</mn><mo>·</mo><mn>1200</mn><mo>=</mo><mn>8640</mn></mrow></math>. Pero la espera debe cobrarse a $150 por minuto, no a $1200. Esta opción calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4,5</mn><mo>·</mo><mn>1200</mn><mo>=</mo><mn>5400</mn></mrow></math>, y por eso obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3150</mn><mo>+</mo><mn>8640</mn><mo>+</mo><mn>5400</mn><mo>=</mo><mn>17&#160;190</mn></mrow></math>, que no representa el cobro descrito.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="FB_NoResponse" outcome-identifier="FEEDBACK" show-hide="show">
@@ -76,26 +76,26 @@
           </li>
           <li>
             <p><strong>Paso 2: Calcular el costo del trayecto en ciudad</strong></p>
-            <p><m:math><m:mrow><m:mn>3,5</m:mn><m:mo>·</m:mo><m:mn>900</m:mn><m:mo>=</m:mo><m:mn>3150</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3,5</mn><mo>·</mo><mn>900</mn><mo>=</mo><mn>3150</mn></mrow></math></p>
             <p>El costo en ciudad es $3 150.</p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular el costo del trayecto en carretera</strong></p>
-            <p><m:math><m:mrow><m:mn>7,2</m:mn><m:mo>·</m:mo><m:mn>1200</m:mn><m:mo>=</m:mo><m:mn>8640</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7,2</mn><mo>·</mo><mn>1200</mn><mo>=</mo><mn>8640</mn></mrow></math></p>
             <p>El costo en carretera es $8 640.</p>
           </li>
           <li>
             <p><strong>Paso 4: Calcular el costo de la espera</strong></p>
-            <p><m:math><m:mrow><m:mn>4,5</m:mn><m:mo>·</m:mo><m:mn>150</m:mn><m:mo>=</m:mo><m:mn>675</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4,5</mn><mo>·</mo><mn>150</mn><mo>=</mo><mn>675</mn></mrow></math></p>
             <p>El costo de la espera es $675.</p>
           </li>
           <li>
             <p><strong>Paso 5: Sumar los tres cobros</strong></p>
-            <p><m:math><m:mrow><m:mn>3150</m:mn><m:mo>+</m:mo><m:mn>8640</m:mn><m:mo>+</m:mo><m:mn>675</m:mn><m:mo>=</m:mo><m:mn>12&#160;465</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3150</mn><mo>+</mo><mn>8640</mn><mo>+</mo><mn>675</mn><mo>=</mo><mn>12&#160;465</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La expresión correcta es <m:math><m:mrow><m:mn>3,5</m:mn><m:mo>·</m:mo><m:mn>900</m:mn><m:mo>+</m:mo><m:mn>7,2</m:mn><m:mo>·</m:mo><m:mn>1200</m:mn><m:mo>+</m:mo><m:mn>4,5</m:mn><m:mo>·</m:mo><m:mn>150</m:mn></m:mrow></m:math>, que corresponde a la alternativa B.</p>
+            <p>La expresión correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3,5</mn><mo>·</mo><mn>900</mn><mo>+</mo><mn>7,2</mn><mo>·</mo><mn>1200</mn><mo>+</mo><mn>4,5</mn><mo>·</mo><mn>150</mn></mrow></math>, que corresponde a la alternativa B.</p>
           </li>
         </ol>
       </qti-content-body>

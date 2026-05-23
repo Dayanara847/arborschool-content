@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q34_v8" title="Q34_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q34_v8" title="Q34_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -20,30 +20,30 @@
       <qti-prompt>Selecciona la ecuación que representa correctamente la situación descrita.</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mn>8000</m:mn><m:mo>·</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>58&#160;000</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En la situación, el vestuario adicional lo usaron solo dos actores, no cinco personas. Por eso el costo de vestuario es <m:math><m:mn>8000</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>16&#160;000</m:mn></m:math> y no <m:math><m:mn>8000</m:mn><m:mo>·</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>40&#160;000</m:mn></m:math>. La ecuación de esta opción representa un costo total de <m:math><m:mn>40&#160;000</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>58&#160;000</m:mn></m:math>, pero el dato del problema exige <m:math><m:mn>16&#160;000</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>58&#160;000</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>8000</mn><mo>·</mo><mn>5</mn><mo>+</mo><mn>5</mn><mi>x</mi><mo>=</mo><mn>58&#160;000</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En la situación, el vestuario adicional lo usaron solo dos actores, no cinco personas. Por eso el costo de vestuario es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8000</mn><mo>·</mo><mn>2</mn><mo>=</mo><mn>16&#160;000</mn></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8000</mn><mo>·</mo><mn>5</mn><mo>=</mo><mn>40&#160;000</mn></math>. La ecuación de esta opción representa un costo total de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40&#160;000</mn><mo>+</mo><mn>5</mn><mi>x</mi><mo>=</mo><mn>58&#160;000</mn></math>, pero el dato del problema exige <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>16&#160;000</mn><mo>+</mo><mn>5</mn><mi>x</mi><mo>=</mo><mn>58&#160;000</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mn>8000</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>58&#160;000</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Van al ensayo una directora y cuatro actores, en total <m:math><m:mn>5</m:mn></m:math> personas, así que la entrada a la sala aporta <m:math><m:mn>5</m:mn><m:mi>x</m:mi></m:math>. Además, solo dos actores usan vestuario adicional, con costo <m:math><m:mn>8000</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>16&#160;000</m:mn></m:math>. Como el total pagado es <m:math><m:mn>58&#160;000</m:mn></m:math>, la ecuación correcta es <m:math><m:mn>8000</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>58&#160;000</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>8000</mn><mo>·</mo><mn>2</mn><mo>+</mo><mn>5</mn><mi>x</mi><mo>=</mo><mn>58&#160;000</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Van al ensayo una directora y cuatro actores, en total <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> personas, así que la entrada a la sala aporta <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mi>x</mi></math>. Además, solo dos actores usan vestuario adicional, con costo <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8000</mn><mo>·</mo><mn>2</mn><mo>=</mo><mn>16&#160;000</mn></math>. Como el total pagado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>58&#160;000</mn></math>, la ecuación correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8000</mn><mo>·</mo><mn>2</mn><mo>+</mo><mn>5</mn><mi>x</mi><mo>=</mo><mn>58&#160;000</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mn>8000</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>58&#160;000</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El problema dice que todos los que fueron al ensayo, incluyéndose la directora, deben pagar la entrada a la sala. Eso significa <m:math><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:math> personas pagando entrada, por lo que el término debe ser <m:math><m:mn>5</m:mn><m:mi>x</m:mi></m:math> y no <m:math><m:mn>4</m:mn><m:mi>x</m:mi></m:math>. Aunque el vestuario sí está bien representado por <m:math><m:mn>8000</m:mn><m:mo>·</m:mo><m:mn>2</m:mn></m:math>, la ecuación correcta debe ser <m:math><m:mn>8000</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>58&#160;000</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>8000</mn><mo>·</mo><mn>2</mn><mo>+</mo><mn>4</mn><mi>x</mi><mo>=</mo><mn>58&#160;000</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El problema dice que todos los que fueron al ensayo, incluyéndose la directora, deben pagar la entrada a la sala. Eso significa <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>5</mn></math> personas pagando entrada, por lo que el término debe ser <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mi>x</mi></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mi>x</mi></math>. Aunque el vestuario sí está bien representado por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8000</mn><mo>·</mo><mn>2</mn></math>, la ecuación correcta debe ser <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8000</mn><mo>·</mo><mn>2</mn><mo>+</mo><mn>5</mn><mi>x</mi><mo>=</mo><mn>58&#160;000</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mn>8000</m:mn><m:mo>·</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>58&#160;000</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta opción falla en las dos cantidades. El vestuario adicional no fue para cinco personas, sino para dos, así que debe ser <m:math><m:mn>8000</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>16&#160;000</m:mn></m:math> y no <m:math><m:mn>8000</m:mn><m:mo>·</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>40&#160;000</m:mn></m:math>. Además, la entrada la pagan todos los asistentes: una directora y cuatro actores, es decir, <m:math><m:mn>5</m:mn></m:math> personas, por lo que corresponde <m:math><m:mn>5</m:mn><m:mi>x</m:mi></m:math> y no <m:math><m:mn>4</m:mn><m:mi>x</m:mi></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>8000</mn><mo>·</mo><mn>5</mn><mo>+</mo><mn>4</mn><mi>x</mi><mo>=</mo><mn>58&#160;000</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta opción falla en las dos cantidades. El vestuario adicional no fue para cinco personas, sino para dos, así que debe ser <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8000</mn><mo>·</mo><mn>2</mn><mo>=</mo><mn>16&#160;000</mn></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8000</mn><mo>·</mo><mn>5</mn><mo>=</mo><mn>40&#160;000</mn></math>. Además, la entrada la pagan todos los asistentes: una directora y cuatro actores, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> personas, por lo que corresponde <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mi>x</mi></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mi>x</mi></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -54,23 +54,23 @@
             <p><strong>Paso 1: Contar cuántas personas pagan la entrada a la sala</strong></p>
             <p>Asisten una directora y cuatro actores.</p>
             <p>Entonces, el total de personas que pagan entrada es:</p>
-            <p><m:math><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:math></p>
-            <p>Si cada entrada cuesta <m:math><m:mi>x</m:mi></m:math>, el costo total de las entradas es:</p>
-            <p><m:math><m:mn>5</m:mn><m:mi>x</m:mi></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>5</mn></math></p>
+            <p>Si cada entrada cuesta <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, el costo total de las entradas es:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mi>x</mi></math></p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular el costo del vestuario adicional</strong></p>
             <p>Solo dos actores utilizaron vestuario adicional.</p>
-            <p>Cada uno pagó <m:math><m:mn>8&#160;000</m:mn></m:math>, así que el costo total del vestuario es:</p>
-            <p><m:math><m:mn>8000</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>16&#160;000</m:mn></m:math></p>
+            <p>Cada uno pagó <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8&#160;000</mn></math>, así que el costo total del vestuario es:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8000</mn><mo>·</mo><mn>2</mn><mo>=</mo><mn>16&#160;000</mn></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Formar la ecuación del total pagado</strong></p>
-            <p>La directora pagó en total <m:math><m:mn>58&#160;000</m:mn></m:math>.</p>
+            <p>La directora pagó en total <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>58&#160;000</mn></math>.</p>
             <p>Ese total corresponde a:</p>
-            <p><m:math><m:mrow><m:mtext>costo de vestuario</m:mtext><m:mo>+</m:mo><m:mtext>costo de entradas</m:mtext></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mtext>costo de vestuario</mtext><mo>+</mo><mtext>costo de entradas</mtext></mrow></math></p>
             <p>Reemplazando por los valores obtenidos:</p>
-            <p><m:math><m:mn>8000</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>58&#160;000</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8000</mn><mo>·</mo><mn>2</mn><mo>+</mo><mn>5</mn><mi>x</mi><mo>=</mo><mn>58&#160;000</mn></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar con las alternativas</strong></p>
@@ -78,8 +78,8 @@
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La ecuación que permite calcular el valor de <m:math><m:mi>x</m:mi></m:math> es:</p>
-            <p><m:math><m:mn>8000</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>58&#160;000</m:mn></m:math></p>
+            <p>La ecuación que permite calcular el valor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> es:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8000</mn><mo>·</mo><mn>2</mn><mo>+</mo><mn>5</mn><mi>x</mi><mo>=</mo><mn>58&#160;000</mn></math></p>
             <p>Por lo tanto, la respuesta correcta es la <strong>opción B</strong>.</p>
           </li>
         </ol>

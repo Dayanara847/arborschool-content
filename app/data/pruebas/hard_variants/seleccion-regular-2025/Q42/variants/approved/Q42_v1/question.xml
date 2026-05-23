@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q42_v1" title="Q42_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q42_v1" title="Q42_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -15,22 +15,22 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>4</m:mn><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>2</m:mn></m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La gráfica mostrada pasa por el origen, por lo que al evaluar en <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>0</m:mn></m:math> debe cumplirse <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>0</m:mn></m:math>. En esta opción, <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>4</m:mn><m:msup><m:mn>0</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>0</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:math>. Entonces la parábola pasaría por <m:math><m:mo>(</m:mo><m:mn>0</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math>, no por <m:math><m:mo>(</m:mo><m:mn>0</m:mn><m:mo>,</m:mo><m:mn>0</m:mn><m:mo>)</m:mo></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn></math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La gráfica mostrada pasa por el origen, por lo que al evaluar en <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>0</mn></math> debe cumplirse <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>0</mn></math>. En esta opción, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>4</mn><msup><mn>0</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>=</mo><mn>0</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>2</mn></math>. Entonces la parábola pasaría por <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo>)</mo></math>, no por <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>)</mo></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>4</m:mn><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup></m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta expresión tiene coeficiente principal positivo, así que la parábola abre hacia arriba. Además, al evaluar en <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>0</m:mn></m:math>, se obtiene <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>4</m:mn><m:msup><m:mn>0</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>0</m:mn></m:math>, por lo que pasa por el origen. Como no hay término lineal ni término independiente, su eje de simetría es el eje <m:math><m:mi>y</m:mi></m:math>, tal como en la gráfica.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup></math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta expresión tiene coeficiente principal positivo, así que la parábola abre hacia arriba. Además, al evaluar en <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>0</mn></math>, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>4</mn><msup><mn>0</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></math>, por lo que pasa por el origen. Como no hay término lineal ni término independiente, su eje de simetría es el eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math>, tal como en la gráfica.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup></m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. En esta opción el coeficiente de <m:math><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup></m:math> es negativo, <m:math><m:mo>-</m:mo><m:mn>2</m:mn></m:math>, por lo que la parábola abre hacia abajo. Por ejemplo, si <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:math>, entonces <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:msup><m:mn>1</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>2</m:mn></m:math>, valor que queda bajo el eje <m:math><m:mi>x</m:mi></m:math>. La gráfica del enunciado abre hacia arriba.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mo>-</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup></math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. En esta opción el coeficiente de <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>2</mn></msup></math> es negativo, <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>-</mo><mn>2</mn></math>, por lo que la parábola abre hacia abajo. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>1</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mo>-</mo><mn>2</mn><msup><mn>1</mn><mn>2</mn></msup><mo>=</mo><mo>-</mo><mn>2</mn></math>, valor que queda bajo el eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>. La gráfica del enunciado abre hacia arriba.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>3</m:mn></m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión tampoco puede corresponder a la gráfica. Como el coeficiente de <m:math><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup></m:math> es negativo, la parábola abre hacia abajo. Además, al evaluar en <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>0</m:mn></m:math>, resulta <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:msup><m:mn>0</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:math>, por lo que pasa por <m:math><m:mo>(</m:mo><m:mn>0</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math> y no por el origen.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mo>-</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn></math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión tampoco puede corresponder a la gráfica. Como el coeficiente de <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>2</mn></msup></math> es negativo, la parábola abre hacia abajo. Además, al evaluar en <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>0</mn></math>, resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mo>-</mo><msup><mn>0</mn><mn>2</mn></msup><mo>+</mo><mn>3</mn><mo>=</mo><mn>3</mn></math>, por lo que pasa por <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>0</mn><mo>,</mo><mn>3</mn><mo>)</mo></math> y no por el origen.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -39,29 +39,29 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar las características de la gráfica</strong></p>
-            <p>La parábola del enunciado abre hacia arriba, es simétrica respecto del eje <m:math><m:mi>y</m:mi></m:math> y pasa por el origen <m:math><m:mo>(</m:mo><m:mn>0</m:mn><m:mo>,</m:mo><m:mn>0</m:mn><m:mo>)</m:mo></m:math>.</p>
+            <p>La parábola del enunciado abre hacia arriba, es simétrica respecto del eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> y pasa por el origen <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>)</mo></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Usar que pasa por el origen</strong></p>
-            <p>Si una función pasa por el origen, entonces al reemplazar <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>0</m:mn></m:math> debe resultar <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>0</m:mn></m:math>.</p>
-            <p>Opción A: <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>4</m:mn><m:msup><m:mn>0</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:math>. No pasa por el origen.</p>
-            <p>Opción B: <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>4</m:mn><m:msup><m:mn>0</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>0</m:mn></m:math>. Sí pasa por el origen.</p>
-            <p>Opción C: <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:msup><m:mn>0</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>0</m:mn></m:math>. También pasa por el origen.</p>
-            <p>Opción D: <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:msup><m:mn>0</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:math>. No pasa por el origen.</p>
+            <p>Si una función pasa por el origen, entonces al reemplazar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>0</mn></math> debe resultar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>0</mn></math>.</p>
+            <p>Opción A: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>4</mn><msup><mn>0</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>=</mo><mn>2</mn></math>. No pasa por el origen.</p>
+            <p>Opción B: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>4</mn><msup><mn>0</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></math>. Sí pasa por el origen.</p>
+            <p>Opción C: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mo>-</mo><mn>2</mn><msup><mn>0</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></math>. También pasa por el origen.</p>
+            <p>Opción D: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mo>-</mo><msup><mn>0</mn><mn>2</mn></msup><mo>+</mo><mn>3</mn><mo>=</mo><mn>3</mn></math>. No pasa por el origen.</p>
           </li>
           <li>
             <p><strong>Paso 3: Revisar si abre hacia arriba o hacia abajo</strong></p>
-            <p>En una función cuadrática de la forma <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mi>a</m:mi><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mi>b</m:mi><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>c</m:mi></m:math>, si <m:math><m:mi>a</m:mi><m:mo>&gt;</m:mo><m:mn>0</m:mn></m:math> la parábola abre hacia arriba, y si <m:math><m:mi>a</m:mi><m:mo>&lt;</m:mo><m:mn>0</m:mn></m:math> abre hacia abajo.</p>
-            <p>Opción B tiene <m:math><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:math>, que es positivo, así que abre hacia arriba.</p>
-            <p>Opción C tiene <m:math><m:mi>a</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>2</m:mn></m:math>, que es negativo, así que abre hacia abajo.</p>
+            <p>En una función cuadrática de la forma <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></math>, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>&gt;</mo><mn>0</mn></math> la parábola abre hacia arriba, y si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>&lt;</mo><mn>0</mn></math> abre hacia abajo.</p>
+            <p>Opción B tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>=</mo><mn>4</mn></math>, que es positivo, así que abre hacia arriba.</p>
+            <p>Opción C tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>=</mo><mo>-</mo><mn>2</mn></math>, que es negativo, así que abre hacia abajo.</p>
           </li>
           <li>
-            <p><strong>Paso 4: Verificar la simetría respecto del eje <m:math><m:mi>y</m:mi></m:math></strong></p>
-            <p>La opción B es <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>4</m:mn><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup></m:math>. No tiene término lineal ni término independiente distinto de cero, por lo que su vértice está en el origen y su eje de simetría es el eje <m:math><m:mi>y</m:mi></m:math>, tal como se observa en la gráfica.</p>
+            <p><strong>Paso 4: Verificar la simetría respecto del eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math></strong></p>
+            <p>La opción B es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup></math>. No tiene término lineal ni término independiente distinto de cero, por lo que su vértice está en el origen y su eje de simetría es el eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math>, tal como se observa en la gráfica.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La única expresión que coincide con todas las características de la gráfica es <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>4</m:mn><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup></m:math>. Por lo tanto, la alternativa correcta es la <strong>B</strong>.</p>
+            <p>La única expresión que coincide con todas las características de la gráfica es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup></math>. Por lo tanto, la alternativa correcta es la <strong>B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

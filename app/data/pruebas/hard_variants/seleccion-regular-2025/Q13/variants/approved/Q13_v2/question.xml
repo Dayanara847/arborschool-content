@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q13_v2" title="Q13_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q13_v2" title="Q13_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,61 +14,61 @@
   <qti-item-body>
     <p>
       En un gimnasio, después de un aumento de
-      <m:math>
-        <m:mn>40</m:mn><m:mo>%</m:mo>
-      </m:math>, la cuota mensual quedó en
-      <m:math>
-        <m:mn>210</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>40</mn><mo>%</mo>
+      </math>, la cuota mensual quedó en
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>210</mn>
+      </math>
       pesos. Varios estudiantes proponen cómo calcular el precio original de la cuota.
       ¿Cuál de las siguientes propuestas es correcta?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
         Camila sugiere restar 40 al precio actual y calcula
-        <m:math>
-          <m:mrow>
-            <m:mn>210</m:mn><m:mo>-</m:mo><m:mn>40</m:mn>
-          </m:mrow>
-        </m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Ese cálculo da <m:math><m:mrow><m:mn>210</m:mn><m:mo>-</m:mo><m:mn>40</m:mn><m:mo>=</m:mo><m:mn>170</m:mn></m:mrow></m:math>. Pero si el precio original fuera <m:math><m:mn>170</m:mn></m:math> pesos, después de aumentar <m:math><m:mn>40</m:mn><m:mo>%</m:mo></m:math> quedaría en <m:math><m:mrow><m:mn>170</m:mn><m:mo>·</m:mo><m:mn>1,4</m:mn><m:mo>=</m:mo><m:mn>238</m:mn></m:mrow></m:math> pesos, y no en <m:math><m:mn>210</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>210</mn><mo>-</mo><mn>40</mn>
+          </mrow>
+        </math>.
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Ese cálculo da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>210</mn><mo>-</mo><mn>40</mn><mo>=</mo><mn>170</mn></mrow></math>. Pero si el precio original fuera <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>170</mn></math> pesos, después de aumentar <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn><mo>%</mo></math> quedaría en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>170</mn><mo>·</mo><mn>1,4</mn><mo>=</mo><mn>238</mn></mrow></math> pesos, y no en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>210</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         Diego afirma que, como el precio actual representa el
-        <m:math>
-          <m:mn>140</m:mn><m:mo>%</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>140</mn><mo>%</mo>
+        </math>
         del precio original, debe calcular
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo><m:mn>100</m:mn><m:mo>·</m:mo><m:mn>210</m:mn><m:mo>/</m:mo><m:mn>140</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Después de un aumento de <m:math><m:mn>40</m:mn><m:mo>%</m:mo></m:math>, el precio final corresponde al <m:math><m:mn>140</m:mn><m:mo>%</m:mo></m:math> del precio original. Por eso, el precio original es <m:math><m:mrow><m:mn>100</m:mn><m:mo>·</m:mo><m:mn>210</m:mn><m:mo>/</m:mo><m:mn>140</m:mn><m:mo>=</m:mo><m:mn>150</m:mn></m:mrow></m:math> pesos. Verificación: <m:math><m:mrow><m:mn>150</m:mn><m:mo>·</m:mo><m:mn>1,4</m:mn><m:mo>=</m:mo><m:mn>210</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo><mn>100</mn><mo>·</mo><mn>210</mn><mo>/</mo><mn>140</mn><mo>)</mo>
+          </mrow>
+        </math>.
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Después de un aumento de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn><mo>%</mo></math>, el precio final corresponde al <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>140</mn><mo>%</mo></math> del precio original. Por eso, el precio original es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mo>·</mo><mn>210</mn><mo>/</mo><mn>140</mn><mo>=</mo><mn>150</mn></mrow></math> pesos. Verificación: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>150</mn><mo>·</mo><mn>1,4</mn><mo>=</mo><mn>210</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         Sofía divide el precio actual entre 140 y calcula
-        <m:math>
-          <m:mrow>
-            <m:mn>210</m:mn><m:mo>/</m:mo><m:mn>140</m:mn>
-          </m:mrow>
-        </m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Ese cálculo da <m:math><m:mrow><m:mn>210</m:mn><m:mo>/</m:mo><m:mn>140</m:mn><m:mo>=</m:mo><m:mn>1,5</m:mn></m:mrow></m:math>. Pero si el precio original fuera <m:math><m:mn>1,5</m:mn></m:math> pesos, después de aumentar <m:math><m:mn>40</m:mn><m:mo>%</m:mo></m:math> quedaría en <m:math><m:mrow><m:mn>1,5</m:mn><m:mo>·</m:mo><m:mn>1,4</m:mn><m:mo>=</m:mo><m:mn>2,1</m:mn></m:mrow></m:math> pesos, y no en <m:math><m:mn>210</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>210</mn><mo>/</mo><mn>140</mn>
+          </mrow>
+        </math>.
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Ese cálculo da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>210</mn><mo>/</mo><mn>140</mn><mo>=</mo><mn>1,5</mn></mrow></math>. Pero si el precio original fuera <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,5</mn></math> pesos, después de aumentar <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn><mo>%</mo></math> quedaría en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,5</mn><mo>·</mo><mn>1,4</mn><mo>=</mo><mn>2,1</mn></mrow></math> pesos, y no en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>210</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
         Martín propone restar la fracción
-        <m:math>
-          <m:mrow>
-            <m:mn>40</m:mn><m:mo>/</m:mo><m:mn>100</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>40</mn><mo>/</mo><mn>100</mn>
+          </mrow>
+        </math>
         al precio actual y calcula
-        <m:math>
-          <m:mrow>
-            <m:mn>210</m:mn><m:mo>-</m:mo><m:mo>(</m:mo><m:mn>40</m:mn><m:mo>/</m:mo><m:mn>100</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Ese cálculo da <m:math><m:mrow><m:mn>210</m:mn><m:mo>-</m:mo><m:mfrac><m:mn>40</m:mn><m:mn>100</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>210</m:mn><m:mo>-</m:mo><m:mn>0,4</m:mn><m:mo>=</m:mo><m:mn>209,6</m:mn></m:mrow></m:math>. Pero si el precio original fuera <m:math><m:mn>209,6</m:mn></m:math> pesos, después de aumentar <m:math><m:mn>40</m:mn><m:mo>%</m:mo></m:math> quedaría en <m:math><m:mrow><m:mn>209,6</m:mn><m:mo>·</m:mo><m:mn>1,4</m:mn><m:mo>=</m:mo><m:mn>293,44</m:mn></m:mrow></m:math> pesos, y no en <m:math><m:mn>210</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>210</mn><mo>-</mo><mo>(</mo><mn>40</mn><mo>/</mo><mn>100</mn><mo>)</mo>
+          </mrow>
+        </math>.
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Ese cálculo da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>210</mn><mo>-</mo><mfrac><mn>40</mn><mn>100</mn></mfrac><mo>=</mo><mn>210</mn><mo>-</mo><mn>0,4</mn><mo>=</mo><mn>209,6</mn></mrow></math>. Pero si el precio original fuera <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>209,6</mn></math> pesos, después de aumentar <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn><mo>%</mo></math> quedaría en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>209,6</mn><mo>·</mo><mn>1,4</mn><mo>=</mo><mn>293,44</mn></mrow></math> pesos, y no en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>210</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -77,29 +77,29 @@
         <ol>
           <li>
             <p><strong>Paso 1: Relacionar el aumento con el precio original</strong></p>
-            <p>Si el precio original es <m:math><m:mi>x</m:mi></m:math>, entonces un aumento de <m:math><m:mn>40</m:mn><m:mo>%</m:mo></m:math> significa sumar <m:math><m:mrow><m:mn>40</m:mn><m:mo>%</m:mo><m:mo>de</m:mo><m:mi>x</m:mi></m:mrow></m:math>.</p>
-            <p>Por lo tanto, el precio final corresponde a <m:math><m:mrow><m:mn>100</m:mn><m:mo>%</m:mo><m:mo>+</m:mo><m:mn>40</m:mn><m:mo>%</m:mo><m:mo>=</m:mo><m:mn>140</m:mn><m:mo>%</m:mo></m:mrow></m:math> del precio original.</p>
+            <p>Si el precio original es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, entonces un aumento de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn><mo>%</mo></math> significa sumar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mo>%</mo><mo>de</mo><mi>x</mi></mrow></math>.</p>
+            <p>Por lo tanto, el precio final corresponde a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mo>%</mo><mo>+</mo><mn>40</mn><mo>%</mo><mo>=</mo><mn>140</mn><mo>%</mo></mrow></math> del precio original.</p>
           </li>
           <li>
             <p><strong>Paso 2: Plantear la igualdad</strong></p>
-            <p>Como la cuota final es <m:math><m:mn>210</m:mn></m:math> pesos, se cumple que <m:math><m:mrow><m:mn>140</m:mn><m:mo>%</m:mo></m:mrow></m:math> del precio original es <m:math><m:mn>210</m:mn></m:math>.</p>
-            <p>Eso equivale a decir que <m:math><m:mrow><m:mn>140</m:mn><m:mo>%</m:mo><m:mo>↔</m:mo><m:mn>210</m:mn></m:mrow></m:math>.</p>
+            <p>Como la cuota final es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>210</mn></math> pesos, se cumple que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>140</mn><mo>%</mo></mrow></math> del precio original es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>210</mn></math>.</p>
+            <p>Eso equivale a decir que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>140</mn><mo>%</mo><mo>↔</mo><mn>210</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular el 100 %</strong></p>
-            <p>Para encontrar el precio original, que es el <m:math><m:mn>100</m:mn><m:mo>%</m:mo></m:math>, se calcula:</p>
-            <p><m:math><m:mrow><m:mn>100</m:mn><m:mo>·</m:mo><m:mn>210</m:mn><m:mo>/</m:mo><m:mn>140</m:mn><m:mo>=</m:mo><m:mn>150</m:mn></m:mrow></m:math>.</p>
+            <p>Para encontrar el precio original, que es el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn><mo>%</mo></math>, se calcula:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mo>·</mo><mn>210</mn><mo>/</mo><mn>140</mn><mo>=</mo><mn>150</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar el resultado</strong></p>
-            <p>Si el precio original era <m:math><m:mn>150</m:mn></m:math> pesos, entonces el aumento de <m:math><m:mn>40</m:mn><m:mo>%</m:mo></m:math> es:</p>
-            <p><m:math><m:mrow><m:mn>150</m:mn><m:mo>·</m:mo><m:mn>0,4</m:mn><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math>.</p>
+            <p>Si el precio original era <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>150</mn></math> pesos, entonces el aumento de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn><mo>%</mo></math> es:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>150</mn><mo>·</mo><mn>0,4</mn><mo>=</mo><mn>60</mn></mrow></math>.</p>
             <p>Entonces el nuevo precio es:</p>
-            <p><m:math><m:mrow><m:mn>150</m:mn><m:mo>+</m:mo><m:mn>60</m:mn><m:mo>=</m:mo><m:mn>210</m:mn></m:mrow></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>150</mn><mo>+</mo><mn>60</mn><mo>=</mo><mn>210</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La propuesta correcta es la de Diego, porque reconoce que <m:math><m:mn>210</m:mn></m:math> pesos representan el <m:math><m:mn>140</m:mn><m:mo>%</m:mo></m:math> del precio original y calcula correctamente <m:math><m:mrow><m:mn>100</m:mn><m:mo>·</m:mo><m:mn>210</m:mn><m:mo>/</m:mo><m:mn>140</m:mn><m:mo>=</m:mo><m:mn>150</m:mn></m:mrow></m:math>.</p>
+            <p>La propuesta correcta es la de Diego, porque reconoce que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>210</mn></math> pesos representan el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>140</mn><mo>%</mo></math> del precio original y calcula correctamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mo>·</mo><mn>210</mn><mo>/</mo><mn>140</mn><mo>=</mo><mn>150</mn></mrow></math>.</p>
           </li>
         </ol>
       </qti-content-body>

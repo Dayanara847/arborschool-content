@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q44_v12" title="Q44_v12" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q44_v12" title="Q44_v12" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,18 +14,18 @@
   <qti-item-body>
     <p>
       El promedio de cuatro pruebas de un estudiante, donde la cuarta nota aún no se conoce y se representa por x, se calcula con la siguiente expresión:
-      <m:math>
-        <m:mrow>
-          <m:mfrac>
-            <m:mrow>
-              <m:mn>18</m:mn>
-              <m:mo>+</m:mo>
-              <m:mi>x</m:mi>
-            </m:mrow>
-            <m:mn>4</m:mn>
-          </m:mfrac>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mfrac>
+            <mrow>
+              <mn>18</mn>
+              <mo>+</mo>
+              <mi>x</mi>
+            </mrow>
+            <mn>4</mn>
+          </mfrac>
+        </mrow>
+      </math>
       ¿Cuál de las siguientes listas de notas podría corresponder a las tres primeras pruebas de ese estudiante?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -43,81 +43,81 @@
             <p>El promedio de cuatro pruebas se obtiene sumando las cuatro notas y dividiendo por 4.</p>
             <p>En el enunciado se da la expresión:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>18</m:mn>
-                      <m:mo>+</m:mo>
-                      <m:mi>x</m:mi>
-                    </m:mrow>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mrow>
+                      <mn>18</mn>
+                      <mo>+</mo>
+                      <mi>x</mi>
+                    </mrow>
+                    <mn>4</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
-            <p>Eso significa que las tres primeras notas ya suman 18, y la cuarta nota es <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math>.</p>
+            <p>Eso significa que las tres primeras notas ya suman 18, y la cuarta nota es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Revisar cada alternativa sumando las tres primeras notas</strong></p>
             <p><em>Opción A:</em></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>7</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>16</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>7</mn>
+                  <mo>+</mo>
+                  <mn>5</mn>
+                  <mo>+</mo>
+                  <mn>4</mn>
+                  <mo>=</mo>
+                  <mn>16</mn>
+                </mrow>
+              </math>
             </p>
             <p>No sirve, porque 16 ≠ 18.</p>
             <p><em>Opción B:</em></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>9</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>18</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>9</mn>
+                  <mo>+</mo>
+                  <mn>5</mn>
+                  <mo>+</mo>
+                  <mn>4</mn>
+                  <mo>=</mo>
+                  <mn>18</mn>
+                </mrow>
+              </math>
             </p>
             <p>Sí sirve, porque la suma coincide con 18.</p>
             <p><em>Opción C:</em></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>10</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>17</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>10</mn>
+                  <mo>+</mo>
+                  <mn>4</mn>
+                  <mo>+</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mn>17</mn>
+                </mrow>
+              </math>
             </p>
             <p>No sirve, porque 17 ≠ 18.</p>
             <p><em>Opción D:</em></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>4</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>12</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4</mn>
+                  <mo>+</mo>
+                  <mn>4</mn>
+                  <mo>+</mo>
+                  <mn>4</mn>
+                  <mo>=</mo>
+                  <mn>12</mn>
+                </mrow>
+              </math>
             </p>
             <p>No sirve, porque 12 ≠ 18.</p>
           </li>
@@ -125,31 +125,31 @@
             <p><strong>Paso 3: Verificar la alternativa correcta en la expresión</strong></p>
             <p>Si las tres primeras notas son 9, 5 y 4, entonces el promedio queda:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>9</m:mn>
-                      <m:mo>+</m:mo>
-                      <m:mn>5</m:mn>
-                      <m:mo>+</m:mo>
-                      <m:mn>4</m:mn>
-                      <m:mo>+</m:mo>
-                      <m:mi>x</m:mi>
-                    </m:mrow>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>18</m:mn>
-                      <m:mo>+</m:mo>
-                      <m:mi>x</m:mi>
-                    </m:mrow>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mrow>
+                      <mn>9</mn>
+                      <mo>+</mo>
+                      <mn>5</mn>
+                      <mo>+</mo>
+                      <mn>4</mn>
+                      <mo>+</mo>
+                      <mi>x</mi>
+                    </mrow>
+                    <mn>4</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mn>18</mn>
+                      <mo>+</mo>
+                      <mi>x</mi>
+                    </mrow>
+                    <mn>4</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

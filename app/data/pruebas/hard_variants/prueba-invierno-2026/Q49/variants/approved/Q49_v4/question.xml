@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q49_v4" title="Desplazamiento de barco con rutas posibles" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q49_v4" title="Desplazamiento de barco con rutas posibles" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -7,12 +7,12 @@
   <qti-outcome-declaration identifier="FEEDBACK" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
-    <p>Se desea que un barco termine su recorrido a <m:math><m:mn>8</m:mn></m:math> kilómetros al este y <m:math><m:mn>3</m:mn></m:math> kilómetros al norte de donde partió. Se proponen las siguientes rutas posibles:</p>
+    <p>Se desea que un barco termine su recorrido a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> kilómetros al este y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> kilómetros al norte de donde partió. Se proponen las siguientes rutas posibles:</p>
     <ul>
-      <li>Ruta 1: <m:math><m:mn>10</m:mn></m:math> kilómetros al este; <m:math><m:mn>2</m:mn></m:math> kilómetros al oeste; <m:math><m:mn>6</m:mn></m:math> kilómetros al norte; <m:math><m:mn>1</m:mn></m:math> kilómetro al sur.</li>
-      <li>Ruta 2: <m:math><m:mn>12</m:mn></m:math> kilómetros al este; <m:math><m:mn>4</m:mn></m:math> kilómetros al oeste; <m:math><m:mn>5</m:mn></m:math> kilómetros al norte; <m:math><m:mn>2</m:mn></m:math> kilómetros al sur.</li>
-      <li>Ruta 3: <m:math><m:mn>6</m:mn></m:math> kilómetros al este; <m:math><m:mn>14</m:mn></m:math> kilómetros al este; <m:math><m:mn>9</m:mn></m:math> kilómetros al oeste; <m:math><m:mn>3</m:mn></m:math> kilómetros al sur.</li>
-      <li>Ruta 4: <m:math><m:mn>15</m:mn></m:math> kilómetros al oeste; <m:math><m:mn>7</m:mn></m:math> kilómetros al este; <m:math><m:mn>6</m:mn></m:math> kilómetros al norte; <m:math><m:mn>2</m:mn></m:math> kilómetros al sur.</li>
+      <li>Ruta 1: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> kilómetros al este; <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> kilómetros al oeste; <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> kilómetros al norte; <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> kilómetro al sur.</li>
+      <li>Ruta 2: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math> kilómetros al este; <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> kilómetros al oeste; <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> kilómetros al norte; <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> kilómetros al sur.</li>
+      <li>Ruta 3: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> kilómetros al este; <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>14</mn></math> kilómetros al este; <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math> kilómetros al oeste; <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> kilómetros al sur.</li>
+      <li>Ruta 4: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15</mn></math> kilómetros al oeste; <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math> kilómetros al este; <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> kilómetros al norte; <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> kilómetros al sur.</li>
     </ul>
     <p>
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q49-Q49_v4-img0.png" alt="Dibujar un diagrama tipo brújula con los puntos cardinales Norte, Sur, Este y Oeste indicados en forma de cruz: flecha hacia arriba con la letra N, flecha hacia abajo con la letra S, flecha hacia la derecha con la letra E y flecha hacia la izquierda con la letra O, sin marcar trayectorias específicas ni distancias." />
@@ -33,29 +33,29 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar la posición final deseada</strong></p>
-            <p>El barco debe terminar a <m:math><m:mn>8</m:mn></m:math> kilómetros al este y <m:math><m:mn>3</m:mn></m:math> kilómetros al norte del punto de partida.</p>
+            <p>El barco debe terminar a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> kilómetros al este y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> kilómetros al norte del punto de partida.</p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular el desplazamiento neto de la Ruta 1</strong></p>
-            <p>Horizontal: <m:math><m:mrow><m:mn>10</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow></m:math> kilómetros al este.</p>
-            <p>Vertical: <m:math><m:mrow><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:mrow></m:math> kilómetros al norte.</p>
-            <p>La Ruta 1 termina a <m:math><m:mn>8</m:mn></m:math> kilómetros al este y <m:math><m:mn>5</m:mn></m:math> kilómetros al norte, así que no sirve.</p>
+            <p>Horizontal: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>8</mn></mrow></math> kilómetros al este.</p>
+            <p>Vertical: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>5</mn></mrow></math> kilómetros al norte.</p>
+            <p>La Ruta 1 termina a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> kilómetros al este y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> kilómetros al norte, así que no sirve.</p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular el desplazamiento neto de la Ruta 2</strong></p>
-            <p>Horizontal: <m:math><m:mrow><m:mn>12</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow></m:math> kilómetros al este.</p>
-            <p>Vertical: <m:math><m:mrow><m:mn>5</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math> kilómetros al norte.</p>
-            <p>La Ruta 2 termina exactamente a <m:math><m:mn>8</m:mn></m:math> kilómetros al este y <m:math><m:mn>3</m:mn></m:math> kilómetros al norte.</p>
+            <p>Horizontal: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>8</mn></mrow></math> kilómetros al este.</p>
+            <p>Vertical: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>3</mn></mrow></math> kilómetros al norte.</p>
+            <p>La Ruta 2 termina exactamente a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> kilómetros al este y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> kilómetros al norte.</p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar que las otras rutas no coinciden</strong></p>
-            <p><em>Ruta 3:</em> horizontal <m:math><m:mrow><m:mn>6</m:mn><m:mo>+</m:mo><m:mn>14</m:mn><m:mo>−</m:mo><m:mn>9</m:mn><m:mo>=</m:mo><m:mn>11</m:mn></m:mrow></m:math> kilómetros al este; vertical <m:math><m:mrow><m:mn>0</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>−3</m:mn></m:mrow></m:math>, es decir, <m:math><m:mn>3</m:mn></m:math> kilómetros al sur.</p>
-            <p><em>Ruta 4:</em> horizontal <m:math><m:mrow><m:mn>15</m:mn><m:mo>−</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow></m:math> kilómetros al oeste; vertical <m:math><m:mrow><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math> kilómetros al norte.</p>
+            <p><em>Ruta 3:</em> horizontal <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>+</mo><mn>14</mn><mo>−</mo><mn>9</mn><mo>=</mo><mn>11</mn></mrow></math> kilómetros al este; vertical <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>−3</mn></mrow></math>, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> kilómetros al sur.</p>
+            <p><em>Ruta 4:</em> horizontal <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>15</mn><mo>−</mo><mn>7</mn><mo>=</mo><mn>8</mn></mrow></math> kilómetros al oeste; vertical <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow></math> kilómetros al norte.</p>
             <p>Ninguna de estas dos coincide con la ubicación pedida.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La única ruta que lleva al barco a <m:math><m:mn>8</m:mn></m:math> kilómetros al este y <m:math><m:mn>3</m:mn></m:math> kilómetros al norte es la <strong>Ruta 2</strong>, que corresponde a la <strong>alternativa B</strong>.</p>
+            <p>La única ruta que lleva al barco a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> kilómetros al este y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> kilómetros al norte es la <strong>Ruta 2</strong>, que corresponde a la <strong>alternativa B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q60_v10" title="Q60_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q60_v10" title="Q60_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -16,46 +16,46 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mn>324</m:mn><m:mo>·</m:mo><m:mi>π</m:mi>
-          <m:mo> </m:mo>
-          <m:msup>
-            <m:mtext>cm</m:mtext>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>324</mn><mo>·</mo><mi>π</mi>
+          <mo> </mo>
+          <msup>
+            <mtext>cm</mtext>
+            <mn>3</mn>
+          </msup>
+        </math>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mn>500</m:mn><m:mo>·</m:mo><m:mi>π</m:mi>
-          <m:mo> </m:mo>
-          <m:msup>
-            <m:mtext>cm</m:mtext>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>500</mn><mo>·</mo><mi>π</mi>
+          <mo> </mo>
+          <msup>
+            <mtext>cm</mtext>
+            <mn>3</mn>
+          </msup>
+        </math>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mn>720</m:mn><m:mo>·</m:mo><m:mi>π</m:mi>
-          <m:mo> </m:mo>
-          <m:msup>
-            <m:mtext>cm</m:mtext>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>720</mn><mo>·</mo><mi>π</mi>
+          <mo> </mo>
+          <msup>
+            <mtext>cm</mtext>
+            <mn>3</mn>
+          </msup>
+        </math>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mn>2000</m:mn><m:mo>·</m:mo><m:mi>π</m:mi>
-          <m:mo> </m:mo>
-          <m:msup>
-            <m:mtext>cm</m:mtext>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>2000</mn><mo>·</mo><mi>π</mi>
+          <mo> </mo>
+          <msup>
+            <mtext>cm</mtext>
+            <mn>3</mn>
+          </msup>
+        </math>
       </qti-simple-choice>
     </qti-choice-interaction>
   </qti-item-body>

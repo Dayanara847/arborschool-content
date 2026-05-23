@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q59_v10" title="Q59_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q59_v10" title="Q59_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,20 +14,20 @@
   <qti-item-body>
     <p>En cierta región de Chile se registraron las precipitaciones en milímetros durante los meses de junio, julio, agosto y septiembre en dos localidades distintas, X e Y.</p>
     <div>Durante esos cuatro meses, las precipitaciones en la localidad X fueron, respectivamente,
-      <m:math><m:mrow><m:mn>90</m:mn><m:mo>,</m:mo><m:mn>10</m:mn><m:mo>,</m:mo><m:mn>90</m:mn><m:mo>,</m:mo><m:mn>10</m:mn></m:mrow></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>90</mn><mo>,</mo><mn>10</mn><mo>,</mo><mn>90</mn><mo>,</mo><mn>10</mn></mrow></math>
       y en la localidad Y fueron
-      <m:math><m:mrow><m:mn>60</m:mn><m:mo>,</m:mo><m:mn>60</m:mn><m:mo>,</m:mo><m:mn>60</m:mn><m:mo>,</m:mo><m:mn>60</m:mn></m:mrow></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>60</mn><mo>,</mo><mn>60</mn><mo>,</mo><mn>60</mn><mo>,</mo><mn>60</mn></mrow></math>
       (en el mismo orden: junio, julio, agosto y septiembre).
     </div>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-prompt>¿En cuál localidad fue mayor el promedio de precipitaciones durante estos cuatro meses?</qti-prompt>
       
-      <qti-simple-choice identifier="ChoiceA">Localidad X<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En la localidad X, el promedio es <m:math><m:mrow><m:mfrac><m:mrow><m:mn>90</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>90</m:mn><m:mo>+</m:mo><m:mn>10</m:mn></m:mrow><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>200</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>50</m:mn></m:mrow></m:math> mm. En la localidad Y, el promedio es <m:math><m:mrow><m:mfrac><m:mrow><m:mn>60</m:mn><m:mo>+</m:mo><m:mn>60</m:mn><m:mo>+</m:mo><m:mn>60</m:mn><m:mo>+</m:mo><m:mn>60</m:mn></m:mrow><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>240</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math> mm. Como <m:math><m:mrow><m:mn>50</m:mn><m:mo>&lt;</m:mo><m:mn>60</m:mn></m:mrow></m:math>, la localidad X no tiene el mayor promedio.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">Localidad Y<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En la localidad X, el promedio es <m:math><m:mrow><m:mfrac><m:mrow><m:mn>90</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>90</m:mn><m:mo>+</m:mo><m:mn>10</m:mn></m:mrow><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>200</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>50</m:mn></m:mrow></m:math> mm, y en la localidad Y, el promedio es <m:math><m:mrow><m:mfrac><m:mrow><m:mn>60</m:mn><m:mo>+</m:mo><m:mn>60</m:mn><m:mo>+</m:mo><m:mn>60</m:mn><m:mo>+</m:mo><m:mn>60</m:mn></m:mrow><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>240</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math> mm. Como <m:math><m:mrow><m:mn>60</m:mn><m:mo>&gt;</m:mo><m:mn>50</m:mn></m:mrow></m:math>, el mayor promedio de precipitaciones fue en la localidad Y.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">Localidad X<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En la localidad X, el promedio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>90</mn><mo>+</mo><mn>10</mn><mo>+</mo><mn>90</mn><mo>+</mo><mn>10</mn></mrow><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>200</mn><mn>4</mn></mfrac><mo>=</mo><mn>50</mn></mrow></math> mm. En la localidad Y, el promedio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>60</mn><mo>+</mo><mn>60</mn><mo>+</mo><mn>60</mn><mo>+</mo><mn>60</mn></mrow><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>240</mn><mn>4</mn></mfrac><mo>=</mo><mn>60</mn></mrow></math> mm. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>50</mn><mo>&lt;</mo><mn>60</mn></mrow></math>, la localidad X no tiene el mayor promedio.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">Localidad Y<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En la localidad X, el promedio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>90</mn><mo>+</mo><mn>10</mn><mo>+</mo><mn>90</mn><mo>+</mo><mn>10</mn></mrow><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>200</mn><mn>4</mn></mfrac><mo>=</mo><mn>50</mn></mrow></math> mm, y en la localidad Y, el promedio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>60</mn><mo>+</mo><mn>60</mn><mo>+</mo><mn>60</mn><mo>+</mo><mn>60</mn></mrow><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>240</mn><mn>4</mn></mfrac><mo>=</mo><mn>60</mn></mrow></math> mm. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>60</mn><mo>&gt;</mo><mn>50</mn></mrow></math>, el mayor promedio de precipitaciones fue en la localidad Y.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceC">En ambas localidades fue igual<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Para que el promedio fuera igual, ambos cálculos deberían dar el mismo resultado. Pero en X se obtiene <m:math><m:mrow><m:mfrac><m:mn>200</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>50</m:mn></m:mrow></m:math> mm, mientras que en Y se obtiene <m:math><m:mrow><m:mfrac><m:mn>240</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math> mm. Como <m:math><m:mrow><m:mn>50</m:mn><m:mo>≠</m:mo><m:mn>60</m:mn></m:mrow></m:math>, los promedios no son iguales.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">En ambas localidades fue igual<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Para que el promedio fuera igual, ambos cálculos deberían dar el mismo resultado. Pero en X se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>200</mn><mn>4</mn></mfrac><mo>=</mo><mn>50</mn></mrow></math> mm, mientras que en Y se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>240</mn><mn>4</mn></mfrac><mo>=</mo><mn>60</mn></mrow></math> mm. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>50</mn><mo>≠</mo><mn>60</mn></mrow></math>, los promedios no son iguales.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">No se puede determinar con la información entregada<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Sí se puede determinar porque se conocen las cuatro precipitaciones de cada localidad. En X, la suma es <m:math><m:mrow><m:mn>90</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>90</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>200</m:mn></m:mrow></m:math> y su promedio es <m:math><m:mrow><m:mfrac><m:mn>200</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>50</m:mn></m:mrow></m:math> mm. En Y, la suma es <m:math><m:mrow><m:mn>60</m:mn><m:mo>+</m:mo><m:mn>60</m:mn><m:mo>+</m:mo><m:mn>60</m:mn><m:mo>+</m:mo><m:mn>60</m:mn><m:mo>=</m:mo><m:mn>240</m:mn></m:mrow></m:math> y su promedio es <m:math><m:mrow><m:mfrac><m:mn>240</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math> mm. Por lo tanto, sí es posible decidir que Y tiene mayor promedio.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">No se puede determinar con la información entregada<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Sí se puede determinar porque se conocen las cuatro precipitaciones de cada localidad. En X, la suma es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>90</mn><mo>+</mo><mn>10</mn><mo>+</mo><mn>90</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>200</mn></mrow></math> y su promedio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>200</mn><mn>4</mn></mfrac><mo>=</mo><mn>50</mn></mrow></math> mm. En Y, la suma es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>60</mn><mo>+</mo><mn>60</mn><mo>+</mo><mn>60</mn><mo>+</mo><mn>60</mn><mo>=</mo><mn>240</mn></mrow></math> y su promedio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>240</mn><mn>4</mn></mfrac><mo>=</mo><mn>60</mn></mrow></math> mm. Por lo tanto, sí es posible decidir que Y tiene mayor promedio.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -37,35 +37,35 @@
             <p><strong>Paso 1: Sumar las precipitaciones de la localidad X</strong></p>
             <p>Los datos de X son 90, 10, 90 y 10 milímetros.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>90</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>10</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>90</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>10</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>200</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>90</mn>
+                  <mo>+</mo>
+                  <mn>10</mn>
+                  <mo>+</mo>
+                  <mn>90</mn>
+                  <mo>+</mo>
+                  <mn>10</mn>
+                  <mo>=</mo>
+                  <mn>200</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular el promedio de la localidad X</strong></p>
             <p>Como son 4 meses, se divide la suma por 4.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>200</m:mn>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>50</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>200</mn>
+                    <mn>4</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>50</mn>
+                </mrow>
+              </math>
             </p>
             <p>El promedio en X es 50 mm.</p>
           </li>
@@ -73,48 +73,48 @@
             <p><strong>Paso 3: Sumar las precipitaciones de la localidad Y</strong></p>
             <p>Los datos de Y son 60, 60, 60 y 60 milímetros.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>60</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>60</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>60</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>60</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>240</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>60</mn>
+                  <mo>+</mo>
+                  <mn>60</mn>
+                  <mo>+</mo>
+                  <mn>60</mn>
+                  <mo>+</mo>
+                  <mn>60</mn>
+                  <mo>=</mo>
+                  <mn>240</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Calcular el promedio de la localidad Y</strong></p>
             <p>Como también son 4 meses, se divide la suma por 4.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>240</m:mn>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>60</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>240</mn>
+                    <mn>4</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>60</mn>
+                </mrow>
+              </math>
             </p>
             <p>El promedio en Y es 60 mm.</p>
           </li>
           <li>
             <p><strong>Paso 5: Comparar los promedios</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>60</m:mn>
-                  <m:mo>&gt;</m:mo>
-                  <m:mn>50</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>60</mn>
+                  <mo>&gt;</mo>
+                  <mn>50</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, el promedio de precipitaciones fue mayor en la localidad Y.</p>
           </li>

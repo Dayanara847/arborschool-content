@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q59_v4" title="Q59_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q59_v4" title="Q59_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -9,18 +9,18 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration>
   <qti-item-body>
     <p>Una agricultora quiere diseñar un huerto de forma rectangular. Sabe que el huerto debe tener un área de 
-      <m:math>
-        <m:mn>252</m:mn>
-        <m:msup>
-          <m:mi>m</m:mi>
-          <m:mn>2</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>252</mn>
+        <msup>
+          <mi>m</mi>
+          <mn>2</mn>
+        </msup>
+      </math>
       y que el ancho será exactamente 
-      <m:math>
-        <m:mn>4</m:mn>
-        <m:mi>m</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>4</mn>
+        <mi>m</mi>
+      </math>
       menor que el largo. Cuatro amistades le recomiendan distintas medidas para el largo del huerto (en metros).
       
       Según estos datos, ¿cuál de las recomendaciones podría corresponder a la medida del largo del huerto?
@@ -28,40 +28,40 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:msqrt>
-            <m:mn>256</m:mn>
-          </m:msqrt>
-          <m:mi>m</m:mi>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. <m:math><m:mrow><m:msqrt><m:mn>256</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>16</m:mn></m:mrow></m:math>, así que el largo sería <m:math><m:mrow><m:mn>16</m:mn><m:mi>m</m:mi></m:mrow></m:math> y el ancho sería <m:math><m:mrow><m:mn>16</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math>. Entonces el área sería <m:math><m:mrow><m:mn>16</m:mn><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>192</m:mn></m:mrow></m:math>, que no es <m:math><m:mn>252</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msqrt>
+            <mn>256</mn>
+          </msqrt>
+          <mi>m</mi>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mn>256</mn></msqrt><mo>=</mo><mn>16</mn></mrow></math>, así que el largo sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><mi>m</mi></mrow></math> y el ancho sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>12</mn></mrow></math>. Entonces el área sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><mo>×</mo><mn>12</mn><mo>=</mo><mn>192</mn></mrow></math>, que no es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>252</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:msqrt>
-            <m:mn>324</m:mn>
-          </m:msqrt>
-          <m:mi>m</m:mi>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! <m:math><m:mrow><m:msqrt><m:mn>324</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>18</m:mn></m:mrow></m:math>, así que el largo sería <m:math><m:mrow><m:mn>18</m:mn><m:mi>m</m:mi></m:mrow></m:math> y el ancho sería <m:math><m:mrow><m:mn>18</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>14</m:mn></m:mrow></m:math>. El área resulta <m:math><m:mrow><m:mn>18</m:mn><m:mo>×</m:mo><m:mn>14</m:mn><m:mo>=</m:mo><m:mn>252</m:mn></m:mrow></m:math>, por lo tanto sí corresponde a la medida del largo del huerto.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msqrt>
+            <mn>324</mn>
+          </msqrt>
+          <mi>m</mi>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mn>324</mn></msqrt><mo>=</mo><mn>18</mn></mrow></math>, así que el largo sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>18</mn><mi>m</mi></mrow></math> y el ancho sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>18</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>14</mn></mrow></math>. El área resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>18</mn><mo>×</mo><mn>14</mn><mo>=</mo><mn>252</mn></mrow></math>, por lo tanto sí corresponde a la medida del largo del huerto.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:msqrt>
-            <m:mn>196</m:mn>
-          </m:msqrt>
-          <m:mi>m</m:mi>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. <m:math><m:mrow><m:msqrt><m:mn>196</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>14</m:mn></m:mrow></m:math>, así que el largo sería <m:math><m:mrow><m:mn>14</m:mn><m:mi>m</m:mi></m:mrow></m:math> y el ancho sería <m:math><m:mrow><m:mn>14</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math>. Entonces el área sería <m:math><m:mrow><m:mn>14</m:mn><m:mo>×</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>140</m:mn></m:mrow></m:math>, que no es <m:math><m:mn>252</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msqrt>
+            <mn>196</mn>
+          </msqrt>
+          <mi>m</mi>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mn>196</mn></msqrt><mo>=</mo><mn>14</mn></mrow></math>, así que el largo sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>14</mn><mi>m</mi></mrow></math> y el ancho sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>14</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>10</mn></mrow></math>. Entonces el área sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>14</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>140</mn></mrow></math>, que no es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>252</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mn>20</m:mn>
-          <m:mi>m</m:mi>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si el largo fuera <m:math><m:mrow><m:mn>20</m:mn><m:mi>m</m:mi></m:mrow></m:math>, entonces el ancho sería <m:math><m:mrow><m:mn>20</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>16</m:mn></m:mrow></m:math>. El área sería <m:math><m:mrow><m:mn>20</m:mn><m:mo>×</m:mo><m:mn>16</m:mn><m:mo>=</m:mo><m:mn>320</m:mn></m:mrow></m:math>, que no es <m:math><m:mn>252</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>20</mn>
+          <mi>m</mi>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si el largo fuera <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mi>m</mi></mrow></math>, entonces el ancho sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>16</mn></mrow></math>. El área sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mo>×</mo><mn>16</mn><mo>=</mo><mn>320</mn></mrow></math>, que no es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>252</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -70,27 +70,27 @@
         <ol>
           <li>
             <p><strong>Identificar las medidas del rectángulo</strong></p>
-            <p>Si el largo es <m:math><m:mi>L</m:mi></m:math>, entonces el ancho es <m:math><m:mrow><m:mi>L</m:mi><m:mo>−</m:mo><m:mn>4</m:mn></m:mrow></m:math>, porque el ancho mide exactamente 4 m menos que el largo.</p>
+            <p>Si el largo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>L</mi></math>, entonces el ancho es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>L</mi><mo>−</mo><mn>4</mn></mrow></math>, porque el ancho mide exactamente 4 m menos que el largo.</p>
           </li>
           <li>
             <p><strong>Usar la fórmula del área</strong></p>
             <p>El área de un rectángulo es largo por ancho, por lo tanto:</p>
-            <p><m:math><m:mrow><m:mi>L</m:mi><m:mo>×</m:mo><m:mrow><m:mo>(</m:mo><m:mi>L</m:mi><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>252</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>L</mi><mo>×</mo><mrow><mo>(</mo><mi>L</mi><mo>−</mo><mn>4</mn><mo>)</mo></mrow><mo>=</mo><mn>252</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Probar las alternativas dadas</strong></p>
-            <p>Opción A: <m:math><m:msqrt><m:mn>256</m:mn></m:msqrt></m:math> = <m:math><m:mn>16</m:mn></m:math>. Entonces el ancho sería <m:math><m:mrow><m:mn>16</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math> y el área sería <m:math><m:mrow><m:mn>16</m:mn><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>192</m:mn></m:mrow></m:math>.</p>
-            <p>Opción B: <m:math><m:msqrt><m:mn>324</m:mn></m:msqrt></m:math> = <m:math><m:mn>18</m:mn></m:math>. Entonces el ancho sería <m:math><m:mrow><m:mn>18</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>14</m:mn></m:mrow></m:math> y el área sería <m:math><m:mrow><m:mn>18</m:mn><m:mo>×</m:mo><m:mn>14</m:mn><m:mo>=</m:mo><m:mn>252</m:mn></m:mrow></m:math>.</p>
-            <p>Opción C: <m:math><m:msqrt><m:mn>196</m:mn></m:msqrt></m:math> = <m:math><m:mn>14</m:mn></m:math>. Entonces el ancho sería <m:math><m:mrow><m:mn>14</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math> y el área sería <m:math><m:mrow><m:mn>14</m:mn><m:mo>×</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>140</m:mn></m:mrow></m:math>.</p>
-            <p>Opción D: largo <m:math><m:mn>20</m:mn></m:math>. Entonces el ancho sería <m:math><m:mrow><m:mn>20</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>16</m:mn></m:mrow></m:math> y el área sería <m:math><m:mrow><m:mn>20</m:mn><m:mo>×</m:mo><m:mn>16</m:mn><m:mo>=</m:mo><m:mn>320</m:mn></m:mrow></m:math>.</p>
+            <p>Opción A: <math xmlns="http://www.w3.org/1998/Math/MathML"><msqrt><mn>256</mn></msqrt></math> = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>16</mn></math>. Entonces el ancho sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>12</mn></mrow></math> y el área sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><mo>×</mo><mn>12</mn><mo>=</mo><mn>192</mn></mrow></math>.</p>
+            <p>Opción B: <math xmlns="http://www.w3.org/1998/Math/MathML"><msqrt><mn>324</mn></msqrt></math> = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn></math>. Entonces el ancho sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>18</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>14</mn></mrow></math> y el área sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>18</mn><mo>×</mo><mn>14</mn><mo>=</mo><mn>252</mn></mrow></math>.</p>
+            <p>Opción C: <math xmlns="http://www.w3.org/1998/Math/MathML"><msqrt><mn>196</mn></msqrt></math> = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>14</mn></math>. Entonces el ancho sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>14</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>10</mn></mrow></math> y el área sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>14</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>140</mn></mrow></math>.</p>
+            <p>Opción D: largo <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math>. Entonces el ancho sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>16</mn></mrow></math> y el área sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mo>×</mo><mn>16</mn><mo>=</mo><mn>320</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Comparar con el área pedida</strong></p>
-            <p>La única opción que produce exactamente <m:math><m:mrow><m:mn>252</m:mn><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math> es la opción B.</p>
+            <p>La única opción que produce exactamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>252</mn><msup><mi>m</mi><mn>2</mn></msup></mrow></math> es la opción B.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La recomendación que podría corresponder a la medida del largo del huerto es <m:math><m:msqrt><m:mn>324</m:mn></m:msqrt></m:math> m, es decir, <m:math><m:mrow><m:mn>18</m:mn><m:mi>m</m:mi></m:mrow></m:math>. La alternativa correcta es la <strong>B</strong>.</p>
+            <p>La recomendación que podría corresponder a la medida del largo del huerto es <math xmlns="http://www.w3.org/1998/Math/MathML"><msqrt><mn>324</mn></msqrt></math> m, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>18</mn><mi>m</mi></mrow></math>. La alternativa correcta es la <strong>B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q53_v4" title="Q53_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q53_v4" title="Q53_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,9 +14,9 @@
   <qti-item-body>
     <p>En la siguiente tabla se resume la distribución de los puntajes de una prueba en dos cursos, A y B.</p>
     <p>En el curso A rindieron 
-      <m:math>
-        <m:mn>30</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>30</mn>
+      </math>
       estudiantes en total.
     </p>
     <table border="1">
@@ -87,25 +87,25 @@
           <li>
             <p><strong>Paso 3: Sumar todas las frecuencias</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>23</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn>
+                  <mo>+</mo>
+                  <mn>4</mn>
+                  <mo>+</mo>
+                  <mn>3</mn>
+                  <mo>+</mo>
+                  <mn>5</mn>
+                  <mo>+</mo>
+                  <mn>4</mn>
+                  <mo>+</mo>
+                  <mn>2</mn>
+                  <mo>+</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mn>23</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

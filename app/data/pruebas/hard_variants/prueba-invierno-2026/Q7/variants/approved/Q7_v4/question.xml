@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v4" title="Q7_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v4" title="Q7_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -10,22 +10,22 @@
     <p>En una bandeja hay 18 queques. Ocurre lo siguiente:</p>
     <ul>
       <li>Se usa 
-        <m:math>
-          <m:mfrac>
-            <m:mn>1</m:mn>
-            <m:mn>3</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>1</mn>
+            <mn>3</mn>
+          </mfrac>
+        </math>
         de los queques para el desayuno de un grupo.
       </li>
       <li>Luego, una vecina trae 6 queques más y se agregan a la misma bandeja.</li>
       <li>Después se usa 
-        <m:math>
-          <m:mfrac>
-            <m:mn>1</m:mn>
-            <m:mn>6</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>1</mn>
+            <mn>6</mn>
+          </mfrac>
+        </math>
         de todos los queques que hay en ese momento en la bandeja para una colación.
       </li>
       <li>Finalmente, 1 queque se cae al suelo y se bota.</li>
@@ -63,106 +63,106 @@
           <li>
             <p><strong>Paso 1: Calcular cuántos queques se usan al comienzo</strong></p>
             <p>Al inicio hay 18 queques. Se usa 
-              <m:math>
-                <m:mfrac>
-                  <m:mn>1</m:mn>
-                  <m:mn>3</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>1</mn>
+                  <mn>3</mn>
+                </mfrac>
+              </math>
               de 18.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mo>×</m:mo>
-                  <m:mn>18</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mo>×</mo>
+                  <mn>18</mn>
+                  <mo>=</mo>
+                  <mn>6</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces quedan:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>18</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>12</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>18</mn>
+                  <mo>−</mo>
+                  <mn>6</mn>
+                  <mo>=</mo>
+                  <mn>12</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Agregar los 6 queques que trae la vecina</strong></p>
             <p>Ahora se suman 6 queques a los 12 que quedaban:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>18</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12</mn>
+                  <mo>+</mo>
+                  <mn>6</mn>
+                  <mo>=</mo>
+                  <mn>18</mn>
+                </mrow>
+              </math>
             </p>
             <p>En ese momento hay nuevamente 18 queques en la bandeja.</p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular cuántos se usan para la colación</strong></p>
             <p>Se usa 
-              <m:math>
-                <m:mfrac>
-                  <m:mn>1</m:mn>
-                  <m:mn>6</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>1</mn>
+                  <mn>6</mn>
+                </mfrac>
+              </math>
               de todos los queques que hay en ese momento, es decir, de 18.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>6</m:mn>
-                  </m:mfrac>
-                  <m:mo>×</m:mo>
-                  <m:mn>18</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>6</mn>
+                  </mfrac>
+                  <mo>×</mo>
+                  <mn>18</mn>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces quedan:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>18</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>15</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>18</mn>
+                  <mo>−</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mn>15</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Considerar el último queque que se bota</strong></p>
             <p>Finalmente, 1 queque se cae al suelo y se bota:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>15</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>1</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>14</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>15</mn>
+                  <mo>−</mo>
+                  <mn>1</mn>
+                  <mo>=</mo>
+                  <mn>14</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

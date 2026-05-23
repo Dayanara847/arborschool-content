@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q42_v5" title="Q42_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q42_v5" title="Q42_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -15,26 +15,26 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-prompt>
         Una huerta tiene forma de rectángulo. Para cercar todo su contorno se utilizaron
-        <m:math><m:mn>40</m:mn></m:math> m de alambre y se sabe que la superficie de la huerta es de
-        <m:math>
-          <m:mrow>
-            <m:mn>96</m:mn>
-            <m:msup>
-              <m:mi>m</m:mi>
-              <m:mn>2</m:mn>
-            </m:msup>
-          </m:mrow>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn></math> m de alambre y se sabe que la superficie de la huerta es de
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>96</mn>
+            <msup>
+              <mi>m</mi>
+              <mn>2</mn>
+            </msup>
+          </mrow>
+        </math>.
         ¿Cuánto mide el lado más largo de la huerta?
       </qti-prompt>
-      <qti-simple-choice identifier="ChoiceA">8 m<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Con lados 8 m y 12 m se cumple que el perímetro es <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mn>8</m:mn><m:mo>+</m:mo><m:mn>12</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>40</m:mn></m:mrow></m:math> y el área es <m:math><m:mrow><m:mn>8</m:mn><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>96</m:mn></m:mrow></m:math>, pero 8 m corresponde al lado más corto, no al lado más largo.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">12 m<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si el perímetro es 40 m, entonces <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mi>l</m:mi><m:mo>+</m:mo><m:mi>a</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>40</m:mn></m:mrow></m:math>, por lo que <m:math><m:mrow><m:mi>l</m:mi><m:mo>+</m:mo><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:mrow></m:math>. Además, el área es 96, así que <m:math><m:mrow><m:mi>l</m:mi><m:mo>×</m:mo><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>96</m:mn></m:mrow></m:math>. Los números 12 y 8 cumplen ambas condiciones: <m:math><m:mrow><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>12</m:mn><m:mo>×</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>96</m:mn></m:mrow></m:math>. Como 12 es mayor que 8, el lado más largo mide 12 m.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">20 m<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si un lado midiera 20 m, como el perímetro es 40 m se tendría <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mn>20</m:mn><m:mo>+</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>40</m:mn></m:mrow></m:math>, donde <m:math><m:mi>x</m:mi></m:math> representa el otro lado. Entonces <m:math><m:mrow><m:mn>20</m:mn><m:mo>+</m:mo><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:mrow></m:math> y por lo tanto <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>0</m:mn></m:mrow></m:math>. En ese caso, el área sería <m:math><m:mrow><m:mn>20</m:mn><m:mo>×</m:mo><m:mn>0</m:mn><m:mo>=</m:mo><m:mn>0</m:mn></m:mrow></m:math>, que no es 96.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">10 m<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si el lado más largo midiera 10 m, el otro lado no podría ser mayor que 10 m. Pero con perímetro 40 m se cumple que <m:math><m:mrow><m:mi>l</m:mi><m:mo>+</m:mo><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:mrow></m:math>. Si uno de los lados es 10 m, el otro también debe ser 10 m. Entonces el área sería <m:math><m:mrow><m:mn>10</m:mn><m:mo>×</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>100</m:mn></m:mrow></m:math>, que no es 96.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">8 m<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Con lados 8 m y 12 m se cumple que el perímetro es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mo>(</mo><mn>8</mn><mo>+</mo><mn>12</mn><mo>)</mo><mo>=</mo><mn>2</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>40</mn></mrow></math> y el área es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mo>×</mo><mn>12</mn><mo>=</mo><mn>96</mn></mrow></math>, pero 8 m corresponde al lado más corto, no al lado más largo.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">12 m<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si el perímetro es 40 m, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mo>(</mo><mi>l</mi><mo>+</mo><mi>a</mi><mo>)</mo><mo>=</mo><mn>40</mn></mrow></math>, por lo que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>l</mi><mo>+</mo><mi>a</mi><mo>=</mo><mn>20</mn></mrow></math>. Además, el área es 96, así que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>l</mi><mo>×</mo><mi>a</mi><mo>=</mo><mn>96</mn></mrow></math>. Los números 12 y 8 cumplen ambas condiciones: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>20</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>96</mn></mrow></math>. Como 12 es mayor que 8, el lado más largo mide 12 m.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">20 m<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si un lado midiera 20 m, como el perímetro es 40 m se tendría <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mo>(</mo><mn>20</mn><mo>+</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>40</mn></mrow></math>, donde <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> representa el otro lado. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mo>+</mo><mi>x</mi><mo>=</mo><mn>20</mn></mrow></math> y por lo tanto <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow></math>. En ese caso, el área sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mo>×</mo><mn>0</mn><mo>=</mo><mn>0</mn></mrow></math>, que no es 96.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">10 m<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si el lado más largo midiera 10 m, el otro lado no podría ser mayor que 10 m. Pero con perímetro 40 m se cumple que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>l</mi><mo>+</mo><mi>a</mi><mo>=</mo><mn>20</mn></mrow></math>. Si uno de los lados es 10 m, el otro también debe ser 10 m. Entonces el área sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>100</mn></mrow></math>, que no es 96.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="FB_NoResponse" outcome-identifier="FEEDBACK" show-hide="show">
       <qti-content-body>
-        <p>No se registró una respuesta válida. Revisa el procedimiento: si los lados del rectángulo son <m:math><m:mi>l</m:mi></m:math> y <m:math><m:mi>a</m:mi></m:math>, del perímetro se obtiene <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mi>l</m:mi><m:mo>+</m:mo><m:mi>a</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>40</m:mn></m:mrow></m:math>, luego <m:math><m:mrow><m:mi>l</m:mi><m:mo>+</m:mo><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:mrow></m:math>. Del área se obtiene <m:math><m:mrow><m:mi>l</m:mi><m:mo>×</m:mo><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>96</m:mn></m:mrow></m:math>. Los valores que cumplen ambas condiciones son 12 y 8, así que el lado más largo mide 12 m.</p>
+        <p>No se registró una respuesta válida. Revisa el procedimiento: si los lados del rectángulo son <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>l</mi></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi></math>, del perímetro se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mo>(</mo><mi>l</mi><mo>+</mo><mi>a</mi><mo>)</mo><mo>=</mo><mn>40</mn></mrow></math>, luego <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>l</mi><mo>+</mo><mi>a</mi><mo>=</mo><mn>20</mn></mrow></math>. Del área se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>l</mi><mo>×</mo><mi>a</mi><mo>=</mo><mn>96</mn></mrow></math>. Los valores que cumplen ambas condiciones son 12 y 8, así que el lado más largo mide 12 m.</p>
       </qti-content-body>
     </qti-feedback-block>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -45,111 +45,111 @@
             <p><strong>Usar el perímetro del rectángulo</strong></p>
             <p>Si llamamos <strong>largo</strong> y <strong>ancho</strong> a los lados de la huerta, entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mo>(</m:mo>
-                  <m:mi>l</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mi>a</m:mi>
-                  <m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>40</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn>
+                  <mo>×</mo>
+                  <mo>(</mo>
+                  <mi>l</mi>
+                  <mo>+</mo>
+                  <mi>a</mi>
+                  <mo>)</mo>
+                  <mo>=</mo>
+                  <mn>40</mn>
+                </mrow>
+              </math>
             </p>
             <p>Dividiendo por 2:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>l</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mi>a</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>20</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>l</mi>
+                  <mo>+</mo>
+                  <mi>a</mi>
+                  <mo>=</mo>
+                  <mn>20</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Usar el área del rectángulo</strong></p>
             <p>Como la superficie es 96 m², se cumple:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>l</m:mi>
-                  <m:mo>×</m:mo>
-                  <m:mi>a</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>96</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>l</mi>
+                  <mo>×</mo>
+                  <mi>a</mi>
+                  <mo>=</mo>
+                  <mn>96</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Buscar dos números que sumen 20 y multipliquen 96</strong></p>
             <p>Probamos pares de factores de 96:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1</m:mn><m:mo>×</m:mo><m:mn>96</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1</mn><mo>×</mo><mn>96</mn>
+                </mrow>
+              </math>
               ; 
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mo>×</m:mo><m:mn>48</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mo>×</mo><mn>48</mn>
+                </mrow>
+              </math>
               ; 
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mo>×</m:mo><m:mn>32</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mo>×</mo><mn>32</mn>
+                </mrow>
+              </math>
               ; 
-              <m:math>
-                <m:mrow>
-                  <m:mn>4</m:mn><m:mo>×</m:mo><m:mn>24</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4</mn><mo>×</mo><mn>24</mn>
+                </mrow>
+              </math>
               ; 
-              <m:math>
-                <m:mrow>
-                  <m:mn>6</m:mn><m:mo>×</m:mo><m:mn>16</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>6</mn><mo>×</mo><mn>16</mn>
+                </mrow>
+              </math>
               ; 
-              <m:math>
-                <m:mrow>
-                  <m:mn>8</m:mn><m:mo>×</m:mo><m:mn>12</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>8</mn><mo>×</mo><mn>12</mn>
+                </mrow>
+              </math>
             </p>
             <p>El único par que suma 20 es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>8</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>12</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>20</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>8</mn>
+                  <mo>+</mo>
+                  <mn>12</mn>
+                  <mo>=</mo>
+                  <mn>20</mn>
+                </mrow>
+              </math>
             </p>
             <p>Y además:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>8</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>12</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>96</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>8</mn>
+                  <mo>×</mo>
+                  <mn>12</mn>
+                  <mo>=</mo>
+                  <mn>96</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

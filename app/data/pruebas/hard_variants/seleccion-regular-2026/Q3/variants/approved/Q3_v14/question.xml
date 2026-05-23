@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q3_v14" title="Q3_v14" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q3_v14" title="Q3_v14" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceD</qti-value>
@@ -14,10 +14,10 @@
   <qti-item-body>
     <p>Registro del caso:</p><p>En un sistema de riego por surcos se tiene la siguiente ficha de datos:</p>
     <p>
-      - Longitud del surco corto: <m:math><m:mn>20</m:mn></m:math> m.<br />
+      - Longitud del surco corto: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math> m.<br />
       - El surco largo mide el doble que el surco corto.<br />
       - El recorrido del equipo de riego consiste en comenzar en un extremo del surco corto, recorrer por completo el surco corto y luego el surco largo (solo de ida), y finalmente regresar por los mismos surcos hasta el punto inicial.<br />
-      - El sistema consume <m:math><m:mn>5</m:mn></m:math> litros de agua por cada <m:math><m:mn>10</m:mn></m:math> metros de surco recorrido.
+      - El sistema consume <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> litros de agua por cada <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> metros de surco recorrido.
     </p>
     <p>¿Cuántos litros de agua se requieren para realizar todo este recorrido descrito?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
@@ -35,21 +35,21 @@
         <ol>
           <li>
             <p><strong>Determinar la longitud de cada surco</strong></p>
-            <p>El surco corto mide <m:math><m:mn>20</m:mn></m:math> m.</p>
+            <p>El surco corto mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math> m.</p>
             <p>El surco largo mide el doble, entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>20</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>40</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn>
+                  <mo>×</mo>
+                  <mn>20</mn>
+                  <mo>=</mo>
+                  <mn>40</mn>
+                </mrow>
+              </math>
               m
             </p>
-            <p>Por lo tanto, el surco largo mide <m:math><m:mn>40</m:mn></m:math> m.</p>
+            <p>Por lo tanto, el surco largo mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn></math> m.</p>
           </li>
           <li>
             <p><strong>Calcular el recorrido total</strong></p>
@@ -61,42 +61,42 @@
             </ol>
             <p>Entonces la distancia total recorrida es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>20</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>40</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>40</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>20</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>120</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>20</mn>
+                  <mo>+</mo>
+                  <mn>40</mn>
+                  <mo>+</mo>
+                  <mn>40</mn>
+                  <mo>+</mo>
+                  <mn>20</mn>
+                  <mo>=</mo>
+                  <mn>120</mn>
+                </mrow>
+              </math>
               m
             </p>
           </li>
           <li>
             <p><strong>Usar la razón de consumo de agua</strong></p>
-            <p>El sistema consume <m:math><m:mn>5</m:mn></m:math> litros por cada <m:math><m:mn>10</m:mn></m:math> m.</p>
-            <p>Como <m:math><m:mn>120</m:mn></m:math> m es <m:math><m:mrow><m:mn>12</m:mn><m:mo>×</m:mo><m:mn>10</m:mn></m:mrow></m:math> m, el agua requerida es:</p>
+            <p>El sistema consume <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> litros por cada <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> m.</p>
+            <p>Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>120</mn></math> m es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>×</mo><mn>10</mn></mrow></math> m, el agua requerida es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>60</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12</mn>
+                  <mo>×</mo>
+                  <mn>5</mn>
+                  <mo>=</mo>
+                  <mn>60</mn>
+                </mrow>
+              </math>
               litros
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>Para realizar todo el recorrido descrito se requieren <m:math><m:mn>60</m:mn></m:math> litros de agua.</p>
+            <p>Para realizar todo el recorrido descrito se requieren <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn></math> litros de agua.</p>
             <p>La alternativa correcta es la <strong>D</strong>.</p>
           </li>
         </ol>

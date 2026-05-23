@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q11_v5" title="Q11_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q11_v5" title="Q11_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceD</qti-value>
@@ -10,9 +10,9 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>
         En una bolsa hay 40 caramelos y 10 de ellos son de frutilla. Se afirma que los caramelos de frutilla representan el 
-        <m:math>
-          <m:mn>25</m:mn><m:mo>%</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>25</mn><mo>%</mo>
+        </math>
         del total.
         
         
@@ -21,38 +21,38 @@
       
       <qti-simple-choice identifier="ChoiceA">
         Que 
-        <m:math>
-          <m:mn>40</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>50</m:mn>
-        </m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La suma <m:math><m:mn>40</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>50</m:mn></m:math> es verdadera, pero no justifica el porcentaje de caramelos de frutilla respecto del total. El total ya es <m:math><m:mn>40</m:mn></m:math>, por lo que la proporción de caramelos de frutilla es <m:math><m:mfrac><m:mn>10</m:mn><m:mn>40</m:mn></m:mfrac></m:math> y no una relación basada en <m:math><m:mn>50</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>40</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>50</mn>
+        </math>.
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>50</mn></math> es verdadera, pero no justifica el porcentaje de caramelos de frutilla respecto del total. El total ya es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn></math>, por lo que la proporción de caramelos de frutilla es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>10</mn><mn>40</mn></mfrac></math> y no una relación basada en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
         Que 10 y 40 son múltiplos de 10.
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Que <m:math><m:mn>10</m:mn></m:math> y <m:math><m:mn>40</m:mn></m:math> sean múltiplos de <m:math><m:mn>10</m:mn></m:math> no prueba por sí solo que la fracción sea <m:math><m:mfrac><m:mn>25</m:mn><m:mn>100</m:mn></m:mfrac></m:math>. Para justificar el porcentaje hay que verificar la equivalencia <m:math><m:mfrac><m:mn>10</m:mn><m:mn>40</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>25</m:mn><m:mn>100</m:mn></m:mfrac></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn></math> sean múltiplos de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> no prueba por sí solo que la fracción sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>25</mn><mn>100</mn></mfrac></math>. Para justificar el porcentaje hay que verificar la equivalencia <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>10</mn><mn>40</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>25</mn><mn>100</mn></mfrac></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         Que 
-        <m:math>
-          <m:mn>10</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>10</mn>
+        </math>
         es divisor de 
-        <m:math>
-          <m:mn>40</m:mn>
-        </m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Es cierto que <m:math><m:mn>10</m:mn></m:math> divide a <m:math><m:mn>40</m:mn></m:math>, porque <m:math><m:mn>40</m:mn><m:mo>÷</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:math>, pero eso no basta para justificar el <m:math><m:mn>25</m:mn><m:mo>%</m:mo></m:math>. Lo que se debe probar es que la parte sobre el total cumple <m:math><m:mfrac><m:mn>10</m:mn><m:mn>40</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>25</m:mn><m:mn>100</m:mn></m:mfrac></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>40</mn>
+        </math>.
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Es cierto que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> divide a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn></math>, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn><mo>÷</mo><mn>10</mn><mo>=</mo><mn>4</mn></math>, pero eso no basta para justificar el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn><mo>%</mo></math>. Lo que se debe probar es que la parte sobre el total cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>10</mn><mn>40</mn></mfrac><mo>=</mo><mfrac><mn>25</mn><mn>100</mn></mfrac></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
         Que la fracción 
-        <m:math>
-          <m:mfrac><m:mn>10</m:mn><m:mn>40</m:mn></m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>10</mn><mn>40</mn></mfrac>
+        </math>
         es equivalente a 
-        <m:math>
-          <m:mfrac><m:mn>25</m:mn><m:mn>100</m:mn></m:mfrac>
-        </m:math>, es decir, que de cada 100 caramelos, 25 serían de frutilla.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">¡Correcto! La proporción de caramelos de frutilla es <m:math><m:mfrac><m:mn>10</m:mn><m:mn>40</m:mn></m:mfrac></m:math>. Al simplificar, <m:math><m:mfrac><m:mn>10</m:mn><m:mn>40</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>. Y <m:math><m:mfrac><m:mn>25</m:mn><m:mn>100</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>. Como ambas fracciones son equivalentes, los caramelos de frutilla representan el <m:math><m:mn>25</m:mn><m:mo>%</m:mo></m:math> del total.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>25</mn><mn>100</mn></mfrac>
+        </math>, es decir, que de cada 100 caramelos, 25 serían de frutilla.
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">¡Correcto! La proporción de caramelos de frutilla es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>10</mn><mn>40</mn></mfrac></math>. Al simplificar, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>10</mn><mn>40</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac></math>. Y <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>25</mn><mn>100</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac></math>. Como ambas fracciones son equivalentes, los caramelos de frutilla representan el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn><mo>%</mo></math> del total.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -61,27 +61,27 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar la parte y el total</strong></p>
-            <p>La parte corresponde a los caramelos de frutilla: <m:math><m:mn>10</m:mn></m:math>.</p>
-            <p>El total de caramelos en la bolsa es: <m:math><m:mn>40</m:mn></m:math>.</p>
+            <p>La parte corresponde a los caramelos de frutilla: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math>.</p>
+            <p>El total de caramelos en la bolsa es: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Escribir la fracción que representa la parte del total</strong></p>
-            <p>La fracción es <m:math><m:mfrac><m:mn>10</m:mn><m:mn>40</m:mn></m:mfrac></m:math>.</p>
+            <p>La fracción es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>10</mn><mn>40</mn></mfrac></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Simplificar la fracción</strong></p>
-            <p>Dividiendo numerador y denominador por <m:math><m:mn>10</m:mn></m:math>, se obtiene:</p>
-            <p><m:math><m:mfrac><m:mn>10</m:mn><m:mn>40</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>.</p>
+            <p>Dividiendo numerador y denominador por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math>, se obtiene:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>10</mn><mn>40</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Relacionar la fracción con un porcentaje</strong></p>
-            <p>Un porcentaje significa “de cada 100”. Entonces buscamos una fracción equivalente con denominador <m:math><m:mn>100</m:mn></m:math>.</p>
-            <p>Como <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>25</m:mn><m:mn>100</m:mn></m:mfrac></m:math>, se concluye que:</p>
-            <p><m:math><m:mfrac><m:mn>10</m:mn><m:mn>40</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>25</m:mn><m:mn>100</m:mn></m:mfrac></m:math>.</p>
+            <p>Un porcentaje significa “de cada 100”. Entonces buscamos una fracción equivalente con denominador <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn></math>.</p>
+            <p>Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>25</mn><mn>100</mn></mfrac></math>, se concluye que:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>10</mn><mn>40</mn></mfrac><mo>=</mo><mfrac><mn>25</mn><mn>100</mn></mfrac></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>De cada <m:math><m:mn>100</m:mn></m:math> caramelos, <m:math><m:mn>25</m:mn></m:math> serían de frutilla. Por eso, los caramelos de frutilla representan el <m:math><m:mn>25</m:mn><m:mo>%</m:mo></m:math> del total.</p>
+            <p>De cada <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn></math> caramelos, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn></math> serían de frutilla. Por eso, los caramelos de frutilla representan el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn><mo>%</mo></math> del total.</p>
             <p>La afirmación que justifica esto es la alternativa <strong>D</strong>.</p>
           </li>
         </ol>

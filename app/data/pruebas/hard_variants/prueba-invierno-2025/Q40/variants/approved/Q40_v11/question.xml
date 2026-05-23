@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q40_v11" title="Q40_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q40_v11" title="Q40_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -9,26 +9,26 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>Dos imprentas ofrecen el servicio de imprimir una misma cantidad de páginas y se desea ajustar el cobro para que ambas cobren lo mismo por ese trabajo.</p>
     <p>Por imprimir 
-      <m:math>
-        <m:mn>500</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>500</mn>
+      </math>
       páginas, la Imprenta A cobra 
-      <m:math>
-        <m:mn>4200</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>4200</mn>
+      </math>
       pesos.</p>
     <p>La Imprenta B cobra, por esas mismas 500 páginas, un monto en pesos dado por la expresión 
-      <m:math>
-        <m:mrow>
-          <m:mi>c</m:mi>
-          <m:mo>+</m:mo>
-          <m:mn>2800</m:mn>
-        </m:mrow>
-      </m:math>, donde c representa un cargo fijo que aún no se ha determinado.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mi>c</mi>
+          <mo>+</mo>
+          <mn>2800</mn>
+        </mrow>
+      </math>, donde c representa un cargo fijo que aún no se ha determinado.</p>
     <p>Si se desea que ambas imprentas cobren lo mismo por imprimir 500 páginas, ¿cuál debe ser el valor de 
-      <m:math>
-        <m:mi>c</m:mi>
-      </m:math>?</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>c</mi>
+      </math>?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">7000<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <strong>c = 7000</strong>, entonces la Imprenta B cobraría <strong>7000 + 2800 = 9800</strong> pesos por las 500 páginas, y <strong>9800 ≠ 4200</strong>. Por lo tanto, ese valor no hace que ambas imprentas cobren lo mismo.</qti-feedback-inline></qti-simple-choice>
@@ -44,81 +44,81 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar cuánto debe cobrar cada imprenta por el mismo trabajo</strong></p>
-            <p>Por imprimir <m:math><m:mn>500</m:mn></m:math> páginas, la Imprenta A cobra <m:math><m:mn>4200</m:mn></m:math> pesos.</p>
-            <p>Se desea que la Imprenta B cobre exactamente lo mismo por esas mismas <m:math><m:mn>500</m:mn></m:math> páginas.</p>
+            <p>Por imprimir <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>500</mn></math> páginas, la Imprenta A cobra <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4200</mn></math> pesos.</p>
+            <p>Se desea que la Imprenta B cobre exactamente lo mismo por esas mismas <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>500</mn></math> páginas.</p>
           </li>
           <li>
             <p><strong>Paso 2: Escribir la igualdad que representa la condición del problema</strong></p>
             <p>El cobro de la Imprenta B está dado por:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>c</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>2800</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>c</mi>
+                  <mo>+</mo>
+                  <mn>2800</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Como ambas deben cobrar lo mismo, se iguala ese monto a <m:math><m:mn>4200</m:mn></m:math>:</p>
+            <p>Como ambas deben cobrar lo mismo, se iguala ese monto a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4200</mn></math>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>c</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>2800</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>4200</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>c</mi>
+                  <mo>+</mo>
+                  <mn>2800</mn>
+                  <mo>=</mo>
+                  <mn>4200</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
-            <p><strong>Paso 3: Despejar el valor de <m:math><m:mi>c</m:mi></m:math></strong></p>
-            <p>Restamos <m:math><m:mn>2800</m:mn></m:math> en ambos lados de la igualdad:</p>
+            <p><strong>Paso 3: Despejar el valor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>c</mi></math></strong></p>
+            <p>Restamos <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2800</mn></math> en ambos lados de la igualdad:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>c</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>2800</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>2800</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>4200</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>2800</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>c</mi>
+                  <mo>+</mo>
+                  <mn>2800</mn>
+                  <mo>−</mo>
+                  <mn>2800</mn>
+                  <mo>=</mo>
+                  <mn>4200</mn>
+                  <mo>−</mo>
+                  <mn>2800</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>c</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>1400</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>c</mi>
+                  <mo>=</mo>
+                  <mn>1400</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar el resultado</strong></p>
-            <p>Sustituyendo <m:math><m:mi>c</m:mi><m:mo>=</m:mo><m:mn>1400</m:mn></m:math> en la expresión de la Imprenta B:</p>
+            <p>Sustituyendo <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>c</mi><mo>=</mo><mn>1400</mn></math> en la expresión de la Imprenta B:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1400</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>2800</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>4200</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1400</mn>
+                  <mo>+</mo>
+                  <mn>2800</mn>
+                  <mo>=</mo>
+                  <mn>4200</mn>
+                </mrow>
+              </math>
             </p>
             <p>Ese valor coincide con lo que cobra la Imprenta A.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El valor que debe tomar <m:math><m:mi>c</m:mi></m:math> es <m:math><m:mn>1400</m:mn></m:math>, por lo tanto la alternativa correcta es <strong>ChoiceC</strong>.</p>
+            <p>El valor que debe tomar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>c</mi></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1400</mn></math>, por lo tanto la alternativa correcta es <strong>ChoiceC</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

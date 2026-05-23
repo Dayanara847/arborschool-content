@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q36_v7" title="Q36_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q36_v7" title="Q36_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -16,31 +16,31 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mi>x</m:mi><m:mo>=</m:mo>
-          <m:mfrac><m:mrow><m:mo>-</m:mo><m:mn>5</m:mn></m:mrow><m:mn>7</m:mn></m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>x</mi><mo>=</mo>
+          <mfrac><mrow><mo>-</mo><mn>5</mn></mrow><mn>7</mn></mfrac>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si x = −5/7, entonces de la primera afirmación se obtiene y = 6 − 2·(−5/7) = 6 + 10/7 = 52/7. Al verificar la segunda afirmación, 3·(−5/7) + 2·(52/7) = −15/7 + 104/7 = 89/7, y 89/7 no es 7. Por lo tanto, ese valor de x no satisface simultáneamente ambas afirmaciones.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mi>x</m:mi><m:mo>=</m:mo><m:mn>5</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>x</mi><mo>=</mo><mn>5</mn>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si x = 5, entonces de la primera afirmación se obtiene y = 6 − 2·5 = 6 − 10 = −4. Al verificar la segunda afirmación, 3·5 + 2·(−4) = 15 − 8 = 7. Así, x = 5 satisface simultáneamente ambas afirmaciones.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mi>x</m:mi><m:mo>=</m:mo>
-          <m:mfrac><m:mn>19</m:mn><m:mn>7</m:mn></m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>x</mi><mo>=</mo>
+          <mfrac><mn>19</mn><mn>7</mn></mfrac>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si x = 19/7, entonces de la primera afirmación se obtiene y = 6 − 2·(19/7) = 42/7 − 38/7 = 4/7. Al verificar la segunda afirmación, 3·(19/7) + 2·(4/7) = 57/7 + 8/7 = 65/7, y 65/7 no es 7. Por lo tanto, ese valor de x no satisface simultáneamente ambas afirmaciones.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mi>x</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>5</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>x</mi><mo>=</mo><mo>-</mo><mn>5</mn>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si x = −5, entonces de la primera afirmación se obtiene y = 6 − 2·(−5) = 6 + 10 = 16. Al verificar la segunda afirmación, 3·(−5) + 2·16 = −15 + 32 = 17, y 17 no es 7. Por lo tanto, ese valor de x no satisface simultáneamente ambas afirmaciones.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -52,153 +52,153 @@
             <p><strong>Escribir el sistema de ecuaciones</strong></p>
             <p>Del enunciado se obtiene el sistema:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>6</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo>=</mo><mn>7</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Despejar y en la primera ecuación</strong></p>
             <p>De</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>6</mn>
+                </mrow>
+              </math>
             </p>
             <p>se obtiene</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6</m:mn><m:mo>-</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>y</mi><mo>=</mo><mn>6</mn><mo>-</mo><mn>2</mn><mi>x</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Sustituir en la segunda ecuación</strong></p>
             <p>Reemplazamos</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6</m:mn><m:mo>-</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>y</mi><mo>=</mo><mn>6</mn><mo>-</mo><mn>2</mn><mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p>en</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo>=</mo><mn>7</mn>
+                </mrow>
+              </math>
             </p>
             <p>y queda:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mrow><m:mo>(</m:mo><m:mn>6</m:mn><m:mo>-</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn><mrow><mo>(</mo><mn>6</mn><mo>-</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>7</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Resolver la ecuación resultante</strong></p>
             <p>Distribuimos el 2:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>12</m:mn><m:mo>-</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mi>x</mi><mo>+</mo><mn>12</mn><mo>-</mo><mn>4</mn><mi>x</mi><mo>=</mo><mn>7</mn>
+                </mrow>
+              </math>
             </p>
             <p>Reducimos términos semejantes:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo><mi>x</mi><mo>+</mo><mn>12</mn><mo>=</mo><mn>7</mn>
+                </mrow>
+              </math>
             </p>
             <p>Restamos 12 en ambos lados:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>7</m:mn><m:mo>-</m:mo><m:mn>12</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo><mi>x</mi><mo>=</mo><mn>7</mn><mo>-</mo><mn>12</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo><m:mi>x</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo><mi>x</mi><mo>=</mo><mo>-</mo><mn>5</mn>
+                </mrow>
+              </math>
             </p>
             <p>Multiplicamos por −1 en ambos lados:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi><m:mo>=</m:mo><m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi><mo>=</mo><mn>5</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Verificar el valor obtenido</strong></p>
             <p>Con</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi><m:mo>=</m:mo><m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi><mo>=</mo><mn>5</mn>
+                </mrow>
+              </math>
             </p>
             <p>en la primera ecuación:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mo>(</mo><mn>5</mn><mo>)</mo><mo>+</mo><mi>y</mi><mo>=</mo><mn>6</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>10</m:mn><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>10</mn><mo>+</mo><mi>y</mi><mo>=</mo><mn>6</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>y</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>4</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>y</mi><mo>=</mo><mo>-</mo><mn>4</mn>
+                </mrow>
+              </math>
             </p>
             <p>Ahora verificamos la segunda ecuación:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>15</m:mn><m:mo>-</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mo>(</mo><mn>5</mn><mo>)</mo><mo>+</mo><mn>2</mn><mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo><mo>=</mo><mn>15</mn><mo>-</mo><mn>8</mn><mo>=</mo><mn>7</mn>
+                </mrow>
+              </math>
             </p>
             <p>La verificación es correcta.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El valor de <m:math><m:mi>x</m:mi></m:math> que satisface simultáneamente ambas afirmaciones es <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>5</m:mn></m:mrow></m:math>. La alternativa correcta es la <strong>B</strong>.</p>
+            <p>El valor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> que satisface simultáneamente ambas afirmaciones es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow></math>. La alternativa correcta es la <strong>B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

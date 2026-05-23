@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q59_v3" title="Volumen de agua en tanque con plataforma" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q59_v3" title="Volumen de agua en tanque con plataforma" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,55 +13,55 @@
       <qti-simple-choice identifier="ChoiceA">
         
         <p>
-          <m:math>
-            <m:mn>90</m:mn>
-            <m:mo> </m:mo>
-            <m:msup>
-              <m:mi>m</m:mi>
-              <m:mn>3</m:mn>
-            </m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>90</mn>
+            <mo> </mo>
+            <msup>
+              <mi>m</mi>
+              <mn>3</mn>
+            </msup>
+          </math>
         </p>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El volumen total interior del tanque es 5 × 9 × 2 = 90 m³, pero ese no es el volumen de agua porque la plataforma ocupa parte del interior. El volumen de agua es 5 × 9 × (2 − 0,3) = 5 × 9 × 1,7 = 45 × 1,7 = 76,5 m³, por lo que 90 m³ no corresponde.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         <p>
-          <m:math>
-            <m:mn>76,5</m:mn>
-            <m:mo> </m:mo>
-            <m:msup>
-              <m:mi>m</m:mi>
-              <m:mn>3</m:mn>
-            </m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>76,5</mn>
+            <mo> </mo>
+            <msup>
+              <mi>m</mi>
+              <mn>3</mn>
+            </msup>
+          </math>
         </p>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La base del tanque mide 5 × 9 = 45 m². Como la plataforma tiene 0,3 m de espesor, la altura disponible para el agua es 2 − 0,3 = 1,7 m. Entonces, el volumen de agua es 45 × 1,7 = 76,5 m³.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         
         <p>
-          <m:math>
-            <m:mn>63</m:mn>
-            <m:mo> </m:mo>
-            <m:msup>
-              <m:mi>m</m:mi>
-              <m:mn>3</m:mn>
-            </m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>63</mn>
+            <mo> </mo>
+            <msup>
+              <mi>m</mi>
+              <mn>3</mn>
+            </msup>
+          </math>
         </p>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El volumen de agua se calcula con área de la base por altura de agua: 5 × 9 × (2 − 0,3) = 45 × 1,7 = 76,5 m³. Como 63 m³ es distinto de 76,5 m³, esa alternativa no satisface el problema.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
         
         <p>
-          <m:math>
-            <m:mn>88,65</m:mn>
-            <m:mo> </m:mo>
-            <m:msup>
-              <m:mi>m</m:mi>
-              <m:mn>3</m:mn>
-            </m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>88,65</mn>
+            <mo> </mo>
+            <msup>
+              <mi>m</mi>
+              <mn>3</mn>
+            </msup>
+          </math>
         </p>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El área de la base es 5 × 9 = 45 m² y la altura de agua es 2 − 0,3 = 1,7 m. Por eso, el volumen correcto es 45 × 1,7 = 76,5 m³. Como 88,65 m³ es distinto de 76,5 m³, esa alternativa no corresponde al volumen de agua contenido en el tanque.</qti-feedback-inline>
       </qti-simple-choice>
@@ -74,17 +74,17 @@
             <p><strong>Paso 1: Calcular el área de la base del tanque</strong></p>
             <p>La base es un rectángulo de 5 m por 9 m.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>Área</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>9</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>45</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>Área</mi>
+                  <mo>=</mo>
+                  <mn>5</mn>
+                  <mo>×</mo>
+                  <mn>9</mn>
+                  <mo>=</mo>
+                  <mn>45</mn>
+                </mrow>
+              </math>
               <span> m²</span>
             </p>
           </li>
@@ -92,17 +92,17 @@
             <p><strong>Paso 2: Determinar la altura ocupada por el agua</strong></p>
             <p>La altura interior del tanque es 2 m, pero en el fondo hay una plataforma de concreto de 0,3 m de espesor que ocupa parte de esa altura.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>Altura del agua</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>0,3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>1,7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>Altura del agua</mi>
+                  <mo>=</mo>
+                  <mn>2</mn>
+                  <mo>−</mo>
+                  <mn>0,3</mn>
+                  <mo>=</mo>
+                  <mn>1,7</mn>
+                </mrow>
+              </math>
               <span> m</span>
             </p>
           </li>
@@ -110,17 +110,17 @@
             <p><strong>Paso 3: Calcular el volumen de agua</strong></p>
             <p>El volumen de un paralelepípedo recto se calcula multiplicando área de la base por altura.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>Volumen del agua</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>45</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>1,7</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>76,5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>Volumen del agua</mi>
+                  <mo>=</mo>
+                  <mn>45</mn>
+                  <mo>×</mo>
+                  <mn>1,7</mn>
+                  <mo>=</mo>
+                  <mn>76,5</mn>
+                </mrow>
+              </math>
               <span> m³</span>
             </p>
           </li>

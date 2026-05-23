@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q9_v3" title="Q9_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q9_v3" title="Q9_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -43,84 +43,84 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>3000</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>5000</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>2000</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>3000</mn>
+            <mo>+</mo>
+            <mn>5000</mn>
+            <mo>+</mo>
+            <mn>2000</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
          pesos
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esa expresión solo suma una entrada de cada tipo: <m:math><m:mrow><m:mn>3000</m:mn><m:mo>+</m:mo><m:mn>5000</m:mn><m:mo>+</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>10&#160;000</m:mn></m:mrow></m:math>. Pero la familia compra 2 infantiles, 3 de adulto y 1 de adulto mayor, por lo que el total debe considerar <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>3000</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>5000</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>×</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>6000</m:mn><m:mo>+</m:mo><m:mn>15&#160;000</m:mn><m:mo>+</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>23&#160;000</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esa expresión solo suma una entrada de cada tipo: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3000</mn><mo>+</mo><mn>5000</mn><mo>+</mo><mn>2000</mn><mo>=</mo><mn>10&#160;000</mn></mrow></math>. Pero la familia compra 2 infantiles, 3 de adulto y 1 de adulto mayor, por lo que el total debe considerar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>3000</mn><mo>+</mo><mn>3</mn><mo>×</mo><mn>5000</mn><mo>+</mo><mn>1</mn><mo>×</mo><mn>2000</mn><mo>=</mo><mn>6000</mn><mo>+</mo><mn>15&#160;000</mn><mo>+</mo><mn>2000</mn><mo>=</mo><mn>23&#160;000</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>2</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>3</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>1</m:mn>
-            <m:mo>)</m:mo>
-            <m:mo>·</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>3000</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>5000</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>2000</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>2</mn>
+            <mo>+</mo>
+            <mn>3</mn>
+            <mo>+</mo>
+            <mn>1</mn>
+            <mo>)</mo>
+            <mo>·</mo>
+            <mo>(</mo>
+            <mn>3000</mn>
+            <mo>+</mo>
+            <mn>5000</mn>
+            <mo>+</mo>
+            <mn>2000</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
          pesos
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esa expresión calcula <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>×</m:mo><m:mo>(</m:mo><m:mn>3000</m:mn><m:mo>+</m:mo><m:mn>5000</m:mn><m:mo>+</m:mo><m:mn>2000</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>6</m:mn><m:mo>×</m:mo><m:mn>10&#160;000</m:mn><m:mo>=</m:mo><m:mn>60&#160;000</m:mn></m:mrow></m:math>. Ese resultado no corresponde al monto total. El total correcto es sumar cada grupo de entradas: <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>3000</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>5000</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>×</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>23&#160;000</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esa expresión calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>1</mn><mo>)</mo><mo>×</mo><mo>(</mo><mn>3000</mn><mo>+</mo><mn>5000</mn><mo>+</mo><mn>2000</mn><mo>)</mo><mo>=</mo><mn>6</mn><mo>×</mo><mn>10&#160;000</mn><mo>=</mo><mn>60&#160;000</mn></mrow></math>. Ese resultado no corresponde al monto total. El total correcto es sumar cada grupo de entradas: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>3000</mn><mo>+</mo><mn>3</mn><mo>×</mo><mn>5000</mn><mo>+</mo><mn>1</mn><mo>×</mo><mn>2000</mn><mo>=</mo><mn>23&#160;000</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>2</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>3000</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>3</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>5000</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>1</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>2000</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>2</mn>
+            <mo>·</mo>
+            <mn>3000</mn>
+            <mo>+</mo>
+            <mn>3</mn>
+            <mo>·</mo>
+            <mn>5000</mn>
+            <mo>+</mo>
+            <mn>1</mn>
+            <mo>·</mo>
+            <mn>2000</mn>
+          </mrow>
+        </math>
          pesos
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! La expresión multiplica la cantidad de entradas de cada tipo por su precio y luego suma esos montos: <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>3000</m:mn><m:mo>=</m:mo><m:mn>6000</m:mn></m:mrow></m:math>, <m:math><m:mrow><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>5000</m:mn><m:mo>=</m:mo><m:mn>15&#160;000</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>1</m:mn><m:mo>×</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>2000</m:mn></m:mrow></m:math>. Entonces <m:math><m:mrow><m:mn>6000</m:mn><m:mo>+</m:mo><m:mn>15&#160;000</m:mn><m:mo>+</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>23&#160;000</m:mn></m:mrow></m:math> pesos.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! La expresión multiplica la cantidad de entradas de cada tipo por su precio y luego suma esos montos: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>3000</mn><mo>=</mo><mn>6000</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>×</mo><mn>5000</mn><mo>=</mo><mn>15&#160;000</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>×</mo><mn>2000</mn><mo>=</mo><mn>2000</mn></mrow></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6000</mn><mo>+</mo><mn>15&#160;000</mn><mo>+</mo><mn>2000</mn><mo>=</mo><mn>23&#160;000</mn></mrow></math> pesos.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>2</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>3</m:mn>
-            <m:mo>)</m:mo>
-            <m:mo>·</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>3000</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>5000</m:mn>
-            <m:mo>)</m:mo>
-            <m:mo>+</m:mo>
-            <m:mn>2000</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>2</mn>
+            <mo>+</mo>
+            <mn>3</mn>
+            <mo>)</mo>
+            <mo>·</mo>
+            <mo>(</mo>
+            <mn>3000</mn>
+            <mo>+</mo>
+            <mn>5000</mn>
+            <mo>)</mo>
+            <mo>+</mo>
+            <mn>2000</mn>
+          </mrow>
+        </math>
          pesos
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esa expresión calcula <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>×</m:mo><m:mo>(</m:mo><m:mn>3000</m:mn><m:mo>+</m:mo><m:mn>5000</m:mn><m:mo>)</m:mo><m:mo>+</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>×</m:mo><m:mn>8000</m:mn><m:mo>+</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>40&#160;000</m:mn><m:mo>+</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>42&#160;000</m:mn></m:mrow></m:math>. Ese valor no coincide con el monto total correcto, que es <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>3000</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>5000</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>×</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>23&#160;000</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esa expresión calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>)</mo><mo>×</mo><mo>(</mo><mn>3000</mn><mo>+</mo><mn>5000</mn><mo>)</mo><mo>+</mo><mn>2000</mn><mo>=</mo><mn>5</mn><mo>×</mo><mn>8000</mn><mo>+</mo><mn>2000</mn><mo>=</mo><mn>40&#160;000</mn><mo>+</mo><mn>2000</mn><mo>=</mo><mn>42&#160;000</mn></mrow></math>. Ese valor no coincide con el monto total correcto, que es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>3000</mn><mo>+</mo><mn>3</mn><mo>×</mo><mn>5000</mn><mo>+</mo><mn>1</mn><mo>×</mo><mn>2000</mn><mo>=</mo><mn>23&#160;000</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -134,20 +134,20 @@
           <li>
             <p><strong>Paso 2: Calcular el costo de cada grupo de entradas</strong></p>
             <p>Entradas infantiles:</p>
-            <p><m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>3000</m:mn><m:mo>=</m:mo><m:mn>6000</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>3000</mn><mo>=</mo><mn>6000</mn></mrow></math></p>
             <p>Entradas de adulto:</p>
-            <p><m:math><m:mrow><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>5000</m:mn><m:mo>=</m:mo><m:mn>15&#160;000</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>×</mo><mn>5000</mn><mo>=</mo><mn>15&#160;000</mn></mrow></math></p>
             <p>Entrada de adulto mayor:</p>
-            <p><m:math><m:mrow><m:mn>1</m:mn><m:mo>×</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>2000</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>×</mo><mn>2000</mn><mo>=</mo><mn>2000</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Sumar los tres montos</strong></p>
-            <p><m:math><m:mrow><m:mn>6000</m:mn><m:mo>+</m:mo><m:mn>15&#160;000</m:mn><m:mo>+</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>23&#160;000</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6000</mn><mo>+</mo><mn>15&#160;000</mn><mo>+</mo><mn>2000</mn><mo>=</mo><mn>23&#160;000</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar con las expresiones dadas</strong></p>
             <p>La expresión que representa exactamente ese cálculo es:</p>
-            <p><m:math><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3000</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5000</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>·</m:mo><m:mn>2000</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>·</mo><mn>3000</mn><mo>+</mo><mn>3</mn><mo>·</mo><mn>5000</mn><mo>+</mo><mn>1</mn><mo>·</mo><mn>2000</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

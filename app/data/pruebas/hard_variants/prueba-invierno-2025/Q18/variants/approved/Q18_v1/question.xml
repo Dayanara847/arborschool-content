@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v1" title="Q18_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v1" title="Q18_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,24 +14,24 @@
   <qti-item-body>
     <p>
       Según un estudio, la cantidad 
-      <m:math>
-        <m:mi>B</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>B</mi>
+      </math>
       de bacterias en un cultivo se puede modelar mediante la expresión 
-      <m:math>
-        <m:mi>B</m:mi>
-        <m:mo>=</m:mo>
-        <m:mn>5000</m:mn>
-        <m:mo>·</m:mo>
-        <m:msup>
-          <m:mn>1,2</m:mn>
-          <m:mi>t</m:mi>
-        </m:msup>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>B</mi>
+        <mo>=</mo>
+        <mn>5000</mn>
+        <mo>·</mo>
+        <msup>
+          <mn>1,2</mn>
+          <mi>t</mi>
+        </msup>
+      </math>,
       donde 
-      <m:math>
-        <m:mi>t</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>t</mi>
+      </math>
       es la cantidad de horas transcurridas desde que comenzó la observación.
       Por ejemplo, al inicio hay 5000 bacterias, después de una hora hay 6000 y después de dos horas hay 7200.
       
@@ -42,21 +42,21 @@
       
       <qti-simple-choice identifier="ChoiceA">
         Porque el número 1,2 indica que la población solo aumenta un 1,2 % cada hora, ya que se interpreta directamente como porcentaje.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En el modelo, al pasar de <m:math><m:mn>5000</m:mn></m:math> a una hora se obtiene <m:math><m:mn>5000</m:mn><m:mo>·</m:mo><m:mn>1,2</m:mn><m:mo>=</m:mo><m:mn>6000</m:mn></m:math>. El aumento es <m:math><m:mn>6000</m:mn><m:mo>−</m:mo><m:mn>5000</m:mn><m:mo>=</m:mo><m:mn>1000</m:mn></m:math>, y <m:math><m:mn>1000</m:mn><m:mo>/</m:mo><m:mn>5000</m:mn><m:mo>=</m:mo><m:mn>0,2</m:mn><m:mo>=</m:mo><m:mn>20</m:mn><m:mo>%</m:mo></m:math>. Por lo tanto, <m:math><m:mn>1,2</m:mn></m:math> no representa <m:math><m:mn>1,2</m:mn><m:mo>%</m:mo></m:math>, sino un factor multiplicativo equivalente a aumentar en <m:math><m:mn>20</m:mn><m:mo>%</m:mo></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En el modelo, al pasar de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5000</mn></math> a una hora se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5000</mn><mo>·</mo><mn>1,2</mn><mo>=</mo><mn>6000</mn></math>. El aumento es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6000</mn><mo>−</mo><mn>5000</mn><mo>=</mo><mn>1000</mn></math>, y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1000</mn><mo>/</mo><mn>5000</mn><mo>=</mo><mn>0,2</mn><mo>=</mo><mn>20</mn><mo>%</mo></math>. Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,2</mn></math> no representa <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,2</mn><mo>%</mo></math>, sino un factor multiplicativo equivalente a aumentar en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mo>%</mo></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         Porque en cada hora la cantidad de bacterias se multiplica por 1,2, y 1,2 = 1 + 0,2, lo que significa que se agrega el 20 % del valor que se tiene en ese momento (por ejemplo, 6000/5000 = 1,2).
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En el modelo <m:math><m:mi>B</m:mi><m:mo>=</m:mo><m:mn>5000</m:mn><m:mo>·</m:mo><m:msup><m:mn>1,2</m:mn><m:mi>t</m:mi></m:msup></m:math>, cada hora la cantidad se multiplica por <m:math><m:mn>1,2</m:mn></m:math>. Como <m:math><m:mn>1,2</m:mn><m:mo>=</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>0,2</m:mn></m:math>, eso significa conservar el <m:math><m:mn>100</m:mn><m:mo>%</m:mo></m:math> de la cantidad anterior y agregar un <m:math><m:mn>20</m:mn><m:mo>%</m:mo></m:math> adicional. Además, <m:math><m:mn>6000</m:mn><m:mo>/</m:mo><m:mn>5000</m:mn><m:mo>=</m:mo><m:mn>1,2</m:mn></m:math> y <m:math><m:mn>7200</m:mn><m:mo>/</m:mo><m:mn>6000</m:mn><m:mo>=</m:mo><m:mn>1,2</m:mn></m:math>, lo que confirma el aumento de <m:math><m:mn>20</m:mn><m:mo>%</m:mo></m:math> cada hora.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En el modelo <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>B</mi><mo>=</mo><mn>5000</mn><mo>·</mo><msup><mn>1,2</mn><mi>t</mi></msup></math>, cada hora la cantidad se multiplica por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,2</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,2</mn><mo>=</mo><mn>1</mn><mo>+</mo><mn>0,2</mn></math>, eso significa conservar el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn><mo>%</mo></math> de la cantidad anterior y agregar un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mo>%</mo></math> adicional. Además, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6000</mn><mo>/</mo><mn>5000</mn><mo>=</mo><mn>1,2</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7200</mn><mo>/</mo><mn>6000</mn><mo>=</mo><mn>1,2</mn></math>, lo que confirma el aumento de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mo>%</mo></math> cada hora.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         Porque cada hora se le suma siempre el 20 % de las 5000 bacterias iniciales (es decir, 1000 bacterias), por eso aparece 5000 en la fórmula.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si siempre se sumaran <m:math><m:mn>1000</m:mn></m:math> bacterias por hora, entonces desde <m:math><m:mn>6000</m:mn></m:math> se pasaría a <m:math><m:mn>7000</m:mn></m:math> en la siguiente hora. Pero el modelo da <m:math><m:mn>5000</m:mn><m:mo>·</m:mo><m:msup><m:mn>1,2</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>5000</m:mn><m:mo>·</m:mo><m:mn>1,44</m:mn><m:mo>=</m:mo><m:mn>7200</m:mn></m:math>. Entonces no se agrega siempre una cantidad fija de <m:math><m:mn>1000</m:mn></m:math>, sino el <m:math><m:mn>20</m:mn><m:mo>%</m:mo></m:math> de la cantidad que hay en ese momento.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si siempre se sumaran <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1000</mn></math> bacterias por hora, entonces desde <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6000</mn></math> se pasaría a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7000</mn></math> en la siguiente hora. Pero el modelo da <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5000</mn><mo>·</mo><msup><mn>1,2</mn><mn>2</mn></msup><mo>=</mo><mn>5000</mn><mo>·</mo><mn>1,44</mn><mo>=</mo><mn>7200</mn></math>. Entonces no se agrega siempre una cantidad fija de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1000</mn></math>, sino el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mo>%</mo></math> de la cantidad que hay en ese momento.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         Porque el exponente t indica que, después de t horas, la población habrá aumentado exactamente un total de 20·t % respecto de la población inicial.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Un contraejemplo es <m:math><m:mi>t</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:math>. Si el aumento total fuera exactamente <m:math><m:mn>20</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>%</m:mo><m:mo>=</m:mo><m:mn>40</m:mn><m:mo>%</m:mo></m:math>, entonces desde <m:math><m:mn>5000</m:mn></m:math> se llegaría a <m:math><m:mn>5000</m:mn><m:mo>·</m:mo><m:mn>1,4</m:mn><m:mo>=</m:mo><m:mn>7000</m:mn></m:math>. Pero el modelo entrega <m:math><m:mn>5000</m:mn><m:mo>·</m:mo><m:msup><m:mn>1,2</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>7200</m:mn></m:math>, que corresponde a un aumento total de <m:math><m:mn>7200</m:mn><m:mo>−</m:mo><m:mn>5000</m:mn><m:mo>=</m:mo><m:mn>2200</m:mn></m:math> bacterias, es decir, <m:math><m:mn>2200</m:mn><m:mo>/</m:mo><m:mn>5000</m:mn><m:mo>=</m:mo><m:mn>0,44</m:mn><m:mo>=</m:mo><m:mn>44</m:mn><m:mo>%</m:mo></m:math>, no <m:math><m:mn>40</m:mn><m:mo>%</m:mo></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Un contraejemplo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi><mo>=</mo><mn>2</mn></math>. Si el aumento total fuera exactamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mo>·</mo><mn>2</mn><mo>%</mo><mo>=</mo><mn>40</mn><mo>%</mo></math>, entonces desde <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5000</mn></math> se llegaría a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5000</mn><mo>·</mo><mn>1,4</mn><mo>=</mo><mn>7000</mn></math>. Pero el modelo entrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5000</mn><mo>·</mo><msup><mn>1,2</mn><mn>2</mn></msup><mo>=</mo><mn>7200</mn></math>, que corresponde a un aumento total de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7200</mn><mo>−</mo><mn>5000</mn><mo>=</mo><mn>2200</mn></math> bacterias, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2200</mn><mo>/</mo><mn>5000</mn><mo>=</mo><mn>0,44</mn><mo>=</mo><mn>44</mn><mo>%</mo></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn><mo>%</mo></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -65,26 +65,26 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar la forma del modelo</strong></p>
-            <p>El modelo es <m:math><m:mi>B</m:mi><m:mo>=</m:mo><m:mn>5000</m:mn><m:mo>·</m:mo><m:msup><m:mn>1,2</m:mn><m:mi>t</m:mi></m:msup></m:math>. El número <m:math><m:mn>5000</m:mn></m:math> representa la cantidad inicial de bacterias cuando <m:math><m:mi>t</m:mi><m:mo>=</m:mo><m:mn>0</m:mn></m:math>, porque <m:math><m:msup><m:mn>1,2</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>1</m:mn></m:math> y entonces <m:math><m:mi>B</m:mi><m:mo>=</m:mo><m:mn>5000</m:mn><m:mo>·</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>5000</m:mn></m:math>.</p>
+            <p>El modelo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>B</mi><mo>=</mo><mn>5000</mn><mo>·</mo><msup><mn>1,2</mn><mi>t</mi></msup></math>. El número <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5000</mn></math> representa la cantidad inicial de bacterias cuando <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi><mo>=</mo><mn>0</mn></math>, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1,2</mn><mn>0</mn></msup><mo>=</mo><mn>1</mn></math> y entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>B</mi><mo>=</mo><mn>5000</mn><mo>·</mo><mn>1</mn><mo>=</mo><mn>5000</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Interpretar el factor 1,2</strong></p>
-            <p>En un modelo exponencial, el número que se eleva a <m:math><m:mi>t</m:mi></m:math> indica por cuánto se multiplica la cantidad en cada unidad de tiempo. Aquí, cada hora se multiplica por <m:math><m:mn>1,2</m:mn></m:math>.</p>
-            <p>Además, <m:math><m:mn>1,2</m:mn><m:mo>=</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>0,2</m:mn></m:math>. Eso significa: cantidad anterior + <m:math><m:mn>0,2</m:mn></m:math> de la cantidad anterior. Como <m:math><m:mn>0,2</m:mn><m:mo>=</m:mo><m:mn>20</m:mn><m:mo>%</m:mo></m:math>, el aumento es de <m:math><m:mn>20</m:mn><m:mo>%</m:mo></m:math> cada hora.</p>
+            <p>En un modelo exponencial, el número que se eleva a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi></math> indica por cuánto se multiplica la cantidad en cada unidad de tiempo. Aquí, cada hora se multiplica por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,2</mn></math>.</p>
+            <p>Además, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,2</mn><mo>=</mo><mn>1</mn><mo>+</mo><mn>0,2</mn></math>. Eso significa: cantidad anterior + <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,2</mn></math> de la cantidad anterior. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,2</mn><mo>=</mo><mn>20</mn><mo>%</mo></math>, el aumento es de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mo>%</mo></math> cada hora.</p>
           </li>
           <li>
             <p><strong>Paso 3: Verificar con los valores dados</strong></p>
-            <p>Después de una hora: <m:math><m:mn>5000</m:mn><m:mo>·</m:mo><m:mn>1,2</m:mn><m:mo>=</m:mo><m:mn>6000</m:mn></m:math>.</p>
-            <p>El aumento es <m:math><m:mn>6000</m:mn><m:mo>−</m:mo><m:mn>5000</m:mn><m:mo>=</m:mo><m:mn>1000</m:mn></m:math>.</p>
-            <p>Ese aumento respecto del valor inicial de esa hora es <m:math><m:mn>1000</m:mn><m:mo>/</m:mo><m:mn>5000</m:mn><m:mo>=</m:mo><m:mn>0,2</m:mn><m:mo>=</m:mo><m:mn>20</m:mn><m:mo>%</m:mo></m:math>.</p>
-            <p>Después de dos horas: <m:math><m:mn>6000</m:mn><m:mo>·</m:mo><m:mn>1,2</m:mn><m:mo>=</m:mo><m:mn>7200</m:mn></m:math>.</p>
-            <p>El nuevo aumento es <m:math><m:mn>7200</m:mn><m:mo>−</m:mo><m:mn>6000</m:mn><m:mo>=</m:mo><m:mn>1200</m:mn></m:math>, y <m:math><m:mn>1200</m:mn><m:mo>/</m:mo><m:mn>6000</m:mn><m:mo>=</m:mo><m:mn>0,2</m:mn><m:mo>=</m:mo><m:mn>20</m:mn><m:mo>%</m:mo></m:math>.</p>
-            <p>Esto confirma que el crecimiento es de <m:math><m:mn>20</m:mn><m:mo>%</m:mo></m:math> por hora sobre la cantidad que se tiene en ese momento.</p>
+            <p>Después de una hora: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5000</mn><mo>·</mo><mn>1,2</mn><mo>=</mo><mn>6000</mn></math>.</p>
+            <p>El aumento es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6000</mn><mo>−</mo><mn>5000</mn><mo>=</mo><mn>1000</mn></math>.</p>
+            <p>Ese aumento respecto del valor inicial de esa hora es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1000</mn><mo>/</mo><mn>5000</mn><mo>=</mo><mn>0,2</mn><mo>=</mo><mn>20</mn><mo>%</mo></math>.</p>
+            <p>Después de dos horas: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6000</mn><mo>·</mo><mn>1,2</mn><mo>=</mo><mn>7200</mn></math>.</p>
+            <p>El nuevo aumento es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7200</mn><mo>−</mo><mn>6000</mn><mo>=</mo><mn>1200</mn></math>, y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1200</mn><mo>/</mo><mn>6000</mn><mo>=</mo><mn>0,2</mn><mo>=</mo><mn>20</mn><mo>%</mo></math>.</p>
+            <p>Esto confirma que el crecimiento es de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mo>%</mo></math> por hora sobre la cantidad que se tiene en ese momento.</p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar con las alternativas</strong></p>
-            <p>La explicación correcta es la que dice que cada hora la cantidad se multiplica por <m:math><m:mn>1,2</m:mn></m:math> y que eso equivale a agregar un <m:math><m:mn>20</m:mn><m:mo>%</m:mo></m:math> del valor actual.</p>
-            <p>Las otras opciones no justifican correctamente la afirmación: <strong>A</strong> interpreta mal <m:math><m:mn>1,2</m:mn></m:math> como porcentaje directo, <strong>C</strong> propone una suma fija de <m:math><m:mn>1000</m:mn></m:math> bacterias y <strong>D</strong> confunde crecimiento exponencial con aumento lineal de <m:math><m:mn>20</m:mn><m:mo>·</m:mo><m:mi>t</m:mi><m:mo>%</m:mo></m:math>.</p>
+            <p>La explicación correcta es la que dice que cada hora la cantidad se multiplica por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,2</mn></math> y que eso equivale a agregar un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mo>%</mo></math> del valor actual.</p>
+            <p>Las otras opciones no justifican correctamente la afirmación: <strong>A</strong> interpreta mal <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,2</mn></math> como porcentaje directo, <strong>C</strong> propone una suma fija de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1000</mn></math> bacterias y <strong>D</strong> confunde crecimiento exponencial con aumento lineal de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mo>·</mo><mi>t</mi><mo>%</mo></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

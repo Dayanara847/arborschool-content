@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v9" title="Q15_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v9" title="Q15_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -15,55 +15,55 @@
       <qti-prompt>Marca solo una alternativa.</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mn>2</m:mn><m:mo>−</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mo>(</mo><mn>2</mn><mo>−</mo><mn>5</mn><mo>)</mo>
+            </mrow>
+            <mn>3</mn>
+          </msup>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión representa primero restar 5 al 2 y después elevar el resultado al cubo: (2 − 5)³ = (−3)³ = −27. El truco pide primero multiplicar el 2 tres veces por sí mismo y luego disminuir en 5 unidades, es decir, 2³ − 5 = 8 − 5 = 3.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:msup>
-              <m:mn>2</m:mn>
-              <m:mn>3</m:mn>
-            </m:msup>
-            <m:mo>−</m:mo>
-            <m:mn>5</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <msup>
+              <mn>2</mn>
+              <mn>3</mn>
+            </msup>
+            <mo>−</mo>
+            <mn>5</mn>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Multiplicar el número 2 tres veces por sí mismo es 2 × 2 × 2 = 2³ = 8. Luego, al disminuir ese resultado en 5 unidades, se obtiene 8 − 5 = 3. Por eso la expresión correcta es 2³ − 5.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>3</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn>
-            <m:mo>−</m:mo>
-            <m:mn>5</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>3</mn>
+            <mo>·</mo>
+            <mn>2</mn>
+            <mo>−</mo>
+            <mn>5</mn>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión representa 3 × 2 − 5 = 6 − 5 = 1. Pero multiplicar el número 2 tres veces por sí mismo no es 3 × 2, sino 2 × 2 × 2 = 2³ = 8. Después se resta 5: 8 − 5 = 3.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>3</m:mn>
-            <m:mo>·</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>2</m:mn>
-            <m:mo>−</m:mo>
-            <m:mn>5</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>3</mn>
+            <mo>·</mo>
+            <mo>(</mo>
+            <mn>2</mn>
+            <mo>−</mo>
+            <mn>5</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión representa 3 × (2 − 5) = 3 × (−3) = −9. El truco no dice multiplicar por 3 ni restar 5 antes de multiplicar. Dice multiplicar el 2 tres veces por sí mismo: 2 × 2 × 2 = 8, y luego disminuir en 5 unidades: 8 − 5 = 3.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -74,164 +74,164 @@
           <li>
             <p><strong>Paso 1: Interpretar la frase “multiplícalo tres veces por sí mismo”</strong></p>
             <p>Si el número es 2, multiplicarlo tres veces por sí mismo significa:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>2</m:mn>
-                <m:mo>·</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>·</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>=</m:mo>
-                <m:msup>
-                  <m:mn>2</m:mn>
-                  <m:mn>3</m:mn>
-                </m:msup>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>2</mn>
+                <mo>·</mo>
+                <mn>2</mn>
+                <mo>·</mo>
+                <mn>2</mn>
+                <mo>=</mo>
+                <msup>
+                  <mn>2</mn>
+                  <mn>3</mn>
+                </msup>
+              </mrow>
+            </math>
             <p>Entonces, esa parte del truco se representa con:</p>
-            <m:math>
-              <m:msup>
-                <m:mn>2</m:mn>
-                <m:mn>3</m:mn>
-              </m:msup>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <msup>
+                <mn>2</mn>
+                <mn>3</mn>
+              </msup>
+            </math>
           </li>
           <li>
             <p><strong>Paso 2: Aplicar “luego disminuye el resultado en cinco unidades”</strong></p>
             <p>Después de obtener</p>
-            <m:math>
-              <m:msup>
-                <m:mn>2</m:mn>
-                <m:mn>3</m:mn>
-              </m:msup>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <msup>
+                <mn>2</mn>
+                <mn>3</mn>
+              </msup>
+            </math>
             <p>se deben restar 5 unidades. Por lo tanto, la expresión completa es:</p>
-            <m:math>
-              <m:mrow>
-                <m:msup>
-                  <m:mn>2</m:mn>
-                  <m:mn>3</m:mn>
-                </m:msup>
-                <m:mo>−</m:mo>
-                <m:mn>5</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup>
+                  <mn>2</mn>
+                  <mn>3</mn>
+                </msup>
+                <mo>−</mo>
+                <mn>5</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 3: Verificar numéricamente</strong></p>
             <p>Calculamos la potencia:</p>
-            <m:math>
-              <m:mrow>
-                <m:msup>
-                  <m:mn>2</m:mn>
-                  <m:mn>3</m:mn>
-                </m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>·</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>·</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>8</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup>
+                  <mn>2</mn>
+                  <mn>3</mn>
+                </msup>
+                <mo>=</mo>
+                <mn>2</mn>
+                <mo>·</mo>
+                <mn>2</mn>
+                <mo>·</mo>
+                <mn>2</mn>
+                <mo>=</mo>
+                <mn>8</mn>
+              </mrow>
+            </math>
             <p>Luego restamos 5:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>8</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>5</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>3</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>8</mn>
+                <mo>−</mo>
+                <mn>5</mn>
+                <mo>=</mo>
+                <mn>3</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 4: Comparar con las alternativas incorrectas</strong></p>
             <p>Opción A:</p>
-            <m:math>
-              <m:mrow>
-                <m:msup>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>2</m:mn>
-                    <m:mo>−</m:mo>
-                    <m:mn>5</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mn>3</m:mn>
-                </m:msup>
-                <m:mo>=</m:mo>
-                <m:msup>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>−</m:mn>
-                    <m:mn>3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mn>3</m:mn>
-                </m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>−27</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>2</mn>
+                    <mo>−</mo>
+                    <mn>5</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mn>3</mn>
+                </msup>
+                <mo>=</mo>
+                <msup>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>−</mn>
+                    <mn>3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mn>3</mn>
+                </msup>
+                <mo>=</mo>
+                <mn>−27</mn>
+              </mrow>
+            </math>
             <p>Opción C:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>3</m:mn>
-                <m:mo>·</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>5</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>6</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>5</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>1</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>3</mn>
+                <mo>·</mo>
+                <mn>2</mn>
+                <mo>−</mo>
+                <mn>5</mn>
+                <mo>=</mo>
+                <mn>6</mn>
+                <mo>−</mo>
+                <mn>5</mn>
+                <mo>=</mo>
+                <mn>1</mn>
+              </mrow>
+            </math>
             <p>Opción D:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>3</m:mn>
-                <m:mo>·</m:mo>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-                <m:mo>=</m:mo>
-                <m:mn>3</m:mn>
-                <m:mo>·</m:mo>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mn>−</m:mn>
-                  <m:mn>3</m:mn>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-                <m:mo>=</m:mo>
-                <m:mn>−9</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>3</mn>
+                <mo>·</mo>
+                <mrow>
+                  <mo>(</mo>
+                  <mn>2</mn>
+                  <mo>−</mo>
+                  <mn>5</mn>
+                  <mo>)</mo>
+                </mrow>
+                <mo>=</mo>
+                <mn>3</mn>
+                <mo>·</mo>
+                <mrow>
+                  <mo>(</mo>
+                  <mn>−</mn>
+                  <mn>3</mn>
+                  <mo>)</mo>
+                </mrow>
+                <mo>=</mo>
+                <mn>−9</mn>
+              </mrow>
+            </math>
             <p>Ninguna de esas expresiones representa correctamente el procedimiento descrito.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
             <p>La expresión correcta del truco aplicado al número 2 es:</p>
-            <m:math>
-              <m:mrow>
-                <m:msup>
-                  <m:mn>2</m:mn>
-                  <m:mn>3</m:mn>
-                </m:msup>
-                <m:mo>−</m:mo>
-                <m:mn>5</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup>
+                  <mn>2</mn>
+                  <mn>3</mn>
+                </msup>
+                <mo>−</mo>
+                <mn>5</mn>
+              </mrow>
+            </math>
             <p>Por eso, la alternativa correcta es <strong>B</strong>.</p>
           </li>
         </ol>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q33_v15" title="Q33_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q33_v15" title="Q33_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -9,75 +9,75 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En un parque se registró la cantidad de visitantes durante los meses de abril, mayo y junio de cierto año. Al relacionar estas cantidades con x (en cientos) de visitantes de un mes base, se obtuvieron las siguientes expresiones:</p>
     <div>
-      <m:math display="block">
-        <m:mtable>
-          <m:mtr>
-            <m:mtd><m:mtext>Mes</m:mtext></m:mtd>
-            <m:mtd><m:mtext>Cantidad de visitantes (en cientos)</m:mtext></m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd><m:mtext>Abril</m:mtext></m:mtd>
-            <m:mtd>
-              <m:mrow>
-                <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd><m:mtext>Mayo</m:mtext></m:mtd>
-            <m:mtd>
-              <m:mrow>
-                <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>2</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd><m:mtext>Junio</m:mtext></m:mtd>
-            <m:mtd>
-              <m:mrow>
-                <m:mn>5</m:mn><m:mo>−</m:mo><m:mi>x</m:mi>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-        </m:mtable>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+        <mtable>
+          <mtr>
+            <mtd><mtext>Mes</mtext></mtd>
+            <mtd><mtext>Cantidad de visitantes (en cientos)</mtext></mtd>
+          </mtr>
+          <mtr>
+            <mtd><mtext>Abril</mtext></mtd>
+            <mtd>
+              <mrow>
+                <mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+          <mtr>
+            <mtd><mtext>Mayo</mtext></mtd>
+            <mtd>
+              <mrow>
+                <mn>3</mn><mi>x</mi><mo>−</mo><mn>2</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+          <mtr>
+            <mtd><mtext>Junio</mtext></mtd>
+            <mtd>
+              <mrow>
+                <mn>5</mn><mo>−</mo><mi>x</mi>
+              </mrow>
+            </mtd>
+          </mtr>
+        </mtable>
+      </math>
     </div>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>Si en este parque la suma de los visitantes de abril y mayo fue al menos igual a la cantidad de visitantes de junio, ¿cuál de las siguientes inecuaciones representa correctamente esta información?</qti-prompt>
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mn>5</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>≥</m:mo><m:mn>5</m:mn><m:mo>−</m:mo><m:mi>x</m:mi>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! La suma de abril y mayo es <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>+</m:mo><m:mo>(</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow></m:math>. Como “al menos igual a” se representa con <m:math><m:mrow><m:mo>≥</m:mo></m:mrow></m:math>, la inecuación correcta es <m:math><m:mrow><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>≥</m:mo><m:mn>5</m:mn><m:mo>−</m:mo><m:mi>x</m:mi></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>5</mn><mi>x</mi><mo>−</mo><mn>1</mn><mo>≥</mo><mn>5</mn><mo>−</mo><mi>x</mi>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! La suma de abril y mayo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>+</mo><mo>(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>1</mn></mrow></math>. Como “al menos igual a” se representa con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>≥</mo></mrow></math>, la inecuación correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mi>x</mi><mo>−</mo><mn>1</mn><mo>≥</mo><mn>5</mn><mo>−</mo><mi>x</mi></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mn>5</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>≥</m:mo><m:mn>5</m:mn><m:mo>−</m:mo><m:mi>x</m:mi>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. La suma de abril y mayo no es <m:math><m:mrow><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn></m:mrow></m:math>, sino <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>+</m:mo><m:mo>(</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow></m:math>. Por ejemplo, si <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>, abril más mayo vale <m:math><m:mrow><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math>, mientras que <m:math><m:mrow><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow></m:math>. Esa expresión no representa la información del enunciado.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>5</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo>≥</mo><mn>5</mn><mo>−</mo><mi>x</mi>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. La suma de abril y mayo no es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mi>x</mi><mo>+</mo><mn>3</mn></mrow></math>, sino <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>+</mo><mo>(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>1</mn></mrow></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow></math>, abril más mayo vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>4</mn></mrow></math>, mientras que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo>=</mo><mn>8</mn></mrow></math>. Esa expresión no representa la información del enunciado.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>5</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>≤</m:mo><m:mn>5</m:mn><m:mo>−</m:mo><m:mi>x</m:mi>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La izquierda está bien formada, porque abril más mayo es <m:math><m:mrow><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow></m:math>, pero “al menos igual a” corresponde a <m:math><m:mrow><m:mo>≥</m:mo></m:mrow></m:math> y no a <m:math><m:mrow><m:mo>≤</m:mo></m:mrow></m:math>. Por ejemplo, si <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>, se obtiene <m:math><m:mrow><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>5</m:mn><m:mo>−</m:mo><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math>; la relación que expresa “al menos igual a” es <m:math><m:mrow><m:mn>4</m:mn><m:mo>≥</m:mo><m:mn>4</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>5</mn><mi>x</mi><mo>−</mo><mn>1</mn><mo>≤</mo><mn>5</mn><mo>−</mo><mi>x</mi>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La izquierda está bien formada, porque abril más mayo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mi>x</mi><mo>−</mo><mn>1</mn></mrow></math>, pero “al menos igual a” corresponde a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>≥</mo></mrow></math> y no a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>≤</mo></mrow></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow></math>, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mi>x</mi><mo>−</mo><mn>1</mn><mo>=</mo><mn>4</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>−</mo><mi>x</mi><mo>=</mo><mn>4</mn></mrow></math>; la relación que expresa “al menos igual a” es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>≥</mo><mn>4</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>5</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>≤</m:mo><m:mn>5</m:mn><m:mo>−</m:mo><m:mi>x</m:mi>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta opción falla en dos partes: la suma de abril y mayo es <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>+</m:mo><m:mo>(</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow></m:math>, no <m:math><m:mrow><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn></m:mrow></m:math>; además, “al menos igual a” se representa con <m:math><m:mrow><m:mo>≥</m:mo></m:mrow></m:math>, no con <m:math><m:mrow><m:mo>≤</m:mo></m:mrow></m:math>. Por ejemplo, si <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>, abril más mayo vale <m:math><m:mrow><m:mn>4</m:mn></m:mrow></m:math> y junio vale <m:math><m:mrow><m:mn>4</m:mn></m:mrow></m:math>, por lo que la relación correcta es <m:math><m:mrow><m:mn>4</m:mn><m:mo>≥</m:mo><m:mn>4</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>5</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo>≤</mo><mn>5</mn><mo>−</mo><mi>x</mi>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta opción falla en dos partes: la suma de abril y mayo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>+</mo><mo>(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>1</mn></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mi>x</mi><mo>+</mo><mn>3</mn></mrow></math>; además, “al menos igual a” se representa con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>≥</mo></mrow></math>, no con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>≤</mo></mrow></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow></math>, abril más mayo vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn></mrow></math> y junio vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn></mrow></math>, por lo que la relación correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>≥</mo><mn>4</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -86,24 +86,24 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar las expresiones de cada mes</strong></p>
-            <p>Abril: <m:math><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn></m:mrow></m:math></p>
-            <p>Mayo: <m:math><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>2</m:mn></m:mrow></m:math></p>
-            <p>Junio: <m:math><m:mrow><m:mn>5</m:mn><m:mo>−</m:mo><m:mi>x</m:mi></m:mrow></m:math></p>
+            <p>Abril: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow></math></p>
+            <p>Mayo: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mi>x</mi><mo>−</mo><mn>2</mn></mrow></math></p>
+            <p>Junio: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>−</mo><mi>x</mi></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 2: Sumar los visitantes de abril y mayo</strong></p>
-            <p><m:math display="block"><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>+</m:mo><m:mo>(</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>+</mo><mo>(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>2</mn><mo>)</mo></mrow></math></p>
             <p>Se suman términos semejantes:</p>
-            <p><m:math display="block"><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>1</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Interpretar “al menos igual a”</strong></p>
-            <p>La expresión “al menos igual a” significa “mayor o igual que”, es decir, <m:math><m:mrow><m:mo>≥</m:mo></m:mrow></m:math>.</p>
+            <p>La expresión “al menos igual a” significa “mayor o igual que”, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>≥</mo></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar la suma de abril y mayo con junio</strong></p>
-            <p>Como abril más mayo es <m:math><m:mrow><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow></m:math> y junio es <m:math><m:mrow><m:mn>5</m:mn><m:mo>−</m:mo><m:mi>x</m:mi></m:mrow></m:math>, la inecuación que representa la información es:</p>
-            <p><m:math display="block"><m:mrow><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>≥</m:mo><m:mn>5</m:mn><m:mo>−</m:mo><m:mi>x</m:mi></m:mrow></m:math></p>
+            <p>Como abril más mayo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mi>x</mi><mo>−</mo><mn>1</mn></mrow></math> y junio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>−</mo><mi>x</mi></mrow></math>, la inecuación que representa la información es:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mn>5</mn><mi>x</mi><mo>−</mo><mn>1</mn><mo>≥</mo><mn>5</mn><mo>−</mo><mi>x</mi></mrow></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

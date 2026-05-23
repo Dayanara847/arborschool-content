@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q57_v5" title="Q57_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q57_v5" title="Q57_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -11,103 +11,103 @@
     <p>
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/seleccion-regular-2025/Q57-Q57_v5-img0.png" alt="Dibujo en vista frontal de varias cajas cuadradas de regalo apiladas verticalmente, con la caja de abajo más grande y la de arriba más pequeña. A la derecha de cada caja aparecen las etiquetas Nivel 1, Nivel 2, ..., Nivel n. Sobre la caja del primer nivel se indica lado = P y sobre la caja del último nivel se indica lado = P/2." />
     </p>
-    <p>Se usan en total <m:math><m:mi>n</m:mi></m:math> niveles de cajas. El lado de la caja del primer nivel mide <m:math><m:mi>P</m:mi></m:math> centímetros, y el lado de la caja del último nivel mide <m:math><m:mfrac><m:mi>P</m:mi><m:mn>2</m:mn></m:mfrac></m:math> centímetros. Se sabe que la longitud del lado de las cajas disminuye de manera uniforme desde el nivel 1 hasta el nivel <m:math><m:mi>n</m:mi></m:math>.</p>
-    <p>La tienda quiere expresar la longitud del lado de la caja que va en el nivel <m:math><m:mi>k</m:mi></m:math>, en función de <m:math><m:mi>n</m:mi></m:math> y <m:math><m:mi>P</m:mi></m:math>. ¿Cuál de las siguientes expresiones representa correctamente esa longitud?</p>
+    <p>Se usan en total <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> niveles de cajas. El lado de la caja del primer nivel mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi></math> centímetros, y el lado de la caja del último nivel mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mi>P</mi><mn>2</mn></mfrac></math> centímetros. Se sabe que la longitud del lado de las cajas disminuye de manera uniforme desde el nivel 1 hasta el nivel <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math>.</p>
+    <p>La tienda quiere expresar la longitud del lado de la caja que va en el nivel <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math>, en función de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi></math>. ¿Cuál de las siguientes expresiones representa correctamente esa longitud?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mi>P</m:mi>
-          <m:mo>⁢</m:mo>
-          <m:mo>(</m:mo>
-          <m:mn>1</m:mn>
-          <m:mo>−</m:mo>
-          <m:mfrac>
-            <m:mi>k</m:mi>
-            <m:mrow>
-              <m:mn>2</m:mn>
-              <m:mo>(</m:mo>
-              <m:mi>n</m:mi>
-              <m:mo>−</m:mo>
-              <m:mn>1</m:mn>
-              <m:mo>)</m:mo>
-            </m:mrow>
-          </m:mfrac>
-          <m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:math>, esta expresión entrega <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mfrac><m:mn>1</m:mn><m:mrow><m:mn>2</m:mn><m:mo>(</m:mo><m:mi>n</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:mfrac><m:mo>)</m:mo></m:math>, que no es igual a <m:math><m:mi>P</m:mi></m:math>. Por ejemplo, si <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:math>, en el primer nivel resulta <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>6</m:mn></m:mfrac><m:mo>)</m:mo><m:mo>=</m:mo><m:mfrac><m:mn>5</m:mn><m:mn>6</m:mn></m:mfrac><m:mi>P</m:mi></m:math>, pero el enunciado exige <m:math><m:mi>P</m:mi></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>P</mi>
+          <mo>⁢</mo>
+          <mo>(</mo>
+          <mn>1</mn>
+          <mo>−</mo>
+          <mfrac>
+            <mi>k</mi>
+            <mrow>
+              <mn>2</mn>
+              <mo>(</mo>
+              <mi>n</mi>
+              <mo>−</mo>
+              <mn>1</mn>
+              <mo>)</mo>
+            </mrow>
+          </mfrac>
+          <mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><mn>1</mn></math>, esta expresión entrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow></mfrac><mo>)</mo></math>, que no es igual a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>4</mn></math>, en el primer nivel resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mn>6</mn></mfrac><mo>)</mo><mo>=</mo><mfrac><mn>5</mn><mn>6</mn></mfrac><mi>P</mi></math>, pero el enunciado exige <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mi>P</m:mi>
-          <m:mo>⁢</m:mo>
-          <m:mo>(</m:mo>
-          <m:mn>1</m:mn>
-          <m:mo>−</m:mo>
-          <m:mfrac>
-            <m:mrow>
-              <m:mo>(</m:mo>
-              <m:mi>k</m:mi>
-              <m:mo>−</m:mo>
-              <m:mn>1</m:mn>
-              <m:mo>)</m:mo>
-            </m:mrow>
-            <m:mrow>
-              <m:mn>2</m:mn>
-              <m:mo>(</m:mo>
-              <m:mi>n</m:mi>
-              <m:mo>−</m:mo>
-              <m:mn>1</m:mn>
-              <m:mo>)</m:mo>
-            </m:mrow>
-          </m:mfrac>
-          <m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta expresión vale <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mfrac><m:mrow><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow><m:mrow><m:mn>2</m:mn><m:mo>(</m:mo><m:mi>n</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:mfrac><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>P</m:mi></m:math> cuando <m:math><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:math>, y vale <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mfrac><m:mrow><m:mo>(</m:mo><m:mi>n</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow><m:mrow><m:mn>2</m:mn><m:mo>(</m:mo><m:mi>n</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:mfrac><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>)</m:mo><m:mo>=</m:mo><m:mfrac><m:mi>P</m:mi><m:mn>2</m:mn></m:mfrac></m:math> cuando <m:math><m:mi>k</m:mi><m:mo>=</m:mo><m:mi>n</m:mi></m:math>. Además, la disminución por nivel es constante, de <m:math><m:mfrac><m:mi>P</m:mi><m:mrow><m:mn>2</m:mn><m:mo>(</m:mo><m:mi>n</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:mfrac></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>P</mi>
+          <mo>⁢</mo>
+          <mo>(</mo>
+          <mn>1</mn>
+          <mo>−</mo>
+          <mfrac>
+            <mrow>
+              <mo>(</mo>
+              <mi>k</mi>
+              <mo>−</mo>
+              <mn>1</mn>
+              <mo>)</mo>
+            </mrow>
+            <mrow>
+              <mn>2</mn>
+              <mo>(</mo>
+              <mi>n</mi>
+              <mo>−</mo>
+              <mn>1</mn>
+              <mo>)</mo>
+            </mrow>
+          </mfrac>
+          <mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta expresión vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mo>(</mo><mn>1</mn><mo>−</mo><mn>1</mn><mo>)</mo></mrow><mrow><mn>2</mn><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow></mfrac><mo>)</mo><mo>=</mo><mi>P</mi></math> cuando <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><mn>1</mn></math>, y vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow><mrow><mn>2</mn><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow></mfrac><mo>)</mo><mo>=</mo><mi>P</mi><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>)</mo><mo>=</mo><mfrac><mi>P</mi><mn>2</mn></mfrac></math> cuando <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><mi>n</mi></math>. Además, la disminución por nivel es constante, de <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mi>P</mi><mrow><mn>2</mn><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow></mfrac></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mi>P</m:mi>
-          <m:mo>⁢</m:mo>
-          <m:mo>(</m:mo>
-          <m:mn>1</m:mn>
-          <m:mo>−</m:mo>
-          <m:mfrac>
-            <m:mrow>
-              <m:mo>(</m:mo>
-              <m:mi>k</m:mi>
-              <m:mo>−</m:mo>
-              <m:mn>1</m:mn>
-              <m:mo>)</m:mo>
-            </m:mrow>
-            <m:mrow>
-              <m:mn>2</m:mn>
-              <m:mi>n</m:mi>
-            </m:mrow>
-          </m:mfrac>
-          <m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. En el último nivel debe obtenerse <m:math><m:mfrac><m:mi>P</m:mi><m:mn>2</m:mn></m:mfrac></m:math>. Si <m:math><m:mi>k</m:mi><m:mo>=</m:mo><m:mi>n</m:mi></m:math>, esta expresión da <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mfrac><m:mrow><m:mi>n</m:mi><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow><m:mrow><m:mn>2</m:mn><m:mi>n</m:mi></m:mrow></m:mfrac><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>P</m:mi><m:mfrac><m:mrow><m:mi>n</m:mi><m:mo>+</m:mo><m:mn>1</m:mn></m:mrow><m:mrow><m:mn>2</m:mn><m:mi>n</m:mi></m:mrow></m:mfrac></m:math>, que no es igual a <m:math><m:mfrac><m:mi>P</m:mi><m:mn>2</m:mn></m:mfrac></m:math>. Por ejemplo, si <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:math>, en el nivel 4 resulta <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mfrac><m:mn>3</m:mn><m:mn>8</m:mn></m:mfrac><m:mo>)</m:mo><m:mo>=</m:mo><m:mfrac><m:mn>5</m:mn><m:mn>8</m:mn></m:mfrac><m:mi>P</m:mi></m:math>, no <m:math><m:mfrac><m:mi>P</m:mi><m:mn>2</m:mn></m:mfrac></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>P</mi>
+          <mo>⁢</mo>
+          <mo>(</mo>
+          <mn>1</mn>
+          <mo>−</mo>
+          <mfrac>
+            <mrow>
+              <mo>(</mo>
+              <mi>k</mi>
+              <mo>−</mo>
+              <mn>1</mn>
+              <mo>)</mo>
+            </mrow>
+            <mrow>
+              <mn>2</mn>
+              <mi>n</mi>
+            </mrow>
+          </mfrac>
+          <mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. En el último nivel debe obtenerse <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mi>P</mi><mn>2</mn></mfrac></math>. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><mi>n</mi></math>, esta expresión da <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mrow><mn>2</mn><mi>n</mi></mrow></mfrac><mo>)</mo><mo>=</mo><mi>P</mi><mfrac><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mrow><mn>2</mn><mi>n</mi></mrow></mfrac></math>, que no es igual a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mi>P</mi><mn>2</mn></mfrac></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>4</mn></math>, en el nivel 4 resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mn>3</mn><mn>8</mn></mfrac><mo>)</mo><mo>=</mo><mfrac><mn>5</mn><mn>8</mn></mfrac><mi>P</mi></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mi>P</mi><mn>2</mn></mfrac></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mi>P</m:mi>
-          <m:mo>⁢</m:mo>
-          <m:mo>(</m:mo>
-          <m:mn>1</m:mn>
-          <m:mo>−</m:mo>
-          <m:mfrac>
-            <m:mi>k</m:mi>
-            <m:mrow>
-              <m:mn>2</m:mn>
-              <m:mi>n</m:mi>
-            </m:mrow>
-          </m:mfrac>
-          <m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:math>, esta expresión da <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mfrac><m:mn>1</m:mn><m:mrow><m:mn>2</m:mn><m:mi>n</m:mi></m:mrow></m:mfrac><m:mo>)</m:mo></m:math>, que no es igual a <m:math><m:mi>P</m:mi></m:math>. Por ejemplo, si <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:math>, en el primer nivel resulta <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>8</m:mn></m:mfrac><m:mo>)</m:mo><m:mo>=</m:mo><m:mfrac><m:mn>7</m:mn><m:mn>8</m:mn></m:mfrac><m:mi>P</m:mi></m:math>, pero el nivel 1 debe medir exactamente <m:math><m:mi>P</m:mi></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>P</mi>
+          <mo>⁢</mo>
+          <mo>(</mo>
+          <mn>1</mn>
+          <mo>−</mo>
+          <mfrac>
+            <mi>k</mi>
+            <mrow>
+              <mn>2</mn>
+              <mi>n</mi>
+            </mrow>
+          </mfrac>
+          <mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><mn>1</mn></math>, esta expresión da <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mi>n</mi></mrow></mfrac><mo>)</mo></math>, que no es igual a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>4</mn></math>, en el primer nivel resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mn>8</mn></mfrac><mo>)</mo><mo>=</mo><mfrac><mn>7</mn><mn>8</mn></mfrac><mi>P</mi></math>, pero el nivel 1 debe medir exactamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -116,41 +116,41 @@
         <ol>
           <li>
             <p><strong>Paso 1: Reconocer el tipo de variación</strong></p>
-            <p>Como la longitud del lado disminuye de manera uniforme desde el nivel 1 hasta el nivel <m:math><m:mi>n</m:mi></m:math>, las longitudes forman una sucesión aritmética.</p>
+            <p>Como la longitud del lado disminuye de manera uniforme desde el nivel 1 hasta el nivel <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math>, las longitudes forman una sucesión aritmética.</p>
           </li>
           <li>
             <p><strong>Paso 2: Identificar primer y último término</strong></p>
             <p>Primer nivel:</p>
-            <p><m:math><m:mi>a</m:mi><m:msub><m:mi></m:mi><m:mn>1</m:mn></m:msub><m:mo>=</m:mo><m:mi>P</m:mi></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><msub><mi></mi><mn>1</mn></msub><mo>=</mo><mi>P</mi></math></p>
             <p>Último nivel:</p>
-            <p><m:math><m:mi>a</m:mi><m:msub><m:mi></m:mi><m:mi>n</m:mi></m:msub><m:mo>=</m:mo><m:mfrac><m:mi>P</m:mi><m:mn>2</m:mn></m:mfrac></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><msub><mi></mi><mi>n</mi></msub><mo>=</mo><mfrac><mi>P</mi><mn>2</mn></mfrac></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular la disminución constante entre niveles</strong></p>
-            <p>Desde el nivel 1 hasta el nivel <m:math><m:mi>n</m:mi></m:math> hay <m:math><m:mi>n</m:mi><m:mo>−</m:mo><m:mn>1</m:mn></m:math> saltos.</p>
+            <p>Desde el nivel 1 hasta el nivel <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>−</mo><mn>1</mn></math> saltos.</p>
             <p>La disminución total es:</p>
-            <p><m:math><m:mi>P</m:mi><m:mo>−</m:mo><m:mfrac><m:mi>P</m:mi><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mi>P</m:mi><m:mn>2</m:mn></m:mfrac></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>−</mo><mfrac><mi>P</mi><mn>2</mn></mfrac><mo>=</mo><mfrac><mi>P</mi><mn>2</mn></mfrac></math></p>
             <p>Entonces, la disminución en cada salto es:</p>
-            <p><m:math><m:mfrac><m:mrow><m:mfrac><m:mi>P</m:mi><m:mn>2</m:mn></m:mfrac></m:mrow><m:mrow><m:mi>n</m:mi><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mi>P</m:mi><m:mrow><m:mn>2</m:mn><m:mo>(</m:mo><m:mi>n</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:mfrac></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mfrac><mi>P</mi><mn>2</mn></mfrac></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mfrac><mi>P</mi><mrow><mn>2</mn><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow></mfrac></math></p>
           </li>
           <li>
-            <p><strong>Paso 4: Escribir la longitud del nivel <m:math><m:mi>k</m:mi></m:math></strong></p>
-            <p>Para llegar desde el nivel 1 al nivel <m:math><m:mi>k</m:mi></m:math>, se restan <m:math><m:mi>k</m:mi><m:mo>−</m:mo><m:mn>1</m:mn></m:math> disminuciones.</p>
+            <p><strong>Paso 4: Escribir la longitud del nivel <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math></strong></p>
+            <p>Para llegar desde el nivel 1 al nivel <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math>, se restan <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>−</mo><mn>1</mn></math> disminuciones.</p>
             <p>Por tanto:</p>
-            <p><m:math><m:mi>L</m:mi><m:mo>(</m:mo><m:mi>k</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>P</m:mi><m:mo>−</m:mo><m:mrow><m:mo>(</m:mo><m:mi>k</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow><m:mfrac><m:mi>P</m:mi><m:mrow><m:mn>2</m:mn><m:mo>(</m:mo><m:mi>n</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:mfrac></m:math></p>
-            <p>Factorizando <m:math><m:mi>P</m:mi></m:math>:</p>
-            <p><m:math><m:mi>L</m:mi><m:mo>(</m:mo><m:mi>k</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mfrac><m:mrow><m:mi>k</m:mi><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow><m:mrow><m:mn>2</m:mn><m:mo>(</m:mo><m:mi>n</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:mfrac><m:mo>)</m:mo></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>L</mi><mo>(</mo><mi>k</mi><mo>)</mo><mo>=</mo><mi>P</mi><mo>−</mo><mrow><mo>(</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow><mfrac><mi>P</mi><mrow><mn>2</mn><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow></mfrac></math></p>
+            <p>Factorizando <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>L</mi><mo>(</mo><mi>k</mi><mo>)</mo><mo>=</mo><mi>P</mi><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mi>k</mi><mo>−</mo><mn>1</mn></mrow><mrow><mn>2</mn><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow></mfrac><mo>)</mo></math></p>
           </li>
           <li>
             <p><strong>Paso 5: Verificar los extremos</strong></p>
-            <p>Si <m:math><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:math>:</p>
-            <p><m:math><m:mi>L</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mfrac><m:mn>0</m:mn><m:mrow><m:mn>2</m:mn><m:mo>(</m:mo><m:mi>n</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:mfrac><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>P</m:mi></m:math></p>
-            <p>Si <m:math><m:mi>k</m:mi><m:mo>=</m:mo><m:mi>n</m:mi></m:math>:</p>
-            <p><m:math><m:mi>L</m:mi><m:mo>(</m:mo><m:mi>n</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mfrac><m:mrow><m:mi>n</m:mi><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow><m:mrow><m:mn>2</m:mn><m:mo>(</m:mo><m:mi>n</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:mfrac><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>)</m:mo><m:mo>=</m:mo><m:mfrac><m:mi>P</m:mi><m:mn>2</m:mn></m:mfrac></m:math></p>
+            <p>Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><mn>1</mn></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>L</mi><mo>(</mo><mn>1</mn><mo>)</mo><mo>=</mo><mi>P</mi><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mn>0</mn><mrow><mn>2</mn><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow></mfrac><mo>)</mo><mo>=</mo><mi>P</mi></math></p>
+            <p>Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><mi>n</mi></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>L</mi><mo>(</mo><mi>n</mi><mo>)</mo><mo>=</mo><mi>P</mi><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mrow><mn>2</mn><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow></mfrac><mo>)</mo><mo>=</mo><mi>P</mi><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>)</mo><mo>=</mo><mfrac><mi>P</mi><mn>2</mn></mfrac></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La expresión correcta es <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mfrac><m:mrow><m:mi>k</m:mi><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow><m:mrow><m:mn>2</m:mn><m:mo>(</m:mo><m:mi>n</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:mfrac><m:mo>)</m:mo></m:math>, que corresponde a la alternativa B.</p>
+            <p>La expresión correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mi>k</mi><mo>−</mo><mn>1</mn></mrow><mrow><mn>2</mn><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow></mfrac><mo>)</mo></math>, que corresponde a la alternativa B.</p>
           </li>
         </ol>
       </qti-content-body>

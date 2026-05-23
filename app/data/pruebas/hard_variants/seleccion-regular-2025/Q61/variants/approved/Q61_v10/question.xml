@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q61_v10" title="Q61_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q61_v10" title="Q61_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -17,19 +17,19 @@
     <p>Si el marco tiene un largo total de 2,1 m, ¿por cuál de los siguientes números, en mm², se debe multiplicar 2100 mm para obtener el volumen de metal del marco, en mm³?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math><m:mrow><m:mn>80</m:mn><m:mo>·</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mo>(</m:mo><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>·</m:mo><m:mo>(</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>80</mn><mo>·</mo><mn>40</mn><mo>−</mo><mo>(</mo><mn>80</mn><mo>−</mo><mn>3</mn><mo>)</mo><mo>·</mo><mo>(</mo><mn>40</mn><mo>−</mo><mn>3</mn><mo>)</mo></mrow></math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Con espesor uniforme de 3 mm, al pasar del rectángulo exterior al interior se restan 3 mm a la izquierda y 3 mm a la derecha, en total 6 mm al ancho, y también 6 mm al alto. Por eso el rectángulo interior debe medir 74 mm por 34 mm, no 77 mm por 37 mm. Esta expresión no representa el área de metal del marco.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math><m:mrow><m:mn>80</m:mn><m:mo>·</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mo>(</m:mo><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>·</m:mo><m:mo>(</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>80</mn><mo>·</mo><mn>40</mn><mo>−</mo><mo>(</mo><mn>80</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>)</mo><mo>·</mo><mo>(</mo><mn>40</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>)</mo></mrow></math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El volumen se obtiene multiplicando el largo por el área de la sección de metal. El área de metal es área exterior menos área interior. Como el espesor es 3 mm en ambos lados, las dimensiones interiores son 80 − 6 = 74 mm y 40 − 6 = 34 mm. Entonces el número buscado es 80 · 40 − 74 · 34, exactamente la expresión de esta alternativa.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math><m:mrow><m:mn>80</m:mn><m:mo>·</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mo>(</m:mo><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>·</m:mo><m:mo>(</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>80</mn><mo>·</mo><mn>40</mn><mo>−</mo><mo>(</mo><mn>80</mn><mo>−</mo><mn>3</mn><mo>)</mo><mo>·</mo><mo>(</mo><mn>40</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>)</mo></mrow></math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si el espesor es uniforme de 3 mm en todo el contorno, en la medida horizontal se deben descontar 6 mm, no 3 mm, porque hay pared a la izquierda y a la derecha. El interior debe quedar de 74 mm por 34 mm. Esta opción usa 77 mm por 34 mm, así que no corresponde al área interior real.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math><m:mrow><m:mn>80</m:mn><m:mo>·</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mo>(</m:mo><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>·</m:mo><m:mo>(</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>80</mn><mo>·</mo><mn>40</mn><mo>−</mo><mo>(</mo><mn>80</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>)</mo><mo>·</mo><mo>(</mo><mn>40</mn><mo>−</mo><mn>3</mn><mo>)</mo></mrow></math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. En la medida vertical también se deben descontar 6 mm, porque hay 3 mm arriba y 3 mm abajo. Por eso la altura interior correcta es 40 − 6 = 34 mm, no 40 − 3 = 37 mm. Esta expresión usa 74 mm por 37 mm como rectángulo interior, y por eso no entrega el área de metal correcta.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -46,11 +46,11 @@
             <p><strong>Paso 2: Calcular el área del rectángulo exterior</strong></p>
             <p>Las dimensiones exteriores son 80 mm por 40 mm.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>80</m:mn><m:mo>·</m:mo><m:mn>40</m:mn><m:mo>=</m:mo><m:mn>3200</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>80</mn><mo>·</mo><mn>40</mn><mo>=</mo><mn>3200</mn>
+                </mrow>
+              </math>
             </p>
             <p>El área exterior es 3200 mm².</p>
           </li>
@@ -59,41 +59,41 @@
             <p>El espesor es uniforme de 3 mm en todo el contorno.</p>
             <p>En el ancho se descuentan 3 mm del lado izquierdo y 3 mm del lado derecho, o sea 6 mm en total.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>80</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>74</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>80</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>80</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>74</mn>
+                </mrow>
+              </math>
             </p>
             <p>En la altura se descuentan 3 mm arriba y 3 mm abajo, o sea 6 mm en total.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>40</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>34</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>40</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>40</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>34</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, el rectángulo interior mide 74 mm por 34 mm.</p>
           </li>
           <li>
             <p><strong>Paso 4: Calcular el área del hueco interior</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>74</m:mn><m:mo>·</m:mo><m:mn>34</m:mn><m:mo>=</m:mo><m:mn>2516</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>74</mn><mo>·</mo><mn>34</mn><mo>=</mo><mn>2516</mn>
+                </mrow>
+              </math>
             </p>
             <p>El área interior es 2516 mm².</p>
           </li>
           <li>
             <p><strong>Paso 5: Restar para obtener el área de metal</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3200</m:mn><m:mo>−</m:mo><m:mn>2516</m:mn><m:mo>=</m:mo><m:mn>684</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3200</mn><mo>−</mo><mn>2516</mn><mo>=</mo><mn>684</mn>
+                </mrow>
+              </math>
             </p>
             <p>El área de la sección de metal es 684 mm².</p>
           </li>
@@ -101,11 +101,11 @@
             <p><strong>Paso 6: Relacionar con las alternativas</strong></p>
             <p>La expresión que representa esa área es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>80</m:mn><m:mo>·</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mo>(</m:mo><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>·</m:mo><m:mo>(</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>80</mn><mo>·</mo><mn>40</mn><mo>−</mo><mo>(</mo><mn>80</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>)</mo><mo>·</mo><mo>(</mo><mn>40</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>Esa es la alternativa B.</p>
           </li>

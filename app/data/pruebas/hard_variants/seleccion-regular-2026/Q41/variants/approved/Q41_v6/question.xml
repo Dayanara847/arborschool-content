@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q41_v6" title="Q41_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q41_v6" title="Q41_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,20 +13,20 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>Se presenta un muro decorado con 3 paneles rectangulares iguales, colocados uno al lado del otro, de modo que en conjunto forman un gran rectángulo de área 
-      <m:math>
-        <m:mn>360</m:mn>
-        <m:mo> </m:mo>
-        <m:msup>
-          <m:mi>m</m:mi>
-          <m:mn>2</m:mn>
-        </m:msup>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>360</mn>
+        <mo> </mo>
+        <msup>
+          <mi>m</mi>
+          <mn>2</mn>
+        </msup>
+      </math>.
       Se sabe que cada panel individual es un rectángulo cuyo ancho mide
-      <m:math>
-        <m:mn>2</m:mn>
-        <m:mo> </m:mo>
-        <m:mi>m</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>2</mn>
+        <mo> </mo>
+        <mi>m</mi>
+      </math>
       menos que su largo.
       
       
@@ -51,114 +51,114 @@
             <p>Sea <strong>L</strong> el largo de un panel, en metros.</p>
             <p>Como el ancho mide 2 m menos que el largo, el ancho es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>L</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>L</mi>
+                  <mo>−</mo>
+                  <mn>2</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Expresar el área de un panel</strong></p>
             <p>El área de un rectángulo se calcula multiplicando largo por ancho:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>A</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mi>L</m:mi>
-                  <m:mo>×</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mi>L</m:mi>
-                    <m:mo>−</m:mo>
-                    <m:mn>2</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>A</mi>
+                  <mo>=</mo>
+                  <mi>L</mi>
+                  <mo>×</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mi>L</mi>
+                    <mo>−</mo>
+                    <mn>2</mn>
+                    <mo>)</mo>
+                  </mrow>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Usar que hay 3 paneles iguales y el área total es 360 m²</strong></p>
             <p>Como los 3 paneles son iguales, el área total es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mi>L</m:mi>
-                  <m:mo>×</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mi>L</m:mi>
-                    <m:mo>−</m:mo>
-                    <m:mn>2</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mn>360</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn>
+                  <mo>×</mo>
+                  <mi>L</mi>
+                  <mo>×</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mi>L</mi>
+                    <mo>−</mo>
+                    <mn>2</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <mn>360</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Dividir por 3</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>L</m:mi>
-                  <m:mo>×</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mi>L</m:mi>
-                    <m:mo>−</m:mo>
-                    <m:mn>2</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mn>120</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>L</mi>
+                  <mo>×</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mi>L</mi>
+                    <mo>−</mo>
+                    <mn>2</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <mn>120</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 5: Formar la ecuación cuadrática</strong></p>
             <p>Desarrollando el producto:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mi>L</m:mi>
-                    <m:mn>2</m:mn>
-                  </m:msup>
-                  <m:mo>−</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mi>L</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>120</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mi>L</mi>
+                    <mn>2</mn>
+                  </msup>
+                  <mo>−</mo>
+                  <mn>2</mn>
+                  <mi>L</mi>
+                  <mo>=</mo>
+                  <mn>120</mn>
+                </mrow>
+              </math>
             </p>
             <p>Llevando todo a un lado:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mi>L</m:mi>
-                    <m:mn>2</m:mn>
-                  </m:msup>
-                  <m:mo>−</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mi>L</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mn>120</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mi>L</mi>
+                    <mn>2</mn>
+                  </msup>
+                  <mo>−</mo>
+                  <mn>2</mn>
+                  <mi>L</mi>
+                  <mo>−</mo>
+                  <mn>120</mn>
+                  <mo>=</mo>
+                  <mn>0</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
@@ -166,44 +166,44 @@
             <p>Buscamos dos números cuyo producto sea −120 y cuya suma sea −2. Esos números son 10 y −12.</p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mi>L</m:mi>
-                    <m:mo>+</m:mo>
-                    <m:mn>10</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mi>L</m:mi>
-                    <m:mo>−</m:mo>
-                    <m:mn>12</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mn>0</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mrow>
+                    <mo>(</mo>
+                    <mi>L</mi>
+                    <mo>+</mo>
+                    <mn>10</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mrow>
+                    <mo>(</mo>
+                    <mi>L</mi>
+                    <mo>−</mo>
+                    <mn>12</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <mn>0</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, las soluciones son:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>L</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>−10</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>L</mi>
+                  <mo>=</mo>
+                  <mn>−10</mn>
+                </mrow>
+              </math>
               y
-              <m:math>
-                <m:mrow>
-                  <m:mi>L</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>12</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>L</mi>
+                  <mo>=</mo>
+                  <mn>12</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
@@ -211,13 +211,13 @@
             <p>Una medida de largo no puede ser negativa, así que se descarta <strong>−10</strong>.</p>
             <p>Queda:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>L</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>12</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>L</mi>
+                  <mo>=</mo>
+                  <mn>12</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

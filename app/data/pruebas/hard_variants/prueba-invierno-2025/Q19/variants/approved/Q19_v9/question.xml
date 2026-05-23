@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q19_v9" title="Q19_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q19_v9" title="Q19_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceD</qti-value>
@@ -14,17 +14,17 @@
   <qti-item-body>
     <p>
       Se afirma que las expresiones
-      <m:math>
-        <m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup>
-        <m:mo>+</m:mo>
-        <m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup><mn>1</mn><mn>0</mn></msup>
+        <mo>+</mo>
+        <msup><mn>2</mn><mn>3</mn></msup>
+      </math>
       y
-      <m:math>
-        <m:msup><m:mn>1</m:mn><m:mn>1</m:mn></m:msup>
-        <m:mo>+</m:mo>
-        <m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup><mn>1</mn><mn>1</mn></msup>
+        <mo>+</mo>
+        <msup><mn>2</mn><mn>2</mn></msup>
+      </math>
       tienen el mismo valor. ¿Cuál de las siguientes explicaciones <strong>NO</strong> usa correctamente las propiedades de las potencias para analizar esta afirmación?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -32,116 +32,116 @@
       <qti-simple-choice identifier="ChoiceA">
         <p>
           Como
-          <m:math>
-            <m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <msup><mn>1</mn><mn>0</mn></msup>
+          </math>
           es una potencia de exponente cero con base distinta de 0, vale 1, y
-          <m:math>
-            <m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <msup><mn>2</mn><mn>3</mn></msup>
+          </math>
           representa
-          <m:math>
-            <m:mn>2</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>2</m:mn>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>2</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>2</mn>
+          </math>
           , vale 8. Entonces
-          <m:math>
-            <m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <msup><mn>1</mn><mn>0</mn></msup><mo>+</mo><msup><mn>2</mn><mn>3</mn></msup>
+          </math>
           es 9. Por otra parte,
-          <m:math>
-            <m:msup><m:mn>1</m:mn><m:mn>1</m:mn></m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <msup><mn>1</mn><mn>1</mn></msup>
+          </math>
           vale 1 y
-          <m:math>
-            <m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <msup><mn>2</mn><mn>2</mn></msup>
+          </math>
           representa
-          <m:math>
-            <m:mn>2</m:mn><m:mo>×</m:mo><m:mn>2</m:mn>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>2</mn><mo>×</mo><mn>2</mn>
+          </math>
           , que es 4, así que
-          <m:math>
-            <m:msup><m:mn>1</m:mn><m:mn>1</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <msup><mn>1</mn><mn>1</mn></msup><mo>+</mo><msup><mn>2</mn><mn>2</mn></msup>
+          </math>
           es 5. Como 9 no es igual a 5, la afirmación es falsa.
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí usa correctamente las propiedades de las potencias. En efecto, <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>1</m:mn></m:math>, <m:math><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:math>, por lo que la primera suma vale <m:math><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:math>. Además, <m:math><m:msup><m:mn>1</m:mn><m:mn>1</m:mn></m:msup><m:mo>=</m:mo><m:mn>1</m:mn></m:math> y <m:math><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:math>, así que la segunda suma vale <m:math><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:math>. Como <m:math><m:mn>9</m:mn><m:mo>≠</m:mo><m:mn>5</m:mn></m:math>, esta explicación está bien construida y no es la respuesta pedida.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí usa correctamente las propiedades de las potencias. En efecto, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup><mo>=</mo><mn>1</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>8</mn></math>, por lo que la primera suma vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>9</mn></math>. Además, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>1</mn></msup><mo>=</mo><mn>1</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>4</mn></math>, así que la segunda suma vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>5</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn><mo>≠</mo><mn>5</mn></math>, esta explicación está bien construida y no es la respuesta pedida.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
         <p>
           En ambas expresiones se suma una potencia de base 1 con una de base 2. Pero
-          <m:math>
-            <m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <msup><mn>2</mn><mn>3</mn></msup>
+          </math>
           representa
-          <m:math>
-            <m:mn>2</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>2</m:mn>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>2</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>2</mn>
+          </math>
           , que es 8, mientras que
-          <m:math>
-            <m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <msup><mn>2</mn><mn>2</mn></msup>
+          </math>
           representa
-          <m:math>
-            <m:mn>2</m:mn><m:mo>×</m:mo><m:mn>2</m:mn>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>2</mn><mo>×</mo><mn>2</mn>
+          </math>
           , que es 4. Como estas potencias de base 2 tienen valores distintos, las sumas completas no pueden ser iguales.
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación también analiza correctamente la afirmación. Las potencias de base 1 valen ambas <m:math><m:mn>1</m:mn></m:math>, porque <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>1</m:mn></m:math> y <m:math><m:msup><m:mn>1</m:mn><m:mn>1</m:mn></m:msup><m:mo>=</m:mo><m:mn>1</m:mn></m:math>. En cambio, <m:math><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:mn>8</m:mn></m:math> y <m:math><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>4</m:mn></m:math>. Entonces las sumas son <m:math><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:math> y <m:math><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:math>, que no son iguales. Por eso esta opción no corresponde a la explicación que usa mal las propiedades.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación también analiza correctamente la afirmación. Las potencias de base 1 valen ambas <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup><mo>=</mo><mn>1</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>1</mn></msup><mo>=</mo><mn>1</mn></math>. En cambio, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>8</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn></math>. Entonces las sumas son <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>9</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>5</mn></math>, que no son iguales. Por eso esta opción no corresponde a la explicación que usa mal las propiedades.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         <p>
           En la primera expresión,
-          <m:math>
-            <m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <msup><mn>1</mn><mn>0</mn></msup>
+          </math>
           vale 1 porque toda potencia de exponente cero con base distinta de 0 es igual a 1. En la segunda,
-          <m:math>
-            <m:msup><m:mn>1</m:mn><m:mn>1</m:mn></m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <msup><mn>1</mn><mn>1</mn></msup>
+          </math>
           también vale 1. Sin embargo,
-          <m:math>
-            <m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <msup><mn>2</mn><mn>3</mn></msup>
+          </math>
           y
-          <m:math>
-            <m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <msup><mn>2</mn><mn>2</mn></msup>
+          </math>
           representan multiplicaciones reiteradas distintas, por lo que tienen valores diferentes y las sumas no son iguales.
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación es correcta. Se usa bien que toda potencia de exponente cero con base distinta de 0 vale 1, así que <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>1</m:mn></m:math>, y además <m:math><m:msup><m:mn>1</m:mn><m:mn>1</m:mn></m:msup><m:mo>=</m:mo><m:mn>1</m:mn></m:math>. También es cierto que <m:math><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:mn>8</m:mn></m:math> y <m:math><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>4</m:mn></m:math>. Por lo tanto, las expresiones valen <m:math><m:mn>9</m:mn></m:math> y <m:math><m:mn>5</m:mn></m:math>, respectivamente. Como <m:math><m:mn>9</m:mn><m:mo>≠</m:mo><m:mn>5</m:mn></m:math>, esta explicación sí usa correctamente las propiedades.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación es correcta. Se usa bien que toda potencia de exponente cero con base distinta de 0 vale 1, así que <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup><mo>=</mo><mn>1</mn></math>, y además <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>1</mn></msup><mo>=</mo><mn>1</mn></math>. También es cierto que <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>8</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn></math>. Por lo tanto, las expresiones valen <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>, respectivamente. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn><mo>≠</mo><mn>5</mn></math>, esta explicación sí usa correctamente las propiedades.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
         <p>
           Como
-          <m:math>
-            <m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <msup><mn>1</mn><mn>0</mn></msup>
+          </math>
           es 0 (porque cualquier número elevado a 0 da 0) y
-          <m:math>
-            <m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <msup><mn>2</mn><mn>3</mn></msup>
+          </math>
           es igual a
-          <m:math>
-            <m:mn>2</m:mn><m:mo>×</m:mo><m:mn>3</m:mn>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>2</mn><mo>×</mo><mn>3</mn>
+          </math>
           , vale 6. Entonces
-          <m:math>
-            <m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <msup><mn>1</mn><mn>0</mn></msup><mo>+</mo><msup><mn>2</mn><mn>3</mn></msup>
+          </math>
           es 6. Además,
-          <m:math>
-            <m:msup><m:mn>1</m:mn><m:mn>1</m:mn></m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <msup><mn>1</mn><mn>1</mn></msup>
+          </math>
           vale 1 y
-          <m:math>
-            <m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <msup><mn>2</mn><mn>2</mn></msup>
+          </math>
           vale 4, así que la segunda suma es 5. Como 6 y 5 son casi iguales, se puede decir que las dos expresiones tienen el mismo valor.
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">¡Correcto! Esta es la explicación que NO usa correctamente las propiedades de las potencias. Un contraejemplo concreto muestra el error: <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>1</m:mn></m:math>, no <m:math><m:mn>0</m:mn></m:math>, porque toda potencia de exponente cero con base distinta de 0 vale 1. Además, <m:math><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:math>, no <m:math><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:math>. Entonces la primera expresión vale <m:math><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:math> y la segunda vale <m:math><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:math>. Como <m:math><m:mn>9</m:mn><m:mo>≠</m:mo><m:mn>5</m:mn></m:math>, no se puede decir que tengan el mismo valor.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">¡Correcto! Esta es la explicación que NO usa correctamente las propiedades de las potencias. Un contraejemplo concreto muestra el error: <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup><mo>=</mo><mn>1</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math>, porque toda potencia de exponente cero con base distinta de 0 vale 1. Además, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>8</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>6</mn></math>. Entonces la primera expresión vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>9</mn></math> y la segunda vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>5</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn><mo>≠</mo><mn>5</mn></math>, no se puede decir que tengan el mismo valor.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -152,103 +152,103 @@
             <p><strong>Paso 1: Evaluar la primera expresión</strong></p>
             <p>La primera expresión es:</p>
             <p>
-              <m:math>
-                <m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup>
-                <m:mo>+</m:mo>
-                <m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup><mn>1</mn><mn>0</mn></msup>
+                <mo>+</mo>
+                <msup><mn>2</mn><mn>3</mn></msup>
+              </math>
             </p>
             <p>Como la base es distinta de 0, se cumple que toda potencia de exponente cero vale 1. Entonces:</p>
             <p>
-              <m:math>
-                <m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>1</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup><mn>1</mn><mn>0</mn></msup>
+                <mo>=</mo>
+                <mn>1</mn>
+              </math>
             </p>
             <p>Además:</p>
             <p>
-              <m:math>
-                <m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>2</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>2</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>8</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup><mn>2</mn><mn>3</mn></msup>
+                <mo>=</mo>
+                <mn>2</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>2</mn>
+                <mo>=</mo>
+                <mn>8</mn>
+              </math>
             </p>
             <p>Por lo tanto:</p>
             <p>
-              <m:math>
-                <m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup>
-                <m:mo>+</m:mo>
-                <m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>1</m:mn><m:mo>+</m:mo><m:mn>8</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>9</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup><mn>1</mn><mn>0</mn></msup>
+                <mo>+</mo>
+                <msup><mn>2</mn><mn>3</mn></msup>
+                <mo>=</mo>
+                <mn>1</mn><mo>+</mo><mn>8</mn>
+                <mo>=</mo>
+                <mn>9</mn>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Evaluar la segunda expresión</strong></p>
             <p>La segunda expresión es:</p>
             <p>
-              <m:math>
-                <m:msup><m:mn>1</m:mn><m:mn>1</m:mn></m:msup>
-                <m:mo>+</m:mo>
-                <m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup><mn>1</mn><mn>1</mn></msup>
+                <mo>+</mo>
+                <msup><mn>2</mn><mn>2</mn></msup>
+              </math>
             </p>
             <p>Se tiene:</p>
             <p>
-              <m:math>
-                <m:msup><m:mn>1</m:mn><m:mn>1</m:mn></m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>1</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup><mn>1</mn><mn>1</mn></msup>
+                <mo>=</mo>
+                <mn>1</mn>
+              </math>
             </p>
             <p>Y también:</p>
             <p>
-              <m:math>
-                <m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>2</m:mn><m:mo>×</m:mo><m:mn>2</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>4</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup><mn>2</mn><mn>2</mn></msup>
+                <mo>=</mo>
+                <mn>2</mn><mo>×</mo><mn>2</mn>
+                <mo>=</mo>
+                <mn>4</mn>
+              </math>
             </p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:msup><m:mn>1</m:mn><m:mn>1</m:mn></m:msup>
-                <m:mo>+</m:mo>
-                <m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>1</m:mn><m:mo>+</m:mo><m:mn>4</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>5</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup><mn>1</mn><mn>1</mn></msup>
+                <mo>+</mo>
+                <msup><mn>2</mn><mn>2</mn></msup>
+                <mo>=</mo>
+                <mn>1</mn><mo>+</mo><mn>4</mn>
+                <mo>=</mo>
+                <mn>5</mn>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Comparar los valores obtenidos</strong></p>
-            <p>La primera expresión vale <m:math><m:mn>9</m:mn></m:math> y la segunda vale <m:math><m:mn>5</m:mn></m:math>.</p>
+            <p>La primera expresión vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math> y la segunda vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>.</p>
             <p>
-              <m:math>
-                <m:mn>9</m:mn>
-                <m:mo>≠</m:mo>
-                <m:mn>5</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>9</mn>
+                <mo>≠</mo>
+                <mn>5</mn>
+              </math>
             </p>
             <p>Por lo tanto, la afirmación “tienen el mismo valor” es falsa.</p>
           </li>
           <li>
             <p><strong>Paso 4: Identificar qué explicación no usa correctamente las propiedades</strong></p>
-            <p>Las opciones A, B y C usan correctamente que <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>1</m:mn></m:math> y que una potencia representa multiplicación reiterada de la base.</p>
+            <p>Las opciones A, B y C usan correctamente que <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup><mo>=</mo><mn>1</mn></math> y que una potencia representa multiplicación reiterada de la base.</p>
             <p>La opción D usa mal dos ideas:</p>
             <ol>
-              <li>Afirma que <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>0</m:mn></m:math>, pero en realidad vale <m:math><m:mn>1</m:mn></m:math>.</li>
-              <li>Afirma que <m:math><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>3</m:mn></m:math>, pero en realidad es <m:math><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>2</m:mn></m:math>.</li>
+              <li>Afirma que <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup><mo>=</mo><mn>0</mn></math>, pero en realidad vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>.</li>
+              <li>Afirma que <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>2</mn><mo>×</mo><mn>3</mn></math>, pero en realidad es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>2</mn></math>.</li>
             </ol>
           </li>
           <li>

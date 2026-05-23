@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q20_v7" title="Q20_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q20_v7" title="Q20_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -10,63 +10,63 @@
     <p>Se busca un número menor que 10 000 cuyo dígito de las centenas sea 3, su dígito de las unidades sea 7 y que no tenga decenas (es decir, su dígito de las decenas es 0). ¿Cuál de las siguientes expresiones, escritas como suma de potencias de 10, podría corresponder a ese número?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>¿Cuál de las siguientes expresiones representa correctamente la situación descrita?</qti-prompt><qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mn>5</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>3</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>3</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>0</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>7</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>0</m:mn></m:msup>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Esta expresión vale <m:math><m:mrow><m:mn>5</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>3</m:mn></m:msup><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>0</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>1&#160;000</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>100</m:mn><m:mo>+</m:mo><m:mn>0</m:mn><m:mo>·</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>·</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>5&#160;000</m:mn><m:mo>+</m:mo><m:mn>300</m:mn><m:mo>+</m:mo><m:mn>0</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>5&#160;307</m:mn></m:mrow></m:math>. El número <m:math><m:mn>5&#160;307</m:mn></m:math> es menor que <m:math><m:mn>10&#160;000</m:mn></m:math>, tiene centena <m:math><m:mn>3</m:mn></m:math>, decena <m:math><m:mn>0</m:mn></m:math> y unidad <m:math><m:mn>7</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>5</mn><mo>·</mo><msup><mn>10</mn><mn>3</mn></msup>
+            <mo>+</mo>
+            <mn>3</mn><mo>·</mo><msup><mn>10</mn><mn>2</mn></msup>
+            <mo>+</mo>
+            <mn>0</mn><mo>·</mo><msup><mn>10</mn><mn>1</mn></msup>
+            <mo>+</mo>
+            <mn>7</mn><mo>·</mo><msup><mn>10</mn><mn>0</mn></msup>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Esta expresión vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>·</mo><msup><mn>10</mn><mn>3</mn></msup><mo>+</mo><mn>3</mn><mo>·</mo><msup><mn>10</mn><mn>2</mn></msup><mo>+</mo><mn>0</mn><mo>·</mo><msup><mn>10</mn><mn>1</mn></msup><mo>+</mo><mn>7</mn><mo>·</mo><msup><mn>10</mn><mn>0</mn></msup><mo>=</mo><mn>5</mn><mo>·</mo><mn>1&#160;000</mn><mo>+</mo><mn>3</mn><mo>·</mo><mn>100</mn><mo>+</mo><mn>0</mn><mo>·</mo><mn>10</mn><mo>+</mo><mn>7</mn><mo>·</mo><mn>1</mn><mo>=</mo><mn>5&#160;000</mn><mo>+</mo><mn>300</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>5&#160;307</mn></mrow></math>. El número <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;307</mn></math> es menor que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10&#160;000</mn></math>, tiene centena <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, decena <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> y unidad <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mn>3</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>3</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>5</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>0</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>7</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>0</m:mn></m:msup>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión vale <m:math><m:mrow><m:mn>3</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>3</m:mn></m:msup><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>0</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>3&#160;000</m:mn><m:mo>+</m:mo><m:mn>500</m:mn><m:mo>+</m:mo><m:mn>0</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>3&#160;507</m:mn></m:mrow></m:math>. En <m:math><m:mn>3&#160;507</m:mn></m:math>, el dígito de las centenas es <m:math><m:mn>5</m:mn></m:math>, no <m:math><m:mn>3</m:mn></m:math>, por lo tanto no cumple la condición pedida.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>3</mn><mo>·</mo><msup><mn>10</mn><mn>3</mn></msup>
+            <mo>+</mo>
+            <mn>5</mn><mo>·</mo><msup><mn>10</mn><mn>2</mn></msup>
+            <mo>+</mo>
+            <mn>0</mn><mo>·</mo><msup><mn>10</mn><mn>1</mn></msup>
+            <mo>+</mo>
+            <mn>7</mn><mo>·</mo><msup><mn>10</mn><mn>0</mn></msup>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>·</mo><msup><mn>10</mn><mn>3</mn></msup><mo>+</mo><mn>5</mn><mo>·</mo><msup><mn>10</mn><mn>2</mn></msup><mo>+</mo><mn>0</mn><mo>·</mo><msup><mn>10</mn><mn>1</mn></msup><mo>+</mo><mn>7</mn><mo>·</mo><msup><mn>10</mn><mn>0</mn></msup><mo>=</mo><mn>3&#160;000</mn><mo>+</mo><mn>500</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>3&#160;507</mn></mrow></math>. En <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3&#160;507</mn></math>, el dígito de las centenas es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, por lo tanto no cumple la condición pedida.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>5</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>3</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>3</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>7</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>0</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>0</m:mn></m:msup>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión vale <m:math><m:mrow><m:mn>5</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>3</m:mn></m:msup><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup><m:mo>+</m:mo><m:mn>0</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>5&#160;000</m:mn><m:mo>+</m:mo><m:mn>300</m:mn><m:mo>+</m:mo><m:mn>70</m:mn><m:mo>+</m:mo><m:mn>0</m:mn><m:mo>=</m:mo><m:mn>5&#160;370</m:mn></m:mrow></m:math>. En <m:math><m:mn>5&#160;370</m:mn></m:math>, el dígito de las decenas es <m:math><m:mn>7</m:mn></m:math> y el de las unidades es <m:math><m:mn>0</m:mn></m:math>, pero se pide decenas <m:math><m:mn>0</m:mn></m:math> y unidades <m:math><m:mn>7</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>5</mn><mo>·</mo><msup><mn>10</mn><mn>3</mn></msup>
+            <mo>+</mo>
+            <mn>3</mn><mo>·</mo><msup><mn>10</mn><mn>2</mn></msup>
+            <mo>+</mo>
+            <mn>7</mn><mo>·</mo><msup><mn>10</mn><mn>1</mn></msup>
+            <mo>+</mo>
+            <mn>0</mn><mo>·</mo><msup><mn>10</mn><mn>0</mn></msup>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>·</mo><msup><mn>10</mn><mn>3</mn></msup><mo>+</mo><mn>3</mn><mo>·</mo><msup><mn>10</mn><mn>2</mn></msup><mo>+</mo><mn>7</mn><mo>·</mo><msup><mn>10</mn><mn>1</mn></msup><mo>+</mo><mn>0</mn><mo>·</mo><msup><mn>10</mn><mn>0</mn></msup><mo>=</mo><mn>5&#160;000</mn><mo>+</mo><mn>300</mn><mo>+</mo><mn>70</mn><mo>+</mo><mn>0</mn><mo>=</mo><mn>5&#160;370</mn></mrow></math>. En <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;370</mn></math>, el dígito de las decenas es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math> y el de las unidades es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math>, pero se pide decenas <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> y unidades <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>5</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>3</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>0</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>3</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>7</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>0</m:mn></m:msup>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión vale <m:math><m:mrow><m:mn>5</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>3</m:mn></m:msup><m:mo>+</m:mo><m:mn>0</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>5&#160;000</m:mn><m:mo>+</m:mo><m:mn>0</m:mn><m:mo>+</m:mo><m:mn>30</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>5&#160;037</m:mn></m:mrow></m:math>. En <m:math><m:mn>5&#160;037</m:mn></m:math>, el dígito de las centenas es <m:math><m:mn>0</m:mn></m:math> y el de las decenas es <m:math><m:mn>3</m:mn></m:math>, así que no cumple que la centena sea <m:math><m:mn>3</m:mn></m:math> y que no tenga decenas.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>5</mn><mo>·</mo><msup><mn>10</mn><mn>3</mn></msup>
+            <mo>+</mo>
+            <mn>0</mn><mo>·</mo><msup><mn>10</mn><mn>2</mn></msup>
+            <mo>+</mo>
+            <mn>3</mn><mo>·</mo><msup><mn>10</mn><mn>1</mn></msup>
+            <mo>+</mo>
+            <mn>7</mn><mo>·</mo><msup><mn>10</mn><mn>0</mn></msup>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>·</mo><msup><mn>10</mn><mn>3</mn></msup><mo>+</mo><mn>0</mn><mo>·</mo><msup><mn>10</mn><mn>2</mn></msup><mo>+</mo><mn>3</mn><mo>·</mo><msup><mn>10</mn><mn>1</mn></msup><mo>+</mo><mn>7</mn><mo>·</mo><msup><mn>10</mn><mn>0</mn></msup><mo>=</mo><mn>5&#160;000</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>30</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>5&#160;037</mn></mrow></math>. En <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;037</mn></math>, el dígito de las centenas es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> y el de las decenas es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, así que no cumple que la centena sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> y que no tenga decenas.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -84,31 +84,31 @@
           <li>
             <p><strong>Paso 2: Recordar el valor posicional</strong></p>
             <p>Un número de 4 cifras se puede escribir como suma de potencias de 10:</p>
-            <p><m:math><m:mrow><m:mi>m</m:mi><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>3</m:mn></m:msup><m:mo>+</m:mo><m:mi>c</m:mi><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mi>d</m:mi><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup><m:mo>+</m:mo><m:mi>u</m:mi><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>0</m:mn></m:msup></m:mrow></m:math></p>
-            <p>Aquí, <m:math><m:mi>c</m:mi></m:math> es la cifra de las centenas, <m:math><m:mi>d</m:mi></m:math> la de las decenas y <m:math><m:mi>u</m:mi></m:math> la de las unidades.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>m</mi><mo>·</mo><msup><mn>10</mn><mn>3</mn></msup><mo>+</mo><mi>c</mi><mo>·</mo><msup><mn>10</mn><mn>2</mn></msup><mo>+</mo><mi>d</mi><mo>·</mo><msup><mn>10</mn><mn>1</mn></msup><mo>+</mo><mi>u</mi><mo>·</mo><msup><mn>10</mn><mn>0</mn></msup></mrow></math></p>
+            <p>Aquí, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>c</mi></math> es la cifra de las centenas, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi></math> la de las decenas y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>u</mi></math> la de las unidades.</p>
           </li>
           <li>
             <p><strong>Paso 3: Revisar la opción A</strong></p>
-            <p><m:math><m:mrow><m:mn>5</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>3</m:mn></m:msup><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>0</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>·</m:mo><m:msup><m:mn>10</m:mn><m:mn>0</m:mn></m:msup></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>·</mo><msup><mn>10</mn><mn>3</mn></msup><mo>+</mo><mn>3</mn><mo>·</mo><msup><mn>10</mn><mn>2</mn></msup><mo>+</mo><mn>0</mn><mo>·</mo><msup><mn>10</mn><mn>1</mn></msup><mo>+</mo><mn>7</mn><mo>·</mo><msup><mn>10</mn><mn>0</mn></msup></mrow></math></p>
             <p>Calculando:</p>
-            <p><m:math><m:mrow><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>1&#160;000</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>100</m:mn><m:mo>+</m:mo><m:mn>0</m:mn><m:mo>·</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>·</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>5&#160;000</m:mn><m:mo>+</m:mo><m:mn>300</m:mn><m:mo>+</m:mo><m:mn>0</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>5&#160;307</m:mn></m:mrow></m:math></p>
-            <p>El número <m:math><m:mn>5&#160;307</m:mn></m:math> tiene centena <m:math><m:mn>3</m:mn></m:math>, decena <m:math><m:mn>0</m:mn></m:math> y unidad <m:math><m:mn>7</m:mn></m:math>. Además, es menor que <m:math><m:mn>10&#160;000</m:mn></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>·</mo><mn>1&#160;000</mn><mo>+</mo><mn>3</mn><mo>·</mo><mn>100</mn><mo>+</mo><mn>0</mn><mo>·</mo><mn>10</mn><mo>+</mo><mn>7</mn><mo>·</mo><mn>1</mn><mo>=</mo><mn>5&#160;000</mn><mo>+</mo><mn>300</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>5&#160;307</mn></mrow></math></p>
+            <p>El número <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;307</mn></math> tiene centena <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, decena <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> y unidad <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math>. Además, es menor que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10&#160;000</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Comprobar que las demás opciones no sirven</strong></p>
             <p>Opción B:</p>
-            <p><m:math><m:mrow><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>1&#160;000</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>100</m:mn><m:mo>+</m:mo><m:mn>0</m:mn><m:mo>·</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>3&#160;507</m:mn></m:mrow></m:math></p>
-            <p>Su cifra de las centenas es <m:math><m:mn>5</m:mn></m:math>, no <m:math><m:mn>3</m:mn></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>·</mo><mn>1&#160;000</mn><mo>+</mo><mn>5</mn><mo>·</mo><mn>100</mn><mo>+</mo><mn>0</mn><mo>·</mo><mn>10</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>3&#160;507</mn></mrow></math></p>
+            <p>Su cifra de las centenas es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>.</p>
             <p>Opción C:</p>
-            <p><m:math><m:mrow><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>1&#160;000</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>100</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>·</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>0</m:mn><m:mo>=</m:mo><m:mn>5&#160;370</m:mn></m:mrow></m:math></p>
-            <p>Su cifra de las decenas es <m:math><m:mn>7</m:mn></m:math> y la de las unidades es <m:math><m:mn>0</m:mn></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>·</mo><mn>1&#160;000</mn><mo>+</mo><mn>3</mn><mo>·</mo><mn>100</mn><mo>+</mo><mn>7</mn><mo>·</mo><mn>10</mn><mo>+</mo><mn>0</mn><mo>=</mo><mn>5&#160;370</mn></mrow></math></p>
+            <p>Su cifra de las decenas es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math> y la de las unidades es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math>.</p>
             <p>Opción D:</p>
-            <p><m:math><m:mrow><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>1&#160;000</m:mn><m:mo>+</m:mo><m:mn>0</m:mn><m:mo>·</m:mo><m:mn>100</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>5&#160;037</m:mn></m:mrow></m:math></p>
-            <p>Su cifra de las centenas es <m:math><m:mn>0</m:mn></m:math> y la de las decenas es <m:math><m:mn>3</m:mn></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>·</mo><mn>1&#160;000</mn><mo>+</mo><mn>0</mn><mo>·</mo><mn>100</mn><mo>+</mo><mn>3</mn><mo>·</mo><mn>10</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>5&#160;037</mn></mrow></math></p>
+            <p>Su cifra de las centenas es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> y la de las decenas es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La única expresión que representa un número menor que <m:math><m:mn>10&#160;000</m:mn></m:math> con centena <m:math><m:mn>3</m:mn></m:math>, decena <m:math><m:mn>0</m:mn></m:math> y unidad <m:math><m:mn>7</m:mn></m:math> es la <strong>opción A</strong>.</p>
+            <p>La única expresión que representa un número menor que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10&#160;000</mn></math> con centena <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, decena <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> y unidad <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math> es la <strong>opción A</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

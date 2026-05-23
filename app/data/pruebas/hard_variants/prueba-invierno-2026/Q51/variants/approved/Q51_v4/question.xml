@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q51_v4" title="Q51_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q51_v4" title="Q51_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -21,33 +21,33 @@
       
       <qti-simple-choice identifier="ChoiceA">
         <p>
-          <m:math><m:mn>5</m:mn></m:math> unidades a la derecha y 
-          <m:math><m:mn>4</m:mn></m:math> unidades hacia arriba.
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> unidades a la derecha y 
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> unidades hacia arriba.
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Desde <strong>A</strong> hasta <strong>A&apos;</strong>, la coordenada <m:math><m:mi>x</m:mi></m:math> cambia de <m:math><m:mn>-4</m:mn></m:math> a <m:math><m:mn>1</m:mn></m:math>, por lo que <m:math><m:mn>1</m:mn><m:mo>-</m:mo><m:mo>(</m:mo><m:mn>-4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>5</m:mn></m:math> y son <m:math><m:mn>5</m:mn></m:math> unidades a la derecha. Pero la coordenada <m:math><m:mi>y</m:mi></m:math> cambia de <m:math><m:mn>3</m:mn></m:math> a <m:math><m:mn>-1</m:mn></m:math>, por lo que <m:math><m:mn>-1</m:mn><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>-4</m:mn></m:math> y eso corresponde a <m:math><m:mn>4</m:mn></m:math> unidades hacia abajo, no hacia arriba.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Desde <strong>A</strong> hasta <strong>A&apos;</strong>, la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> cambia de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-4</mn></math> a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>, por lo que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>-</mo><mo>(</mo><mn>-4</mn><mo>)</mo><mo>=</mo><mn>5</mn></math> y son <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> unidades a la derecha. Pero la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> cambia de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-1</mn></math>, por lo que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-1</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>-4</mn></math> y eso corresponde a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> unidades hacia abajo, no hacia arriba.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         <p>
-          <m:math><m:mn>5</m:mn></m:math> unidades a la derecha y 
-          <m:math><m:mn>4</m:mn></m:math> unidades hacia abajo.
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> unidades a la derecha y 
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> unidades hacia abajo.
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Desde <strong>A</strong> hasta <strong>A&apos;</strong>, <m:math><m:mn>1</m:mn><m:mo>-</m:mo><m:mo>(</m:mo><m:mn>-4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>5</m:mn></m:math>, así que el segmento se mueve <m:math><m:mn>5</m:mn></m:math> unidades a la derecha. Además, <m:math><m:mn>-1</m:mn><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>-4</m:mn></m:math>, así que se mueve <m:math><m:mn>4</m:mn></m:math> unidades hacia abajo. Se confirma también con <strong>B</strong> y <strong>B&apos;</strong>: <m:math><m:mn>4</m:mn><m:mo>-</m:mo><m:mo>(</m:mo><m:mn>-1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>5</m:mn></m:math> y <m:math><m:mn>1</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>-4</m:mn></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Desde <strong>A</strong> hasta <strong>A&apos;</strong>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>-</mo><mo>(</mo><mn>-4</mn><mo>)</mo><mo>=</mo><mn>5</mn></math>, así que el segmento se mueve <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> unidades a la derecha. Además, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-1</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>-4</mn></math>, así que se mueve <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> unidades hacia abajo. Se confirma también con <strong>B</strong> y <strong>B&apos;</strong>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mo>-</mo><mo>(</mo><mn>-1</mn><mo>)</mo><mo>=</mo><mn>5</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>-</mo><mn>5</mn><mo>=</mo><mn>-4</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         <p>
-          <m:math><m:mn>5</m:mn></m:math> unidades a la izquierda y 
-          <m:math><m:mn>4</m:mn></m:math> unidades hacia abajo.
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> unidades a la izquierda y 
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> unidades hacia abajo.
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La componente vertical sí es hacia abajo porque <m:math><m:mn>-1</m:mn><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>-4</m:mn></m:math>. Sin embargo, la componente horizontal no es hacia la izquierda. Desde <strong>A</strong> hasta <strong>A&apos;</strong>, <m:math><m:mn>1</m:mn><m:mo>-</m:mo><m:mo>(</m:mo><m:mn>-4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>5</m:mn></m:math>, y un cambio de <m:math><m:mn>5</m:mn></m:math> positivo en <m:math><m:mi>x</m:mi></m:math> significa <m:math><m:mn>5</m:mn></m:math> unidades a la derecha, no a la izquierda.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La componente vertical sí es hacia abajo porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-1</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>-4</mn></math>. Sin embargo, la componente horizontal no es hacia la izquierda. Desde <strong>A</strong> hasta <strong>A&apos;</strong>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>-</mo><mo>(</mo><mn>-4</mn><mo>)</mo><mo>=</mo><mn>5</mn></math>, y un cambio de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> positivo en <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> significa <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> unidades a la derecha, no a la izquierda.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         <p>
-          <m:math><m:mn>5</m:mn></m:math> unidades a la izquierda y 
-          <m:math><m:mn>4</m:mn></m:math> unidades hacia arriba.
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> unidades a la izquierda y 
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> unidades hacia arriba.
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Ninguna de las dos direcciones coincide con la traslación. Desde <strong>A</strong> hasta <strong>A&apos;</strong>, <m:math><m:mn>1</m:mn><m:mo>-</m:mo><m:mo>(</m:mo><m:mn>-4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>5</m:mn></m:math>, por lo que son <m:math><m:mn>5</m:mn></m:math> unidades a la derecha. Además, <m:math><m:mn>-1</m:mn><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>-4</m:mn></m:math>, lo que corresponde a <m:math><m:mn>4</m:mn></m:math> unidades hacia abajo. Por eso no puede ser ni a la izquierda ni hacia arriba.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Ninguna de las dos direcciones coincide con la traslación. Desde <strong>A</strong> hasta <strong>A&apos;</strong>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>-</mo><mo>(</mo><mn>-4</mn><mo>)</mo><mo>=</mo><mn>5</mn></math>, por lo que son <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> unidades a la derecha. Además, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-1</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>-4</mn></math>, lo que corresponde a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> unidades hacia abajo. Por eso no puede ser ni a la izquierda ni hacia arriba.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -56,25 +56,25 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar un punto y su imagen</strong></p>
-            <p>El punto <strong>A</strong> está en <m:math><m:mo>(</m:mo><m:mn>-4</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math> y su imagen <strong>A&apos;</strong> está en <m:math><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>-1</m:mn><m:mo>)</m:mo></m:math>.</p>
+            <p>El punto <strong>A</strong> está en <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>-4</mn><mo>,</mo><mn>3</mn><mo>)</mo></math> y su imagen <strong>A&apos;</strong> está en <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>1</mn><mo>,</mo><mn>-1</mn><mo>)</mo></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular el desplazamiento horizontal</strong></p>
-            <p>Restamos las coordenadas en <m:math><m:mi>x</m:mi></m:math>:</p>
-            <p><m:math><m:mn>1</m:mn><m:mo>-</m:mo><m:mo>(</m:mo><m:mn>-4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:math></p>
+            <p>Restamos las coordenadas en <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>-</mo><mo>(</mo><mn>-4</mn><mo>)</mo><mo>=</mo><mn>1</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>5</mn></math></p>
             <p>Como el resultado es positivo, el movimiento es <strong>5 unidades a la derecha</strong>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular el desplazamiento vertical</strong></p>
-            <p>Restamos las coordenadas en <m:math><m:mi>y</m:mi></m:math>:</p>
-            <p><m:math><m:mn>-1</m:mn><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>-4</m:mn></m:math></p>
+            <p>Restamos las coordenadas en <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-1</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>-4</mn></math></p>
             <p>Como el resultado es negativo, el movimiento es <strong>4 unidades hacia abajo</strong>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar con el otro punto</strong></p>
-            <p>El punto <strong>B</strong> está en <m:math><m:mo>(</m:mo><m:mn>-1</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:math> y <strong>B&apos;</strong> en <m:math><m:mo>(</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:math>.</p>
-            <p>Horizontalmente: <m:math><m:mn>4</m:mn><m:mo>-</m:mo><m:mo>(</m:mo><m:mn>-1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>5</m:mn></m:math>.</p>
-            <p>Verticalmente: <m:math><m:mn>1</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>-4</m:mn></m:math>.</p>
+            <p>El punto <strong>B</strong> está en <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>-1</mn><mo>,</mo><mn>5</mn><mo>)</mo></math> y <strong>B&apos;</strong> en <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>4</mn><mo>,</mo><mn>1</mn><mo>)</mo></math>.</p>
+            <p>Horizontalmente: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mo>-</mo><mo>(</mo><mn>-1</mn><mo>)</mo><mo>=</mo><mn>5</mn></math>.</p>
+            <p>Verticalmente: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>-</mo><mn>5</mn><mo>=</mo><mn>-4</mn></math>.</p>
             <p>Se obtiene el mismo vector de traslación, así que el cálculo es consistente.</p>
           </li>
           <li>

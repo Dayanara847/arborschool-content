@@ -29,6 +29,7 @@ from api.utils.validation_io import (
     is_can_sync,
     read_validation_data,
 )
+from app.utils.mathml_normalization import normalize_mathml_namespace_prefixes
 
 router = APIRouter()
 
@@ -124,7 +125,9 @@ async def get_question_detail(
     qti_options = None
 
     if qti_file.exists():
-        qti_xml = qti_file.read_text(encoding="utf-8")
+        qti_xml = normalize_mathml_namespace_prefixes(
+            qti_file.read_text(encoding="utf-8"),
+        )
         parsed = _parse_qti_xml(qti_xml)
         qti_stem = parsed["stem"]
         qti_options = parsed["options"] if parsed["options"] else None

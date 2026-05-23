@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v9" title="Q35_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v9" title="Q35_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -16,26 +16,26 @@
     <p>La novela se vende a precio normal, mientras que el cómic tiene un descuento de un 35 % sobre su precio original.</p>
     <p>La situación se modela con el siguiente sistema de ecuaciones, donde N representa el precio de la novela en pesos:</p>
     <p>
-      <m:math>
-        <m:mi>N</m:mi>
-        <m:mo>=</m:mo>
-        <m:mn>0</m:mn>
-        <m:mo>,</m:mo>
-        <m:mn>55</m:mn>
-        <m:mo>·</m:mo>
-        <m:mn>22&#160;000</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>N</mi>
+        <mo>=</mo>
+        <mn>0</mn>
+        <mo>,</mo>
+        <mn>55</mn>
+        <mo>·</mo>
+        <mn>22&#160;000</mn>
+      </math>
       <br />
-      <m:math>
-        <m:mi>N</m:mi>
-        <m:mo>+</m:mo>
-        <m:mn>0</m:mn>
-        <m:mo>,</m:mo>
-        <m:mn>65</m:mn>
-        <m:mi>C</m:mi>
-        <m:mo>=</m:mo>
-        <m:mn>22&#160;000</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>N</mi>
+        <mo>+</mo>
+        <mn>0</mn>
+        <mo>,</mo>
+        <mn>65</mn>
+        <mi>C</mi>
+        <mo>=</mo>
+        <mn>22&#160;000</mn>
+      </math>
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-prompt>¿Qué representa C en este sistema?</qti-prompt>
@@ -56,32 +56,32 @@
             <p>Si el cómic tiene un descuento de 35 %, entonces se paga el 65 % de su precio original.</p>
             <p>Eso significa que, si <strong>C</strong> fuera el precio original del cómic, su precio rebajado sería:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mn>65</m:mn>
-                  <m:mi>C</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0</mn>
+                  <mo>,</mo>
+                  <mn>65</mn>
+                  <mi>C</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Leer la segunda ecuación del sistema</strong></p>
             <p>La ecuación</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>N</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>0</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mn>65</m:mn>
-                  <m:mi>C</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>22&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>N</mi>
+                  <mo>+</mo>
+                  <mn>0</mn>
+                  <mo>,</mo>
+                  <mn>65</mn>
+                  <mi>C</mi>
+                  <mo>=</mo>
+                  <mn>22&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>indica que al precio normal de la novela se le suma el precio rebajado del cómic.</p>
             <p>Como el término del cómic es <strong>0,65C</strong>, entonces <strong>C</strong> no es el precio rebajado, sino el precio original.</p>
@@ -90,70 +90,70 @@
             <p><strong>Paso 3: Verificarlo con el valor de N</strong></p>
             <p>De la primera ecuación:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>N</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>0</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mn>55</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>22&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>N</mi>
+                  <mo>=</mo>
+                  <mn>0</mn>
+                  <mo>,</mo>
+                  <mn>55</mn>
+                  <mo>×</mo>
+                  <mn>22&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>N</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>12&#160;100</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>N</mi>
+                  <mo>=</mo>
+                  <mn>12&#160;100</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Sustituir en la segunda ecuación</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12&#160;100</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>0</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mn>65</m:mn>
-                  <m:mi>C</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>22&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12&#160;100</mn>
+                  <mo>+</mo>
+                  <mn>0</mn>
+                  <mo>,</mo>
+                  <mn>65</mn>
+                  <mi>C</mi>
+                  <mo>=</mo>
+                  <mn>22&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Restando 12 100 en ambos lados:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mn>65</m:mn>
-                  <m:mi>C</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>22&#160;000</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>12&#160;100</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0</mn>
+                  <mo>,</mo>
+                  <mn>65</mn>
+                  <mi>C</mi>
+                  <mo>=</mo>
+                  <mn>22&#160;000</mn>
+                  <mo>−</mo>
+                  <mn>12&#160;100</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mn>65</m:mn>
-                  <m:mi>C</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>9&#160;900</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0</mn>
+                  <mo>,</mo>
+                  <mn>65</mn>
+                  <mi>C</mi>
+                  <mo>=</mo>
+                  <mn>9&#160;900</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces el precio con descuento del cómic es 9 900 pesos, y ese valor está representado por <strong>0,65C</strong>.</p>
           </li>
@@ -162,32 +162,32 @@
             <p>Si <strong>0,65C</strong> es el precio con descuento, entonces <strong>C</strong> representa el precio original del cómic.</p>
             <p>Incluso, al dividir:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>C</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>9&#160;900</m:mn>
-                    <m:mrow>
-                      <m:mn>0</m:mn>
-                      <m:mo>,</m:mo>
-                      <m:mn>65</m:mn>
-                    </m:mrow>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>C</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>9&#160;900</mn>
+                    <mrow>
+                      <mn>0</mn>
+                      <mo>,</mo>
+                      <mn>65</mn>
+                    </mrow>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>C</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>15&#160;230</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mn>769</m:mn>
-                  <m:mo>...</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>C</mi>
+                  <mo>=</mo>
+                  <mn>15&#160;230</mn>
+                  <mo>,</mo>
+                  <mn>769</mn>
+                  <mo>...</mo>
+                </mrow>
+              </math>
             </p>
             <p>Ese valor corresponde al precio original, no al precio rebajado.</p>
           </li>

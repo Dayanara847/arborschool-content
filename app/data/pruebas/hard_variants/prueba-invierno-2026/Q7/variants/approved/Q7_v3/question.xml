@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v3" title="Q7_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v3" title="Q7_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -10,21 +10,21 @@
     <p>En un frutero hay 12 naranjas y se realiza lo siguiente:</p>
     <ul>
       <li>Después de preparar jugo, en el frutero queda 
-        <m:math>
-          <m:mfrac>
-            <m:mn>2</m:mn>
-            <m:mn>3</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>2</mn>
+            <mn>3</mn>
+          </mfrac>
+        </math>
         del total de naranjas.
       </li>
       <li>Luego, de las naranjas que quedan en el frutero, se usa 
-        <m:math>
-          <m:mfrac>
-            <m:mn>1</m:mn>
-            <m:mn>2</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>1</mn>
+            <mn>2</mn>
+          </mfrac>
+        </math>
         para preparar un postre.
       </li>
       <li>Al final del día, 1 de las naranjas que quedan se pudre y se bota.</li>
@@ -61,66 +61,66 @@
         <ol>
           <li>
             <p><strong>Paso 1: Calcular cuántas naranjas quedan después de preparar jugo</strong></p>
-            <p>Queda <m:math><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:math> del total de 12 naranjas.</p>
+            <p>Queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>3</mn></mfrac></math> del total de 12 naranjas.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mo>×</m:mo>
-                  <m:mn>12</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>8</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mo>×</mo>
+                  <mn>12</mn>
+                  <mo>=</mo>
+                  <mn>8</mn>
+                </mrow>
+              </math>
             </p>
             <p>Después de preparar jugo, quedan 8 naranjas en el frutero.</p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular cuántas naranjas quedan después de preparar el postre</strong></p>
-            <p>Se usa <m:math><m:mfrac><m:mn>1</m:mn><m:mn>2</m:mn></m:mfrac></m:math> de las 8 naranjas que quedan.</p>
+            <p>Se usa <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>2</mn></mfrac></math> de las 8 naranjas que quedan.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mo>×</m:mo>
-                  <m:mn>8</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>4</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mo>×</mo>
+                  <mn>8</mn>
+                  <mo>=</mo>
+                  <mn>4</mn>
+                </mrow>
+              </math>
             </p>
             <p>Eso significa que se usan 4 naranjas para el postre, así que en el frutero quedan:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>8</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>4</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>8</mn>
+                  <mo>−</mo>
+                  <mn>4</mn>
+                  <mo>=</mo>
+                  <mn>4</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Restar la naranja que se pudre y se bota</strong></p>
             <p>Al final del día, 1 de las naranjas que quedan se pudre y se bota.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>4</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>1</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4</mn>
+                  <mo>−</mo>
+                  <mn>1</mn>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

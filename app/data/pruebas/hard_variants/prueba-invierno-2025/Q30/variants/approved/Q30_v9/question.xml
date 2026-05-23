@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q30_v9" title="Q30_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q30_v9" title="Q30_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,17 +13,17 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>En cierto tipo de circuitos eléctricos planos se cumple la siguiente regla: el número de lazos (L) más el número de nodos (N) es igual al número de cables (C) más 2, es decir,
-      <m:math>
-        <m:mrow>
-          <m:mi>L</m:mi>
-          <m:mo>+</m:mo>
-          <m:mi>N</m:mi>
-          <m:mo>=</m:mo>
-          <m:mi>C</m:mi>
-          <m:mo>+</m:mo>
-          <m:mn>2</m:mn>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mi>L</mi>
+          <mo>+</mo>
+          <mi>N</mi>
+          <mo>=</mo>
+          <mi>C</mi>
+          <mo>+</mo>
+          <mn>2</mn>
+        </mrow>
+      </math>.
     </p>
     <p>En un diseño de circuito se sabe que hay 10 lazos y 8 nodos, y que este diseño cumple la regla anterior. ¿Cuántos cables tiene el diseño?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -40,72 +40,72 @@
             <p><strong>Paso 1: Escribir la regla del problema</strong></p>
             <p>La relación entre lazos, nodos y cables es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>L</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mi>N</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mi>C</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>L</mi>
+                  <mo>+</mo>
+                  <mi>N</mi>
+                  <mo>=</mo>
+                  <mi>C</mi>
+                  <mo>+</mo>
+                  <mn>2</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Reemplazar los datos conocidos</strong></p>
             <p>Como hay 10 lazos y 8 nodos, se reemplaza <strong>L = 10</strong> y <strong>N = 8</strong>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>10</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>8</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mi>C</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>10</mn>
+                  <mo>+</mo>
+                  <mn>8</mn>
+                  <mo>=</mo>
+                  <mi>C</mi>
+                  <mo>+</mo>
+                  <mn>2</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Simplificar el lado izquierdo</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>18</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mi>C</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>18</mn>
+                  <mo>=</mo>
+                  <mi>C</mi>
+                  <mo>+</mo>
+                  <mn>2</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Despejar el número de cables</strong></p>
             <p>Restamos 2 a ambos lados de la igualdad:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>18</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mi>C</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>18</mn>
+                  <mo>−</mo>
+                  <mn>2</mn>
+                  <mo>=</mo>
+                  <mi>C</mi>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>16</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mi>C</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>16</mn>
+                  <mo>=</mo>
+                  <mi>C</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

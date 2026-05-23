@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q40_v7" title="Q40_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q40_v7" title="Q40_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,11 +14,11 @@
   <qti-item-body>
     <p>El costo total, en pesos, de un viaje en taxi depende solo de la distancia recorrida x, en kilómetros.</p>
     <p>Este costo se modela mediante la función 
-      <m:math>
-        <m:mi>C</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-        <m:mo>=</m:mo>
-        <m:mn>750</m:mn><m:mi>x</m:mi>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>C</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+        <mo>=</mo>
+        <mn>750</mn><mi>x</mi>
+      </math>,
       donde x es la distancia recorrida, en kilómetros.</p>
     <p>En la siguiente tabla se muestran algunos ejemplos de este modelo:</p>
     <table>
@@ -46,16 +46,16 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-prompt>Según este modelo, ¿cuál de las siguientes afirmaciones describe correctamente el costo del viaje en taxi?</qti-prompt>
       
-      <qti-simple-choice identifier="ChoiceA">Un viaje de 4 km cuesta $3500, porque se cobran $750 por cada kilómetro recorrido.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Con el modelo <m:math><m:mrow><m:mi>C</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>750</m:mn><m:mi>x</m:mi></m:mrow></m:math>, para 4 km se obtiene <m:math><m:mrow><m:mi>C</m:mi><m:mo>(</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>750</m:mn><m:mo>×</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>3000</m:mn></m:mrow></m:math>. Por lo tanto, un viaje de 4 km cuesta $3000 y no $3500.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">Al duplicar la distancia recorrida, el costo del viaje también se duplica y no existe un cobro fijo inicial.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El modelo es <m:math><m:mrow><m:mi>C</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>750</m:mn><m:mi>x</m:mi></m:mrow></m:math>. Si se duplica la distancia, entonces <m:math><m:mrow><m:mi>C</m:mi><m:mo>(</m:mo><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>750</m:mn><m:mo>×</m:mo><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>750</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mi>C</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo></m:mrow></m:math>, así que el costo también se duplica. Además, como la expresión no tiene término fijo sumando, para 0 km se cumple <m:math><m:mrow><m:mi>C</m:mi><m:mo>(</m:mo><m:mn>0</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>750</m:mn><m:mo>×</m:mo><m:mn>0</m:mn><m:mo>=</m:mo><m:mn>0</m:mn></m:mrow></m:math>, por lo que no existe cobro fijo inicial.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">Un viaje de 4 km cuesta $3500, porque se cobran $750 por cada kilómetro recorrido.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Con el modelo <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>750</mn><mi>x</mi></mrow></math>, para 4 km se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>(</mo><mn>4</mn><mo>)</mo><mo>=</mo><mn>750</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>3000</mn></mrow></math>. Por lo tanto, un viaje de 4 km cuesta $3000 y no $3500.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">Al duplicar la distancia recorrida, el costo del viaje también se duplica y no existe un cobro fijo inicial.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El modelo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>750</mn><mi>x</mi></mrow></math>. Si se duplica la distancia, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>(</mo><mrow><mn>2</mn><mi>x</mi></mrow><mo>)</mo><mo>=</mo><mn>750</mn><mo>×</mo><mrow><mn>2</mn><mi>x</mi></mrow><mo>=</mo><mn>2</mn><mo>×</mo><mn>750</mn><mi>x</mi><mo>=</mo><mn>2</mn><mi>C</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>, así que el costo también se duplica. Además, como la expresión no tiene término fijo sumando, para 0 km se cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>(</mo><mn>0</mn><mo>)</mo><mo>=</mo><mn>750</mn><mo>×</mo><mn>0</mn><mo>=</mo><mn>0</mn></mrow></math>, por lo que no existe cobro fijo inicial.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceC">El costo del viaje aumenta $1500 por cada kilómetro recorrido, ya que por 2 km se pagan $1500.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Que 2 km cuesten $1500 significa <m:math><m:mrow><m:mn>1500</m:mn><m:mo>÷</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>750</m:mn></m:mrow></m:math> pesos por kilómetro. Además, entre 2 km y 3 km el costo pasa de $1500 a $2250, y <m:math><m:mrow><m:mn>2250</m:mn><m:mo>−</m:mo><m:mn>1500</m:mn><m:mo>=</m:mo><m:mn>750</m:mn></m:mrow></m:math>. Entonces el aumento es de $750 por cada kilómetro, no de $1500.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">El costo del viaje aumenta $1500 por cada kilómetro recorrido, ya que por 2 km se pagan $1500.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Que 2 km cuesten $1500 significa <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1500</mn><mo>÷</mo><mn>2</mn><mo>=</mo><mn>750</mn></mrow></math> pesos por kilómetro. Además, entre 2 km y 3 km el costo pasa de $1500 a $2250, y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2250</mn><mo>−</mo><mn>1500</mn><mo>=</mo><mn>750</mn></mrow></math>. Entonces el aumento es de $750 por cada kilómetro, no de $1500.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">Un viaje de 0 km tendría un costo de $750, porque siempre se cobra esa cantidad aunque el taxi no se mueva.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Con el modelo <m:math><m:mrow><m:mi>C</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>750</m:mn><m:mi>x</m:mi></m:mrow></m:math>, para 0 km se obtiene <m:math><m:mrow><m:mi>C</m:mi><m:mo>(</m:mo><m:mn>0</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>750</m:mn><m:mo>×</m:mo><m:mn>0</m:mn><m:mo>=</m:mo><m:mn>0</m:mn></m:mrow></m:math>. Por lo tanto, un viaje de 0 km tendría costo $0 y no $750.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">Un viaje de 0 km tendría un costo de $750, porque siempre se cobra esa cantidad aunque el taxi no se mueva.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Con el modelo <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>750</mn><mi>x</mi></mrow></math>, para 0 km se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>(</mo><mn>0</mn><mo>)</mo><mo>=</mo><mn>750</mn><mo>×</mo><mn>0</mn><mo>=</mo><mn>0</mn></mrow></math>. Por lo tanto, un viaje de 0 km tendría costo $0 y no $750.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="FB_NoResponse" outcome-identifier="FEEDBACK" show-hide="show">
       <qti-content-body>
-        <p>No se registró una respuesta. Revisa el modelo <m:math><m:mrow><m:mi>C</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>750</m:mn><m:mi>x</m:mi></m:mrow></m:math> y analiza cómo cambia el costo según la distancia recorrida.</p>
+        <p>No se registró una respuesta. Revisa el modelo <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>750</mn><mi>x</mi></mrow></math> y analiza cómo cambia el costo según la distancia recorrida.</p>
       </qti-content-body>
     </qti-feedback-block>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -66,13 +66,13 @@
             <p><strong>Paso 1: Leer la función del costo</strong></p>
             <p>El modelo dado es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>C</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>750</m:mn><m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>C</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+                  <mo>=</mo>
+                  <mn>750</mn><mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p>Esto significa que el costo se obtiene multiplicando la distancia recorrida por 750.</p>
           </li>
@@ -80,13 +80,13 @@
             <p><strong>Paso 2: Identificar si existe cobro fijo inicial</strong></p>
             <p>Un cobro fijo inicial aparecería como un número sumando, por ejemplo:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>C</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>750</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>500</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>C</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+                  <mo>=</mo>
+                  <mn>750</mn><mi>x</mi><mo>+</mo><mn>500</mn>
+                </mrow>
+              </math>
             </p>
             <p>Pero en este caso no hay ninguna suma. Entonces no existe cobro fijo inicial.</p>
           </li>
@@ -94,27 +94,27 @@
             <p><strong>Paso 3: Verificar qué ocurre al duplicar la distancia</strong></p>
             <p>Si la distancia es x, el costo es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>C</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>750</m:mn><m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>C</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+                  <mo>=</mo>
+                  <mn>750</mn><mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p>Si la distancia se duplica a 2x, el costo es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>C</m:mi><m:mo>(</m:mo><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>750</m:mn><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mn>2</m:mn><m:mo>·</m:mo><m:mn>750</m:mn><m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>2</m:mn><m:mi>C</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>C</mi><mo>(</mo><mrow><mn>2</mn><mi>x</mi></mrow><mo>)</mo>
+                  <mo>=</mo>
+                  <mn>750</mn><mrow><mn>2</mn><mi>x</mi></mrow>
+                  <mo>=</mo>
+                  <mn>2</mn><mo>·</mo><mn>750</mn><mi>x</mi>
+                  <mo>=</mo>
+                  <mn>2</mn><mi>C</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, al duplicar la distancia, el costo también se duplica.</p>
           </li>
@@ -122,36 +122,36 @@
             <p><strong>Paso 4: Revisar las alternativas con cálculos concretos</strong></p>
             <p><em>Opción A:</em> para 4 km,</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>C</m:mi><m:mo>(</m:mo><m:mn>4</m:mn><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>750</m:mn><m:mo>·</m:mo><m:mn>4</m:mn>
-                  <m:mo>=</m:mo><m:mn>3000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>C</mi><mo>(</mo><mn>4</mn><mo>)</mo>
+                  <mo>=</mo>
+                  <mn>750</mn><mo>·</mo><mn>4</mn>
+                  <mo>=</mo><mn>3000</mn>
+                </mrow>
+              </math>
             </p>
             <p>No cuesta $3500, así que es falsa.</p>
             <p><em>Opción C:</em> entre 2 km y 3 km, el costo cambia de 1500 a 2250.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2250</m:mn><m:mo>−</m:mo><m:mn>1500</m:mn>
-                  <m:mo>=</m:mo><m:mn>750</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2250</mn><mo>−</mo><mn>1500</mn>
+                  <mo>=</mo><mn>750</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces el aumento por 1 km es $750, no $1500.</p>
             <p><em>Opción D:</em> para 0 km,</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>C</m:mi><m:mo>(</m:mo><m:mn>0</m:mn><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>750</m:mn><m:mo>·</m:mo><m:mn>0</m:mn>
-                  <m:mo>=</m:mo><m:mn>0</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>C</mi><mo>(</mo><mn>0</mn><mo>)</mo>
+                  <mo>=</mo>
+                  <mn>750</mn><mo>·</mo><mn>0</mn>
+                  <mo>=</mo><mn>0</mn>
+                </mrow>
+              </math>
             </p>
             <p>No cuesta $750, así que es falsa.</p>
           </li>

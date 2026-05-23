@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v12" title="Q18_v12" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v12" title="Q18_v12" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,18 +14,18 @@
   <qti-item-body>
     <p>En una clase se plantea la siguiente situación:</p>
     <p>
-      <m:math>
-        <m:mi>p</m:mi>
-        <m:mo> </m:mo>
-        <m:mtext>es el</m:mtext>
-        <m:mo> </m:mo>
-        <m:mn>40</m:mn>
-        <m:mo>%</m:mo>
-        <m:mo> </m:mo>
-        <m:mtext>de</m:mtext>
-        <m:mo> </m:mo>
-        <m:mi>k</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>p</mi>
+        <mo> </mo>
+        <mtext>es el</mtext>
+        <mo> </mo>
+        <mn>40</mn>
+        <mo>%</mo>
+        <mo> </mo>
+        <mtext>de</mtext>
+        <mo> </mo>
+        <mi>k</mi>
+      </math>
     </p>
     <p>Para calcular el valor de k a partir de p, una profesora propone multiplicar p por un solo número.</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
@@ -44,112 +44,112 @@
         <ol>
           <li>
             <p><strong>Paso 1: Traducir el enunciado a una igualdad</strong></p>
-            <p>“<m:math><m:mi>p</m:mi><m:mo> </m:mo><m:mtext>es el</m:mtext><m:mo> </m:mo><m:mn>40</m:mn><m:mo>%</m:mo><m:mo> </m:mo><m:mtext>de</m:mtext><m:mo> </m:mo><m:mi>k</m:mi></m:math>” significa:</p>
+            <p>“<math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo> </mo><mtext>es el</mtext><mo> </mo><mn>40</mn><mo>%</mo><mo> </mo><mtext>de</mtext><mo> </mo><mi>k</mi></math>” significa:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>p</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,40</m:mn>
-                  <m:mi>k</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>p</mi>
+                  <mo>=</mo>
+                  <mn>0,40</mn>
+                  <mi>k</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
-            <p><strong>Paso 2: Despejar <m:math><m:mi>k</m:mi></m:math></strong></p>
-            <p>Dividimos ambos lados por <m:math><m:mn>0,40</m:mn></m:math>:</p>
+            <p><strong>Paso 2: Despejar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math></strong></p>
+            <p>Dividimos ambos lados por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,40</mn></math>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>k</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mi>p</m:mi>
-                    <m:mn>0,40</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>k</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mi>p</mi>
+                    <mn>0,40</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
-            <p><strong>Paso 3: Calcular el número por el que se multiplica <m:math><m:mi>p</m:mi></m:math></strong></p>
+            <p><strong>Paso 3: Calcular el número por el que se multiplica <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math></strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>0,40</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>100</m:mn>
-                    <m:mn>40</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>2,5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>0,40</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>100</mn>
+                    <mn>40</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>2,5</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>k</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>2,5</m:mn>
-                  <m:mi>p</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>k</mi>
+                  <mo>=</mo>
+                  <mn>2,5</mn>
+                  <mi>p</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar con las alternativas</strong></p>
-            <p>La única propuesta que indica multiplicar <m:math><m:mi>p</m:mi></m:math> por <m:math><m:mn>2,5</m:mn></m:math> es la alternativa B.</p>
+            <p>La única propuesta que indica multiplicar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2,5</mn></math> es la alternativa B.</p>
           </li>
           <li>
             <p><strong>Verificación con un ejemplo</strong></p>
             <p>Si</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>k</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>20</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>k</mi>
+                  <mo>=</mo>
+                  <mn>20</mn>
+                </mrow>
+              </math>
             </p>
             <p>entonces</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>p</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>40</m:mn>
-                  <m:mo>%</m:mo>
-                  <m:mtext> de </m:mtext>
-                  <m:mn>20</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>8</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>p</mi>
+                  <mo>=</mo>
+                  <mn>40</mn>
+                  <mo>%</mo>
+                  <mtext> de </mtext>
+                  <mn>20</mn>
+                  <mo>=</mo>
+                  <mn>8</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Para recuperar <m:math><m:mi>k</m:mi></m:math> desde <m:math><m:mi>p</m:mi></m:math>:</p>
+            <p>Para recuperar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math> desde <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>8</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>2,5</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>20</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>8</mn>
+                  <mo>×</mo>
+                  <mn>2,5</mn>
+                  <mo>=</mo>
+                  <mn>20</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La propuesta correcta es <strong>multiplicar <m:math><m:mi>p</m:mi></m:math> por 2,5</strong>, es decir, la <strong>alternativa B</strong>.</p>
+            <p>La propuesta correcta es <strong>multiplicar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> por 2,5</strong>, es decir, la <strong>alternativa B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

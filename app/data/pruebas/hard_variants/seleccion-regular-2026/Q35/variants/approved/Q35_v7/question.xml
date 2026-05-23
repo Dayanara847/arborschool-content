@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v7" title="Q35_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v7" title="Q35_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -15,24 +15,24 @@
     <p>Una persona compra libros de texto y novelas. Cada libro de texto cuesta $9000 y cada novela $6000. En total compra 11 libros y paga $81 000.</p>
     <p>El siguiente sistema de ecuaciones modela esta situación:</p>
     <div>
-      <m:math>
-        <m:mrow>
-          <m:mrow>
-            <m:mn>9&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>6&#160;000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>81&#160;000</m:mn>
-          </m:mrow>
-          <m:mo>,</m:mo>
-          <m:mrow>
-            <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>11</m:mn>
-          </m:mrow>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mrow>
+            <mn>9&#160;000</mn><mi>x</mi><mo>+</mo><mn>6&#160;000</mn><mi>y</mi><mo>=</mo><mn>81&#160;000</mn>
+          </mrow>
+          <mo>,</mo>
+          <mrow>
+            <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>11</mn>
+          </mrow>
+        </mrow>
+      </math>
     </div>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-prompt>En este modelo, la variable y se define como:</qti-prompt>
-      <qti-simple-choice identifier="ChoiceA">la cantidad de libros de texto comprados<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En la ecuación <m:math><m:mrow><m:mn>9&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>6&#160;000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>81&#160;000</m:mn></m:mrow></m:math>, el valor <m:math><m:mrow><m:mn>9&#160;000</m:mn></m:mrow></m:math> corresponde al precio de cada libro de texto. Por eso, <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math> representa la cantidad de libros de texto comprados. Entonces <m:math><m:mrow><m:mi>y</m:mi></m:mrow></m:math> no puede ser esa cantidad.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">la cantidad de novelas compradas<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En la ecuación <m:math><m:mrow><m:mn>9&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>6&#160;000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>81&#160;000</m:mn></m:mrow></m:math>, el término <m:math><m:mrow><m:mn>6&#160;000</m:mn><m:mi>y</m:mi></m:mrow></m:math> representa el dinero gastado en novelas, porque cada novela cuesta <m:math><m:mrow><m:mn>6&#160;000</m:mn></m:mrow></m:math>. Además, en <m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>11</m:mn></m:mrow></m:math>, las variables representan cantidades de libros. Por lo tanto, <m:math><m:mrow><m:mi>y</m:mi></m:mrow></m:math> es la cantidad de novelas compradas.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">el precio pagado por cada novela<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El precio pagado por cada novela ya aparece en el sistema y es <m:math><m:mrow><m:mn>6&#160;000</m:mn></m:mrow></m:math>. En el término <m:math><m:mrow><m:mn>6&#160;000</m:mn><m:mi>y</m:mi></m:mrow></m:math>, el <m:math><m:mrow><m:mn>6&#160;000</m:mn></m:mrow></m:math> es el precio de una novela y <m:math><m:mrow><m:mi>y</m:mi></m:mrow></m:math> indica cuántas novelas se compran. Por eso <m:math><m:mrow><m:mi>y</m:mi></m:mrow></m:math> no es un precio.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">la cantidad total de libros comprados<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La cantidad total de libros comprados aparece en la ecuación <m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>11</m:mn></m:mrow></m:math> y es <m:math><m:mrow><m:mn>11</m:mn></m:mrow></m:math>. Eso muestra que el total es <m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi></m:mrow></m:math>, no solo <m:math><m:mrow><m:mi>y</m:mi></m:mrow></m:math>. Entonces <m:math><m:mrow><m:mi>y</m:mi></m:mrow></m:math> no representa la cantidad total de libros.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">la cantidad de libros de texto comprados<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En la ecuación <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9&#160;000</mn><mi>x</mi><mo>+</mo><mn>6&#160;000</mn><mi>y</mi><mo>=</mo><mn>81&#160;000</mn></mrow></math>, el valor <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9&#160;000</mn></mrow></math> corresponde al precio de cada libro de texto. Por eso, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math> representa la cantidad de libros de texto comprados. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi></mrow></math> no puede ser esa cantidad.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">la cantidad de novelas compradas<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En la ecuación <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9&#160;000</mn><mi>x</mi><mo>+</mo><mn>6&#160;000</mn><mi>y</mi><mo>=</mo><mn>81&#160;000</mn></mrow></math>, el término <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6&#160;000</mn><mi>y</mi></mrow></math> representa el dinero gastado en novelas, porque cada novela cuesta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6&#160;000</mn></mrow></math>. Además, en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>11</mn></mrow></math>, las variables representan cantidades de libros. Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi></mrow></math> es la cantidad de novelas compradas.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">el precio pagado por cada novela<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El precio pagado por cada novela ya aparece en el sistema y es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6&#160;000</mn></mrow></math>. En el término <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6&#160;000</mn><mi>y</mi></mrow></math>, el <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6&#160;000</mn></mrow></math> es el precio de una novela y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi></mrow></math> indica cuántas novelas se compran. Por eso <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi></mrow></math> no es un precio.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">la cantidad total de libros comprados<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La cantidad total de libros comprados aparece en la ecuación <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>11</mn></mrow></math> y es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>11</mn></mrow></math>. Eso muestra que el total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi></mrow></math>, no solo <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi></mrow></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi></mrow></math> no representa la cantidad total de libros.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -45,19 +45,19 @@
           <li>
             <p><strong>Paso 2: Relacionar los precios con la ecuación de dinero</strong></p>
             <p>La primera ecuación es:</p>
-            <p><m:math><m:mrow><m:mn>9&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>6&#160;000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>81&#160;000</m:mn></m:mrow></m:math></p>
-            <p>El término <m:math><m:mrow><m:mn>9&#160;000</m:mn><m:mi>x</m:mi></m:mrow></m:math> representa el dinero gastado en libros de texto, porque <m:math><m:mrow><m:mn>9&#160;000</m:mn></m:mrow></m:math> es el precio de cada uno.</p>
-            <p>El término <m:math><m:mrow><m:mn>6&#160;000</m:mn><m:mi>y</m:mi></m:mrow></m:math> representa el dinero gastado en novelas, porque <m:math><m:mrow><m:mn>6&#160;000</m:mn></m:mrow></m:math> es el precio de cada novela.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9&#160;000</mn><mi>x</mi><mo>+</mo><mn>6&#160;000</mn><mi>y</mi><mo>=</mo><mn>81&#160;000</mn></mrow></math></p>
+            <p>El término <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9&#160;000</mn><mi>x</mi></mrow></math> representa el dinero gastado en libros de texto, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9&#160;000</mn></mrow></math> es el precio de cada uno.</p>
+            <p>El término <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6&#160;000</mn><mi>y</mi></mrow></math> representa el dinero gastado en novelas, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6&#160;000</mn></mrow></math> es el precio de cada novela.</p>
           </li>
           <li>
             <p><strong>Paso 3: Interpretar la ecuación del total de libros</strong></p>
             <p>La segunda ecuación es:</p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>11</m:mn></m:mrow></m:math></p>
-            <p>Esto indica que <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math> y <m:math><m:mrow><m:mi>y</m:mi></m:mrow></m:math> son cantidades de libros, y que entre ambas suman 11.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>11</mn></mrow></math></p>
+            <p>Esto indica que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi></mrow></math> son cantidades de libros, y que entre ambas suman 11.</p>
           </li>
           <li>
             <p><strong>Paso 4: Concluir qué representa y</strong></p>
-            <p>Como <m:math><m:mrow><m:mi>y</m:mi></m:mrow></m:math> multiplica al precio de una novela, entonces <m:math><m:mrow><m:mi>y</m:mi></m:mrow></m:math> representa la cantidad de novelas compradas.</p>
+            <p>Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi></mrow></math> multiplica al precio de una novela, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi></mrow></math> representa la cantidad de novelas compradas.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

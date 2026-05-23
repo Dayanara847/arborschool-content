@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q43_v3" title="Q43_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q43_v3" title="Q43_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -18,19 +18,19 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        La mayor altura del cohete se alcanza aproximadamente a los <m:math><m:mn>3</m:mn></m:math> segundos.
-      <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En el gráfico el punto más alto de la parábola está aproximadamente en <m:math><m:mn>2</m:mn></m:math> segundos, no en <m:math><m:mn>3</m:mn></m:math> segundos. A los <m:math><m:mn>3</m:mn></m:math> segundos la altura es menor que la máxima.</qti-feedback-inline></qti-simple-choice>
+        La mayor altura del cohete se alcanza aproximadamente a los <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> segundos.
+      <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En el gráfico el punto más alto de la parábola está aproximadamente en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> segundos, no en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> segundos. A los <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> segundos la altura es menor que la máxima.</qti-feedback-inline></qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        La altura del cohete al segundo <m:math><m:mn>1</m:mn></m:math> es igual a la altura al segundo <m:math><m:mn>3</m:mn></m:math>.
-      <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La gráfica es simétrica respecto de la recta vertical <m:math><m:mn>t</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:math>. Como <m:math><m:mn>1</m:mn></m:math> y <m:math><m:mn>3</m:mn></m:math> están a la misma distancia de <m:math><m:mn>2</m:mn></m:math>, las alturas coinciden. Además, en ambos puntos se observa una altura aproximada de <m:math><m:mn>30</m:mn></m:math> metros.</qti-feedback-inline></qti-simple-choice>
+        La altura del cohete al segundo <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> es igual a la altura al segundo <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>.
+      <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La gráfica es simétrica respecto de la recta vertical <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>t</mn><mo>=</mo><mn>2</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> están a la misma distancia de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>, las alturas coinciden. Además, en ambos puntos se observa una altura aproximada de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> metros.</qti-feedback-inline></qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        La altura del cohete al segundo <m:math><m:mn>1</m:mn></m:math> es igual a la altura al segundo <m:math><m:mn>4</m:mn></m:math>.
-      <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. En el gráfico, al segundo <m:math><m:mn>1</m:mn></m:math> la altura es aproximadamente <m:math><m:mn>30</m:mn></m:math> metros, mientras que al segundo <m:math><m:mn>4</m:mn></m:math> la altura es aproximadamente <m:math><m:mn>10</m:mn></m:math> metros. Como <m:math><m:mn>30</m:mn><m:mo>≠</m:mo><m:mn>10</m:mn></m:math>, la afirmación es falsa.</qti-feedback-inline></qti-simple-choice>
+        La altura del cohete al segundo <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> es igual a la altura al segundo <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>.
+      <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. En el gráfico, al segundo <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> la altura es aproximadamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> metros, mientras que al segundo <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> la altura es aproximadamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> metros. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn><mo>≠</mo><mn>10</mn></math>, la afirmación es falsa.</qti-feedback-inline></qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        La altura máxima del cohete es de <m:math><m:mn>50</m:mn></m:math> metros.
-      <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El punto más alto de la curva está aproximadamente en <m:math><m:mn>40</m:mn></m:math> metros. Por lo tanto, la altura máxima no es <m:math><m:mn>50</m:mn></m:math> metros.</qti-feedback-inline></qti-simple-choice>
+        La altura máxima del cohete es de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math> metros.
+      <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El punto más alto de la curva está aproximadamente en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn></math> metros. Por lo tanto, la altura máxima no es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math> metros.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -38,27 +38,27 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar el punto más alto de la gráfica</strong></p>
-            <p>La curva es una parábola que abre hacia abajo, por lo que su altura máxima está en el vértice. En el gráfico, ese punto está aproximadamente en <m:math><m:mn>2</m:mn></m:math> segundos y <m:math><m:mn>40</m:mn></m:math> metros.</p>
+            <p>La curva es una parábola que abre hacia abajo, por lo que su altura máxima está en el vértice. En el gráfico, ese punto está aproximadamente en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> segundos y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn></math> metros.</p>
           </li>
           <li>
             <p><strong>Paso 2: Revisar la alternativa A</strong></p>
-            <p>La alternativa A afirma que la mayor altura se alcanza a los <m:math><m:mn>3</m:mn></m:math> segundos. Esto es falso, porque la mayor altura se alcanza aproximadamente a los <m:math><m:mn>2</m:mn></m:math> segundos.</p>
+            <p>La alternativa A afirma que la mayor altura se alcanza a los <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> segundos. Esto es falso, porque la mayor altura se alcanza aproximadamente a los <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> segundos.</p>
           </li>
           <li>
             <p><strong>Paso 3: Revisar la alternativa B</strong></p>
-            <p>La gráfica es simétrica respecto de <m:math><m:mn>t</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:math>. Los tiempos <m:math><m:mn>1</m:mn></m:math> y <m:math><m:mn>3</m:mn></m:math> están a una unidad de distancia de <m:math><m:mn>2</m:mn></m:math>, por lo que tienen la misma altura. En el dibujo ambas son aproximadamente <m:math><m:mn>30</m:mn></m:math> metros. Entonces esta afirmación es verdadera.</p>
+            <p>La gráfica es simétrica respecto de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>t</mn><mo>=</mo><mn>2</mn></math>. Los tiempos <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> están a una unidad de distancia de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>, por lo que tienen la misma altura. En el dibujo ambas son aproximadamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> metros. Entonces esta afirmación es verdadera.</p>
           </li>
           <li>
             <p><strong>Paso 4: Revisar la alternativa C</strong></p>
-            <p>Al segundo <m:math><m:mn>1</m:mn></m:math> la altura es aproximadamente <m:math><m:mn>30</m:mn></m:math> metros, y al segundo <m:math><m:mn>4</m:mn></m:math> la altura es aproximadamente <m:math><m:mn>10</m:mn></m:math> metros. Como esos valores no son iguales, la alternativa C es falsa.</p>
+            <p>Al segundo <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> la altura es aproximadamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> metros, y al segundo <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> la altura es aproximadamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> metros. Como esos valores no son iguales, la alternativa C es falsa.</p>
           </li>
           <li>
             <p><strong>Paso 5: Revisar la alternativa D</strong></p>
-            <p>La altura máxima observada en la gráfica es aproximadamente <m:math><m:mn>40</m:mn></m:math> metros, no <m:math><m:mn>50</m:mn></m:math> metros. Por eso la alternativa D es falsa.</p>
+            <p>La altura máxima observada en la gráfica es aproximadamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn></math> metros, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math> metros. Por eso la alternativa D es falsa.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La afirmación verdadera es: la altura del cohete al segundo <m:math><m:mn>1</m:mn></m:math> es igual a la altura al segundo <m:math><m:mn>3</m:mn></m:math>. La respuesta correcta es la alternativa B.</p>
+            <p>La afirmación verdadera es: la altura del cohete al segundo <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> es igual a la altura al segundo <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>. La respuesta correcta es la alternativa B.</p>
           </li>
         </ol>
       </qti-content-body>

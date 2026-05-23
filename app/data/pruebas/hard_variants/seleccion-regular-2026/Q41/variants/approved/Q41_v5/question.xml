@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q41_v5" title="Q41_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q41_v5" title="Q41_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,14 +13,14 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>
-      Se describe un complejo deportivo formado por 2 canchas rectangulares idénticas, colocadas lado a lado, de modo que en conjunto forman un solo rectángulo. Se sabe que este gran rectángulo tiene un área de <m:math><m:mn>504</m:mn></m:math> m^2 y que, en cada cancha individual, el ancho mide <m:math><m:mn>4</m:mn></m:math> m menos que el largo.
+      Se describe un complejo deportivo formado por 2 canchas rectangulares idénticas, colocadas lado a lado, de modo que en conjunto forman un solo rectángulo. Se sabe que este gran rectángulo tiene un área de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>504</mn></math> m^2 y que, en cada cancha individual, el ancho mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> m menos que el largo.
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-prompt>¿Cuánto mide el largo de cada cancha?</qti-prompt>
-      <qti-simple-choice identifier="ChoiceA">14 m<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si el largo fuera <m:math><m:mn>14</m:mn></m:math> m, entonces el ancho sería <m:math><m:mn>14</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>10</m:mn></m:math> m. El área de una cancha sería <m:math><m:mn>14</m:mn><m:mo>×</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>140</m:mn></m:math> m², y el área de las 2 canchas sería <m:math><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>140</m:mn><m:mo>=</m:mo><m:mn>280</m:mn></m:math> m², que no es <m:math><m:mn>504</m:mn></m:math> m².</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">18 m<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si el largo mide <m:math><m:mn>18</m:mn></m:math> m, entonces el ancho mide <m:math><m:mn>18</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>14</m:mn></m:math> m. El área de una cancha es <m:math><m:mn>18</m:mn><m:mo>×</m:mo><m:mn>14</m:mn><m:mo>=</m:mo><m:mn>252</m:mn></m:math> m², y como son 2 canchas, el área total es <m:math><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>252</m:mn><m:mo>=</m:mo><m:mn>504</m:mn></m:math> m². Coincide exactamente con el enunciado.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">16 m<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si el largo fuera <m:math><m:mn>16</m:mn></m:math> m, entonces el ancho sería <m:math><m:mn>16</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:math> m. El área de una cancha sería <m:math><m:mn>16</m:mn><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>192</m:mn></m:math> m², y el área de las 2 canchas sería <m:math><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>192</m:mn><m:mo>=</m:mo><m:mn>384</m:mn></m:math> m², que no es <m:math><m:mn>504</m:mn></m:math> m².</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">24 m<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si el largo fuera <m:math><m:mn>24</m:mn></m:math> m, entonces el ancho sería <m:math><m:mn>24</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:math> m. El área de una cancha sería <m:math><m:mn>24</m:mn><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>480</m:mn></m:math> m², y el área de las 2 canchas sería <m:math><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>480</m:mn><m:mo>=</m:mo><m:mn>960</m:mn></m:math> m², que no es <m:math><m:mn>504</m:mn></m:math> m².</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">14 m<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si el largo fuera <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>14</mn></math> m, entonces el ancho sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>14</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>10</mn></math> m. El área de una cancha sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>14</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>140</mn></math> m², y el área de las 2 canchas sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>×</mo><mn>140</mn><mo>=</mo><mn>280</mn></math> m², que no es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>504</mn></math> m².</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">18 m<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si el largo mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn></math> m, entonces el ancho mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>14</mn></math> m. El área de una cancha es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn><mo>×</mo><mn>14</mn><mo>=</mo><mn>252</mn></math> m², y como son 2 canchas, el área total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>×</mo><mn>252</mn><mo>=</mo><mn>504</mn></math> m². Coincide exactamente con el enunciado.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">16 m<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si el largo fuera <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>16</mn></math> m, entonces el ancho sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>16</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>12</mn></math> m. El área de una cancha sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>16</mn><mo>×</mo><mn>12</mn><mo>=</mo><mn>192</mn></math> m², y el área de las 2 canchas sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>×</mo><mn>192</mn><mo>=</mo><mn>384</mn></math> m², que no es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>504</mn></math> m².</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">24 m<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si el largo fuera <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>24</mn></math> m, entonces el ancho sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>24</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>20</mn></math> m. El área de una cancha sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>24</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>480</mn></math> m², y el área de las 2 canchas sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>×</mo><mn>480</mn><mo>=</mo><mn>960</mn></math> m², que no es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>504</mn></math> m².</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -28,68 +28,68 @@
         <ol>
           <li>
             <p><strong>Paso 1: Hallar el área de cada cancha</strong></p>
-            <p>Como el complejo está formado por 2 canchas idénticas y el área total es <m:math><m:mn>504</m:mn></m:math> m², el área de una cancha es:</p>
-            <p><m:math>
-              <m:mn>504</m:mn><m:mo>÷</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>252</m:mn>
-            </m:math> m²</p>
+            <p>Como el complejo está formado por 2 canchas idénticas y el área total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>504</mn></math> m², el área de una cancha es:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mn>504</mn><mo>÷</mo><mn>2</mn><mo>=</mo><mn>252</mn>
+            </math> m²</p>
           </li>
           <li>
             <p><strong>Paso 2: Representar largo y ancho</strong></p>
-            <p>Sea <m:math><m:mi>l</m:mi></m:math> el largo de una cancha.</p>
-            <p>Entonces el ancho mide <m:math><m:mi>l</m:mi><m:mo>−</m:mo><m:mn>4</m:mn></m:math>.</p>
+            <p>Sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>l</mi></math> el largo de una cancha.</p>
+            <p>Entonces el ancho mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>l</mi><mo>−</mo><mn>4</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Plantear la ecuación del área</strong></p>
             <p>Área de una cancha:</p>
-            <p><m:math>
-              <m:mi>l</m:mi><m:mo>×</m:mo><m:mfenced><m:mi>l</m:mi><m:mo>−</m:mo><m:mn>4</m:mn></m:mfenced>
-            </m:math></p>
-            <p>Como esa área vale <m:math><m:mn>252</m:mn></m:math>, se cumple:</p>
-            <p><m:math>
-              <m:mi>l</m:mi><m:mo>×</m:mo><m:mrow><m:mo>(</m:mo><m:mi>l</m:mi><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>252</m:mn>
-            </m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mi>l</mi><mo>×</mo><mfenced><mi>l</mi><mo>−</mo><mn>4</mn></mfenced>
+            </math></p>
+            <p>Como esa área vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>252</mn></math>, se cumple:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mi>l</mi><mo>×</mo><mrow><mo>(</mo><mi>l</mi><mo>−</mo><mn>4</mn><mo>)</mo></mrow><mo>=</mo><mn>252</mn>
+            </math></p>
           </li>
           <li>
             <p><strong>Paso 4: Probar las alternativas</strong></p>
             <p><em>Opción A: 14 m</em></p>
-            <p><m:math>
-              <m:mn>14</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>10</m:mn>
-            </m:math></p>
-            <p><m:math>
-              <m:mn>14</m:mn><m:mo>×</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>140</m:mn>
-            </m:math></p>
-            <p>No sirve, porque <m:math><m:mn>140</m:mn><m:mo>≠</m:mo><m:mn>252</m:mn></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mn>14</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>10</mn>
+            </math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mn>14</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>140</mn>
+            </math></p>
+            <p>No sirve, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>140</mn><mo>≠</mo><mn>252</mn></math>.</p>
 
             <p><em>Opción B: 18 m</em></p>
-            <p><m:math>
-              <m:mn>18</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>14</m:mn>
-            </m:math></p>
-            <p><m:math>
-              <m:mn>18</m:mn><m:mo>×</m:mo><m:mn>14</m:mn><m:mo>=</m:mo><m:mn>252</m:mn>
-            </m:math></p>
-            <p>Sí sirve, porque el área de una cancha es <m:math><m:mn>252</m:mn></m:math> m².</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mn>18</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>14</mn>
+            </math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mn>18</mn><mo>×</mo><mn>14</mn><mo>=</mo><mn>252</mn>
+            </math></p>
+            <p>Sí sirve, porque el área de una cancha es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>252</mn></math> m².</p>
 
             <p><em>Opción C: 16 m</em></p>
-            <p><m:math>
-              <m:mn>16</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>12</m:mn>
-            </m:math></p>
-            <p><m:math>
-              <m:mn>16</m:mn><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>192</m:mn>
-            </m:math></p>
-            <p>No sirve, porque <m:math><m:mn>192</m:mn><m:mo>≠</m:mo><m:mn>252</m:mn></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mn>16</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>12</mn>
+            </math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mn>16</mn><mo>×</mo><mn>12</mn><mo>=</mo><mn>192</mn>
+            </math></p>
+            <p>No sirve, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>192</mn><mo>≠</mo><mn>252</mn></math>.</p>
 
             <p><em>Opción D: 24 m</em></p>
-            <p><m:math>
-              <m:mn>24</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>20</m:mn>
-            </m:math></p>
-            <p><m:math>
-              <m:mn>24</m:mn><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>480</m:mn>
-            </m:math></p>
-            <p>No sirve, porque <m:math><m:mn>480</m:mn><m:mo>≠</m:mo><m:mn>252</m:mn></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mn>24</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>20</mn>
+            </math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mn>24</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>480</mn>
+            </math></p>
+            <p>No sirve, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>480</mn><mo>≠</mo><mn>252</mn></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El largo de cada cancha es <strong>18 m</strong>, porque con ese valor el ancho es <m:math><m:mn>14</m:mn></m:math> m y el área de una cancha es <m:math><m:mn>18</m:mn><m:mo>×</m:mo><m:mn>14</m:mn><m:mo>=</m:mo><m:mn>252</m:mn></m:math> m². Entonces el área total de las 2 canchas es <m:math><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>252</m:mn><m:mo>=</m:mo><m:mn>504</m:mn></m:math> m².</p>
+            <p>El largo de cada cancha es <strong>18 m</strong>, porque con ese valor el ancho es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>14</mn></math> m y el área de una cancha es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn><mo>×</mo><mn>14</mn><mo>=</mo><mn>252</mn></math> m². Entonces el área total de las 2 canchas es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>×</mo><mn>252</mn><mo>=</mo><mn>504</mn></math> m².</p>
           </li>
         </ol>
       </qti-content-body>

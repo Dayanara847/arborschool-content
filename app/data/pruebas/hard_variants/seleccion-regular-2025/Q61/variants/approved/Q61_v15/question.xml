@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q61_v15" title="Q61_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q61_v15" title="Q61_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -18,117 +18,117 @@
       
       <qti-simple-choice identifier="ChoiceA">
         <p>Primero se calcula el área del rectángulo exterior de la sección, 
-          <m:math>
-            <m:mrow>
-              <m:mn>80</m:mn><m:mo>·</m:mo><m:mn>40</m:mn>
-            </m:mrow>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mn>80</mn><mo>·</mo><mn>40</mn>
+            </mrow>
+          </math>.
           Luego se calcula el área del rectángulo interior restando el espesor una sola vez en cada dimensión, usando 
-          <m:math>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mo>(</mo><mn>80</mn><mo>−</mo><mn>3</mn><mo>)</mo>
+            </mrow>
+          </math>
           y 
-          <m:math>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-          </m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mo>(</mo><mn>40</mn><mo>−</mo><mn>3</mn><mo>)</mo>
+            </mrow>
+          </math>,
           de modo que se obtiene 
-          <m:math>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>·</m:mo><m:mo>(</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mo>(</mo><mn>80</mn><mo>−</mo><mn>3</mn><mo>)</mo><mo>·</mo><mo>(</mo><mn>40</mn><mo>−</mo><mn>3</mn><mo>)</mo>
+            </mrow>
+          </math>.
           Finalmente, se resta esta área interior a la exterior y el resultado se multiplica por el largo del perfil, medido en mm.</p>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Con este procedimiento el área interior sería <m:math><m:mrow><m:mo>(</m:mo><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>·</m:mo><m:mo>(</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>77</m:mn><m:mo>·</m:mo><m:mn>37</m:mn><m:mo>=</m:mo><m:mn>2&#160;849</m:mn></m:mrow></m:math> mm². Entonces el área de acero sería <m:math><m:mrow><m:mn>80</m:mn><m:mo>·</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>2&#160;849</m:mn><m:mo>=</m:mo><m:mn>3&#160;200</m:mn><m:mo>−</m:mo><m:mn>2&#160;849</m:mn><m:mo>=</m:mo><m:mn>351</m:mn></m:mrow></m:math> mm². Pero el espesor de 3 mm está en ambos lados de cada dimensión, por lo que el rectángulo interior correcto mide <m:math><m:mrow><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>74</m:mn></m:mrow></m:math> mm y <m:math><m:mrow><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>34</m:mn></m:mrow></m:math> mm.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Con este procedimiento el área interior sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>80</mn><mo>−</mo><mn>3</mn><mo>)</mo><mo>·</mo><mo>(</mo><mn>40</mn><mo>−</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>77</mn><mo>·</mo><mn>37</mn><mo>=</mo><mn>2&#160;849</mn></mrow></math> mm². Entonces el área de acero sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>80</mn><mo>·</mo><mn>40</mn><mo>−</mo><mn>2&#160;849</mn><mo>=</mo><mn>3&#160;200</mn><mo>−</mo><mn>2&#160;849</mn><mo>=</mo><mn>351</mn></mrow></math> mm². Pero el espesor de 3 mm está en ambos lados de cada dimensión, por lo que el rectángulo interior correcto mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>80</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>74</mn></mrow></math> mm y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>34</mn></mrow></math> mm.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         <p>Primero se calcula el área del rectángulo exterior de la sección, 
-          <m:math>
-            <m:mrow>
-              <m:mn>80</m:mn><m:mo>·</m:mo><m:mn>40</m:mn>
-            </m:mrow>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mn>80</mn><mo>·</mo><mn>40</mn>
+            </mrow>
+          </math>.
           Luego se calcula el área del rectángulo interior restando dos veces el espesor a cada dimensión, usando 
-          <m:math>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mo>(</mo><mn>80</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>)</mo>
+            </mrow>
+          </math>
           y 
-          <m:math>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-          </m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mo>(</mo><mn>40</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>)</mo>
+            </mrow>
+          </math>,
           de modo que se obtiene 
-          <m:math>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>·</m:mo><m:mo>(</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mo>(</mo><mn>80</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>)</mo><mo>·</mo><mo>(</mo><mn>40</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>)</mo>
+            </mrow>
+          </math>.
           Finalmente, se resta esta área interior a la exterior y ese resultado se multiplica por el largo del perfil, medido en mm.</p>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El rectángulo exterior tiene área <m:math><m:mrow><m:mn>80</m:mn><m:mo>·</m:mo><m:mn>40</m:mn><m:mo>=</m:mo><m:mn>3&#160;200</m:mn></m:mrow></m:math> mm². Como el espesor de 3 mm aparece a la izquierda y a la derecha, y también arriba y abajo, las dimensiones interiores son <m:math><m:mrow><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>74</m:mn></m:mrow></m:math> mm y <m:math><m:mrow><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>34</m:mn></m:mrow></m:math> mm. Entonces el área interior es <m:math><m:mrow><m:mn>74</m:mn><m:mo>·</m:mo><m:mn>34</m:mn><m:mo>=</m:mo><m:mn>2&#160;516</m:mn></m:mrow></m:math> mm² y el número que multiplica al largo es <m:math><m:mrow><m:mn>3&#160;200</m:mn><m:mo>−</m:mo><m:mn>2&#160;516</m:mn><m:mo>=</m:mo><m:mn>684</m:mn></m:mrow></m:math> mm².</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El rectángulo exterior tiene área <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>80</mn><mo>·</mo><mn>40</mn><mo>=</mo><mn>3&#160;200</mn></mrow></math> mm². Como el espesor de 3 mm aparece a la izquierda y a la derecha, y también arriba y abajo, las dimensiones interiores son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>80</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>74</mn></mrow></math> mm y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>34</mn></mrow></math> mm. Entonces el área interior es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>74</mn><mo>·</mo><mn>34</mn><mo>=</mo><mn>2&#160;516</mn></mrow></math> mm² y el número que multiplica al largo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3&#160;200</mn><mo>−</mo><mn>2&#160;516</mn><mo>=</mo><mn>684</mn></mrow></math> mm².</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         <p>Primero se calcula el área del rectángulo exterior de la sección, 
-          <m:math>
-            <m:mrow>
-              <m:mn>80</m:mn><m:mo>·</m:mo><m:mn>40</m:mn>
-            </m:mrow>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mn>80</mn><mo>·</mo><mn>40</mn>
+            </mrow>
+          </math>.
           Luego se calcula el área del rectángulo interior restando el espesor solo una vez en el ancho y dos veces en el alto, usando 
-          <m:math>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mo>(</mo><mn>80</mn><mo>−</mo><mn>3</mn><mo>)</mo>
+            </mrow>
+          </math>
           y 
-          <m:math>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-          </m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mo>(</mo><mn>40</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>)</mo>
+            </mrow>
+          </math>,
           de modo que se obtiene 
-          <m:math>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>·</m:mo><m:mo>(</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mo>(</mo><mn>80</mn><mo>−</mo><mn>3</mn><mo>)</mo><mo>·</mo><mo>(</mo><mn>40</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>)</mo>
+            </mrow>
+          </math>.
           Finalmente, se resta esta área interior a la exterior y el resultado se multiplica por el largo del perfil, medido en mm.</p>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Con este procedimiento el área interior sería <m:math><m:mrow><m:mo>(</m:mo><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>·</m:mo><m:mo>(</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>77</m:mn><m:mo>·</m:mo><m:mn>34</m:mn><m:mo>=</m:mo><m:mn>2&#160;618</m:mn></m:mrow></m:math> mm². Entonces el área de acero sería <m:math><m:mrow><m:mn>3&#160;200</m:mn><m:mo>−</m:mo><m:mn>2&#160;618</m:mn><m:mo>=</m:mo><m:mn>582</m:mn></m:mrow></m:math> mm². Sin embargo, en el ancho también hay espesor a ambos lados, por lo que el ancho interior correcto es <m:math><m:mrow><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>74</m:mn></m:mrow></m:math> mm, no 77 mm.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Con este procedimiento el área interior sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>80</mn><mo>−</mo><mn>3</mn><mo>)</mo><mo>·</mo><mo>(</mo><mn>40</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>77</mn><mo>·</mo><mn>34</mn><mo>=</mo><mn>2&#160;618</mn></mrow></math> mm². Entonces el área de acero sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3&#160;200</mn><mo>−</mo><mn>2&#160;618</mn><mo>=</mo><mn>582</mn></mrow></math> mm². Sin embargo, en el ancho también hay espesor a ambos lados, por lo que el ancho interior correcto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>80</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>74</mn></mrow></math> mm, no 77 mm.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         <p>Primero se calcula el área del rectángulo exterior de la sección, 
-          <m:math>
-            <m:mrow>
-              <m:mn>80</m:mn><m:mo>·</m:mo><m:mn>40</m:mn>
-            </m:mrow>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mn>80</mn><mo>·</mo><mn>40</mn>
+            </mrow>
+          </math>.
           Luego se calcula el área del rectángulo interior restando dos veces el espesor en el ancho y solo una vez en el alto, usando 
-          <m:math>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mo>(</mo><mn>80</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>)</mo>
+            </mrow>
+          </math>
           y 
-          <m:math>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-          </m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mo>(</mo><mn>40</mn><mo>−</mo><mn>3</mn><mo>)</mo>
+            </mrow>
+          </math>,
           de modo que se obtiene 
-          <m:math>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>·</m:mo><m:mo>(</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mo>(</mo><mn>80</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>)</mo><mo>·</mo><mo>(</mo><mn>40</mn><mo>−</mo><mn>3</mn><mo>)</mo>
+            </mrow>
+          </math>.
           Finalmente, se resta esta área interior a la exterior y el resultado se multiplica por el largo del perfil, medido en mm.</p>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Con este procedimiento el área interior sería <m:math><m:mrow><m:mo>(</m:mo><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>·</m:mo><m:mo>(</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>74</m:mn><m:mo>·</m:mo><m:mn>37</m:mn><m:mo>=</m:mo><m:mn>2&#160;738</m:mn></m:mrow></m:math> mm². Entonces el área de acero sería <m:math><m:mrow><m:mn>3&#160;200</m:mn><m:mo>−</m:mo><m:mn>2&#160;738</m:mn><m:mo>=</m:mo><m:mn>462</m:mn></m:mrow></m:math> mm². Pero en el alto también hay espesor arriba y abajo, de modo que la medida interior correcta es <m:math><m:mrow><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>34</m:mn></m:mrow></m:math> mm, no 37 mm.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Con este procedimiento el área interior sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>80</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>)</mo><mo>·</mo><mo>(</mo><mn>40</mn><mo>−</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>74</mn><mo>·</mo><mn>37</mn><mo>=</mo><mn>2&#160;738</mn></mrow></math> mm². Entonces el área de acero sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3&#160;200</mn><mo>−</mo><mn>2&#160;738</mn><mo>=</mo><mn>462</mn></mrow></math> mm². Pero en el alto también hay espesor arriba y abajo, de modo que la medida interior correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>34</mn></mrow></math> mm, no 37 mm.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -143,11 +143,11 @@
             <p><strong>Paso 2: Calcular el área del rectángulo exterior</strong></p>
             <p>La sección exterior mide 80 mm por 40 mm, así que su área es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>80</m:mn><m:mo>·</m:mo><m:mn>40</m:mn><m:mo>=</m:mo><m:mn>3&#160;200</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>80</mn><mo>·</mo><mn>40</mn><mo>=</mo><mn>3&#160;200</mn>
+                </mrow>
+              </math>
               mm²
             </p>
           </li>
@@ -156,31 +156,31 @@
             <p>El espesor es 3 mm en todo el contorno. Eso significa que en el ancho se restan 3 mm del lado izquierdo y 3 mm del lado derecho, y en el alto se restan 3 mm arriba y 3 mm abajo.</p>
             <p>Ancho interior:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>80</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>80</m:mn><m:mo>−</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>74</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>80</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>80</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>74</mn>
+                </mrow>
+              </math>
               mm
             </p>
             <p>Alto interior:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>40</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>34</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>40</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>40</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>34</mn>
+                </mrow>
+              </math>
               mm
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Calcular el área del rectángulo interior</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>74</m:mn><m:mo>·</m:mo><m:mn>34</m:mn><m:mo>=</m:mo><m:mn>2&#160;516</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>74</mn><mo>·</mo><mn>34</mn><mo>=</mo><mn>2&#160;516</mn>
+                </mrow>
+              </math>
               mm²
             </p>
           </li>
@@ -188,17 +188,17 @@
             <p><strong>Paso 5: Restar para obtener el área de acero</strong></p>
             <p>El área de acero es el área exterior menos el área interior:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3&#160;200</m:mn><m:mo>−</m:mo><m:mn>2&#160;516</m:mn><m:mo>=</m:mo><m:mn>684</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3&#160;200</mn><mo>−</mo><mn>2&#160;516</mn><mo>=</mo><mn>684</mn>
+                </mrow>
+              </math>
               mm²
             </p>
           </li>
           <li>
             <p><strong>Paso 6: Relacionar con el volumen</strong></p>
-            <p>Por lo tanto, para obtener el volumen de la barra se debe multiplicar el largo del perfil, medido en mm, por <m:math><m:mrow><m:mn>684</m:mn></m:mrow></m:math> mm².</p>
+            <p>Por lo tanto, para obtener el volumen de la barra se debe multiplicar el largo del perfil, medido en mm, por <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>684</mn></mrow></math> mm².</p>
             <p>La descripción correcta del procedimiento es la alternativa B, porque es la única que resta dos veces el espesor en cada dimensión del rectángulo interior.</p>
           </li>
         </ol>

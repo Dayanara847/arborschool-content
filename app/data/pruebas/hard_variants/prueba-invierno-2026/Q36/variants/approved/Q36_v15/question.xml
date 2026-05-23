@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q36_v15" title="Q36_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q36_v15" title="Q36_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -17,30 +17,30 @@
     <p>En un día se atendieron 26 autos en total, distribuidos en 18 citas, y la recaudación registrada por el local por concepto de lavados fue de $230 000.</p>
     <p>La persona encargada de verificar las atenciones desea determinar cuántos lavados completos se realizaron ese día. Para ello sigue el siguiente procedimiento, en el que comete un error.</p>
     <div>
-      <p>Paso 1: representa con la letra <m:math><m:mi>x</m:mi></m:math> la cantidad de lavados completos y con la letra <m:math><m:mi>y</m:mi></m:math> la cantidad de lavados exteriores.</p>
+      <p>Paso 1: representa con la letra <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> la cantidad de lavados completos y con la letra <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> la cantidad de lavados exteriores.</p>
     </div>
-    <p>Paso 2: como ese día se lavaron 26 autos en total, establece la ecuación <m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>26</m:mn></m:math>.</p>
+    <p>Paso 2: como ese día se lavaron 26 autos en total, establece la ecuación <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>26</mn></math>.</p>
     <div>
-      <p>Paso 3: para representar el dinero recibido por el local por los lavados, escribe la ecuación <m:math><m:mn>11&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>7&#160;000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>230&#160;000</m:mn><m:mo>+</m:mo><m:mn>26</m:mn><m:mo>·</m:mo><m:mn>2&#160;000</m:mn></m:math>.</p>
+      <p>Paso 3: para representar el dinero recibido por el local por los lavados, escribe la ecuación <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11&#160;000</mn><mi>x</mi><mo>+</mo><mn>7&#160;000</mn><mi>y</mi><mo>=</mo><mn>230&#160;000</mn><mo>+</mo><mn>26</mn><mo>·</mo><mn>2&#160;000</mn></math>.</p>
     </div>
     <p>Paso 4: resuelve el sistema formado por las dos ecuaciones anteriores y concluye que ese día se realizaron 25 lavados completos.</p>
     <p>¿En cuál de los pasos la persona cometió el error?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
         <p>En el Paso 1</p>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En el Paso 1 las variables están bien definidas: <m:math><m:mi>x</m:mi></m:math> representa los lavados completos e <m:math><m:mi>y</m:mi></m:math> los lavados exteriores. Con esa definición se puede formar correctamente el sistema <m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>26</m:mn></m:math> y <m:math><m:mn>11&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>7&#160;000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>230&#160;000</m:mn></m:math>, que da <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>12</m:mn></m:math> e <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>14</m:mn></m:math>. Como la modelación funciona de manera coherente, el error no está en el Paso 1.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En el Paso 1 las variables están bien definidas: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> representa los lavados completos e <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> los lavados exteriores. Con esa definición se puede formar correctamente el sistema <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>26</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11&#160;000</mn><mi>x</mi><mo>+</mo><mn>7&#160;000</mn><mi>y</mi><mo>=</mo><mn>230&#160;000</mn></math>, que da <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>12</mn></math> e <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>14</mn></math>. Como la modelación funciona de manera coherente, el error no está en el Paso 1.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         <p>En el Paso 2</p>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>x</m:mi></m:math> es la cantidad de lavados completos e <m:math><m:mi>y</m:mi></m:math> la cantidad de lavados exteriores, entonces como se atendieron 26 autos en total debe cumplirse <m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>26</m:mn></m:math>. De hecho, con la solución correcta <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>12</m:mn></m:math> e <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>14</m:mn></m:math> se verifica <m:math><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>14</m:mn><m:mo>=</m:mo><m:mn>26</m:mn></m:math>. Por lo tanto, el Paso 2 está bien planteado.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> es la cantidad de lavados completos e <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> la cantidad de lavados exteriores, entonces como se atendieron 26 autos en total debe cumplirse <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>26</mn></math>. De hecho, con la solución correcta <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>12</mn></math> e <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>14</mn></math> se verifica <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn><mo>+</mo><mn>14</mn><mo>=</mo><mn>26</mn></math>. Por lo tanto, el Paso 2 está bien planteado.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         <p>En el Paso 3</p>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! El Paso 3 es incorrecto porque la recaudación registrada por el local ya es <m:math><m:mn>230&#160;000</m:mn></m:math> y corresponde solo a los lavados, así que la ecuación correcta es <m:math><m:mn>11&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>7&#160;000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>230&#160;000</m:mn></m:math>. No se debe sumar ninguna tarifa de plataforma. Además, esa tarifa es por cita, es decir, <m:math><m:mn>18</m:mn><m:mo>×</m:mo><m:mn>2&#160;000</m:mn><m:mo>=</m:mo><m:mn>36&#160;000</m:mn></m:math>, no <m:math><m:mn>26</m:mn><m:mo>×</m:mo><m:mn>2&#160;000</m:mn><m:mo>=</m:mo><m:mn>52&#160;000</m:mn></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! El Paso 3 es incorrecto porque la recaudación registrada por el local ya es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>230&#160;000</mn></math> y corresponde solo a los lavados, así que la ecuación correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11&#160;000</mn><mi>x</mi><mo>+</mo><mn>7&#160;000</mn><mi>y</mi><mo>=</mo><mn>230&#160;000</mn></math>. No se debe sumar ninguna tarifa de plataforma. Además, esa tarifa es por cita, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn><mo>×</mo><mn>2&#160;000</mn><mo>=</mo><mn>36&#160;000</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>26</mn><mo>×</mo><mn>2&#160;000</mn><mo>=</mo><mn>52&#160;000</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
         <p>En el Paso 4</p>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El problema aparece antes de resolver el sistema. Si se usa la ecuación correcta del dinero, <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>26</m:mn><m:mo>−</m:mo><m:mi>x</m:mi></m:math> y <m:math><m:mn>11&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>7&#160;000</m:mn><m:mrow><m:mo>(</m:mo><m:mn>26</m:mn><m:mo>−</m:mo><m:mi>x</m:mi><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>230&#160;000</m:mn></m:math>. Entonces <m:math><m:mn>11&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>182&#160;000</m:mn><m:mo>−</m:mo><m:mn>7&#160;000</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>230&#160;000</m:mn></m:math>, por lo que <m:math><m:mn>4&#160;000</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>48&#160;000</m:mn></m:math> y <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>12</m:mn></m:math>. La conclusión 25 se obtiene porque en el Paso 3 se escribió mal la ecuación, no porque el Paso 4 sea el paso donde se cometió el error.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El problema aparece antes de resolver el sistema. Si se usa la ecuación correcta del dinero, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>26</mn><mo>−</mo><mi>x</mi></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11&#160;000</mn><mi>x</mi><mo>+</mo><mn>7&#160;000</mn><mrow><mo>(</mo><mn>26</mn><mo>−</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>230&#160;000</mn></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11&#160;000</mn><mi>x</mi><mo>+</mo><mn>182&#160;000</mn><mo>−</mo><mn>7&#160;000</mn><mi>x</mi><mo>=</mo><mn>230&#160;000</mn></math>, por lo que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4&#160;000</mn><mi>x</mi><mo>=</mo><mn>48&#160;000</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>12</mn></math>. La conclusión 25 se obtiene porque en el Paso 3 se escribió mal la ecuación, no porque el Paso 4 sea el paso donde se cometió el error.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -49,39 +49,39 @@
         <ol>
           <li>
             <p><strong>Definir las variables</strong></p>
-            <p>Sea <m:math><m:mi>x</m:mi></m:math> la cantidad de lavados completos y sea <m:math><m:mi>y</m:mi></m:math> la cantidad de lavados exteriores.</p>
+            <p>Sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> la cantidad de lavados completos y sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> la cantidad de lavados exteriores.</p>
           </li>
           <li>
             <p><strong>Usar el total de autos atendidos</strong></p>
             <p>Como se atendieron 26 autos en total, se cumple:</p>
-            <p><m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>26</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>26</mn></math></p>
             <p>Este paso está correcto.</p>
           </li>
           <li>
             <p><strong>Plantear correctamente la ecuación del dinero</strong></p>
             <p>El local registra solo el dinero recibido por los lavados. Por eso, la recaudación de $230 000 ya corresponde exactamente a:</p>
-            <p><m:math><m:mn>11&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>7&#160;000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>230&#160;000</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11&#160;000</mn><mi>x</mi><mo>+</mo><mn>7&#160;000</mn><mi>y</mi><mo>=</mo><mn>230&#160;000</mn></math></p>
             <p>No se debe sumar la tarifa de la plataforma, porque esa tarifa se transfiere a la plataforma y no queda registrada por el local.</p>
-            <p>Además, aun si se quisiera considerar esa tarifa, sería por 18 citas y no por 26 autos. En ese caso sería <m:math><m:mn>18</m:mn><m:mo>·</m:mo><m:mn>2&#160;000</m:mn><m:mo>=</m:mo><m:mn>36&#160;000</m:mn></m:math>, no <m:math><m:mn>26</m:mn><m:mo>·</m:mo><m:mn>2&#160;000</m:mn><m:mo>=</m:mo><m:mn>52&#160;000</m:mn></m:math>.</p>
+            <p>Además, aun si se quisiera considerar esa tarifa, sería por 18 citas y no por 26 autos. En ese caso sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn><mo>·</mo><mn>2&#160;000</mn><mo>=</mo><mn>36&#160;000</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>26</mn><mo>·</mo><mn>2&#160;000</mn><mo>=</mo><mn>52&#160;000</mn></math>.</p>
             <p>Por lo tanto, el error está en el Paso 3.</p>
           </li>
           <li>
             <p><strong>Resolver el sistema correcto</strong></p>
-            <p>De <m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>26</m:mn></m:math> se obtiene:</p>
-            <p><m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>26</m:mn><m:mo>−</m:mo><m:mi>x</m:mi></m:math></p>
+            <p>De <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>26</mn></math> se obtiene:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>26</mn><mo>−</mo><mi>x</mi></math></p>
             <p>Sustituyendo en la ecuación del dinero:</p>
-            <p><m:math><m:mn>11&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>7&#160;000</m:mn><m:mrow><m:mo>(</m:mo><m:mn>26</m:mn><m:mo>−</m:mo><m:mi>x</m:mi><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>230&#160;000</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11&#160;000</mn><mi>x</mi><mo>+</mo><mn>7&#160;000</mn><mrow><mo>(</mo><mn>26</mn><mo>−</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>230&#160;000</mn></math></p>
             <p>Desarrollando:</p>
-            <p><m:math><m:mn>11&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>182&#160;000</m:mn><m:mo>−</m:mo><m:mn>7&#160;000</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>230&#160;000</m:mn></m:math></p>
-            <p><m:math><m:mn>4&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>182&#160;000</m:mn><m:mo>=</m:mo><m:mn>230&#160;000</m:mn></m:math></p>
-            <p><m:math><m:mn>4&#160;000</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>48&#160;000</m:mn></m:math></p>
-            <p><m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>12</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11&#160;000</mn><mi>x</mi><mo>+</mo><mn>182&#160;000</mn><mo>−</mo><mn>7&#160;000</mn><mi>x</mi><mo>=</mo><mn>230&#160;000</mn></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4&#160;000</mn><mi>x</mi><mo>+</mo><mn>182&#160;000</mn><mo>=</mo><mn>230&#160;000</mn></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4&#160;000</mn><mi>x</mi><mo>=</mo><mn>48&#160;000</mn></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>12</mn></math></p>
           </li>
           <li>
             <p><strong>Verificar</strong></p>
-            <p>Entonces <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>26</m:mn><m:mo>−</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>14</m:mn></m:math>.</p>
+            <p>Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>26</mn><mo>−</mo><mn>12</mn><mo>=</mo><mn>14</mn></math>.</p>
             <p>Comprobación del dinero:</p>
-            <p><m:math><m:mn>11&#160;000</m:mn><m:mo>·</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>7&#160;000</m:mn><m:mo>·</m:mo><m:mn>14</m:mn><m:mo>=</m:mo><m:mn>132&#160;000</m:mn><m:mo>+</m:mo><m:mn>98&#160;000</m:mn><m:mo>=</m:mo><m:mn>230&#160;000</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11&#160;000</mn><mo>·</mo><mn>12</mn><mo>+</mo><mn>7&#160;000</mn><mo>·</mo><mn>14</mn><mo>=</mo><mn>132&#160;000</mn><mo>+</mo><mn>98&#160;000</mn><mo>=</mo><mn>230&#160;000</mn></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v5" title="Q18_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v5" title="Q18_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,16 +8,16 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En un modelo idealizado de crecimiento de un árbol, se parte de un solo tronco. En cada nivel de crecimiento, cada rama se divide exactamente en 2 ramas nuevas, formando los niveles 1, 2, 3 y así sucesivamente. Se afirma que el número de ramas en el séptimo nivel se puede expresar mediante la siguiente potencia:
-      <m:math>
-        <m:mrow>
-          <m:mn>1</m:mn>
-          <m:mo>⋅</m:mo>
-          <m:msup>
-            <m:mn>2</m:mn>
-            <m:mn>7</m:mn>
-          </m:msup>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>1</mn>
+          <mo>⋅</mo>
+          <msup>
+            <mn>2</mn>
+            <mn>7</mn>
+          </msup>
+        </mrow>
+      </math>.
       ¿Cuál de las siguientes explicaciones justifica mejor por qué el exponente es 7 en esta expresión?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -41,96 +41,96 @@
             <p><strong>Paso 2: Construir los primeros niveles</strong></p>
             <p>Se parte de 1 tronco inicial.</p>
             <p>Nivel 1:
-              <m:math>
-                <m:mrow>
-                  <m:mn>1</m:mn>
-                  <m:mo>⋅</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1</mn>
+                  <mo>⋅</mo>
+                  <mn>2</mn>
+                  <mo>=</mo>
+                  <mn>2</mn>
+                </mrow>
+              </math>
             </p>
             <p>Nivel 2:
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn>
-                  <m:mo>⋅</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>4</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn>
+                  <mo>⋅</mo>
+                  <mn>2</mn>
+                  <mo>=</mo>
+                  <mn>4</mn>
+                </mrow>
+              </math>
             </p>
             <p>Nivel 3:
-              <m:math>
-                <m:mrow>
-                  <m:mn>4</m:mn>
-                  <m:mo>⋅</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>8</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4</mn>
+                  <mo>⋅</mo>
+                  <mn>2</mn>
+                  <mo>=</mo>
+                  <mn>8</mn>
+                </mrow>
+              </math>
             </p>
             <p>Siguiendo el mismo patrón:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mn>8</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mn>16</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mn>32</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mn>64</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mn>128</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1</mn>
+                  <mo>,</mo>
+                  <mn>2</mn>
+                  <mo>,</mo>
+                  <mn>4</mn>
+                  <mo>,</mo>
+                  <mn>8</mn>
+                  <mo>,</mo>
+                  <mn>16</mn>
+                  <mo>,</mo>
+                  <mn>32</mn>
+                  <mo>,</mo>
+                  <mn>64</mn>
+                  <mo>,</mo>
+                  <mn>128</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Relacionar el proceso con una potencia</strong></p>
             <p>Multiplicar por 2 repetidamente se expresa con una potencia de base 2. Como desde el tronco inicial hasta el séptimo nivel la duplicación ocurre 7 veces, se obtiene:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1</m:mn>
-                  <m:mo>⋅</m:mo>
-                  <m:msup>
-                    <m:mn>2</m:mn>
-                    <m:mn>7</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>1</m:mn>
-                  <m:mo>⋅</m:mo>
-                  <m:mn>128</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>128</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1</mn>
+                  <mo>⋅</mo>
+                  <msup>
+                    <mn>2</mn>
+                    <mn>7</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <mn>1</mn>
+                  <mo>⋅</mo>
+                  <mn>128</mn>
+                  <mo>=</mo>
+                  <mn>128</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Interpretar correctamente el exponente</strong></p>
             <p>En una potencia, el exponente indica cuántas veces se usa la base como factor. Entonces, en
-              <m:math>
-                <m:mrow>
-                  <m:mn>1</m:mn>
-                  <m:mo>⋅</m:mo>
-                  <m:msup>
-                    <m:mn>2</m:mn>
-                    <m:mn>7</m:mn>
-                  </m:msup>
-                </m:mrow>
-              </m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1</mn>
+                  <mo>⋅</mo>
+                  <msup>
+                    <mn>2</mn>
+                    <mn>7</mn>
+                  </msup>
+                </mrow>
+              </math>,
               el 7 indica que el 2 multiplica 7 veces a la cantidad inicial.</p>
           </li>
           <li>

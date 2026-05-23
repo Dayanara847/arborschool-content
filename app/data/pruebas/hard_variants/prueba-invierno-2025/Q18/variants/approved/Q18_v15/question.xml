@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v15" title="Q18_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v15" title="Q18_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,23 +14,23 @@
   <qti-item-body>
     <p>Durante una sequía, la cantidad de agua A (en miles de metros cúbicos) en un embalse se modela mediante la expresión:</p>
     <p>
-      <m:math>
-        <m:mi>A</m:mi>
-        <m:mo>(</m:mo><m:mi>d</m:mi><m:mo>)</m:mo>
-        <m:mo>=</m:mo>
-        <m:mn>1000</m:mn>
-        <m:mo>·</m:mo>
-        <m:msup>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>1</m:mn>
-            <m:mo>−</m:mo>
-            <m:mn>0,15</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-          <m:mi>d</m:mi>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>A</mi>
+        <mo>(</mo><mi>d</mi><mo>)</mo>
+        <mo>=</mo>
+        <mn>1000</mn>
+        <mo>·</mo>
+        <msup>
+          <mrow>
+            <mo>(</mo>
+            <mn>1</mn>
+            <mo>−</mo>
+            <mn>0,15</mn>
+            <mo>)</mo>
+          </mrow>
+          <mi>d</mi>
+        </msup>
+      </math>
     </p>
     <p>d representa la cantidad de días transcurridos desde el inicio de la sequía.</p>
     <p>Se plantea la siguiente afirmación: «La cantidad de agua del embalse disminuye un 15 % cada día».</p>
@@ -38,105 +38,105 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
         Como
-        <m:math>
-          <m:mn>1</m:mn>
-          <m:mo>−</m:mo>
-          <m:mn>0,15</m:mn>
-          <m:mo>=</m:mo>
-          <m:mn>0,85</m:mn>
-        </m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>1</mn>
+          <mo>−</mo>
+          <mn>0,15</mn>
+          <mo>=</mo>
+          <mn>0,85</mn>
+        </math>,
         el modelo indica que cada día se multiplica la cantidad de agua por
-        <m:math>
-          <m:mn>0,85</m:mn>
-        </m:math>;
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>0,85</mn>
+        </math>;
         es decir, cada día queda el 85 % de la cantidad del día anterior, por lo que se pierde un 15 % diariamente, tal como señala la afirmación.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí justifica correctamente la afirmación. Como <m:math><m:mn>1</m:mn><m:mo>−</m:mo><m:mn>0,15</m:mn><m:mo>=</m:mo><m:mn>0,85</m:mn></m:math>, se tiene <m:math><m:mi>A</m:mi><m:mo>(</m:mo><m:mi>d</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>·</m:mo><m:msup><m:mn>0,85</m:mn><m:mi>d</m:mi></m:msup></m:math>. Entonces <m:math><m:mi>A</m:mi><m:mo>(</m:mo><m:mi>d</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>·</m:mo><m:msup><m:mn>0,85</m:mn><m:mrow><m:mi>d</m:mi><m:mo>+</m:mo><m:mn>1</m:mn></m:mrow></m:msup><m:mo>=</m:mo><m:mn>0,85</m:mn><m:mo>·</m:mo><m:mi>A</m:mi><m:mo>(</m:mo><m:mi>d</m:mi><m:mo>)</m:mo></m:math>. Eso significa que al día siguiente queda el 85 % de la cantidad anterior, por lo tanto la disminución diaria es 15 %. Como la pregunta pide la explicación que NO justifica correctamente, esta opción no es la respuesta.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí justifica correctamente la afirmación. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>−</mo><mn>0,15</mn><mo>=</mo><mn>0,85</mn></math>, se tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>A</mi><mo>(</mo><mi>d</mi><mo>)</mo><mo>=</mo><mn>1000</mn><mo>·</mo><msup><mn>0,85</mn><mi>d</mi></msup></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>A</mi><mo>(</mo><mi>d</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>1000</mn><mo>·</mo><msup><mn>0,85</mn><mrow><mi>d</mi><mo>+</mo><mn>1</mn></mrow></msup><mo>=</mo><mn>0,85</mn><mo>·</mo><mi>A</mi><mo>(</mo><mi>d</mi><mo>)</mo></math>. Eso significa que al día siguiente queda el 85 % de la cantidad anterior, por lo tanto la disminución diaria es 15 %. Como la pregunta pide la explicación que NO justifica correctamente, esta opción no es la respuesta.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         El término
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mo>(</m:mo>
-              <m:mn>1</m:mn>
-              <m:mo>−</m:mo>
-              <m:mn>0,15</m:mn>
-              <m:mo>)</m:mo>
-            </m:mrow>
-            <m:mi>d</m:mi>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mo>(</mo>
+              <mn>1</mn>
+              <mo>−</mo>
+              <mn>0,15</mn>
+              <mo>)</mo>
+            </mrow>
+            <mi>d</mi>
+          </msup>
+        </math>
         es equivalente a
-        <m:math>
-          <m:mn>1</m:mn>
-          <m:mo>−</m:mo>
-          <m:mn>0,15</m:mn>
-          <m:mo>·</m:mo>
-          <m:mi>d</m:mi>
-        </m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>1</mn>
+          <mo>−</mo>
+          <mn>0,15</mn>
+          <mo>·</mo>
+          <mi>d</mi>
+        </math>,
         de modo que en d días se resta en total un 15 % de la cantidad de agua, por lo que cada día la disminución es lineal y se reparte ese 15 % entre todos los días.
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta explicación NO justifica correctamente la afirmación. La igualdad <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mn>0,15</m:mn><m:mo>)</m:mo></m:mrow><m:mi>d</m:mi></m:msup><m:mo>=</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mn>0,15</m:mn><m:mo>·</m:mo><m:mi>d</m:mi></m:math> es falsa. Un contraejemplo concreto es <m:math><m:mi>d</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:math>: <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mn>0,15</m:mn><m:mo>)</m:mo></m:mrow><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mn>0,85</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>0,7225</m:mn></m:math>, mientras que <m:math><m:mn>1</m:mn><m:mo>−</m:mo><m:mn>0,15</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>0,70</m:mn></m:math>. Como <m:math><m:mn>0,7225</m:mn><m:mo>≠</m:mo><m:mn>0,70</m:mn></m:math>, no se trata de una disminución lineal, sino exponencial. Por eso esta opción es la que NO justifica correctamente la afirmación.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta explicación NO justifica correctamente la afirmación. La igualdad <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>1</mn><mo>−</mo><mn>0,15</mn><mo>)</mo></mrow><mi>d</mi></msup><mo>=</mo><mn>1</mn><mo>−</mo><mn>0,15</mn><mo>·</mo><mi>d</mi></math> es falsa. Un contraejemplo concreto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>2</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>1</mn><mo>−</mo><mn>0,15</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>0,85</mn><mn>2</mn></msup><mo>=</mo><mn>0,7225</mn></math>, mientras que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>−</mo><mn>0,15</mn><mo>·</mo><mn>2</mn><mo>=</mo><mn>0,70</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,7225</mn><mo>≠</mo><mn>0,70</mn></math>, no se trata de una disminución lineal, sino exponencial. Por eso esta opción es la que NO justifica correctamente la afirmación.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         Al aumentar un día, de
-        <m:math>
-          <m:mi>d</m:mi>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>d</mi>
+        </math>
         a
-        <m:math>
-          <m:mi>d</m:mi>
-          <m:mo>+</m:mo>
-          <m:mn>1</m:mn>
-        </m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>d</mi>
+          <mo>+</mo>
+          <mn>1</mn>
+        </math>,
         la expresión
-        <m:math>
-          <m:mi>A</m:mi>
-          <m:mo>(</m:mo><m:mi>d</m:mi><m:mo>)</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>A</mi>
+          <mo>(</mo><mi>d</mi><mo>)</mo>
+        </math>
         se multiplica una vez más por
-        <m:math>
-          <m:mn>0,85</m:mn>
-        </m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>0,85</mn>
+        </math>,
         de manera que siempre se aplica el mismo factor
-        <m:math>
-          <m:mn>0,85</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>0,85</mn>
+        </math>
         sobre la cantidad del día anterior; esto corresponde a una disminución constante del 15 % cada día.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí justifica correctamente la afirmación. En efecto, <m:math><m:mi>A</m:mi><m:mo>(</m:mo><m:mi>d</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>·</m:mo><m:msup><m:mn>0,85</m:mn><m:mrow><m:mi>d</m:mi><m:mo>+</m:mo><m:mn>1</m:mn></m:mrow></m:msup><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>·</m:mo><m:msup><m:mn>0,85</m:mn><m:mi>d</m:mi></m:msup><m:mo>·</m:mo><m:mn>0,85</m:mn><m:mo>=</m:mo><m:mi>A</m:mi><m:mo>(</m:mo><m:mi>d</m:mi><m:mo>)</m:mo><m:mo>·</m:mo><m:mn>0,85</m:mn></m:math>. Por ejemplo, <m:math><m:mi>A</m:mi><m:mo>(</m:mo><m:mn>0</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1000</m:mn></m:math>, <m:math><m:mi>A</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>850</m:mn></m:math> y <m:math><m:mi>A</m:mi><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>722,5</m:mn></m:math>. De 1000 a 850 se pierde 150, que es 15 % de 1000; de 850 a 722,5 se pierde 127,5, que es 15 % de 850. Como la pregunta pide la explicación que NO justifica correctamente, esta opción no es la respuesta.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí justifica correctamente la afirmación. En efecto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>A</mi><mo>(</mo><mi>d</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>1000</mn><mo>·</mo><msup><mn>0,85</mn><mrow><mi>d</mi><mo>+</mo><mn>1</mn></mrow></msup><mo>=</mo><mn>1000</mn><mo>·</mo><msup><mn>0,85</mn><mi>d</mi></msup><mo>·</mo><mn>0,85</mn><mo>=</mo><mi>A</mi><mo>(</mo><mi>d</mi><mo>)</mo><mo>·</mo><mn>0,85</mn></math>. Por ejemplo, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>A</mi><mo>(</mo><mn>0</mn><mo>)</mo><mo>=</mo><mn>1000</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>A</mi><mo>(</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>850</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>A</mi><mo>(</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>722,5</mn></math>. De 1000 a 850 se pierde 150, que es 15 % de 1000; de 850 a 722,5 se pierde 127,5, que es 15 % de 850. Como la pregunta pide la explicación que NO justifica correctamente, esta opción no es la respuesta.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
         El modelo representa un decrecimiento exponencial con razón
-        <m:math>
-          <m:mn>0,85</m:mn>
-        </m:math>;
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>0,85</mn>
+        </math>;
         como
-        <m:math>
-          <m:mn>0,85</m:mn>
-          <m:mo>=</m:mo>
-          <m:mn>1</m:mn>
-          <m:mo>−</m:mo>
-          <m:mn>0,15</m:mn>
-        </m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>0,85</mn>
+          <mo>=</mo>
+          <mn>1</mn>
+          <mo>−</mo>
+          <mn>0,15</mn>
+        </math>,
         la variación relativa diaria es de −15 %, es decir, la cantidad de agua disminuye un 15 % cada día, tal como indica la afirmación.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí justifica correctamente la afirmación. En un modelo exponencial de la forma <m:math><m:mi>A</m:mi><m:mo>(</m:mo><m:mi>d</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>·</m:mo><m:msup><m:mn>0,85</m:mn><m:mi>d</m:mi></m:msup></m:math>, la razón diaria es <m:math><m:mn>0,85</m:mn></m:math>. Como <m:math><m:mn>0,85</m:mn><m:mo>=</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mn>0,15</m:mn></m:math>, cada día queda 85 % de la cantidad anterior y la variación relativa es −15 %. Por ejemplo, si un día hay 850, al día siguiente hay <m:math><m:mn>850</m:mn><m:mo>·</m:mo><m:mn>0,85</m:mn><m:mo>=</m:mo><m:mn>722,5</m:mn></m:math>, y la disminución es <m:math><m:mn>850</m:mn><m:mo>−</m:mo><m:mn>722,5</m:mn><m:mo>=</m:mo><m:mn>127,5</m:mn></m:math>; además, <m:math><m:mfrac><m:mn>127,5</m:mn><m:mn>850</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>0,15</m:mn></m:math>. Como la pregunta pide la explicación que NO justifica correctamente, esta opción no es la respuesta.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí justifica correctamente la afirmación. En un modelo exponencial de la forma <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>A</mi><mo>(</mo><mi>d</mi><mo>)</mo><mo>=</mo><mn>1000</mn><mo>·</mo><msup><mn>0,85</mn><mi>d</mi></msup></math>, la razón diaria es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,85</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,85</mn><mo>=</mo><mn>1</mn><mo>−</mo><mn>0,15</mn></math>, cada día queda 85 % de la cantidad anterior y la variación relativa es −15 %. Por ejemplo, si un día hay 850, al día siguiente hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>850</mn><mo>·</mo><mn>0,85</mn><mo>=</mo><mn>722,5</mn></math>, y la disminución es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>850</mn><mo>−</mo><mn>722,5</mn><mo>=</mo><mn>127,5</mn></math>; además, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>127,5</mn><mn>850</mn></mfrac><mo>=</mo><mn>0,15</mn></math>. Como la pregunta pide la explicación que NO justifica correctamente, esta opción no es la respuesta.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="FB_NoResponse" outcome-identifier="FEEDBACK" show-hide="show">
       <qti-content-body>
         <p>No se registró una respuesta. Recuerda que el modelo</p>
         <p>
-          <m:math>
-            <m:mi>A</m:mi><m:mo>(</m:mo><m:mi>d</m:mi><m:mo>)</m:mo>
-            <m:mo>=</m:mo>
-            <m:mn>1000</m:mn><m:mo>·</m:mo>
-            <m:msup>
-              <m:mrow><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mn>0,15</m:mn><m:mo>)</m:mo></m:mrow>
-              <m:mi>d</m:mi>
-            </m:msup>
-            <m:mo>=</m:mo>
-            <m:mn>1000</m:mn><m:mo>·</m:mo>
-            <m:msup><m:mn>0,85</m:mn><m:mi>d</m:mi></m:msup>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mi>A</mi><mo>(</mo><mi>d</mi><mo>)</mo>
+            <mo>=</mo>
+            <mn>1000</mn><mo>·</mo>
+            <msup>
+              <mrow><mo>(</mo><mn>1</mn><mo>−</mo><mn>0,15</mn><mo>)</mo></mrow>
+              <mi>d</mi>
+            </msup>
+            <mo>=</mo>
+            <mn>1000</mn><mo>·</mo>
+            <msup><mn>0,85</mn><mi>d</mi></msup>
+          </math>
         </p>
         <p>representa un decrecimiento exponencial: cada día queda el 85 % de la cantidad anterior, por lo que disminuye un 15 % diario. La explicación que NO justifica correctamente la afirmación es la opción B, porque confunde un modelo exponencial con uno lineal.</p>
       </qti-content-body>
@@ -149,30 +149,30 @@
             <p><strong>Paso 1: Reescribir el modelo</strong></p>
             <p>La expresión dada es:</p>
             <p>
-              <m:math>
-                <m:mi>A</m:mi><m:mo>(</m:mo><m:mi>d</m:mi><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mn>1000</m:mn><m:mo>·</m:mo>
-                <m:msup>
-                  <m:mrow><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mn>0,15</m:mn><m:mo>)</m:mo></m:mrow>
-                  <m:mi>d</m:mi>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>A</mi><mo>(</mo><mi>d</mi><mo>)</mo>
+                <mo>=</mo>
+                <mn>1000</mn><mo>·</mo>
+                <msup>
+                  <mrow><mo>(</mo><mn>1</mn><mo>−</mo><mn>0,15</mn><mo>)</mo></mrow>
+                  <mi>d</mi>
+                </msup>
+              </math>
             </p>
             <p>Como</p>
             <p>
-              <m:math>
-                <m:mn>1</m:mn><m:mo>−</m:mo><m:mn>0,15</m:mn><m:mo>=</m:mo><m:mn>0,85</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>1</mn><mo>−</mo><mn>0,15</mn><mo>=</mo><mn>0,85</mn>
+              </math>
             </p>
             <p>se obtiene:</p>
             <p>
-              <m:math>
-                <m:mi>A</m:mi><m:mo>(</m:mo><m:mi>d</m:mi><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mn>1000</m:mn><m:mo>·</m:mo>
-                <m:msup><m:mn>0,85</m:mn><m:mi>d</m:mi></m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>A</mi><mo>(</mo><mi>d</mi><mo>)</mo>
+                <mo>=</mo>
+                <mn>1000</mn><mo>·</mo>
+                <msup><mn>0,85</mn><mi>d</mi></msup>
+              </math>
             </p>
           </li>
           <li>
@@ -180,10 +180,10 @@
             <p>Multiplicar por 0,85 significa conservar el 85 % de la cantidad anterior.</p>
             <p>Entonces, en cada día se pierde el porcentaje faltante:</p>
             <p>
-              <m:math>
-                <m:mn>100</m:mn><m:mo>%</m:mo><m:mo>−</m:mo><m:mn>85</m:mn><m:mo>%</m:mo>
-                <m:mo>=</m:mo><m:mn>15</m:mn><m:mo>%</m:mo>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>100</mn><mo>%</mo><mo>−</mo><mn>85</mn><mo>%</mo>
+                <mo>=</mo><mn>15</mn><mo>%</mo>
+              </math>
             </p>
             <p>Esto sí coincide con la afirmación: «La cantidad de agua del embalse disminuye un 15 % cada día».</p>
           </li>
@@ -191,27 +191,27 @@
             <p><strong>Paso 3: Verificar con la razón entre días consecutivos</strong></p>
             <p>Si aumentamos de d a d + 1 días, entonces:</p>
             <p>
-              <m:math>
-                <m:mi>A</m:mi><m:mo>(</m:mo><m:mi>d</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mn>1000</m:mn><m:mo>·</m:mo>
-                <m:msup><m:mn>0,85</m:mn><m:mrow><m:mi>d</m:mi><m:mo>+</m:mo><m:mn>1</m:mn></m:mrow></m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>A</mi><mo>(</mo><mi>d</mi><mo>+</mo><mn>1</mn><mo>)</mo>
+                <mo>=</mo>
+                <mn>1000</mn><mo>·</mo>
+                <msup><mn>0,85</mn><mrow><mi>d</mi><mo>+</mo><mn>1</mn></mrow></msup>
+              </math>
             </p>
             <p>y por propiedades de potencias:</p>
             <p>
-              <m:math>
-                <m:mi>A</m:mi><m:mo>(</m:mo><m:mi>d</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mn>1000</m:mn><m:mo>·</m:mo>
-                <m:msup><m:mn>0,85</m:mn><m:mi>d</m:mi></m:msup>
-                <m:mo>·</m:mo>
-                <m:mn>0,85</m:mn>
-                <m:mo>=</m:mo>
-                <m:mi>A</m:mi><m:mo>(</m:mo><m:mi>d</m:mi><m:mo>)</m:mo>
-                <m:mo>·</m:mo>
-                <m:mn>0,85</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>A</mi><mo>(</mo><mi>d</mi><mo>+</mo><mn>1</mn><mo>)</mo>
+                <mo>=</mo>
+                <mn>1000</mn><mo>·</mo>
+                <msup><mn>0,85</mn><mi>d</mi></msup>
+                <mo>·</mo>
+                <mn>0,85</mn>
+                <mo>=</mo>
+                <mi>A</mi><mo>(</mo><mi>d</mi><mo>)</mo>
+                <mo>·</mo>
+                <mn>0,85</mn>
+              </math>
             </p>
             <p>Eso prueba que cada día se multiplica por el mismo factor 0,85, es decir, cada día queda 85 % de lo que había el día anterior.</p>
           </li>
@@ -220,41 +220,41 @@
             <p>Las opciones A, C y D describen correctamente un decrecimiento exponencial con factor diario 0,85.</p>
             <p>La opción B afirma que</p>
             <p>
-              <m:math>
-                <m:msup>
-                  <m:mrow><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>−</m:mo><m:mn>0,15</m:mn><m:mo>)</m:mo></m:mrow>
-                  <m:mi>d</m:mi>
-                </m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>1</m:mn><m:mo>−</m:mo><m:mn>0,15</m:mn><m:mo>·</m:mo><m:mi>d</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mrow><mo>(</mo><mn>1</mn><mo>−</mo><mn>0,15</mn><mo>)</mo></mrow>
+                  <mi>d</mi>
+                </msup>
+                <mo>=</mo>
+                <mn>1</mn><mo>−</mo><mn>0,15</mn><mo>·</mo><mi>d</mi>
+              </math>
             </p>
             <p>pero esa igualdad es falsa. Basta un contraejemplo con</p>
             <p>
-              <m:math><m:mi>d</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>2</mn></math>
             </p>
             <p>
-              <m:math>
-                <m:msup><m:mn>0,85</m:mn><m:mn>2</m:mn></m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>0,7225</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup><mn>0,85</mn><mn>2</mn></msup>
+                <mo>=</mo>
+                <mn>0,7225</mn>
+              </math>
             </p>
             <p>mientras que</p>
             <p>
-              <m:math>
-                <m:mn>1</m:mn><m:mo>−</m:mo><m:mn>0,15</m:mn><m:mo>·</m:mo><m:mn>2</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>1</m:mn><m:mo>−</m:mo><m:mn>0,30</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>0,70</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>1</mn><mo>−</mo><mn>0,15</mn><mo>·</mo><mn>2</mn>
+                <mo>=</mo>
+                <mn>1</mn><mo>−</mo><mn>0,30</mn>
+                <mo>=</mo>
+                <mn>0,70</mn>
+              </math>
             </p>
             <p>Como</p>
             <p>
-              <m:math>
-                <m:mn>0,7225</m:mn><m:mo>≠</m:mo><m:mn>0,70</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>0,7225</mn><mo>≠</mo><mn>0,70</mn>
+              </math>
             </p>
             <p>la explicación B no es correcta.</p>
           </li>

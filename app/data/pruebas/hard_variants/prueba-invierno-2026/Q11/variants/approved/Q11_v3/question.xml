@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q11_v3" title="Q11_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q11_v3" title="Q11_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="multiple" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -14,52 +14,52 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="2">
-      <qti-prompt>Ana tiene <m:math><m:mn>20&#160;000</m:mn></m:math> pesos y gasta <m:math><m:mn>5&#160;000</m:mn></m:math> pesos en una compra. Ella afirma que ha gastado el <m:math><m:mn>25</m:mn><m:mo>%</m:mo></m:math> de su dinero. ¿Cuáles de las siguientes afirmaciones permiten justificar lo que dice Ana?</qti-prompt>
-      <qti-simple-choice identifier="ChoiceA">Que <m:math><m:mn>20&#160;000</m:mn><m:mo>+</m:mo><m:mn>5&#160;000</m:mn><m:mo>=</m:mo><m:mn>25&#160;000</m:mn></m:math>.</qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">Que <m:math><m:mn>5&#160;000</m:mn></m:math>, <m:math><m:mn>20&#160;000</m:mn></m:math> y <m:math><m:mn>25&#160;000</m:mn></m:math> son múltiplos de <m:math><m:mn>5&#160;000</m:mn></m:math>.</qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">Que <m:math><m:mn>5&#160;000</m:mn></m:math> es divisor de <m:math><m:mn>20&#160;000</m:mn></m:math>.</qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">Que la fracción del dinero que gastó, <m:math><m:mfrac><m:mn>5&#160;000</m:mn><m:mn>20&#160;000</m:mn></m:mfrac></m:math>, es equivalente a <m:math><m:mfrac><m:mn>25</m:mn><m:mn>100</m:mn></m:mfrac></m:math>.</qti-simple-choice>
+      <qti-prompt>Ana tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn></math> pesos y gasta <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;000</mn></math> pesos en una compra. Ella afirma que ha gastado el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn><mo>%</mo></math> de su dinero. ¿Cuáles de las siguientes afirmaciones permiten justificar lo que dice Ana?</qti-prompt>
+      <qti-simple-choice identifier="ChoiceA">Que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn><mo>+</mo><mn>5&#160;000</mn><mo>=</mo><mn>25&#160;000</mn></math>.</qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">Que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;000</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25&#160;000</mn></math> son múltiplos de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;000</mn></math>.</qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">Que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;000</mn></math> es divisor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn></math>.</qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">Que la fracción del dinero que gastó, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>5&#160;000</mn><mn>20&#160;000</mn></mfrac></math>, es equivalente a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>25</mn><mn>100</mn></mfrac></math>.</qti-simple-choice>
     </qti-choice-interaction>
 
     <qti-feedback-block identifier="FB_CORRECT" outcome-identifier="FEEDBACK" show-hide="show">
       <qti-content-body>
         <p><strong>Correcto.</strong></p>
         <p>Las alternativas C y D permiten justificar lo que dice Ana.</p>
-        <p>Por una parte, si <m:math><m:mn>5&#160;000</m:mn></m:math> es divisor de <m:math><m:mn>20&#160;000</m:mn></m:math>, entonces <m:math><m:mn>20&#160;000</m:mn><m:mo>÷</m:mo><m:mn>5&#160;000</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:math>, así que <m:math><m:mn>5&#160;000</m:mn></m:math> es la cuarta parte de <m:math><m:mn>20&#160;000</m:mn></m:math>.</p>
-        <p>Por otra parte, <m:math><m:mfrac><m:mn>5&#160;000</m:mn><m:mn>20&#160;000</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>25</m:mn><m:mn>100</m:mn></m:mfrac></m:math>.</p>
-        <p>Por lo tanto, Ana gastó el <m:math><m:mn>25</m:mn><m:mo>%</m:mo></m:math> de su dinero.</p>
+        <p>Por una parte, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;000</mn></math> es divisor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn><mo>÷</mo><mn>5&#160;000</mn><mo>=</mo><mn>4</mn></math>, así que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;000</mn></math> es la cuarta parte de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn></math>.</p>
+        <p>Por otra parte, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>5&#160;000</mn><mn>20&#160;000</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>25</mn><mn>100</mn></mfrac></math>.</p>
+        <p>Por lo tanto, Ana gastó el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn><mo>%</mo></math> de su dinero.</p>
       </qti-content-body>
     </qti-feedback-block>
 
     <qti-feedback-block identifier="FB_ONLY_C" outcome-identifier="FEEDBACK" show-hide="show">
       <qti-content-body>
         <p><strong>Parcialmente correcto.</strong></p>
-        <p>La alternativa C sí permite justificar lo que dice Ana, porque <m:math><m:mn>20&#160;000</m:mn><m:mo>÷</m:mo><m:mn>5&#160;000</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:math>, de modo que <m:math><m:mn>5&#160;000</m:mn></m:math> es la cuarta parte de <m:math><m:mn>20&#160;000</m:mn></m:math>, y una cuarta parte corresponde a <m:math><m:mn>25</m:mn><m:mo>%</m:mo></m:math>.</p>
-        <p>Sin embargo, faltó marcar la alternativa D, que también es válida, porque muestra directamente que <m:math><m:mfrac><m:mn>5&#160;000</m:mn><m:mn>20&#160;000</m:mn></m:mfrac></m:math> es equivalente a <m:math><m:mfrac><m:mn>25</m:mn><m:mn>100</m:mn></m:mfrac></m:math>.</p>
+        <p>La alternativa C sí permite justificar lo que dice Ana, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn><mo>÷</mo><mn>5&#160;000</mn><mo>=</mo><mn>4</mn></math>, de modo que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;000</mn></math> es la cuarta parte de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn></math>, y una cuarta parte corresponde a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn><mo>%</mo></math>.</p>
+        <p>Sin embargo, faltó marcar la alternativa D, que también es válida, porque muestra directamente que <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>5&#160;000</mn><mn>20&#160;000</mn></mfrac></math> es equivalente a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>25</mn><mn>100</mn></mfrac></math>.</p>
       </qti-content-body>
     </qti-feedback-block>
 
     <qti-feedback-block identifier="FB_ONLY_D" outcome-identifier="FEEDBACK" show-hide="show">
       <qti-content-body>
         <p><strong>Parcialmente correcto.</strong></p>
-        <p>La alternativa D sí permite justificar lo que dice Ana, porque <m:math><m:mfrac><m:mn>5&#160;000</m:mn><m:mn>20&#160;000</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>25</m:mn><m:mn>100</m:mn></m:mfrac></m:math>.</p>
-        <p>Sin embargo, faltó marcar la alternativa C, que también es válida, porque si <m:math><m:mn>5&#160;000</m:mn></m:math> es divisor de <m:math><m:mn>20&#160;000</m:mn></m:math>, entonces <m:math><m:mn>5&#160;000</m:mn></m:math> es la cuarta parte de <m:math><m:mn>20&#160;000</m:mn></m:math>, y eso corresponde a <m:math><m:mn>25</m:mn><m:mo>%</m:mo></m:math>.</p>
+        <p>La alternativa D sí permite justificar lo que dice Ana, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>5&#160;000</mn><mn>20&#160;000</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>25</mn><mn>100</mn></mfrac></math>.</p>
+        <p>Sin embargo, faltó marcar la alternativa C, que también es válida, porque si <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;000</mn></math> es divisor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;000</mn></math> es la cuarta parte de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn></math>, y eso corresponde a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn><mo>%</mo></math>.</p>
       </qti-content-body>
     </qti-feedback-block>
 
     <qti-feedback-block identifier="FB_A" outcome-identifier="FEEDBACK" show-hide="show">
       <qti-content-body>
         <p><strong>Incorrecto.</strong></p>
-        <p>La igualdad <m:math><m:mn>20&#160;000</m:mn><m:mo>+</m:mo><m:mn>5&#160;000</m:mn><m:mo>=</m:mo><m:mn>25&#160;000</m:mn></m:math> es verdadera, pero no justifica qué fracción del dinero inicial gastó Ana.</p>
-        <p>Para justificar el <m:math><m:mn>25</m:mn><m:mo>%</m:mo></m:math> se debe relacionar lo gastado con el total: <m:math><m:mfrac><m:mn>5&#160;000</m:mn><m:mn>20&#160;000</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>25</m:mn><m:mn>100</m:mn></m:mfrac></m:math>.</p>
+        <p>La igualdad <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn><mo>+</mo><mn>5&#160;000</mn><mo>=</mo><mn>25&#160;000</mn></math> es verdadera, pero no justifica qué fracción del dinero inicial gastó Ana.</p>
+        <p>Para justificar el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn><mo>%</mo></math> se debe relacionar lo gastado con el total: <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>5&#160;000</mn><mn>20&#160;000</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>25</mn><mn>100</mn></mfrac></math>.</p>
       </qti-content-body>
     </qti-feedback-block>
 
     <qti-feedback-block identifier="FB_B" outcome-identifier="FEEDBACK" show-hide="show">
       <qti-content-body>
         <p><strong>Incorrecto.</strong></p>
-        <p>Es cierto que <m:math><m:mn>5&#160;000</m:mn></m:math>, <m:math><m:mn>20&#160;000</m:mn></m:math> y <m:math><m:mn>25&#160;000</m:mn></m:math> son múltiplos de <m:math><m:mn>5&#160;000</m:mn></m:math>, pero eso no basta para justificar que lo gastado corresponde al <m:math><m:mn>25</m:mn><m:mo>%</m:mo></m:math> del dinero inicial.</p>
-        <p>La justificación correcta debe mostrar que la parte gastada respecto del total es <m:math><m:mfrac><m:mn>5&#160;000</m:mn><m:mn>20&#160;000</m:mn></m:mfrac></m:math> y que esa fracción equivale a <m:math><m:mfrac><m:mn>25</m:mn><m:mn>100</m:mn></m:mfrac></m:math>.</p>
+        <p>Es cierto que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;000</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25&#160;000</mn></math> son múltiplos de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;000</mn></math>, pero eso no basta para justificar que lo gastado corresponde al <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn><mo>%</mo></math> del dinero inicial.</p>
+        <p>La justificación correcta debe mostrar que la parte gastada respecto del total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>5&#160;000</mn><mn>20&#160;000</mn></mfrac></math> y que esa fracción equivale a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>25</mn><mn>100</mn></mfrac></math>.</p>
       </qti-content-body>
     </qti-feedback-block>
 
@@ -67,7 +67,7 @@
       <qti-content-body>
         <p><strong>Respuesta incorrecta.</strong></p>
         <p>Las afirmaciones que justifican lo que dice Ana son C y D.</p>
-        <p>En efecto, <m:math><m:mn>20&#160;000</m:mn><m:mo>÷</m:mo><m:mn>5&#160;000</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:math>, por lo que <m:math><m:mn>5&#160;000</m:mn></m:math> es la cuarta parte de <m:math><m:mn>20&#160;000</m:mn></m:math>. Además, <m:math><m:mfrac><m:mn>5&#160;000</m:mn><m:mn>20&#160;000</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>25</m:mn><m:mn>100</m:mn></m:mfrac></m:math>.</p>
+        <p>En efecto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn><mo>÷</mo><mn>5&#160;000</mn><mo>=</mo><mn>4</mn></math>, por lo que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;000</mn></math> es la cuarta parte de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn></math>. Además, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>5&#160;000</mn><mn>20&#160;000</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>25</mn><mn>100</mn></mfrac></math>.</p>
       </qti-content-body>
     </qti-feedback-block>
 
@@ -77,32 +77,32 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar el total y la parte gastada</strong></p>
-            <p>Ana tenía <m:math><m:mn>20&#160;000</m:mn></m:math> pesos en total y gastó <m:math><m:mn>5&#160;000</m:mn></m:math> pesos.</p>
+            <p>Ana tenía <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn></math> pesos en total y gastó <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;000</mn></math> pesos.</p>
           </li>
           <li>
             <p><strong>Paso 2: Escribir la fracción que representa lo gastado</strong></p>
             <p>La fracción del dinero que gastó es:</p>
-            <p><m:math><m:mfrac><m:mn>5&#160;000</m:mn><m:mn>20&#160;000</m:mn></m:mfrac></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>5&#160;000</mn><mn>20&#160;000</mn></mfrac></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Simplificar la fracción</strong></p>
-            <p>Dividimos numerador y denominador por <m:math><m:mn>5&#160;000</m:mn></m:math>:</p>
-            <p><m:math><m:mfrac><m:mn>5&#160;000</m:mn><m:mn>20&#160;000</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>5&#160;000</m:mn><m:mo>÷</m:mo><m:mn>5&#160;000</m:mn></m:mrow><m:mrow><m:mn>20&#160;000</m:mn><m:mo>÷</m:mo><m:mn>5&#160;000</m:mn></m:mrow></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math></p>
+            <p>Dividimos numerador y denominador por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;000</mn></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>5&#160;000</mn><mn>20&#160;000</mn></mfrac><mo>=</mo><mfrac><mrow><mn>5&#160;000</mn><mo>÷</mo><mn>5&#160;000</mn></mrow><mrow><mn>20&#160;000</mn><mo>÷</mo><mn>5&#160;000</mn></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Relacionar la fracción con el porcentaje</strong></p>
             <p>Sabemos que:</p>
-            <p><m:math><m:mfrac><m:mn>25</m:mn><m:mn>100</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>25</mn><mn>100</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac></math></p>
             <p>Entonces:</p>
-            <p><m:math><m:mfrac><m:mn>5&#160;000</m:mn><m:mn>20&#160;000</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>25</m:mn><m:mn>100</m:mn></m:mfrac></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>5&#160;000</mn><mn>20&#160;000</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>25</mn><mn>100</mn></mfrac></math></p>
           </li>
           <li>
             <p><strong>Paso 5: Interpretar la opción C</strong></p>
-            <p>Si <m:math><m:mn>5&#160;000</m:mn></m:math> es divisor de <m:math><m:mn>20&#160;000</m:mn></m:math>, entonces <m:math><m:mn>20&#160;000</m:mn><m:mo>÷</m:mo><m:mn>5&#160;000</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:math>. Por eso, <m:math><m:mn>5&#160;000</m:mn></m:math> corresponde a una de 4 partes iguales del total, es decir, a <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>, que equivale a <m:math><m:mn>25</m:mn><m:mo>%</m:mo></m:math>.</p>
+            <p>Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;000</mn></math> es divisor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn><mo>÷</mo><mn>5&#160;000</mn><mo>=</mo><mn>4</mn></math>. Por eso, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;000</mn></math> corresponde a una de 4 partes iguales del total, es decir, a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math>, que equivale a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn><mo>%</mo></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>Las alternativas C y D justifican correctamente lo que dice Ana, porque ambas permiten concluir que la parte gastada es <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math> del total, es decir, <m:math><m:mn>25</m:mn><m:mo>%</m:mo></m:math>.</p>
+            <p>Las alternativas C y D justifican correctamente lo que dice Ana, porque ambas permiten concluir que la parte gastada es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math> del total, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn><mo>%</mo></math>.</p>
           </li>
         </ol>
       </qti-content-body>

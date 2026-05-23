@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v8" title="Q15_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v8" title="Q15_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -19,62 +19,62 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>Elige una opción.</qti-prompt>
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mo>(</m:mo>
-              <m:mn>3</m:mn>
-              <m:mo>−</m:mo>
-              <m:mn>4</m:mn>
-              <m:mo>)</m:mo>
-            </m:mrow>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Primero se disminuye <m:math><m:mn>3</m:mn></m:math> en <m:math><m:mn>4</m:mn></m:math> unidades, por lo que se obtiene <m:math><m:mrow><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>4</m:mn></m:mrow></m:math>. Luego, como la segunda instrucción es elevar ese nuevo número al cubo, la expresión completa es <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow><m:mn>3</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mo>(</mo>
+              <mn>3</mn>
+              <mo>−</mo>
+              <mn>4</mn>
+              <mo>)</mo>
+            </mrow>
+            <mn>3</mn>
+          </msup>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Primero se disminuye <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> unidades, por lo que se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>−</mo><mn>4</mn></mrow></math>. Luego, como la segunda instrucción es elevar ese nuevo número al cubo, la expresión completa es <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>3</mn><mo>−</mo><mn>4</mn><mo>)</mo></mrow><mn>3</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mn>3</m:mn>
-            <m:mo>·</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>3</m:mn>
-            <m:mo>−</m:mo>
-            <m:mn>4</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión representa el producto entre el número original <m:math><m:mn>3</m:mn></m:math> y el resultado <m:math><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Pero la máquina no pide multiplicar por <m:math><m:mn>3</m:mn></m:math>; pide disminuir en <m:math><m:mn>4</m:mn></m:math> unidades y luego elevar el nuevo número al cubo. Por eso la expresión correcta es <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow><m:mn>3</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>3</mn>
+            <mo>·</mo>
+            <mo>(</mo>
+            <mn>3</mn>
+            <mo>−</mo>
+            <mn>4</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión representa el producto entre el número original <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> y el resultado <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>−</mo><mn>4</mn><mo>)</mo></mrow></math>. Pero la máquina no pide multiplicar por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>; pide disminuir en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> unidades y luego elevar el nuevo número al cubo. Por eso la expresión correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>3</mn><mo>−</mo><mn>4</mn><mo>)</mo></mrow><mn>3</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>3</m:mn>
-            <m:mo>·</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>4</m:mn>
-            <m:mo>−</m:mo>
-            <m:mn>3</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La primera instrucción dice disminuir el número <m:math><m:mn>3</m:mn></m:math> en <m:math><m:mn>4</m:mn></m:math> unidades, lo que se escribe <m:math><m:mrow><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>4</m:mn></m:mrow></m:math>, no <m:math><m:mrow><m:mn>4</m:mn><m:mo>−</m:mo><m:mn>3</m:mn></m:mrow></m:math>. Además, esta opción muestra una multiplicación por <m:math><m:mn>3</m:mn></m:math>, y la segunda instrucción pide elevar al cubo el nuevo número. Por eso no representa el proceso de la máquina.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>3</mn>
+            <mo>·</mo>
+            <mo>(</mo>
+            <mn>4</mn>
+            <mo>−</mo>
+            <mn>3</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La primera instrucción dice disminuir el número <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> unidades, lo que se escribe <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>−</mo><mn>4</mn></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>−</mo><mn>3</mn></mrow></math>. Además, esta opción muestra una multiplicación por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, y la segunda instrucción pide elevar al cubo el nuevo número. Por eso no representa el proceso de la máquina.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mo>(</m:mo>
-              <m:mn>4</m:mn>
-              <m:mo>−</m:mo>
-              <m:mn>3</m:mn>
-              <m:mo>)</m:mo>
-            </m:mrow>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Aunque esta opción usa exponente <m:math><m:mn>3</m:mn></m:math>, la base no corresponde a la primera instrucción. Disminuir <m:math><m:mn>3</m:mn></m:math> en <m:math><m:mn>4</m:mn></m:math> unidades se escribe <m:math><m:mrow><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>4</m:mn></m:mrow></m:math>, no <m:math><m:mrow><m:mn>4</m:mn><m:mo>−</m:mo><m:mn>3</m:mn></m:mrow></m:math>. Por eso la expresión correcta es <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow><m:mn>3</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mo>(</mo>
+              <mn>4</mn>
+              <mo>−</mo>
+              <mn>3</mn>
+              <mo>)</mo>
+            </mrow>
+            <mn>3</mn>
+          </msup>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Aunque esta opción usa exponente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, la base no corresponde a la primera instrucción. Disminuir <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> unidades se escribe <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>−</mo><mn>4</mn></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>−</mo><mn>3</mn></mrow></math>. Por eso la expresión correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>3</mn><mo>−</mo><mn>4</mn><mo>)</mo></mrow><mn>3</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -83,79 +83,79 @@
         <ol>
           <li>
             <p><strong>Paso 1: Aplicar la primera instrucción</strong></p>
-            <p>El número ingresado es <m:math><m:mn>3</m:mn></m:math> y la máquina indica: “Disminuye el número en cuatro unidades”. Entonces:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>3</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>4</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>−1</m:mn>
-              </m:mrow>
-            </m:math>
+            <p>El número ingresado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> y la máquina indica: “Disminuye el número en cuatro unidades”. Entonces:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>3</mn>
+                <mo>−</mo>
+                <mn>4</mn>
+                <mo>=</mo>
+                <mn>−1</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 2: Aplicar la segunda instrucción</strong></p>
-            <p>La segunda instrucción dice: “Eleva el nuevo número al cubo”. Eso significa elevar el resultado anterior a exponente <m:math><m:mn>3</m:mn></m:math>:</p>
-            <m:math>
-              <m:msup>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mn>−1</m:mn>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-                <m:mn>3</m:mn>
-              </m:msup>
-            </m:math>
+            <p>La segunda instrucción dice: “Eleva el nuevo número al cubo”. Eso significa elevar el resultado anterior a exponente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <msup>
+                <mrow>
+                  <mo>(</mo>
+                  <mn>−1</mn>
+                  <mo>)</mo>
+                </mrow>
+                <mn>3</mn>
+              </msup>
+            </math>
           </li>
           <li>
             <p><strong>Paso 3: Escribir la expresión completa desde el número original</strong></p>
-            <p>Como el nuevo número es <m:math><m:mrow><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>4</m:mn></m:mrow></m:math>, la expresión pedida es:</p>
-            <m:math>
-              <m:msup>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-                <m:mn>3</m:mn>
-              </m:msup>
-            </m:math>
+            <p>Como el nuevo número es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>−</mo><mn>4</mn></mrow></math>, la expresión pedida es:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <msup>
+                <mrow>
+                  <mo>(</mo>
+                  <mn>3</mn>
+                  <mo>−</mo>
+                  <mn>4</mn>
+                  <mo>)</mo>
+                </mrow>
+                <mn>3</mn>
+              </msup>
+            </math>
           </li>
           <li>
             <p><strong>Paso 4: Verificar el valor numérico</strong></p>
             <p>Se obtiene:</p>
-            <m:math>
-              <m:mrow>
-                <m:msup>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>3</m:mn>
-                    <m:mo>−</m:mo>
-                    <m:mn>4</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mn>3</m:mn>
-                </m:msup>
-                <m:mo>=</m:mo>
-                <m:msup>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>−1</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mn>3</m:mn>
-                </m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>−1</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>3</mn>
+                    <mo>−</mo>
+                    <mn>4</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mn>3</mn>
+                </msup>
+                <mo>=</mo>
+                <msup>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>−1</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mn>3</mn>
+                </msup>
+                <mo>=</mo>
+                <mn>−1</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 5: Comparar con las alternativas</strong></p>
-            <p>La única opción que muestra primero <m:math><m:mrow><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>4</m:mn></m:mrow></m:math> y luego eleva ese resultado al cubo es la alternativa A.</p>
+            <p>La única opción que muestra primero <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>−</mo><mn>4</mn></mrow></math> y luego eleva ese resultado al cubo es la alternativa A.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

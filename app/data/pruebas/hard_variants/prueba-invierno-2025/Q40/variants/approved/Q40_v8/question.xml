@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q40_v8" title="Q40_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q40_v8" title="Q40_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -12,17 +12,17 @@
     </qti-default-value>
   </qti-outcome-declaration>
   <qti-item-body>
-    <p>Dos compañías de telefonía móvil ofrecen planes de datos que dependen de la cantidad de días de uso <m:math><m:mi>d</m:mi></m:math>.</p>
-    <p>Para calcular la cantidad total de datos (en MB), se usan las siguientes expresiones en función de <m:math><m:mi>d</m:mi></m:math>:
-    <br/>Compañía A: <m:math><m:mi>D</m:mi><m:mo>=</m:mo><m:mn>1200</m:mn><m:mo>+</m:mo><m:mn>80</m:mn><m:mi>d</m:mi></m:math>
-    <br/>Compañía B: <m:math><m:mi>D</m:mi><m:mo>=</m:mo><m:mi>b</m:mi><m:mo>+</m:mo><m:mn>65</m:mn><m:mi>d</m:mi></m:math></p>
-    <p>Se sabe que, para 20 días de uso (es decir, cuando <m:math><m:mi>d</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:math>), ambas compañías entregan exactamente la misma cantidad total de datos.</p>
+    <p>Dos compañías de telefonía móvil ofrecen planes de datos que dependen de la cantidad de días de uso <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi></math>.</p>
+    <p>Para calcular la cantidad total de datos (en MB), se usan las siguientes expresiones en función de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi></math>:
+    <br/>Compañía A: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>D</mi><mo>=</mo><mn>1200</mn><mo>+</mo><mn>80</mn><mi>d</mi></math>
+    <br/>Compañía B: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>D</mi><mo>=</mo><mi>b</mi><mo>+</mo><mn>65</mn><mi>d</mi></math></p>
+    <p>Se sabe que, para 20 días de uso (es decir, cuando <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>20</mn></math>), ambas compañías entregan exactamente la misma cantidad total de datos.</p>
     <p>¿Cuál debe ser el valor del bono inicial b de la Compañía B para que esto ocurra?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
-      <qti-simple-choice identifier="ChoiceA">300<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Para 20 días, la Compañía A entrega <m:math><m:mn>1200</m:mn><m:mo>+</m:mo><m:mn>80</m:mn><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>1200</m:mn><m:mo>+</m:mo><m:mn>1600</m:mn><m:mo>=</m:mo><m:mn>2800</m:mn></m:math> MB. Si <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>300</m:mn></m:math>, entonces la Compañía B entrega <m:math><m:mn>300</m:mn><m:mo>+</m:mo><m:mn>65</m:mn><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>300</m:mn><m:mo>+</m:mo><m:mn>1300</m:mn><m:mo>=</m:mo><m:mn>1600</m:mn></m:math> MB. Como <m:math><m:mn>1600</m:mn><m:mo>≠</m:mo><m:mn>2800</m:mn></m:math>, este valor no satisface el problema.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">1200<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Para 20 días, la Compañía A entrega <m:math><m:mn>1200</m:mn><m:mo>+</m:mo><m:mn>80</m:mn><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>2800</m:mn></m:math> MB. Si <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>1200</m:mn></m:math>, entonces la Compañía B entrega <m:math><m:mn>1200</m:mn><m:mo>+</m:mo><m:mn>65</m:mn><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>1200</m:mn><m:mo>+</m:mo><m:mn>1300</m:mn><m:mo>=</m:mo><m:mn>2500</m:mn></m:math> MB. Como <m:math><m:mn>2500</m:mn><m:mo>≠</m:mo><m:mn>2800</m:mn></m:math>, este valor no permite que ambas compañías entreguen la misma cantidad de datos.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">1500<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Para 20 días, la Compañía A entrega <m:math><m:mn>1200</m:mn><m:mo>+</m:mo><m:mn>80</m:mn><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>1200</m:mn><m:mo>+</m:mo><m:mn>1600</m:mn><m:mo>=</m:mo><m:mn>2800</m:mn></m:math> MB. Entonces la Compañía B debe cumplir <m:math><m:mi>b</m:mi><m:mo>+</m:mo><m:mn>65</m:mn><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>2800</m:mn></m:math>, es decir, <m:math><m:mi>b</m:mi><m:mo>+</m:mo><m:mn>1300</m:mn><m:mo>=</m:mo><m:mn>2800</m:mn></m:math>. Al despejar, <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>2800</m:mn><m:mo>−</m:mo><m:mn>1300</m:mn><m:mo>=</m:mo><m:mn>1500</m:mn></m:math>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">2800<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Para 20 días, la Compañía A entrega <m:math><m:mn>1200</m:mn><m:mo>+</m:mo><m:mn>80</m:mn><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>2800</m:mn></m:math> MB. Si <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>2800</m:mn></m:math>, entonces la Compañía B entrega <m:math><m:mn>2800</m:mn><m:mo>+</m:mo><m:mn>65</m:mn><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>2800</m:mn><m:mo>+</m:mo><m:mn>1300</m:mn><m:mo>=</m:mo><m:mn>4100</m:mn></m:math> MB. Como <m:math><m:mn>4100</m:mn><m:mo>≠</m:mo><m:mn>2800</m:mn></m:math>, este valor no cumple la condición dada.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">300<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Para 20 días, la Compañía A entrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1200</mn><mo>+</mo><mn>80</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>1200</mn><mo>+</mo><mn>1600</mn><mo>=</mo><mn>2800</mn></math> MB. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>300</mn></math>, entonces la Compañía B entrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>300</mn><mo>+</mo><mn>65</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>300</mn><mo>+</mo><mn>1300</mn><mo>=</mo><mn>1600</mn></math> MB. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1600</mn><mo>≠</mo><mn>2800</mn></math>, este valor no satisface el problema.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">1200<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Para 20 días, la Compañía A entrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1200</mn><mo>+</mo><mn>80</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>2800</mn></math> MB. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>1200</mn></math>, entonces la Compañía B entrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1200</mn><mo>+</mo><mn>65</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>1200</mn><mo>+</mo><mn>1300</mn><mo>=</mo><mn>2500</mn></math> MB. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2500</mn><mo>≠</mo><mn>2800</mn></math>, este valor no permite que ambas compañías entreguen la misma cantidad de datos.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">1500<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Para 20 días, la Compañía A entrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1200</mn><mo>+</mo><mn>80</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>1200</mn><mo>+</mo><mn>1600</mn><mo>=</mo><mn>2800</mn></math> MB. Entonces la Compañía B debe cumplir <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>+</mo><mn>65</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>2800</mn></math>, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>+</mo><mn>1300</mn><mo>=</mo><mn>2800</mn></math>. Al despejar, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>2800</mn><mo>−</mo><mn>1300</mn><mo>=</mo><mn>1500</mn></math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">2800<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Para 20 días, la Compañía A entrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1200</mn><mo>+</mo><mn>80</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>2800</mn></math> MB. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>2800</mn></math>, entonces la Compañía B entrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2800</mn><mo>+</mo><mn>65</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>2800</mn><mo>+</mo><mn>1300</mn><mo>=</mo><mn>4100</mn></math> MB. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4100</mn><mo>≠</mo><mn>2800</mn></math>, este valor no cumple la condición dada.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -30,30 +30,30 @@
         <ol>
           <li>
             <p><strong>Paso 1: Calcular la cantidad de datos de la Compañía A para 20 días</strong></p>
-            <p>Sustituimos <m:math><m:mi>d</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:math> en la expresión de la Compañía A:</p>
-            <p><m:math><m:mi>D</m:mi><m:mo>=</m:mo><m:mn>1200</m:mn><m:mo>+</m:mo><m:mn>80</m:mn><m:mo>×</m:mo><m:mn>20</m:mn></m:math></p>
-            <p><m:math><m:mi>D</m:mi><m:mo>=</m:mo><m:mn>1200</m:mn><m:mo>+</m:mo><m:mn>1600</m:mn></m:math></p>
-            <p><m:math><m:mi>D</m:mi><m:mo>=</m:mo><m:mn>2800</m:mn></m:math></p>
+            <p>Sustituimos <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>20</mn></math> en la expresión de la Compañía A:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>D</mi><mo>=</mo><mn>1200</mn><mo>+</mo><mn>80</mn><mo>×</mo><mn>20</mn></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>D</mi><mo>=</mo><mn>1200</mn><mo>+</mo><mn>1600</mn></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>D</mi><mo>=</mo><mn>2800</mn></math></p>
             <p>Entonces, para 20 días, la Compañía A entrega 2800 MB.</p>
           </li>
           <li>
             <p><strong>Paso 2: Igualar la expresión de la Compañía B a 2800 MB</strong></p>
-            <p>Como ambas compañías entregan exactamente la misma cantidad de datos cuando <m:math><m:mi>d</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:math>, en la Compañía B debe cumplirse:</p>
-            <p><m:math><m:mi>b</m:mi><m:mo>+</m:mo><m:mn>65</m:mn><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>2800</m:mn></m:math></p>
+            <p>Como ambas compañías entregan exactamente la misma cantidad de datos cuando <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>20</mn></math>, en la Compañía B debe cumplirse:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>+</mo><mn>65</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>2800</mn></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Resolver la ecuación</strong></p>
             <p>Calculamos:</p>
-            <p><m:math><m:mn>65</m:mn><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>1300</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>65</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>1300</mn></math></p>
             <p>Entonces:</p>
-            <p><m:math><m:mi>b</m:mi><m:mo>+</m:mo><m:mn>1300</m:mn><m:mo>=</m:mo><m:mn>2800</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>+</mo><mn>1300</mn><mo>=</mo><mn>2800</mn></math></p>
             <p>Restamos 1300 a ambos lados:</p>
-            <p><m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>2800</m:mn><m:mo>−</m:mo><m:mn>1300</m:mn></m:math></p>
-            <p><m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>1500</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>2800</mn><mo>−</mo><mn>1300</mn></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>1500</mn></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El valor del bono inicial de la Compañía B debe ser <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>1500</m:mn></m:math>.</p>
+            <p>El valor del bono inicial de la Compañía B debe ser <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>1500</mn></math>.</p>
             <p>La alternativa correcta es la <strong>C</strong>.</p>
           </li>
         </ol>

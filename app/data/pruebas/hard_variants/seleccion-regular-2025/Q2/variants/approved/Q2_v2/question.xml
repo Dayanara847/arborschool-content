@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q2_v2" title="Suma de enteros en recta numérica" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q2_v2" title="Suma de enteros en recta numérica" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -24,46 +24,46 @@
       <qti-prompt>Elige una opción.</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mo>-</m:mo><m:mn>2</m:mn>
-            <m:mo>+</m:mo>
-            <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta suma da <m:math><m:mrow><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>5</m:mn></m:mrow></m:math>. La flecha termina en <m:math><m:mrow><m:mo>-</m:mo><m:mn>5</m:mn></m:mrow></m:math>, pero el número más pequeño en la recta es <m:math><m:mrow><m:mo>-</m:mo><m:mn>7</m:mn></m:mrow></m:math>, que está más a la izquierda.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>-</mo><mn>2</mn>
+            <mo>+</mo>
+            <mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta suma da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>2</mn><mo>+</mo><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo><mo>=</mo><mo>-</mo><mn>5</mn></mrow></math>. La flecha termina en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>5</mn></mrow></math>, pero el número más pequeño en la recta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>7</mn></mrow></math>, que está más a la izquierda.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mo>-</m:mo><m:mn>2</m:mn>
-            <m:mo>+</m:mo>
-            <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta suma da <m:math><m:mrow><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>7</m:mn></m:mrow></m:math>. Entre los puntos finales <m:math><m:mrow><m:mo>-</m:mo><m:mn>5</m:mn></m:mrow></m:math>, <m:math><m:mrow><m:mo>-</m:mo><m:mn>7</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>2</m:mn></m:mrow></m:math>, el menor es <m:math><m:mrow><m:mo>-</m:mo><m:mn>7</m:mn></m:mrow></m:math>, así que corresponde a la flecha que llega más a la izquierda.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>-</mo><mn>2</mn>
+            <mo>+</mo>
+            <mo>(</mo><mo>-</mo><mn>5</mn><mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta suma da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>2</mn><mo>+</mo><mo>(</mo><mo>-</mo><mn>5</mn><mo>)</mo><mo>=</mo><mo>-</mo><mn>7</mn></mrow></math>. Entre los puntos finales <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>5</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>7</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn></mrow></math>, el menor es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>7</mn></mrow></math>, así que corresponde a la flecha que llega más a la izquierda.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mo>-</m:mo><m:mn>2</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>4</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta suma da <m:math><m:mrow><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:mrow></m:math>. La flecha termina en <m:math><m:mrow><m:mn>2</m:mn></m:mrow></m:math>, que está a la derecha de <m:math><m:mrow><m:mo>-</m:mo><m:mn>5</m:mn></m:mrow></m:math> y de <m:math><m:mrow><m:mo>-</m:mo><m:mn>7</m:mn></m:mrow></m:math>. Por lo tanto, no llega al número más pequeño.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>-</mo><mn>2</mn>
+            <mo>+</mo>
+            <mn>4</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta suma da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>2</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>2</mn></mrow></math>. La flecha termina en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn></mrow></math>, que está a la derecha de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>5</mn></mrow></math> y de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>7</mn></mrow></math>. Por lo tanto, no llega al número más pequeño.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mo>-</m:mo><m:mn>2</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>5</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta suma da <m:math><m:mrow><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math>. El resultado es <m:math><m:mrow><m:mn>3</m:mn></m:mrow></m:math>, pero el número más pequeño entre los puntos mostrados es <m:math><m:mrow><m:mo>-</m:mo><m:mn>7</m:mn></m:mrow></m:math>. Entonces esta opción no corresponde a la flecha más a la izquierda.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>-</mo><mn>2</mn>
+            <mo>+</mo>
+            <mn>5</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta suma da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>2</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>3</mn></mrow></math>. El resultado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn></mrow></math>, pero el número más pequeño entre los puntos mostrados es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>7</mn></mrow></math>. Entonces esta opción no corresponde a la flecha más a la izquierda.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -72,32 +72,32 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar dónde termina cada flecha</strong></p>
-            <p>Según el enunciado, desde <m:math><m:mrow><m:mo>-</m:mo><m:mn>2</m:mn></m:mrow></m:math>:
-              la flecha A llega a <m:math><m:mrow><m:mo>-</m:mo><m:mn>5</m:mn></m:mrow></m:math>,
-              la flecha B llega a <m:math><m:mrow><m:mo>-</m:mo><m:mn>7</m:mn></m:mrow></m:math> y
-              la flecha C llega a <m:math><m:mrow><m:mn>2</m:mn></m:mrow></m:math>.
+            <p>Según el enunciado, desde <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>2</mn></mrow></math>:
+              la flecha A llega a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>5</mn></mrow></math>,
+              la flecha B llega a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>7</mn></mrow></math> y
+              la flecha C llega a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn></mrow></math>.
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Relacionar cada flecha con una suma</strong></p>
-            <p>Ir 3 unidades a la izquierda desde <m:math><m:mrow><m:mo>-</m:mo><m:mn>2</m:mn></m:mrow></m:math> significa sumar <m:math><m:mrow><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow></m:math>:
-              <m:math><m:mrow><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>5</m:mn></m:mrow></m:math>.
+            <p>Ir 3 unidades a la izquierda desde <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>2</mn></mrow></math> significa sumar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>3</mn></mrow></math>:
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>2</mn><mo>+</mo><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo><mo>=</mo><mo>-</mo><mn>5</mn></mrow></math>.
             </p>
-            <p>Ir 5 unidades a la izquierda desde <m:math><m:mrow><m:mo>-</m:mo><m:mn>2</m:mn></m:mrow></m:math> significa sumar <m:math><m:mrow><m:mo>-</m:mo><m:mn>5</m:mn></m:mrow></m:math>:
-              <m:math><m:mrow><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>7</m:mn></m:mrow></m:math>.
+            <p>Ir 5 unidades a la izquierda desde <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>2</mn></mrow></math> significa sumar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>5</mn></mrow></math>:
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>2</mn><mo>+</mo><mo>(</mo><mo>-</mo><mn>5</mn><mo>)</mo><mo>=</mo><mo>-</mo><mn>7</mn></mrow></math>.
             </p>
-            <p>Ir 4 unidades a la derecha desde <m:math><m:mrow><m:mo>-</m:mo><m:mn>2</m:mn></m:mrow></m:math> significa sumar <m:math><m:mrow><m:mn>4</m:mn></m:mrow></m:math>:
-              <m:math><m:mrow><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:mrow></m:math>.
+            <p>Ir 4 unidades a la derecha desde <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>2</mn></mrow></math> significa sumar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn></mrow></math>:
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>2</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>2</mn></mrow></math>.
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Comparar los resultados</strong></p>
-            <p>Los puntos finales son <m:math><m:mrow><m:mo>-</m:mo><m:mn>5</m:mn></m:mrow></m:math>, <m:math><m:mrow><m:mo>-</m:mo><m:mn>7</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>2</m:mn></m:mrow></m:math>.</p>
-            <p>En la recta numérica, el número más pequeño es el que está más a la izquierda. Entre esos tres, el menor es <m:math><m:mrow><m:mo>-</m:mo><m:mn>7</m:mn></m:mrow></m:math>.</p>
+            <p>Los puntos finales son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>5</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>7</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn></mrow></math>.</p>
+            <p>En la recta numérica, el número más pequeño es el que está más a la izquierda. Entre esos tres, el menor es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>7</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La suma que corresponde a la flecha que termina en el número más pequeño es <m:math><m:mrow><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math>, es decir, la alternativa B.</p>
+            <p>La suma que corresponde a la flecha que termina en el número más pequeño es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>2</mn><mo>+</mo><mo>(</mo><mo>-</mo><mn>5</mn><mo>)</mo></mrow></math>, es decir, la alternativa B.</p>
           </li>
         </ol>
       </qti-content-body>

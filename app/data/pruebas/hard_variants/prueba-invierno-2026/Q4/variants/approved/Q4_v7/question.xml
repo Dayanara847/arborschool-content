@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q4_v7" title="Q4_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q4_v7" title="Q4_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,62 +8,62 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En una tarjeta se muestra la expresión 
-      <m:math>
-        <m:mrow>
-          <m:mo>-</m:mo><m:mn>2</m:mn>
-          <m:mo>(</m:mo><m:mn>7</m:mn><m:mo>-</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-          <m:mo>-</m:mo>
-          <m:mfrac>
-            <m:mrow>
-              <m:mn>18</m:mn><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>2</m:mn>
-            </m:mrow>
-            <m:mn>6</m:mn>
-          </m:mfrac>
-        </m:mrow>
-      </m:math>, y se desarrollan los siguientes pasos:</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>-</mo><mn>2</mn>
+          <mo>(</mo><mn>7</mn><mo>-</mo><mn>1</mn><mo>)</mo>
+          <mo>-</mo>
+          <mfrac>
+            <mrow>
+              <mn>18</mn><mo>-</mo><mn>3</mn><mo>·</mo><mn>2</mn>
+            </mrow>
+            <mn>6</mn>
+          </mfrac>
+        </mrow>
+      </math>, y se desarrollan los siguientes pasos:</p>
     <p>Paso 1: se resuelve (7−1), obteniéndose 
-      <m:math>
-        <m:mrow>
-          <m:mo>-</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>6</m:mn>
-          <m:mo>-</m:mo>
-          <m:mfrac>
-            <m:mrow>
-              <m:mn>18</m:mn><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>2</m:mn>
-            </m:mrow>
-            <m:mn>6</m:mn>
-          </m:mfrac>
-        </m:mrow>
-      </m:math>.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>-</mo><mn>2</mn><mo>·</mo><mn>6</mn>
+          <mo>-</mo>
+          <mfrac>
+            <mrow>
+              <mn>18</mn><mo>-</mo><mn>3</mn><mo>·</mo><mn>2</mn>
+            </mrow>
+            <mn>6</mn>
+          </mfrac>
+        </mrow>
+      </math>.</p>
     <p>Paso 2: se resuelve (18−3·2), obteniéndose 
-      <m:math>
-        <m:mrow>
-          <m:mo>-</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>6</m:mn>
-          <m:mo>-</m:mo>
-          <m:mfrac>
-            <m:mrow>
-              <m:mn>30</m:mn>
-            </m:mrow>
-            <m:mn>6</m:mn>
-          </m:mfrac>
-        </m:mrow>
-      </m:math>.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>-</mo><mn>2</mn><mo>·</mo><mn>6</mn>
+          <mo>-</mo>
+          <mfrac>
+            <mrow>
+              <mn>30</mn>
+            </mrow>
+            <mn>6</mn>
+          </mfrac>
+        </mrow>
+      </math>.</p>
     <p>Paso 3: se resuelve el producto −2·6, obteniéndose 
-      <m:math>
-        <m:mrow>
-          <m:mo>-</m:mo><m:mn>12</m:mn>
-          <m:mo>-</m:mo>
-          <m:mfrac>
-            <m:mrow>
-              <m:mn>30</m:mn>
-            </m:mrow>
-            <m:mn>6</m:mn>
-          </m:mfrac>
-        </m:mrow>
-      </m:math>.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>-</mo><mn>12</mn>
+          <mo>-</mo>
+          <mfrac>
+            <mrow>
+              <mn>30</mn>
+            </mrow>
+            <mn>6</mn>
+          </mfrac>
+        </mrow>
+      </math>.</p>
     <p>Paso 4: se resuelve la división y la resta finales, obteniéndose 
-      <m:math>
-        <m:mrow><m:mo>-</m:mo><m:mn>17</m:mn></m:mrow>
-      </m:math>.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow><mo>-</mo><mn>17</mn></mrow>
+      </math>.</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>¿En cuál de estos pasos se altera incorrectamente el orden de las operaciones al desarrollar la expresión?</qti-prompt>
       
@@ -82,19 +82,19 @@
             <p><strong>Identificar la expresión original</strong></p>
             <p>La expresión es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo><m:mn>2</m:mn>
-                  <m:mo>(</m:mo><m:mn>7</m:mn><m:mo>-</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                  <m:mo>-</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>18</m:mn><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>2</m:mn>
-                    </m:mrow>
-                    <m:mn>6</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo><mn>2</mn>
+                  <mo>(</mo><mn>7</mn><mo>-</mo><mn>1</mn><mo>)</mo>
+                  <mo>-</mo>
+                  <mfrac>
+                    <mrow>
+                      <mn>18</mn><mo>-</mo><mn>3</mn><mo>·</mo><mn>2</mn>
+                    </mrow>
+                    <mn>6</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Debemos revisar en qué paso se rompe el orden correcto de las operaciones.</p>
           </li>
@@ -102,26 +102,26 @@
             <p><strong>Revisar el Paso 1</strong></p>
             <p>Dentro del paréntesis:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>7</m:mn><m:mo>-</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>7</mn><mo>-</mo><mn>1</mn><mo>=</mo><mn>6</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces queda:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>6</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>18</m:mn><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>2</m:mn>
-                    </m:mrow>
-                    <m:mn>6</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo><mn>2</mn><mo>·</mo><mn>6</mn>
+                  <mo>-</mo>
+                  <mfrac>
+                    <mrow>
+                      <mn>18</mn><mo>-</mo><mn>3</mn><mo>·</mo><mn>2</mn>
+                    </mrow>
+                    <mn>6</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Este paso es correcto.</p>
           </li>
@@ -129,27 +129,27 @@
             <p><strong>Revisar el Paso 2</strong></p>
             <p>En el numerador de la fracción aparece:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>18</m:mn><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>18</mn><mo>-</mo><mn>3</mn><mo>·</mo><mn>2</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por orden de operaciones, primero se resuelve la multiplicación:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mo>·</mo><mn>2</mn><mo>=</mo><mn>6</mn>
+                </mrow>
+              </math>
             </p>
             <p>Luego se hace la resta:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>18</m:mn><m:mo>-</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>12</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>18</mn><mo>-</mo><mn>6</mn><mo>=</mo><mn>12</mn>
+                </mrow>
+              </math>
             </p>
             <p>No corresponde obtener 30. Por lo tanto, aquí se altera incorrectamente el orden de las operaciones.</p>
           </li>
@@ -157,49 +157,49 @@
             <p><strong>Continuar el desarrollo correcto</strong></p>
             <p>La expresión debe quedar:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>6</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>12</m:mn>
-                    </m:mrow>
-                    <m:mn>6</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo><mn>2</mn><mo>·</mo><mn>6</mn>
+                  <mo>-</mo>
+                  <mfrac>
+                    <mrow>
+                      <mn>12</mn>
+                    </mrow>
+                    <mn>6</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Ahora resolvemos el producto y la división:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>12</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo><mn>2</mn><mo>·</mo><mn>6</mn><mo>=</mo><mo>-</mo><mn>12</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>12</m:mn>
-                    </m:mrow>
-                    <m:mn>6</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo><m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mrow>
+                      <mn>12</mn>
+                    </mrow>
+                    <mn>6</mn>
+                  </mfrac>
+                  <mo>=</mo><mn>2</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Resultado correcto de la expresión</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo><m:mn>12</m:mn><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>14</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo><mn>12</mn><mo>-</mo><mn>2</mn><mo>=</mo><mo>-</mo><mn>14</mn>
+                </mrow>
+              </math>
             </p>
             <p>La expresión correcta vale −14, no −17. Por eso la alternativa correcta es <strong>En el Paso 2</strong>.</p>
           </li>

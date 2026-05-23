@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q64_v10" title="Q64_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q64_v10" title="Q64_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,23 +13,23 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>En la figura adjunta se representa una figura compuesta por dos trapecios rectángulos apilados verticalmente que comparten la misma base mayor de 1,6 m y tienen base menor de 0,8 m. El área total de la figura es 
-      <m:math>
-        <m:mn>1,5</m:mn><m:mo> </m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>1,5</mn><mo> </mo><msup><mi>m</mi><mn>2</mn></msup>
+      </math>
       y el área del trapecio superior es 
-      <m:math>
-        <m:mn>0,6</m:mn><m:mo> </m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>0,6</mn><mo> </mo><msup><mi>m</mi><mn>2</mn></msup>
+      </math>.
     </p>
     <p>
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/seleccion-regular-2026/Q64-Q64_v10-img0.png" alt="Dos trapecios rectángulos apilados verticalmente, compartiendo la misma base mayor horizontal. La base mayor común, en la parte inferior de ambos, está rotulada como 1,6 m. En el lado izquierdo, los trapecios son rectángulos, es decir, una de las alturas es perpendicular a la base mayor. La base menor común está marcada como un segmento horizontal ubicado sobre la base mayor, dentro de los dos trapecios, y está rotulada como 0,8 m. Toda la figura compuesta (los dos trapecios juntos) tiene un rótulo que indica un área de 1,5 m^2. Sólo el trapecio superior tiene un rótulo adicional que indica un área de 0,6 m^2. El trapecio inferior no tiene marcada su altura; esa es la medida que se debe determinar." />
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-prompt>¿Cuál es la medida de la altura del trapecio inferior?</qti-prompt>
-      <qti-simple-choice identifier="ChoiceA">1,25 m<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El área del trapecio inferior es <m:math><m:mrow><m:mn>1,5</m:mn><m:mo>−</m:mo><m:mn>0,6</m:mn><m:mo>=</m:mo><m:mn>0,9</m:mn><m:mo> </m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>. Con bases <m:math><m:mrow><m:mn>1,6</m:mn><m:mo> </m:mo><m:mi>m</m:mi></m:mrow></m:math> y <m:math><m:mrow><m:mn>0,8</m:mn><m:mo> </m:mo><m:mi>m</m:mi></m:mrow></m:math>, se cumple <m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>1,6</m:mn><m:mo>+</m:mo><m:mn>0,8</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>×</m:mo><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>1,2</m:mn><m:mo>×</m:mo><m:mi>h</m:mi></m:mrow></m:math>. Si <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>1,25</m:mn><m:mo> </m:mo><m:mi>m</m:mi></m:mrow></m:math>, entonces <m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mn>1,2</m:mn><m:mo>×</m:mo><m:mn>1,25</m:mn><m:mo>=</m:mo><m:mn>1,5</m:mn><m:mo> </m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>, pero eso no coincide con <m:math><m:mrow><m:mn>0,9</m:mn><m:mo> </m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">0,75 m<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El área del trapecio inferior es <m:math><m:mrow><m:mn>1,5</m:mn><m:mo>−</m:mo><m:mn>0,6</m:mn><m:mo>=</m:mo><m:mn>0,9</m:mn><m:mo> </m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>. Además, <m:math><m:mrow><m:mfrac><m:mrow><m:mn>1,6</m:mn><m:mo>+</m:mo><m:mn>0,8</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>1,2</m:mn></m:mrow></m:math>, así que <m:math><m:mrow><m:mn>1,2</m:mn><m:mo>×</m:mo><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>0,9</m:mn></m:mrow></m:math>. Entonces <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>0,9</m:mn><m:mn>1,2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>0,75</m:mn><m:mo> </m:mo><m:mi>m</m:mi></m:mrow></m:math>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">0,50 m<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El área del trapecio inferior es <m:math><m:mrow><m:mn>0,9</m:mn><m:mo> </m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>. Con bases <m:math><m:mrow><m:mn>1,6</m:mn><m:mo> </m:mo><m:mi>m</m:mi></m:mrow></m:math> y <m:math><m:mrow><m:mn>0,8</m:mn><m:mo> </m:mo><m:mi>m</m:mi></m:mrow></m:math>, se tiene <m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mn>1,2</m:mn><m:mo>×</m:mo><m:mi>h</m:mi></m:mrow></m:math>. Si <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>0,50</m:mn><m:mo> </m:mo><m:mi>m</m:mi></m:mrow></m:math>, entonces <m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mn>1,2</m:mn><m:mo>×</m:mo><m:mn>0,50</m:mn><m:mo>=</m:mo><m:mn>0,6</m:mn><m:mo> </m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>, pero el trapecio inferior debe tener área <m:math><m:mrow><m:mn>0,9</m:mn><m:mo> </m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">0,375 m<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El área del trapecio inferior es <m:math><m:mrow><m:mn>0,9</m:mn><m:mo> </m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>. Como <m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mn>1,2</m:mn><m:mo>×</m:mo><m:mi>h</m:mi></m:mrow></m:math>, si <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>0,375</m:mn><m:mo> </m:mo><m:mi>m</m:mi></m:mrow></m:math>, entonces <m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mn>1,2</m:mn><m:mo>×</m:mo><m:mn>0,375</m:mn><m:mo>=</m:mo><m:mn>0,45</m:mn><m:mo> </m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>. Ese valor es menor que <m:math><m:mrow><m:mn>0,9</m:mn><m:mo> </m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>, por lo tanto no satisface el problema.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">1,25 m<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El área del trapecio inferior es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,5</mn><mo>−</mo><mn>0,6</mn><mo>=</mo><mn>0,9</mn><mo> </mo><msup><mi>m</mi><mn>2</mn></msup></mrow></math>. Con bases <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,6</mn><mo> </mo><mi>m</mi></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,8</mn><mo> </mo><mi>m</mi></mrow></math>, se cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mn>1,6</mn><mo>+</mo><mn>0,8</mn></mrow><mn>2</mn></mfrac><mo>×</mo><mi>h</mi><mo>=</mo><mn>1,2</mn><mo>×</mo><mi>h</mi></mrow></math>. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>h</mi><mo>=</mo><mn>1,25</mn><mo> </mo><mi>m</mi></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mn>1,2</mn><mo>×</mo><mn>1,25</mn><mo>=</mo><mn>1,5</mn><mo> </mo><msup><mi>m</mi><mn>2</mn></msup></mrow></math>, pero eso no coincide con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,9</mn><mo> </mo><msup><mi>m</mi><mn>2</mn></msup></mrow></math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">0,75 m<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El área del trapecio inferior es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,5</mn><mo>−</mo><mn>0,6</mn><mo>=</mo><mn>0,9</mn><mo> </mo><msup><mi>m</mi><mn>2</mn></msup></mrow></math>. Además, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>1,6</mn><mo>+</mo><mn>0,8</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>1,2</mn></mrow></math>, así que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,2</mn><mo>×</mo><mi>h</mi><mo>=</mo><mn>0,9</mn></mrow></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>h</mi><mo>=</mo><mfrac><mn>0,9</mn><mn>1,2</mn></mfrac><mo>=</mo><mn>0,75</mn><mo> </mo><mi>m</mi></mrow></math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">0,50 m<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El área del trapecio inferior es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,9</mn><mo> </mo><msup><mi>m</mi><mn>2</mn></msup></mrow></math>. Con bases <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,6</mn><mo> </mo><mi>m</mi></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,8</mn><mo> </mo><mi>m</mi></mrow></math>, se tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mn>1,2</mn><mo>×</mo><mi>h</mi></mrow></math>. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>h</mi><mo>=</mo><mn>0,50</mn><mo> </mo><mi>m</mi></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mn>1,2</mn><mo>×</mo><mn>0,50</mn><mo>=</mo><mn>0,6</mn><mo> </mo><msup><mi>m</mi><mn>2</mn></msup></mrow></math>, pero el trapecio inferior debe tener área <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,9</mn><mo> </mo><msup><mi>m</mi><mn>2</mn></msup></mrow></math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">0,375 m<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El área del trapecio inferior es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,9</mn><mo> </mo><msup><mi>m</mi><mn>2</mn></msup></mrow></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mn>1,2</mn><mo>×</mo><mi>h</mi></mrow></math>, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>h</mi><mo>=</mo><mn>0,375</mn><mo> </mo><mi>m</mi></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mn>1,2</mn><mo>×</mo><mn>0,375</mn><mo>=</mo><mn>0,45</mn><mo> </mo><msup><mi>m</mi><mn>2</mn></msup></mrow></math>. Ese valor es menor que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,9</mn><mo> </mo><msup><mi>m</mi><mn>2</mn></msup></mrow></math>, por lo tanto no satisface el problema.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="FB_NoResponse" outcome-identifier="FEEDBACK" show-hide="show">
       <qti-content-body>
@@ -44,165 +44,165 @@
             <p><strong>Paso 1: Hallar el área del trapecio inferior</strong></p>
             <p>El área total de la figura es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1,5</m:mn>
-                  <m:mo> </m:mo>
-                  <m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1,5</mn>
+                  <mo> </mo>
+                  <msup><mi>m</mi><mn>2</mn></msup>
+                </mrow>
+              </math>
             </p>
             <p>El área del trapecio superior es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,6</m:mn>
-                  <m:mo> </m:mo>
-                  <m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,6</mn>
+                  <mo> </mo>
+                  <msup><mi>m</mi><mn>2</mn></msup>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, el área del trapecio inferior es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1,5</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>0,6</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,9</m:mn>
-                </m:mrow>
-              </m:math>
-              <m:math>
-                <m:mrow>
-                  <m:mo> </m:mo>
-                  <m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1,5</mn>
+                  <mo>−</mo>
+                  <mn>0,6</mn>
+                  <mo>=</mo>
+                  <mn>0,9</mn>
+                </mrow>
+              </math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo> </mo>
+                  <msup><mi>m</mi><mn>2</mn></msup>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Usar la fórmula del área de un trapecio</strong></p>
             <p>Para un trapecio,</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>A</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mi>B</m:mi>
-                      <m:mo>+</m:mo>
-                      <m:mi>b</m:mi>
-                    </m:mrow>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mo>×</m:mo>
-                  <m:mi>h</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>A</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mi>B</mi>
+                      <mo>+</mo>
+                      <mi>b</mi>
+                    </mrow>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mo>×</mo>
+                  <mi>h</mi>
+                </mrow>
+              </math>
             </p>
             <p>En el trapecio inferior, las bases miden 1,6 m y 0,8 m. Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>A</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>1,6</m:mn>
-                      <m:mo>+</m:mo>
-                      <m:mn>0,8</m:mn>
-                    </m:mrow>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mo>×</m:mo>
-                  <m:mi>h</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>A</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mn>1,6</mn>
+                      <mo>+</mo>
+                      <mn>0,8</mn>
+                    </mrow>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mo>×</mo>
+                  <mi>h</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Simplificar el valor de las bases</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1,6</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>0,8</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>2,4</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1,6</mn>
+                  <mo>+</mo>
+                  <mn>0,8</mn>
+                  <mo>=</mo>
+                  <mn>2,4</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>2,4</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>1,2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>2,4</mn>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>1,2</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto,</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>A</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>1,2</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mi>h</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>A</mi>
+                  <mo>=</mo>
+                  <mn>1,2</mn>
+                  <mo>×</mo>
+                  <mi>h</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Igualar al área del trapecio inferior</strong></p>
             <p>Como el área del trapecio inferior es 0,9 m², se cumple:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1,2</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mi>h</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,9</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1,2</mn>
+                  <mo>×</mo>
+                  <mi>h</mi>
+                  <mo>=</mo>
+                  <mn>0,9</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 5: Despejar la altura</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>h</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>0,9</m:mn>
-                    <m:mn>1,2</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>h</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>0,9</mn>
+                    <mn>1,2</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>h</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,75</m:mn>
-                </m:mrow>
-              </m:math>
-              <m:math>
-                <m:mrow>
-                  <m:mo> </m:mo>
-                  <m:mi>m</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>h</mi>
+                  <mo>=</mo>
+                  <mn>0,75</mn>
+                </mrow>
+              </math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo> </mo>
+                  <mi>m</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

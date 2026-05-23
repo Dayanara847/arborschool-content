@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q2_v6" title="Q2_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q2_v6" title="Q2_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -19,43 +19,43 @@
     <p>¿Cuál de las siguientes sumas de números enteros representa la operación indicada por ese desplazamiento en la recta numérica?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mo>-</m:mo><m:mn>4</m:mn>
-            <m:mo>+</m:mo>
-            <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>8</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>-</mo><mn>4</mn>
+            <mo>+</mo>
+            <mo>(</mo><mo>-</mo><mn>8</mn><mo>)</mo>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta suma da -4 + (-8) = -12, pero no representa el desplazamiento pedido, porque la operación en la recta comienza en -8 y luego se suma el cambio de 4 unidades hacia la izquierda. La expresión debe partir con -8.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mo>-</m:mo><m:mn>8</m:mn>
-            <m:mo>+</m:mo>
-            <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>-</mo><mn>8</mn>
+            <mo>+</mo>
+            <mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La flecha parte en -8 y avanza 2 marcas hacia la izquierda. Como entre marcas consecutivas hay 2 unidades, ese desplazamiento equivale a -4. Entonces la operación es -8 + (-4) = -12.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mo>-</m:mo><m:mn>8</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>4</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>-</mo><mn>8</mn>
+            <mo>+</mo>
+            <mn>4</mn>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta suma da -8 + 4 = -4. Sumar 4 representa avanzar 4 unidades hacia la derecha, pero la flecha del enunciado va hacia la izquierda. Por eso el segundo sumando debe ser negativo.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>4</m:mn>
-            <m:mo>+</m:mo>
-            <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>8</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>4</mn>
+            <mo>+</mo>
+            <mo>(</mo><mo>-</mo><mn>8</mn><mo>)</mo>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta suma también da 4 + (-8) = -4. El resultado no corresponde al punto final del desplazamiento, que está en -12. Además, el cambio mostrado es de 4 unidades hacia la izquierda, no de 4 unidades hacia la derecha.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -65,36 +65,36 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar el número inicial</strong></p>
-            <p>La flecha parte en el número <m:math><m:mrow><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow></m:math>.</p>
+            <p>La flecha parte en el número <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>8</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Determinar cuánto vale cada marca</strong></p>
             <p>Las etiquetas avanzan así:</p>
-            <p><m:math><m:mrow><m:mo>-</m:mo><m:mn>10</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>8</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>6</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>0</m:mn><m:mo>,</m:mo><m:mn>2</m:mn></m:mrow></m:math></p>
-            <p>Entre una marca y la siguiente hay una diferencia de <m:math><m:mrow><m:mn>2</m:mn></m:mrow></m:math> unidades.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>10</mn><mo>,</mo><mo>-</mo><mn>8</mn><mo>,</mo><mo>-</mo><mn>6</mn><mo>,</mo><mo>-</mo><mn>4</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>2</mn></mrow></math></p>
+            <p>Entre una marca y la siguiente hay una diferencia de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn></mrow></math> unidades.</p>
           </li>
           <li>
             <p><strong>Paso 3: Interpretar el desplazamiento</strong></p>
-            <p>La flecha avanza <m:math><m:mrow><m:mn>2</m:mn></m:mrow></m:math> marcas hacia la izquierda.</p>
+            <p>La flecha avanza <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn></mrow></math> marcas hacia la izquierda.</p>
             <p>Ir hacia la izquierda en la recta numérica significa sumar un número negativo.</p>
-            <p>Como cada marca vale <m:math><m:mrow><m:mn>2</m:mn></m:mrow></m:math>, entonces el desplazamiento total es:</p>
-            <p><m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math></p>
-            <p>Al ser hacia la izquierda, ese cambio es <m:math><m:mrow><m:mo>-</m:mo><m:mn>4</m:mn></m:mrow></m:math>.</p>
+            <p>Como cada marca vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn></mrow></math>, entonces el desplazamiento total es:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow></math></p>
+            <p>Al ser hacia la izquierda, ese cambio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>4</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Escribir la suma que representa la situación</strong></p>
-            <p>Se parte en <m:math><m:mrow><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow></m:math> y se suma <m:math><m:mrow><m:mo>-</m:mo><m:mn>4</m:mn></m:mrow></m:math>:</p>
-            <p><m:math><m:mrow><m:mo>-</m:mo><m:mn>8</m:mn><m:mo>+</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:math></p>
+            <p>Se parte en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>8</mn></mrow></math> y se suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>4</mn></mrow></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>8</mn><mo>+</mo><mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 5: Verificar el resultado final</strong></p>
-            <p><m:math><m:mrow><m:mo>-</m:mo><m:mn>8</m:mn><m:mo>+</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>12</m:mn></m:mrow></m:math></p>
-            <p>Esto coincide con avanzar desde <m:math><m:mrow><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow></m:math> hasta <m:math><m:mrow><m:mo>-</m:mo><m:mn>12</m:mn></m:mrow></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>8</mn><mo>+</mo><mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo><mo>=</mo><mo>-</mo><mn>12</mn></mrow></math></p>
+            <p>Esto coincide con avanzar desde <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>8</mn></mrow></math> hasta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>12</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
             <p>La suma que representa correctamente el desplazamiento es la alternativa <strong>B</strong>:</p>
-            <p><m:math><m:mrow><m:mo>-</m:mo><m:mn>8</m:mn><m:mo>+</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>8</mn><mo>+</mo><mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo></mrow></math></p>
           </li>
         </ol>
       </qti-content-body>

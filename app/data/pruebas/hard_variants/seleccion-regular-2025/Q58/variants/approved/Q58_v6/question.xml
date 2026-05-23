@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q58_v6" title="Q58_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q58_v6" title="Q58_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,47 +8,47 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En un restaurante hay cuatro mesas redondas de diferentes tamaños: familiar, mediana, pequeña y auxiliar. La mesa familiar tiene un perímetro de 
-      <m:math>
-        <m:mn>14</m:mn><m:mi>π</m:mi><m:mi>m</m:mi>
-      </m:math>, la mediana de 
-      <m:math>
-        <m:mn>12</m:mn><m:mi>π</m:mi><m:mi>m</m:mi>
-      </m:math>, la pequeña de 
-      <m:math>
-        <m:mn>10</m:mn><m:mi>π</m:mi><m:mi>m</m:mi>
-      </m:math> y la auxiliar de 
-      <m:math>
-        <m:mn>4</m:mn><m:mi>π</m:mi><m:mi>m</m:mi>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>14</mn><mi>π</mi><mi>m</mi>
+      </math>, la mediana de 
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>12</mn><mi>π</mi><mi>m</mi>
+      </math>, la pequeña de 
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>10</mn><mi>π</mi><mi>m</mi>
+      </math> y la auxiliar de 
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>4</mn><mi>π</mi><mi>m</mi>
+      </math>.
     </p>
     <p>Se planea cubrir solo las mesas familiar, mediana y pequeña con manteles nuevos. A continuación se presentan distintas afirmaciones sobre el área total de mantel necesaria. ¿Cuál de ellas coincide con el cálculo correcto del área total que se debe cubrir?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">El área total de mantel necesaria es 
-        <m:math>
-          <m:mn>114</m:mn><m:mi>π</m:mi><m:mo> </m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-        </m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Para cada mesa redonda, si <m:math><m:mrow><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mi>π</m:mi><m:mi>r</m:mi></m:mrow></m:math>, entonces el radio es <m:math><m:mrow><m:mi>r</m:mi><m:mo>=</m:mo><m:mi>C</m:mi><m:mo>/</m:mo><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:math>. Mesa familiar: <m:math><m:mrow><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>14</m:mn><m:mi>π</m:mi><m:mo>/</m:mo><m:mn>2</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>7</m:mn></m:mrow></m:math>, área <m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mn>7</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>49</m:mn><m:mi>π</m:mi></m:mrow></m:math>. Mediana: <m:math><m:mrow><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>, área <m:math><m:mrow><m:mn>36</m:mn><m:mi>π</m:mi></m:mrow></m:math>. Pequeña: <m:math><m:mrow><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>5</m:mn></m:mrow></m:math>, área <m:math><m:mrow><m:mn>25</m:mn><m:mi>π</m:mi></m:mrow></m:math>. La suma correcta es <m:math><m:mrow><m:mn>49</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>36</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>25</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>110</m:mn><m:mi>π</m:mi></m:mrow></m:math>, no <m:math><m:mrow><m:mn>114</m:mn><m:mi>π</m:mi></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>114</mn><mi>π</mi><mo> </mo><msup><mi>m</mi><mn>2</mn></msup>
+        </math>.
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Para cada mesa redonda, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi></mrow></math>, entonces el radio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mi>C</mi><mo>/</mo><mn>2</mn><mi>π</mi></mrow></math>. Mesa familiar: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>14</mn><mi>π</mi><mo>/</mo><mn>2</mn><mi>π</mi><mo>=</mo><mn>7</mn></mrow></math>, área <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mi>π</mi><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo><mn>49</mn><mi>π</mi></mrow></math>. Mediana: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>6</mn></mrow></math>, área <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>36</mn><mi>π</mi></mrow></math>. Pequeña: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>5</mn></mrow></math>, área <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>25</mn><mi>π</mi></mrow></math>. La suma correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>49</mn><mi>π</mi><mo>+</mo><mn>36</mn><mi>π</mi><mo>+</mo><mn>25</mn><mi>π</mi><mo>=</mo><mn>110</mn><mi>π</mi></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>114</mn><mi>π</mi></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">El área total de mantel necesaria es 
-        <m:math>
-          <m:mn>110</m:mn><m:mi>π</m:mi><m:mo> </m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-        </m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Como <m:math><m:mrow><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mi>π</m:mi><m:mi>r</m:mi></m:mrow></m:math>, los radios son <m:math><m:mrow><m:mn>14</m:mn><m:mi>π</m:mi><m:mo>/</m:mo><m:mn>2</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>7</m:mn></m:mrow></m:math>, <m:math><m:mrow><m:mn>12</m:mn><m:mi>π</m:mi><m:mo>/</m:mo><m:mn>2</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>10</m:mn><m:mi>π</m:mi><m:mo>/</m:mo><m:mn>2</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>5</m:mn></m:mrow></m:math>. Entonces las áreas son <m:math><m:mrow><m:mi>π</m:mi><m:msup><m:mn>7</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>49</m:mn><m:mi>π</m:mi></m:mrow></m:math>, <m:math><m:mrow><m:mi>π</m:mi><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>36</m:mn><m:mi>π</m:mi></m:mrow></m:math> y <m:math><m:mrow><m:mi>π</m:mi><m:msup><m:mn>5</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>25</m:mn><m:mi>π</m:mi></m:mrow></m:math>. Sumando solo familiar, mediana y pequeña: <m:math><m:mrow><m:mn>49</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>36</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>25</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>110</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>110</mn><mi>π</mi><mo> </mo><msup><mi>m</mi><mn>2</mn></msup>
+        </math>.
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi></mrow></math>, los radios son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>14</mn><mi>π</mi><mo>/</mo><mn>2</mn><mi>π</mi><mo>=</mo><mn>7</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mi>π</mi><mo>/</mo><mn>2</mn><mi>π</mi><mo>=</mo><mn>6</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mi>π</mi><mo>/</mo><mn>2</mn><mi>π</mi><mo>=</mo><mn>5</mn></mrow></math>. Entonces las áreas son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>π</mi><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo><mn>49</mn><mi>π</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>π</mi><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>36</mn><mi>π</mi></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>π</mi><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn><mi>π</mi></mrow></math>. Sumando solo familiar, mediana y pequeña: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>49</mn><mi>π</mi><mo>+</mo><mn>36</mn><mi>π</mi><mo>+</mo><mn>25</mn><mi>π</mi><mo>=</mo><mn>110</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">El área total de mantel necesaria es 
-        <m:math>
-          <m:mn>97</m:mn><m:mi>π</m:mi><m:mo> </m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-        </m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El cálculo correcto se obtiene a partir de los perímetros. Familiar: <m:math><m:mrow><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>14</m:mn><m:mi>π</m:mi><m:mo>/</m:mo><m:mn>2</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>7</m:mn></m:mrow></m:math> y área <m:math><m:mrow><m:mn>49</m:mn><m:mi>π</m:mi></m:mrow></m:math>. Mediana: área <m:math><m:mrow><m:mn>36</m:mn><m:mi>π</m:mi></m:mrow></m:math>. Pequeña: área <m:math><m:mrow><m:mn>25</m:mn><m:mi>π</m:mi></m:mrow></m:math>. Por lo tanto, el total que se debe cubrir es <m:math><m:mrow><m:mn>49</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>36</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>25</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>110</m:mn><m:mi>π</m:mi></m:mrow></m:math>, no <m:math><m:mrow><m:mn>97</m:mn><m:mi>π</m:mi></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>97</mn><mi>π</mi><mo> </mo><msup><mi>m</mi><mn>2</mn></msup>
+        </math>.
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El cálculo correcto se obtiene a partir de los perímetros. Familiar: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>14</mn><mi>π</mi><mo>/</mo><mn>2</mn><mi>π</mi><mo>=</mo><mn>7</mn></mrow></math> y área <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>49</mn><mi>π</mi></mrow></math>. Mediana: área <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>36</mn><mi>π</mi></mrow></math>. Pequeña: área <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>25</mn><mi>π</mi></mrow></math>. Por lo tanto, el total que se debe cubrir es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>49</mn><mi>π</mi><mo>+</mo><mn>36</mn><mi>π</mi><mo>+</mo><mn>25</mn><mi>π</mi><mo>=</mo><mn>110</mn><mi>π</mi></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>97</mn><mi>π</mi></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">El área total de mantel necesaria es 
-        <m:math>
-          <m:mn>85</m:mn><m:mi>π</m:mi><m:mo> </m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-        </m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Solo se cubren las mesas familiar, mediana y pequeña. Sus áreas son <m:math><m:mrow><m:mn>49</m:mn><m:mi>π</m:mi></m:mrow></m:math>, <m:math><m:mrow><m:mn>36</m:mn><m:mi>π</m:mi></m:mrow></m:math> y <m:math><m:mrow><m:mn>25</m:mn><m:mi>π</m:mi></m:mrow></m:math>, porque sus radios son <m:math><m:mrow><m:mn>7</m:mn></m:mrow></m:math>, <m:math><m:mrow><m:mn>6</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>5</m:mn></m:mrow></m:math>. Entonces <m:math><m:mrow><m:mn>49</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>36</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>25</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>110</m:mn><m:mi>π</m:mi></m:mrow></m:math>. Por eso, <m:math><m:mrow><m:mn>85</m:mn><m:mi>π</m:mi></m:mrow></m:math> no coincide con el cálculo correcto.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>85</mn><mi>π</mi><mo> </mo><msup><mi>m</mi><mn>2</mn></msup>
+        </math>.
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Solo se cubren las mesas familiar, mediana y pequeña. Sus áreas son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>49</mn><mi>π</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>36</mn><mi>π</mi></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>25</mn><mi>π</mi></mrow></math>, porque sus radios son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn></mrow></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>49</mn><mi>π</mi><mo>+</mo><mn>36</mn><mi>π</mi><mo>+</mo><mn>25</mn><mi>π</mi><mo>=</mo><mn>110</mn><mi>π</mi></mrow></math>. Por eso, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>85</mn><mi>π</mi></mrow></math> no coincide con el cálculo correcto.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -63,83 +63,83 @@
             <p><strong>Paso 2: Obtener el radio de cada mesa a partir del perímetro</strong></p>
             <p>En una circunferencia se cumple:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>C</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mi>π</m:mi><m:mi>r</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>C</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi>
+                </mrow>
+              </math>
             </p>
             <p>Entonces:</p>
             <p>Mesa familiar:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>r</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>14</m:mn><m:mi>π</m:mi></m:mrow><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:mfrac><m:mo>=</m:mo><m:mn>7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>r</mi><mo>=</mo><mfrac><mrow><mn>14</mn><mi>π</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><mo>=</mo><mn>7</mn>
+                </mrow>
+              </math>
             </p>
             <p>Mesa mediana:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>r</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>12</m:mn><m:mi>π</m:mi></m:mrow><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:mfrac><m:mo>=</m:mo><m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>r</mi><mo>=</mo><mfrac><mrow><mn>12</mn><mi>π</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><mo>=</mo><mn>6</mn>
+                </mrow>
+              </math>
             </p>
             <p>Mesa pequeña:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>r</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>10</m:mn><m:mi>π</m:mi></m:mrow><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:mfrac><m:mo>=</m:mo><m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>r</mi><mo>=</mo><mfrac><mrow><mn>10</mn><mi>π</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><mo>=</mo><mn>5</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular el área de cada mesa</strong></p>
             <p>El área de un círculo es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>A</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mi>r</m:mi><m:mn>2</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>A</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup>
+                </mrow>
+              </math>
             </p>
             <p>Mesa familiar:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>A</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mn>7</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mi>π</m:mi><m:mn>49</m:mn><m:mo>=</m:mo><m:mn>49</m:mn><m:mi>π</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>A</mi><mo>=</mo><mi>π</mi><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo><mi>π</mi><mn>49</mn><mo>=</mo><mn>49</mn><mi>π</mi>
+                </mrow>
+              </math>
             </p>
             <p>Mesa mediana:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>A</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mi>π</m:mi><m:mn>36</m:mn><m:mo>=</m:mo><m:mn>36</m:mn><m:mi>π</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>A</mi><mo>=</mo><mi>π</mi><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mi>π</mi><mn>36</mn><mo>=</mo><mn>36</mn><mi>π</mi>
+                </mrow>
+              </math>
             </p>
             <p>Mesa pequeña:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>A</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mn>5</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mi>π</m:mi><m:mn>25</m:mn><m:mo>=</m:mo><m:mn>25</m:mn><m:mi>π</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>A</mi><mo>=</mo><mi>π</mi><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mi>π</mi><mn>25</mn><mo>=</mo><mn>25</mn><mi>π</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Sumar las áreas que sí se deben cubrir</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>49</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>36</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>25</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>110</m:mn><m:mi>π</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>49</mn><mi>π</mi><mo>+</mo><mn>36</mn><mi>π</mi><mo>+</mo><mn>25</mn><mi>π</mi><mo>=</mo><mn>110</mn><mi>π</mi>
+                </mrow>
+              </math>
             </p>
-            <p>Por lo tanto, el área total de mantel necesaria es <m:math><m:mrow><m:mn>110</m:mn><m:mi>π</m:mi><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>.</p>
+            <p>Por lo tanto, el área total de mantel necesaria es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>110</mn><mi>π</mi><msup><mi>m</mi><mn>2</mn></msup></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

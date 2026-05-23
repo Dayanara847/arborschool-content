@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q37_v2" title="Q37_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q37_v2" title="Q37_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -25,12 +25,12 @@
       <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si el número fuera 22, al multiplicarlo por 6 se obtiene 132, y luego al restar 7 resulta 125. Como 125 ≠ 29, 22 no satisface el problema.</qti-feedback-inline></qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
         
-        <m:math>
-          <m:mfrac>
-            <m:mn>29</m:mn>
-            <m:mn>6</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>29</mn>
+            <mn>6</mn>
+          </mfrac>
+        </math>
       <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si el número fuera 29/6, al multiplicarlo por 6 se obtiene 29, y luego al restar 7 resulta 22. Como 22 ≠ 29, 29/6 no satisface el problema.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -39,88 +39,88 @@
         <ol>
           <li>
             <p><strong>Paso 1: Representar el número desconocido</strong></p>
-            <p>Llamemos <m:math><m:mi>x</m:mi></m:math> al número buscado.</p>
+            <p>Llamemos <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> al número buscado.</p>
           </li>
           <li>
             <p><strong>Paso 2: Traducir el enunciado a una ecuación</strong></p>
             <p>“Multiplicar un número por 6 y luego restar 7” se representa como:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>6</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mn>7</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>29</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>6</mn>
+                  <mi>x</mi>
+                  <mo>−</mo>
+                  <mn>7</mn>
+                  <mo>=</mo>
+                  <mn>29</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Sumar 7 en ambos lados</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>6</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mn>7</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>7</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>29</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>6</mn>
+                  <mi>x</mi>
+                  <mo>−</mo>
+                  <mn>7</mn>
+                  <mo>+</mo>
+                  <mn>7</mn>
+                  <mo>=</mo>
+                  <mn>29</mn>
+                  <mo>+</mo>
+                  <mn>7</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>6</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>36</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>6</mn>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mn>36</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Dividir por 6 en ambos lados</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>36</m:mn>
-                    <m:mn>6</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>36</mn>
+                    <mn>6</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>6</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 5: Verificar la respuesta</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>6</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>7</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>36</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>7</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>29</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>6</mn>
+                  <mo>×</mo>
+                  <mn>6</mn>
+                  <mo>−</mo>
+                  <mn>7</mn>
+                  <mo>=</mo>
+                  <mn>36</mn>
+                  <mo>−</mo>
+                  <mn>7</mn>
+                  <mo>=</mo>
+                  <mn>29</mn>
+                </mrow>
+              </math>
             </p>
             <p>La verificación coincide con el enunciado.</p>
           </li>

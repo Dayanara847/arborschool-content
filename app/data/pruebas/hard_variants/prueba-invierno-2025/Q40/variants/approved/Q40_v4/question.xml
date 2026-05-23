@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q40_v4" title="Q40_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q40_v4" title="Q40_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -7,28 +7,28 @@
   <qti-outcome-declaration identifier="FEEDBACK" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
-    <p>Dos estacionamientos cobran en función de la cantidad <m:math><m:mi>x</m:mi></m:math> de minutos que un vehículo permanece estacionado.</p>
+    <p>Dos estacionamientos cobran en función de la cantidad <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> de minutos que un vehículo permanece estacionado.</p>
     <p>Para calcular el cobro por estacionar, en pesos, se utilizan las siguientes funciones lineales:</p>
     <p>
       Estacionamiento 1:
-      <m:math>
-        <m:mi>f</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>+</m:mo><m:mn>30</m:mn><m:mi>x</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>1000</mn><mo>+</mo><mn>30</mn><mi>x</mi>
+      </math>
       <br />
       Estacionamiento 2:
-      <m:math>
-        <m:mi>g</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>400</m:mn><m:mo>+</m:mo><m:mn>50</m:mn><m:mi>x</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>g</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>400</mn><mo>+</mo><mn>50</mn><mi>x</mi>
+      </math>
     </p>
-    <p>Se sabe que existe un tiempo de uso para el cual ambos estacionamientos cobran exactamente lo mismo. ¿Para qué valor de <m:math><m:mi>x</m:mi></m:math> ocurre esto?</p>
+    <p>Se sabe que existe un tiempo de uso para el cual ambos estacionamientos cobran exactamente lo mismo. ¿Para qué valor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> ocurre esto?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
-      <qti-simple-choice identifier="ChoiceA">70<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>70</m:mn></m:math>, entonces <m:math><m:mi>f</m:mi><m:mo>(</m:mo><m:mn>70</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>+</m:mo><m:mn>30</m:mn><m:mo>·</m:mo><m:mn>70</m:mn><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>+</m:mo><m:mn>2100</m:mn><m:mo>=</m:mo><m:mn>3100</m:mn></m:math> y <m:math><m:mi>g</m:mi><m:mo>(</m:mo><m:mn>70</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>400</m:mn><m:mo>+</m:mo><m:mn>50</m:mn><m:mo>·</m:mo><m:mn>70</m:mn><m:mo>=</m:mo><m:mn>400</m:mn><m:mo>+</m:mo><m:mn>3500</m:mn><m:mo>=</m:mo><m:mn>3900</m:mn></m:math>. Como <m:math><m:mn>3100</m:mn><m:mo>≠</m:mo><m:mn>3900</m:mn></m:math>, no cobran lo mismo.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">70<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>70</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>f</mi><mo>(</mo><mn>70</mn><mo>)</mo><mo>=</mo><mn>1000</mn><mo>+</mo><mn>30</mn><mo>·</mo><mn>70</mn><mo>=</mo><mn>1000</mn><mo>+</mo><mn>2100</mn><mo>=</mo><mn>3100</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>g</mi><mo>(</mo><mn>70</mn><mo>)</mo><mo>=</mo><mn>400</mn><mo>+</mo><mn>50</mn><mo>·</mo><mn>70</mn><mo>=</mo><mn>400</mn><mo>+</mo><mn>3500</mn><mo>=</mo><mn>3900</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3100</mn><mo>≠</mo><mn>3900</mn></math>, no cobran lo mismo.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceB">25<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>25</m:mn></m:math>, entonces <m:math><m:mi>f</m:mi><m:mo>(</m:mo><m:mn>25</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>+</m:mo><m:mn>30</m:mn><m:mo>·</m:mo><m:mn>25</m:mn><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>+</m:mo><m:mn>750</m:mn><m:mo>=</m:mo><m:mn>1750</m:mn></m:math> y <m:math><m:mi>g</m:mi><m:mo>(</m:mo><m:mn>25</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>400</m:mn><m:mo>+</m:mo><m:mn>50</m:mn><m:mo>·</m:mo><m:mn>25</m:mn><m:mo>=</m:mo><m:mn>400</m:mn><m:mo>+</m:mo><m:mn>1250</m:mn><m:mo>=</m:mo><m:mn>1650</m:mn></m:math>. Como <m:math><m:mn>1750</m:mn><m:mo>≠</m:mo><m:mn>1650</m:mn></m:math>, no cobran lo mismo.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">30<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Si <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>30</m:mn></m:math>, entonces <m:math><m:mi>f</m:mi><m:mo>(</m:mo><m:mn>30</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>+</m:mo><m:mn>30</m:mn><m:mo>·</m:mo><m:mn>30</m:mn><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>+</m:mo><m:mn>900</m:mn><m:mo>=</m:mo><m:mn>1900</m:mn></m:math> y <m:math><m:mi>g</m:mi><m:mo>(</m:mo><m:mn>30</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>400</m:mn><m:mo>+</m:mo><m:mn>50</m:mn><m:mo>·</m:mo><m:mn>30</m:mn><m:mo>=</m:mo><m:mn>400</m:mn><m:mo>+</m:mo><m:mn>1500</m:mn><m:mo>=</m:mo><m:mn>1900</m:mn></m:math>. Ambos estacionamientos cobran <m:math><m:mn>1900</m:mn></m:math> pesos.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">25<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>25</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>f</mi><mo>(</mo><mn>25</mn><mo>)</mo><mo>=</mo><mn>1000</mn><mo>+</mo><mn>30</mn><mo>·</mo><mn>25</mn><mo>=</mo><mn>1000</mn><mo>+</mo><mn>750</mn><mo>=</mo><mn>1750</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>g</mi><mo>(</mo><mn>25</mn><mo>)</mo><mo>=</mo><mn>400</mn><mo>+</mo><mn>50</mn><mo>·</mo><mn>25</mn><mo>=</mo><mn>400</mn><mo>+</mo><mn>1250</mn><mo>=</mo><mn>1650</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1750</mn><mo>≠</mo><mn>1650</mn></math>, no cobran lo mismo.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">30<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>30</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>f</mi><mo>(</mo><mn>30</mn><mo>)</mo><mo>=</mo><mn>1000</mn><mo>+</mo><mn>30</mn><mo>·</mo><mn>30</mn><mo>=</mo><mn>1000</mn><mo>+</mo><mn>900</mn><mo>=</mo><mn>1900</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>g</mi><mo>(</mo><mn>30</mn><mo>)</mo><mo>=</mo><mn>400</mn><mo>+</mo><mn>50</mn><mo>·</mo><mn>30</mn><mo>=</mo><mn>400</mn><mo>+</mo><mn>1500</mn><mo>=</mo><mn>1900</mn></math>. Ambos estacionamientos cobran <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1900</mn></math> pesos.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">20<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:math>, entonces <m:math><m:mi>f</m:mi><m:mo>(</m:mo><m:mn>20</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>+</m:mo><m:mn>30</m:mn><m:mo>·</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>+</m:mo><m:mn>600</m:mn><m:mo>=</m:mo><m:mn>1600</m:mn></m:math> y <m:math><m:mi>g</m:mi><m:mo>(</m:mo><m:mn>20</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>400</m:mn><m:mo>+</m:mo><m:mn>50</m:mn><m:mo>·</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>400</m:mn><m:mo>+</m:mo><m:mn>1000</m:mn><m:mo>=</m:mo><m:mn>1400</m:mn></m:math>. Como <m:math><m:mn>1600</m:mn><m:mo>≠</m:mo><m:mn>1400</m:mn></m:math>, no cobran lo mismo.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">20<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>20</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>f</mi><mo>(</mo><mn>20</mn><mo>)</mo><mo>=</mo><mn>1000</mn><mo>+</mo><mn>30</mn><mo>·</mo><mn>20</mn><mo>=</mo><mn>1000</mn><mo>+</mo><mn>600</mn><mo>=</mo><mn>1600</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>g</mi><mo>(</mo><mn>20</mn><mo>)</mo><mo>=</mo><mn>400</mn><mo>+</mo><mn>50</mn><mo>·</mo><mn>20</mn><mo>=</mo><mn>400</mn><mo>+</mo><mn>1000</mn><mo>=</mo><mn>1400</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1600</mn><mo>≠</mo><mn>1400</mn></math>, no cobran lo mismo.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -36,33 +36,33 @@
         <ol>
           <li>
             <p><strong>Paso 1: Igualar los cobros</strong></p>
-            <p>Como ambos estacionamientos cobran lo mismo para un cierto valor de <m:math><m:mi>x</m:mi></m:math>, se debe cumplir:</p>
-            <p><m:math><m:mi>f</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>g</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo></m:math></p>
+            <p>Como ambos estacionamientos cobran lo mismo para un cierto valor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, se debe cumplir:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mi>g</mi><mo>(</mo><mi>x</mi><mo>)</mo></math></p>
             <p>Reemplazando las expresiones dadas:</p>
-            <p><m:math><m:mn>1000</m:mn><m:mo>+</m:mo><m:mn>30</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>400</m:mn><m:mo>+</m:mo><m:mn>50</m:mn><m:mi>x</m:mi></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1000</mn><mo>+</mo><mn>30</mn><mi>x</mi><mo>=</mo><mn>400</mn><mo>+</mo><mn>50</mn><mi>x</mi></math></p>
           </li>
           <li>
             <p><strong>Paso 2: Ordenar la ecuación</strong></p>
-            <p>Restamos <m:math><m:mn>400</m:mn></m:math> en ambos lados:</p>
-            <p><m:math><m:mn>600</m:mn><m:mo>+</m:mo><m:mn>30</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>50</m:mn><m:mi>x</m:mi></m:math></p>
-            <p>Luego restamos <m:math><m:mn>30</m:mn><m:mi>x</m:mi></m:math> en ambos lados:</p>
-            <p><m:math><m:mn>600</m:mn><m:mo>=</m:mo><m:mn>20</m:mn><m:mi>x</m:mi></m:math></p>
+            <p>Restamos <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>400</mn></math> en ambos lados:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>600</mn><mo>+</mo><mn>30</mn><mi>x</mi><mo>=</mo><mn>50</mn><mi>x</mi></math></p>
+            <p>Luego restamos <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn><mi>x</mi></math> en ambos lados:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>600</mn><mo>=</mo><mn>20</mn><mi>x</mi></math></p>
           </li>
           <li>
-            <p><strong>Paso 3: Despejar <m:math><m:mi>x</m:mi></m:math></strong></p>
-            <p>Dividimos ambos lados por <m:math><m:mn>20</m:mn></m:math>:</p>
-            <p><m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>600</m:mn><m:mn>20</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>30</m:mn></m:math></p>
+            <p><strong>Paso 3: Despejar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math></strong></p>
+            <p>Dividimos ambos lados por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mfrac><mn>600</mn><mn>20</mn></mfrac><mo>=</mo><mn>30</mn></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar en ambas funciones</strong></p>
             <p>En el estacionamiento 1:</p>
-            <p><m:math><m:mi>f</m:mi><m:mo>(</m:mo><m:mn>30</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>+</m:mo><m:mn>30</m:mn><m:mo>·</m:mo><m:mn>30</m:mn><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>+</m:mo><m:mn>900</m:mn><m:mo>=</m:mo><m:mn>1900</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>f</mi><mo>(</mo><mn>30</mn><mo>)</mo><mo>=</mo><mn>1000</mn><mo>+</mo><mn>30</mn><mo>·</mo><mn>30</mn><mo>=</mo><mn>1000</mn><mo>+</mo><mn>900</mn><mo>=</mo><mn>1900</mn></math></p>
             <p>En el estacionamiento 2:</p>
-            <p><m:math><m:mi>g</m:mi><m:mo>(</m:mo><m:mn>30</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>400</m:mn><m:mo>+</m:mo><m:mn>50</m:mn><m:mo>·</m:mo><m:mn>30</m:mn><m:mo>=</m:mo><m:mn>400</m:mn><m:mo>+</m:mo><m:mn>1500</m:mn><m:mo>=</m:mo><m:mn>1900</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>g</mi><mo>(</mo><mn>30</mn><mo>)</mo><mo>=</mo><mn>400</mn><mo>+</mo><mn>50</mn><mo>·</mo><mn>30</mn><mo>=</mo><mn>400</mn><mo>+</mo><mn>1500</mn><mo>=</mo><mn>1900</mn></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>Ambos estacionamientos cobran lo mismo cuando <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>30</m:mn></m:math> minutos. La alternativa correcta es la <strong>C</strong>.</p>
+            <p>Ambos estacionamientos cobran lo mismo cuando <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>30</mn></math> minutos. La alternativa correcta es la <strong>C</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

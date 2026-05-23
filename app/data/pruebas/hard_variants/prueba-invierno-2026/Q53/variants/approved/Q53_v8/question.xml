@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q53_v8" title="Q53_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q53_v8" title="Q53_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -12,7 +12,7 @@
     </qti-default-value>
   </qti-outcome-declaration>
   <qti-item-body>
-    <p>En un curso hay <m:math><m:mn>30</m:mn></m:math> estudiantes. En una prueba cuyos puntajes posibles van de 1 a 7, se obtuvo la siguiente distribución de puntajes. En la fila correspondiente al puntaje 4 falta el número de estudiantes.</p>
+    <p>En un curso hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> estudiantes. En una prueba cuyos puntajes posibles van de 1 a 7, se obtuvo la siguiente distribución de puntajes. En la fila correspondiente al puntaje 4 falta el número de estudiantes.</p>
     <table border="1">
       <tr>
         <th>Puntaje</th>
@@ -49,10 +49,10 @@
     </table>
     <p>¿Cuántos estudiantes obtuvieron 4 puntos en la prueba?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
-      <qti-simple-choice identifier="ChoiceA">5<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al sumar las frecuencias conocidas se obtiene <m:math><m:mrow><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>22</m:mn></m:mrow></m:math>. Como en total hay <m:math><m:mn>30</m:mn></m:math> estudiantes, faltan <m:math><m:mrow><m:mn>30</m:mn><m:mo>−</m:mo><m:mn>22</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow></m:math>. Por lo tanto, <m:math><m:mn>5</m:mn></m:math> no puede ser la frecuencia del puntaje <m:math><m:mn>4</m:mn></m:math>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">8<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La suma de las frecuencias conocidas es <m:math><m:mrow><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>22</m:mn></m:mrow></m:math>. Como el curso tiene <m:math><m:mn>30</m:mn></m:math> estudiantes, la frecuencia faltante es <m:math><m:mrow><m:mn>30</m:mn><m:mo>−</m:mo><m:mn>22</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow></m:math>. Entonces, <m:math><m:mn>8</m:mn></m:math> estudiantes obtuvieron <m:math><m:mn>4</m:mn></m:math> puntos.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">22<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mn>22</m:mn></m:math> fuera la frecuencia del puntaje <m:math><m:mn>4</m:mn></m:math>, el total de estudiantes sería <m:math><m:mrow><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>22</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>44</m:mn></m:mrow></m:math>, pero el enunciado dice que hay <m:math><m:mn>30</m:mn></m:math> estudiantes. Por eso, <m:math><m:mn>22</m:mn></m:math> no puede ser la respuesta.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">30<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mn>30</m:mn></m:math> fuera la frecuencia del puntaje <m:math><m:mn>4</m:mn></m:math>, el total sería <m:math><m:mrow><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>30</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>52</m:mn></m:mrow></m:math>, y eso contradice que en el curso hay solo <m:math><m:mn>30</m:mn></m:math> estudiantes. Por lo tanto, <m:math><m:mn>30</m:mn></m:math> no puede ser la frecuencia faltante.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">5<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al sumar las frecuencias conocidas se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>22</mn></mrow></math>. Como en total hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> estudiantes, faltan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>30</mn><mo>−</mo><mn>22</mn><mo>=</mo><mn>8</mn></mrow></math>. Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> no puede ser la frecuencia del puntaje <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">8<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La suma de las frecuencias conocidas es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>22</mn></mrow></math>. Como el curso tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> estudiantes, la frecuencia faltante es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>30</mn><mo>−</mo><mn>22</mn><mo>=</mo><mn>8</mn></mrow></math>. Entonces, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> estudiantes obtuvieron <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> puntos.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">22<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>22</mn></math> fuera la frecuencia del puntaje <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>, el total de estudiantes sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>22</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>44</mn></mrow></math>, pero el enunciado dice que hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> estudiantes. Por eso, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>22</mn></math> no puede ser la respuesta.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">30<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> fuera la frecuencia del puntaje <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>, el total sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>30</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>52</mn></mrow></math>, y eso contradice que en el curso hay solo <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> estudiantes. Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> no puede ser la frecuencia faltante.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -60,38 +60,38 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar los datos conocidos</strong></p>
-            <p>El curso tiene <m:math><m:mn>30</m:mn></m:math> estudiantes en total.</p>
+            <p>El curso tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> estudiantes en total.</p>
             <p>Las frecuencias conocidas son:</p>
-            <p>Puntaje <m:math><m:mn>1</m:mn></m:math>: <m:math><m:mn>2</m:mn></m:math> estudiantes.</p>
-            <p>Puntaje <m:math><m:mn>2</m:mn></m:math>: <m:math><m:mn>3</m:mn></m:math> estudiantes.</p>
-            <p>Puntaje <m:math><m:mn>3</m:mn></m:math>: <m:math><m:mn>5</m:mn></m:math> estudiantes.</p>
-            <p>Puntaje <m:math><m:mn>5</m:mn></m:math>: <m:math><m:mn>4</m:mn></m:math> estudiantes.</p>
-            <p>Puntaje <m:math><m:mn>6</m:mn></m:math>: <m:math><m:mn>3</m:mn></m:math> estudiantes.</p>
-            <p>Puntaje <m:math><m:mn>7</m:mn></m:math>: <m:math><m:mn>5</m:mn></m:math> estudiantes.</p>
+            <p>Puntaje <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> estudiantes.</p>
+            <p>Puntaje <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> estudiantes.</p>
+            <p>Puntaje <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> estudiantes.</p>
+            <p>Puntaje <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> estudiantes.</p>
+            <p>Puntaje <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> estudiantes.</p>
+            <p>Puntaje <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> estudiantes.</p>
           </li>
           <li>
             <p><strong>Paso 2: Sumar las frecuencias conocidas</strong></p>
-            <p><m:math><m:mrow><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>14</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mn>14</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>17</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mn>17</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>22</m:mn></m:mrow></m:math></p>
-            <p>Entonces, la suma de las frecuencias conocidas es <m:math><m:mn>22</m:mn></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>5</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>10</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>14</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>14</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>17</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>17</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>22</mn></mrow></math></p>
+            <p>Entonces, la suma de las frecuencias conocidas es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>22</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Restar al total del curso</strong></p>
-            <p>La frecuencia que falta corresponde al puntaje <m:math><m:mn>4</m:mn></m:math>, así que debe cumplir:</p>
-            <p><m:math><m:mrow><m:mn>30</m:mn><m:mo>−</m:mo><m:mn>22</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow></m:math></p>
+            <p>La frecuencia que falta corresponde al puntaje <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>, así que debe cumplir:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>30</mn><mo>−</mo><mn>22</mn><mo>=</mo><mn>8</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar el total</strong></p>
-            <p>Si la frecuencia faltante es <m:math><m:mn>8</m:mn></m:math>, entonces:</p>
-            <p><m:math><m:mrow><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>30</m:mn></m:mrow></m:math></p>
+            <p>Si la frecuencia faltante es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>, entonces:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>30</mn></mrow></math></p>
             <p>El total coincide con la cantidad de estudiantes del curso.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p><m:math><m:mn>8</m:mn></m:math> estudiantes obtuvieron <m:math><m:mn>4</m:mn></m:math> puntos en la prueba. La alternativa correcta es <strong>B</strong>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> estudiantes obtuvieron <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> puntos en la prueba. La alternativa correcta es <strong>B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q48_v10" title="Q48 Variante 10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q48_v10" title="Q48 Variante 10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -14,18 +14,18 @@
   <qti-item-body>
     <p>Un servicio de impresión de fotografías ofrece paquetes en los que 8 fotos impresas cuestan D pesos (D es un valor desconocido).</p>
     <p>La relación entre el costo total C y la cantidad de fotos x se puede expresar mediante la fórmula
-      <m:math>
-        <m:mi>C</m:mi>
-        <m:mo>=</m:mo>
-        <m:mfrac>
-          <m:mrow>
-            <m:mi>D</m:mi>
-            <m:mo>×</m:mo>
-            <m:mi>x</m:mi>
-          </m:mrow>
-          <m:mn>8</m:mn>
-        </m:mfrac>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>C</mi>
+        <mo>=</mo>
+        <mfrac>
+          <mrow>
+            <mi>D</mi>
+            <mo>×</mo>
+            <mi>x</mi>
+          </mrow>
+          <mn>8</mn>
+        </mfrac>
+      </math>,
       donde x es el número de fotos impresas.</p>
     <p>Una persona imprime 16 fotos mediante este servicio y, además, paga un marco especial fijo de $4 000 para una de las fotos. Si en total paga $14 000, ¿cuál es el valor de D, es decir, el costo del paquete de 8 fotos?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -42,60 +42,60 @@
             <p><strong>Paso 1: Expresar el costo de 16 fotos</strong></p>
             <p>La fórmula dada es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>C</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mi>D</m:mi>
-                      <m:mo>×</m:mo>
-                      <m:mi>x</m:mi>
-                    </m:mrow>
-                    <m:mn>8</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>C</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mi>D</mi>
+                      <mo>×</mo>
+                      <mi>x</mi>
+                    </mrow>
+                    <mn>8</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Como la persona imprime 16 fotos, se reemplaza <strong>x = 16</strong>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>C</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mi>D</m:mi>
-                      <m:mo>×</m:mo>
-                      <m:mn>16</m:mn>
-                    </m:mrow>
-                    <m:mn>8</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>C</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mi>D</mi>
+                      <mo>×</mo>
+                      <mn>16</mn>
+                    </mrow>
+                    <mn>8</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Como</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>16</m:mn>
-                  <m:mo>÷</m:mo>
-                  <m:mn>8</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>16</mn>
+                  <mo>÷</mo>
+                  <mn>8</mn>
+                  <mo>=</mo>
+                  <mn>2</mn>
+                </mrow>
+              </math>
             </p>
             <p>entonces el costo de las 16 fotos es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>C</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mi>D</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>C</mi>
+                  <mo>=</mo>
+                  <mn>2</mn>
+                  <mi>D</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
@@ -103,101 +103,101 @@
             <p>Además de las fotos, la persona paga un marco especial fijo de $4 000.</p>
             <p>Como el total pagado es $14 000, se obtiene la ecuación:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn>
-                  <m:mi>D</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>4&#160;000</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>14&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn>
+                  <mi>D</mi>
+                  <mo>+</mo>
+                  <mn>4&#160;000</mn>
+                  <mo>=</mo>
+                  <mn>14&#160;000</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Resolver la ecuación</strong></p>
             <p>Restamos 4 000 en ambos lados:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn>
-                  <m:mi>D</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>14&#160;000</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>4&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn>
+                  <mi>D</mi>
+                  <mo>=</mo>
+                  <mn>14&#160;000</mn>
+                  <mo>−</mo>
+                  <mn>4&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn>
-                  <m:mi>D</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>10&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn>
+                  <mi>D</mi>
+                  <mo>=</mo>
+                  <mn>10&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Ahora dividimos por 2:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>D</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>10&#160;000</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>D</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>10&#160;000</mn>
+                    <mn>2</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>D</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>5&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>D</mi>
+                  <mo>=</mo>
+                  <mn>5&#160;000</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar el resultado</strong></p>
             <p>Si <strong>D = 5 000</strong>, entonces 16 fotos cuestan:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>5&#160;000</m:mn>
-                      <m:mo>×</m:mo>
-                      <m:mn>16</m:mn>
-                    </m:mrow>
-                    <m:mn>8</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>80&#160;000</m:mn>
-                    <m:mn>8</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>10&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mrow>
+                      <mn>5&#160;000</mn>
+                      <mo>×</mo>
+                      <mn>16</mn>
+                    </mrow>
+                    <mn>8</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>80&#160;000</mn>
+                    <mn>8</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>10&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Al sumar el marco:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>10&#160;000</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>4&#160;000</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>14&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>10&#160;000</mn>
+                  <mo>+</mo>
+                  <mn>4&#160;000</mn>
+                  <mo>=</mo>
+                  <mn>14&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Coincide con el total del problema.</p>
           </li>

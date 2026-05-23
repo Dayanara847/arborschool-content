@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q14_v8" title="Q14_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q14_v8" title="Q14_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,43 +13,43 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>Una persona realiza el siguiente procedimiento para factorizar la expresión 
-      <m:math>
-        <m:mrow>
-          <m:mn>45</m:mn><m:mo>-</m:mo><m:mn>15</m:mn>
-        </m:mrow>
-      </m:math>, extrayendo un factor común, y comete un error en uno de los pasos.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>45</mn><mo>-</mo><mn>15</mn>
+        </mrow>
+      </math>, extrayendo un factor común, y comete un error en uno de los pasos.</p>
     <p>Paso 1: escribe cada término como el producto de dos números, obteniendo 
-      <m:math>
-        <m:mrow>
-          <m:mn>15</m:mn><m:mo>·</m:mo><m:mn>3</m:mn>
-          <m:mo>-</m:mo>
-          <m:mn>15</m:mn><m:mo>·</m:mo><m:mn>1</m:mn>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>15</mn><mo>·</mo><mn>3</mn>
+          <mo>-</mo>
+          <mn>15</mn><mo>·</mo><mn>1</mn>
+        </mrow>
+      </math>.
     </p>
     <p>Paso 2: descompone el factor 15 en factores primos, obteniendo 
-      <m:math>
-        <m:mrow>
-          <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>3</m:mn>
-          <m:mo>-</m:mo>
-          <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>1</m:mn>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>3</mn><mo>·</mo><mn>5</mn><mo>·</mo><mn>3</mn>
+          <mo>-</mo>
+          <mn>3</mn><mo>·</mo><mn>5</mn><mo>·</mo><mn>1</mn>
+        </mrow>
+      </math>.
     </p>
     <p>Paso 3: factoriza la diferencia, obteniendo 
-      <m:math>
-        <m:mrow>
-          <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5</m:mn>
-          <m:mo>(</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>3</mn><mo>·</mo><mn>5</mn>
+          <mo>(</mo><mn>3</mn><mo>+</mo><mn>1</mn><mo>)</mo>
+        </mrow>
+      </math>.
     </p>
     <p>Paso 4: simplifica la expresión obtenida, escribiendo 
-      <m:math>
-        <m:mrow>
-          <m:mn>15</m:mn><m:mo>·</m:mo><m:mn>4</m:mn>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>15</mn><mo>·</mo><mn>4</mn>
+        </mrow>
+      </math>.
     </p>
     <p>Sobre este procedimiento, se hacen las siguientes afirmaciones. ¿Cuál de ellas es incorrecta?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -69,59 +69,59 @@
             <p><strong>Revisar el Paso 1</strong></p>
             <p>La expresión original es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>45</m:mn><m:mo>-</m:mo><m:mn>15</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>45</mn><mo>-</mo><mn>15</mn>
+                </mrow>
+              </math>
             </p>
             <p>En el Paso 1 se escribe:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>15</m:mn><m:mo>·</m:mo><m:mn>3</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mn>15</m:mn><m:mo>·</m:mo><m:mn>1</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>15</mn><mo>·</mo><mn>3</mn>
+                  <mo>-</mo>
+                  <mn>15</mn><mo>·</mo><mn>1</mn>
+                </mrow>
+              </math>
             </p>
             <p>Como
-              <m:math>
-                <m:mrow>
-                  <m:mn>15</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>45</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>15</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>45</mn>
+                </mrow>
+              </math>
               y
-              <m:math>
-                <m:mrow>
-                  <m:mn>15</m:mn><m:mo>·</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>15</m:mn>
-                </m:mrow>
-              </m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>15</mn><mo>·</mo><mn>1</mn><mo>=</mo><mn>15</mn>
+                </mrow>
+              </math>,
               este paso es correcto.</p>
           </li>
           <li>
             <p><strong>Revisar el Paso 2</strong></p>
             <p>En el Paso 2 se reemplaza 15 por su descomposición en factores primos:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>15</m:mn><m:mo>=</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>15</mn><mo>=</mo><mn>3</mn><mo>·</mo><mn>5</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>15</m:mn><m:mo>·</m:mo><m:mn>3</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mn>15</m:mn><m:mo>·</m:mo><m:mn>1</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>3</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>1</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>15</mn><mo>·</mo><mn>3</mn>
+                  <mo>-</mo>
+                  <mn>15</mn><mo>·</mo><mn>1</mn>
+                  <mo>=</mo>
+                  <mn>3</mn><mo>·</mo><mn>5</mn><mo>·</mo><mn>3</mn>
+                  <mo>-</mo>
+                  <mn>3</mn><mo>·</mo><mn>5</mn><mo>·</mo><mn>1</mn>
+                </mrow>
+              </math>
             </p>
             <p>Este paso también es correcto. Por lo tanto, no hay error en el Paso 2.</p>
           </li>
@@ -129,37 +129,37 @@
             <p><strong>Revisar el Paso 3</strong></p>
             <p>La expresión del Paso 2 es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>3</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>1</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mo>·</mo><mn>5</mn><mo>·</mo><mn>3</mn>
+                  <mo>-</mo>
+                  <mn>3</mn><mo>·</mo><mn>5</mn><mo>·</mo><mn>1</mn>
+                </mrow>
+              </math>
             </p>
             <p>Al extraer factor común
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mo>·</mo><mn>5</mn>
+                </mrow>
+              </math>,
               debe quedar:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5</m:mn>
-                  <m:mo>(</m:mo><m:mn>3</m:mn><m:mo>-</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mo>·</mo><mn>5</mn>
+                  <mo>(</mo><mn>3</mn><mo>-</mo><mn>1</mn><mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>Pero el procedimiento escribe:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5</m:mn>
-                  <m:mo>(</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mo>·</mo><mn>5</mn>
+                  <mo>(</mo><mn>3</mn><mo>+</mo><mn>1</mn><mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>Aquí está el error: se cambió una resta por una suma.</p>
           </li>
@@ -167,16 +167,16 @@
             <p><strong>Revisar el Paso 4</strong></p>
             <p>Si se parte de la expresión equivocada del Paso 3, entonces simplificarla da:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5</m:mn>
-                  <m:mo>(</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>4</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>15</m:mn><m:mo>·</m:mo><m:mn>4</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mo>·</mo><mn>5</mn>
+                  <mo>(</mo><mn>3</mn><mo>+</mo><mn>1</mn><mo>)</mo>
+                  <mo>=</mo>
+                  <mn>3</mn><mo>·</mo><mn>5</mn><mo>·</mo><mn>4</mn>
+                  <mo>=</mo>
+                  <mn>15</mn><mo>·</mo><mn>4</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por eso, en el Paso 4 no aparece un error nuevo; solo se simplifica lo obtenido en el Paso 3.</p>
           </li>
@@ -184,11 +184,11 @@
             <p><strong>Conclusión</strong></p>
             <p>Las afirmaciones A, C y D son correctas. La única afirmación incorrecta es la B, porque en el Paso 2 sí se descompone correctamente el número 15:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>15</m:mn><m:mo>=</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>15</mn><mo>=</mo><mn>3</mn><mo>·</mo><mn>5</mn>
+                </mrow>
+              </math>
             </p>
             <p>La respuesta correcta es la alternativa B.</p>
           </li>

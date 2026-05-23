@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v2" title="Q7 Variante 2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v2" title="Q7 Variante 2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,28 +14,28 @@
   <qti-item-body>
     <p>Una persona hizo una excursión caminando una ruta de longitud desconocida repartida en 3 días.</p>
     <p>El primer día recorrió 
-      <m:math>
-        <m:mfrac>
-          <m:mn>1</m:mn>
-          <m:mn>3</m:mn>
-        </m:mfrac>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mn>1</mn>
+          <mn>3</mn>
+        </mfrac>
+      </math>
       de la ruta, el segundo día recorrió 
-      <m:math>
-        <m:mfrac>
-          <m:mn>3</m:mn>
-          <m:mn>5</m:mn>
-        </m:mfrac>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mn>3</mn>
+          <mn>5</mn>
+        </mfrac>
+      </math>
       de lo que le quedaba por recorrer y el tercer día recorrió los 12 km restantes.
       <br />
       ¿Cuál era la longitud total de la ruta?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
-      <qti-simple-choice identifier="ChoiceA">30<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si la ruta total fuera 30 km, el primer día recorrería 10 km y quedarían 20 km. El segundo día recorrería <m:math><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac></m:math> de 20 km, es decir 12 km, y quedarían 8 km para el tercer día, no 12 km.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">45<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Después del primer día queda <m:math><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:math> de la ruta. El segundo día recorre <m:math><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac></m:math> de ese resto, o sea <m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>×</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow></m:math> de la ruta total. Entonces queda <m:math><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>−</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>4</m:mn><m:mn>15</m:mn></m:mfrac></m:mrow></m:math> de la ruta. Si <m:math><m:mfrac><m:mn>4</m:mn><m:mn>15</m:mn></m:mfrac></m:math> de la ruta son 12 km, la ruta completa es <m:math><m:mrow><m:mn>12</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>15</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>45</m:mn></m:mrow></m:math> km.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">60<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si la ruta total fuera 60 km, el primer día recorrería 20 km y quedarían 40 km. El segundo día recorrería <m:math><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac></m:math> de 40 km, es decir 24 km, y quedarían 16 km para el tercer día, no 12 km.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">180<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si la ruta total fuera 180 km, el primer día recorrería 60 km y quedarían 120 km. El segundo día recorrería <m:math><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac></m:math> de 120 km, es decir 72 km, y quedarían 48 km para el tercer día, no 12 km.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">30<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si la ruta total fuera 30 km, el primer día recorrería 10 km y quedarían 20 km. El segundo día recorrería <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>5</mn></mfrac></math> de 20 km, es decir 12 km, y quedarían 8 km para el tercer día, no 12 km.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">45<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Después del primer día queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>3</mn></mfrac></math> de la ruta. El segundo día recorre <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>5</mn></mfrac></math> de ese resto, o sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>5</mn></mfrac><mo>×</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow></math> de la ruta total. Entonces queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac><mo>−</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mfrac><mn>4</mn><mn>15</mn></mfrac></mrow></math> de la ruta. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>4</mn><mn>15</mn></mfrac></math> de la ruta son 12 km, la ruta completa es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>×</mo><mfrac><mn>15</mn><mn>4</mn></mfrac><mo>=</mo><mn>45</mn></mrow></math> km.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">60<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si la ruta total fuera 60 km, el primer día recorrería 20 km y quedarían 40 km. El segundo día recorrería <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>5</mn></mfrac></math> de 40 km, es decir 24 km, y quedarían 16 km para el tercer día, no 12 km.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">180<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si la ruta total fuera 180 km, el primer día recorrería 60 km y quedarían 120 km. El segundo día recorrería <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>5</mn></mfrac></math> de 120 km, es decir 72 km, y quedarían 48 km para el tercer día, no 12 km.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -43,160 +43,160 @@
         <ol>
           <li>
             <p><strong>Paso 1: Representar la ruta total</strong></p>
-            <p>Sea la longitud total de la ruta igual a <m:math><m:mi>x</m:mi></m:math> km.</p>
+            <p>Sea la longitud total de la ruta igual a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> km.</p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular lo recorrido el primer día</strong></p>
-            <p>El primer día recorre <m:math><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac></m:math> de la ruta, es decir:</p>
+            <p>El primer día recorre <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>3</mn></mfrac></math> de la ruta, es decir:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p>Entonces queda por recorrer:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                  <mo>−</mo>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular lo recorrido el segundo día</strong></p>
-            <p>El segundo día recorre <m:math><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac></m:math> de lo que quedaba, o sea:</p>
+            <p>El segundo día recorre <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>5</mn></mfrac></math> de lo que quedaba, o sea:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>3</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                  <m:mo>×</m:mo>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>3</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                  <mo>×</mo>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Calcular lo que queda para el tercer día</strong></p>
             <p>Después de los dos primeros días queda:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mi>x</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mfrac>
-                      <m:mn>2</m:mn>
-                      <m:mn>3</m:mn>
-                    </m:mfrac>
-                    <m:mo>−</m:mo>
-                    <m:mfrac>
-                      <m:mn>2</m:mn>
-                      <m:mn>5</m:mn>
-                    </m:mfrac>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>4</m:mn>
-                    <m:mn>15</m:mn>
-                  </m:mfrac>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mi>x</mi>
+                  <mo>−</mo>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mfrac>
+                      <mn>2</mn>
+                      <mn>3</mn>
+                    </mfrac>
+                    <mo>−</mo>
+                    <mfrac>
+                      <mn>2</mn>
+                      <mn>5</mn>
+                    </mfrac>
+                    <mo>)</mo>
+                  </mrow>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>4</mn>
+                    <mn>15</mn>
+                  </mfrac>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p>Ese resto corresponde a los 12 km del tercer día, por lo tanto:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>4</m:mn>
-                    <m:mn>15</m:mn>
-                  </m:mfrac>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>12</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>4</mn>
+                    <mn>15</mn>
+                  </mfrac>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mn>12</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 5: Resolver la ecuación</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>12</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mfrac>
-                    <m:mn>15</m:mn>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mn>12</mn>
+                  <mo>×</mo>
+                  <mfrac>
+                    <mn>15</mn>
+                    <mn>4</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>12</m:mn>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                  <m:mo>×</m:mo>
-                  <m:mn>15</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>15</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>45</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>12</mn>
+                    <mn>4</mn>
+                  </mfrac>
+                  <mo>×</mo>
+                  <mn>15</mn>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                  <mo>×</mo>
+                  <mn>15</mn>
+                  <mo>=</mo>
+                  <mn>45</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

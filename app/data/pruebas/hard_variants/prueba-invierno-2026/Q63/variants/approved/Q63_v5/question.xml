@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q63_v5" title="Q63_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q63_v5" title="Q63_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -11,11 +11,11 @@
     <ul>
       <li>
         cada persona debe escoger uno de los siguientes números:
-        <m:math><m:mn>4</m:mn></m:math>,
-        <m:math><m:mn>6</m:mn></m:math>,
-        <m:math><m:mn>1</m:mn><m:mn>0</m:mn></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mn>0</mn></math>
         o
-        <m:math><m:mn>1</m:mn><m:mn>2</m:mn></m:math>;
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mn>2</mn></math>;
       </li>
       <li>
         después debe lanzar dos dados comunes y calcular la suma de los puntos en los dados;
@@ -27,57 +27,57 @@
     <p>
       Un jugador quiere elegir el número con mayor probabilidad de aparecer al sumar los puntos de los dos dados.
       Se presentan las siguientes afirmaciones sobre la cantidad de formas en que pueden obtenerse las sumas
-      <m:math><m:mn>4</m:mn></m:math>,
-      <m:math><m:mn>6</m:mn></m:math>,
-      <m:math><m:mn>1</m:mn><m:mn>0</m:mn></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mn>0</mn></math>
       y
-      <m:math><m:mn>1</m:mn><m:mn>2</m:mn></m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mn>2</mn></math>.
       ¿Cuál de ellas es correcta y, por lo tanto, indica cuál número conviene elegir?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
         La suma
-        <m:math><m:mn>6</m:mn></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>
         se puede obtener de
-        <m:math><m:mn>5</m:mn></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>
         formas distintas, que es más que la cantidad de formas de obtener
-        <m:math><m:mn>4</m:mn></m:math>,
-        <m:math><m:mn>1</m:mn><m:mn>0</m:mn></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mn>0</mn></math>
         o
-        <m:math><m:mn>1</m:mn><m:mn>2</m:mn></m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mn>2</mn></math>.
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! La suma 6 se obtiene en 5 formas distintas: (1,5), (2,4), (3,3), (4,2) y (5,1). En cambio, 4 se obtiene en 3 formas: (1,3), (2,2) y (3,1); 10 se obtiene en 3 formas: (4,6), (5,5) y (6,4); y 12 se obtiene en 1 forma: (6,6). Por eso, 6 es la más probable de las cuatro sumas.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
         Las sumas
-        <m:math><m:mn>4</m:mn></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>
         y
-        <m:math><m:mn>1</m:mn><m:mn>0</m:mn></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mn>0</mn></math>
         se pueden obtener de
-        <m:math><m:mn>5</m:mn></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>
         formas distintas cada una, igual que la suma
-        <m:math><m:mn>6</m:mn></m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>.
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. La suma 4 no se obtiene en 5 formas, sino en 3: (1,3), (2,2) y (3,1). La suma 10 tampoco se obtiene en 5 formas, sino en 3: (4,6), (5,5) y (6,4). Solo la suma 6 se obtiene en 5 formas: (1,5), (2,4), (3,3), (4,2) y (5,1).</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         Las cuatro sumas
-        <m:math><m:mn>4</m:mn></m:math>,
-        <m:math><m:mn>6</m:mn></m:math>,
-        <m:math><m:mn>1</m:mn><m:mn>0</m:mn></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mn>0</mn></math>
         y
-        <m:math><m:mn>1</m:mn><m:mn>2</m:mn></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mn>2</mn></math>
         se pueden obtener de
-        <m:math><m:mn>3</m:mn></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>
         formas distintas cada una, por lo que todas son igual de probables.
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. No todas se obtienen en 3 formas. Por ejemplo, 6 se obtiene en 5 formas: (1,5), (2,4), (3,3), (4,2) y (5,1). Además, 12 se obtiene solo en 1 forma: (6,6). Entonces las cuatro sumas no son igual de probables.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         Hay exactamente
-        <m:math><m:mn>3</m:mn><m:mn>6</m:mn></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn><mn>6</mn></math>
         formas posibles de obtener la suma
-        <m:math><m:mn>1</m:mn><m:mn>2</m:mn></m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mn>2</mn></math>,
         por lo que es la más probable de las cuatro.
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Con dos dados hay 36 resultados posibles en total, pero la suma 12 no aparece en 36 formas. La suma 12 solo se obtiene con un único resultado: (6,6). Por eso, 12 no es la más probable, sino la menos probable entre 4, 6, 10 y 12.</qti-feedback-inline>
       </qti-simple-choice>
@@ -92,28 +92,28 @@
           </li>
           <li>
             <p><strong>Paso 2: Contar las formas de obtener cada suma</strong></p>
-            <p><strong>Suma 4:</strong> se obtiene con los pares ordenados <span>(1,3), (2,2) y (3,1)</span>. En total, son <m:math><m:mn>3</m:mn></m:math> formas.</p>
-            <p><strong>Suma 6:</strong> se obtiene con los pares ordenados <span>(1,5), (2,4), (3,3), (4,2) y (5,1)</span>. En total, son <m:math><m:mn>5</m:mn></m:math> formas.</p>
-            <p><strong>Suma 10:</strong> se obtiene con los pares ordenados <span>(4,6), (5,5) y (6,4)</span>. En total, son <m:math><m:mn>3</m:mn></m:math> formas.</p>
-            <p><strong>Suma 12:</strong> se obtiene solo con el par ordenado <span>(6,6)</span>. En total, es <m:math><m:mn>1</m:mn></m:math> forma.</p>
+            <p><strong>Suma 4:</strong> se obtiene con los pares ordenados <span>(1,3), (2,2) y (3,1)</span>. En total, son <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> formas.</p>
+            <p><strong>Suma 6:</strong> se obtiene con los pares ordenados <span>(1,5), (2,4), (3,3), (4,2) y (5,1)</span>. En total, son <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> formas.</p>
+            <p><strong>Suma 10:</strong> se obtiene con los pares ordenados <span>(4,6), (5,5) y (6,4)</span>. En total, son <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> formas.</p>
+            <p><strong>Suma 12:</strong> se obtiene solo con el par ordenado <span>(6,6)</span>. En total, es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> forma.</p>
           </li>
           <li>
             <p><strong>Paso 3: Comparar las cantidades obtenidas</strong></p>
             <p>Las cantidades de formas son:</p>
             <ul>
-              <li><m:math><m:mn>4</m:mn></m:math> → <m:math><m:mn>3</m:mn></m:math> formas</li>
-              <li><m:math><m:mn>6</m:mn></m:math> → <m:math><m:mn>5</m:mn></m:math> formas</li>
-              <li><m:math><m:mn>1</m:mn><m:mn>0</m:mn></m:math> → <m:math><m:mn>3</m:mn></m:math> formas</li>
-              <li><m:math><m:mn>1</m:mn><m:mn>2</m:mn></m:math> → <m:math><m:mn>1</m:mn></m:math> forma</li>
+              <li><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> → <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> formas</li>
+              <li><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> → <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> formas</li>
+              <li><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mn>0</mn></math> → <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> formas</li>
+              <li><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mn>2</mn></math> → <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> forma</li>
             </ul>
           </li>
           <li>
             <p><strong>Paso 4: Concluir cuál suma conviene elegir</strong></p>
-            <p>La mayor cantidad de formas corresponde a la suma <m:math><m:mn>6</m:mn></m:math>, porque aparece en <m:math><m:mn>5</m:mn></m:math> formas distintas.</p>
+            <p>La mayor cantidad de formas corresponde a la suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>, porque aparece en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> formas distintas.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La afirmación correcta es la alternativa A, y el número que conviene elegir es <m:math><m:mn>6</m:mn></m:math>.</p>
+            <p>La afirmación correcta es la alternativa A, y el número que conviene elegir es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>.</p>
           </li>
         </ol>
       </qti-content-body>

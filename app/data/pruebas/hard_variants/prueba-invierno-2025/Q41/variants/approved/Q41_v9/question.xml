@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q41_v9" title="Q41_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q41_v9" title="Q41_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -11,65 +11,65 @@
     <p>Para saber cuántas poleras vendió de cada tipo, una vendedora efectúa el siguiente desarrollo, cometiendo un error.</p>
     <p>Paso 1: considera que x es la cantidad de poleras básicas e y es la cantidad de poleras estampadas, planteando el siguiente sistema de ecuaciones:</p>
     <p>
-      <m:math display="block">
-        <m:mtable>
-          <m:mtr>
-            <m:mtd>
-              <m:mn>6000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>9000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>195&#160;000</m:mn>
-            </m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd>
-              <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>25</m:mn>
-            </m:mtd>
-          </m:mtr>
-        </m:mtable>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+        <mtable>
+          <mtr>
+            <mtd>
+              <mn>6000</mn><mi>x</mi><mo>+</mo><mn>9000</mn><mi>y</mi><mo>=</mo><mn>195&#160;000</mn>
+            </mtd>
+          </mtr>
+          <mtr>
+            <mtd>
+              <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>25</mn>
+            </mtd>
+          </mtr>
+        </mtable>
+      </math>
     </p>
     <p>Paso 2: multiplica la segunda ecuación por −6000, obteniendo</p>
     <p>
-      <m:math display="block">
-        <m:mtable>
-          <m:mtr>
-            <m:mtd>
-              <m:mn>6000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>9000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>195&#160;000</m:mn>
-            </m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd>
-              <m:mo>−</m:mo><m:mn>6000</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>6000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>150&#160;000</m:mn>
-            </m:mtd>
-          </m:mtr>
-        </m:mtable>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+        <mtable>
+          <mtr>
+            <mtd>
+              <mn>6000</mn><mi>x</mi><mo>+</mo><mn>9000</mn><mi>y</mi><mo>=</mo><mn>195&#160;000</mn>
+            </mtd>
+          </mtr>
+          <mtr>
+            <mtd>
+              <mo>−</mo><mn>6000</mn><mi>x</mi><mo>−</mo><mn>6000</mn><mi>y</mi><mo>=</mo><mo>−</mo><mn>150&#160;000</mn>
+            </mtd>
+          </mtr>
+        </mtable>
+      </math>
     </p>
     <p>y luego suma hacia abajo las ecuaciones, obteniendo 
-      <m:math>
-        <m:mn>3000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>45&#160;000</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>3000</mn><mi>y</mi><mo>=</mo><mn>45&#160;000</mn>
+      </math>
       y, por lo tanto,
-      <m:math>
-        <m:mi>y</m:mi><m:mo>=</m:mo><m:mn>15</m:mn>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>y</mi><mo>=</mo><mn>15</mn>
+      </math>.
     </p>
     <p>Paso 3: reemplaza el resultado anterior en la ecuación 
-      <m:math>
-        <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>25</m:mn>
-      </m:math>, obteniendo 
-      <m:math>
-        <m:mi>x</m:mi><m:mo>=</m:mo><m:mn>12</m:mn>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>25</mn>
+      </math>, obteniendo 
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>x</mi><mo>=</mo><mn>12</mn>
+      </math>.
     </p>
     <p>Paso 4: por último, concluye que vendió 12 poleras básicas y 15 poleras estampadas.</p>
     <p>¿En cuál de los pasos se obtiene un par de valores que no satisface simultáneamente las dos ecuaciones iniciales?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
-      <qti-simple-choice identifier="ChoiceA">En el Paso 1<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En el Paso 1 todavía no se obtiene ningún par de valores; solo se definen las variables y se escribe el sistema. El primer par explícito aparece cuando ya se tiene <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>15</m:mn></m:math> y luego se calcula <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>12</m:mn></m:math>, es decir, el par <m:math><m:mrow><m:mo>(</m:mo><m:mn>12</m:mn><m:mo>,</m:mo><m:mn>15</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Ese par no satisface el sistema porque <m:math><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:mn>27</m:mn></m:math> y <m:math><m:mn>27</m:mn><m:mo>≠</m:mo><m:mn>25</m:mn></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">En el Paso 1<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En el Paso 1 todavía no se obtiene ningún par de valores; solo se definen las variables y se escribe el sistema. El primer par explícito aparece cuando ya se tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>15</mn></math> y luego se calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>12</mn></math>, es decir, el par <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>12</mn><mo>,</mo><mn>15</mn><mo>)</mo></mrow></math>. Ese par no satisface el sistema porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn><mo>+</mo><mn>15</mn><mo>=</mo><mn>27</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>27</mn><mo>≠</mo><mn>25</mn></math>.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceB">En el Paso 2<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. En el Paso 2 se obtiene solo <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>15</m:mn></m:math>, no un par de valores. Además, ese valor sí puede formar un par que satisface simultáneamente las ecuaciones iniciales: si <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>15</m:mn></m:math>, entonces de <m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>25</m:mn></m:math> se obtiene <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:math>. Verificación: <m:math><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:mn>25</m:mn></m:math> y <m:math><m:mn>6000</m:mn><m:mo>×</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>9000</m:mn><m:mo>×</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:mn>60&#160;000</m:mn><m:mo>+</m:mo><m:mn>135&#160;000</m:mn><m:mo>=</m:mo><m:mn>195&#160;000</m:mn></m:math>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">En el Paso 3<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! En el Paso 2 se había obtenido <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>15</m:mn></m:math>. Al reemplazar en <m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>25</m:mn></m:math>, debe quedar <m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:mn>25</m:mn></m:math>, por lo que <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:math>, no <m:math><m:mn>12</m:mn></m:math>. El par que se obtiene allí es <m:math><m:mrow><m:mo>(</m:mo><m:mn>12</m:mn><m:mo>,</m:mo><m:mn>15</m:mn><m:mo>)</m:mo></m:mrow></m:math>, y no satisface simultáneamente las ecuaciones iniciales porque <m:math><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:mn>27</m:mn></m:math>, con <m:math><m:mn>27</m:mn><m:mo>≠</m:mo><m:mn>25</m:mn></m:math>, y además <m:math><m:mn>6000</m:mn><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>9000</m:mn><m:mo>×</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:mn>72&#160;000</m:mn><m:mo>+</m:mo><m:mn>135&#160;000</m:mn><m:mo>=</m:mo><m:mn>207&#160;000</m:mn></m:math>, con <m:math><m:mn>207&#160;000</m:mn><m:mo>≠</m:mo><m:mn>195&#160;000</m:mn></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">En el Paso 2<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. En el Paso 2 se obtiene solo <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>15</mn></math>, no un par de valores. Además, ese valor sí puede formar un par que satisface simultáneamente las ecuaciones iniciales: si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>15</mn></math>, entonces de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>25</mn></math> se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>10</mn></math>. Verificación: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn><mo>+</mo><mn>15</mn><mo>=</mo><mn>25</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6000</mn><mo>×</mo><mn>10</mn><mo>+</mo><mn>9000</mn><mo>×</mo><mn>15</mn><mo>=</mo><mn>60&#160;000</mn><mo>+</mo><mn>135&#160;000</mn><mo>=</mo><mn>195&#160;000</mn></math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">En el Paso 3<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! En el Paso 2 se había obtenido <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>15</mn></math>. Al reemplazar en <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>25</mn></math>, debe quedar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mn>15</mn><mo>=</mo><mn>25</mn></math>, por lo que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>10</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math>. El par que se obtiene allí es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>12</mn><mo>,</mo><mn>15</mn><mo>)</mo></mrow></math>, y no satisface simultáneamente las ecuaciones iniciales porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn><mo>+</mo><mn>15</mn><mo>=</mo><mn>27</mn></math>, con <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>27</mn><mo>≠</mo><mn>25</mn></math>, y además <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6000</mn><mo>×</mo><mn>12</mn><mo>+</mo><mn>9000</mn><mo>×</mo><mn>15</mn><mo>=</mo><mn>72&#160;000</mn><mo>+</mo><mn>135&#160;000</mn><mo>=</mo><mn>207&#160;000</mn></math>, con <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>207&#160;000</mn><mo>≠</mo><mn>195&#160;000</mn></math>.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">En el Paso 4<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. En el Paso 4 se vuelve a enunciar el par <m:math><m:mrow><m:mo>(</m:mo><m:mn>12</m:mn><m:mo>,</m:mo><m:mn>15</m:mn><m:mo>)</m:mo></m:mrow></m:math>, pero ese par ya se había obtenido en el Paso 3. La verificación muestra que no satisface el sistema: <m:math><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:mn>27</m:mn></m:math> y <m:math><m:mn>27</m:mn><m:mo>≠</m:mo><m:mn>25</m:mn></m:math>; además, <m:math><m:mn>6000</m:mn><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>9000</m:mn><m:mo>×</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:mn>207&#160;000</m:mn></m:math> y <m:math><m:mn>207&#160;000</m:mn><m:mo>≠</m:mo><m:mn>195&#160;000</m:mn></m:math>. Por eso el paso en que se obtiene ese par es el Paso 3.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">En el Paso 4<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. En el Paso 4 se vuelve a enunciar el par <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>12</mn><mo>,</mo><mn>15</mn><mo>)</mo></mrow></math>, pero ese par ya se había obtenido en el Paso 3. La verificación muestra que no satisface el sistema: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn><mo>+</mo><mn>15</mn><mo>=</mo><mn>27</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>27</mn><mo>≠</mo><mn>25</mn></math>; además, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6000</mn><mo>×</mo><mn>12</mn><mo>+</mo><mn>9000</mn><mo>×</mo><mn>15</mn><mo>=</mo><mn>207&#160;000</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>207&#160;000</mn><mo>≠</mo><mn>195&#160;000</mn></math>. Por eso el paso en que se obtiene ese par es el Paso 3.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -79,87 +79,87 @@
             <p><strong>Paso 1: Revisar el sistema planteado</strong></p>
             <p>El sistema inicial es correcto:</p>
             <p>
-              <m:math display="block">
-                <m:mtable>
-                  <m:mtr>
-                    <m:mtd><m:mn>6000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>9000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>195&#160;000</m:mn></m:mtd>
-                  </m:mtr>
-                  <m:mtr>
-                    <m:mtd><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>25</m:mn></m:mtd>
-                  </m:mtr>
-                </m:mtable>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mtable>
+                  <mtr>
+                    <mtd><mn>6000</mn><mi>x</mi><mo>+</mo><mn>9000</mn><mi>y</mi><mo>=</mo><mn>195&#160;000</mn></mtd>
+                  </mtr>
+                  <mtr>
+                    <mtd><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>25</mn></mtd>
+                  </mtr>
+                </mtable>
+              </math>
             </p>
-            <p>Aquí todavía no aparece un par numérico <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo></m:mrow></m:math>.</p>
+            <p>Aquí todavía no aparece un par numérico <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Verificar la eliminación</strong></p>
-            <p>Multiplicar la segunda ecuación por <m:math><m:mo>−</m:mo><m:mn>6000</m:mn></m:math> da:</p>
+            <p>Multiplicar la segunda ecuación por <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>−</mo><mn>6000</mn></math> da:</p>
             <p>
-              <m:math display="block">
-                <m:mtable>
-                  <m:mtr>
-                    <m:mtd><m:mo>−</m:mo><m:mn>6000</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>6000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>150&#160;000</m:mn></m:mtd>
-                  </m:mtr>
-                </m:mtable>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mtable>
+                  <mtr>
+                    <mtd><mo>−</mo><mn>6000</mn><mi>x</mi><mo>−</mo><mn>6000</mn><mi>y</mi><mo>=</mo><mo>−</mo><mn>150&#160;000</mn></mtd>
+                  </mtr>
+                </mtable>
+              </math>
             </p>
             <p>Al sumar con la primera ecuación, resulta:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mn>3000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>45&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mn>3000</mn><mi>y</mi><mo>=</mo><mn>45&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mi>y</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>45&#160;000</m:mn><m:mn>3000</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>15</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mi>y</mi><mo>=</mo><mfrac><mn>45&#160;000</mn><mn>3000</mn></mfrac><mo>=</mo><mn>15</mn>
+                </mrow>
+              </math>
             </p>
             <p>Este paso es correcto. Aún no se tiene un par completo.</p>
           </li>
           <li>
             <p><strong>Paso 3: Sustituir correctamente</strong></p>
-            <p>Se reemplaza <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>15</m:mn></m:math> en <m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>25</m:mn></m:math>:</p>
+            <p>Se reemplaza <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>15</mn></math> en <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>25</mn></math>:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mi>x</m:mi><m:mo>+</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:mn>25</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mi>x</mi><mo>+</mo><mn>15</mn><mo>=</mo><mn>25</mn>
+                </mrow>
+              </math>
             </p>
             <p>Luego:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mi>x</m:mi><m:mo>=</m:mo><m:mn>25</m:mn><m:mo>−</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:mn>10</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mi>x</mi><mo>=</mo><mn>25</mn><mo>−</mo><mn>15</mn><mo>=</mo><mn>10</mn>
+                </mrow>
+              </math>
             </p>
-            <p>La vendedora escribió <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>12</m:mn></m:math>, así que en este paso obtiene el par incorrecto <m:math><m:mrow><m:mo>(</m:mo><m:mn>12</m:mn><m:mo>,</m:mo><m:mn>15</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</p>
+            <p>La vendedora escribió <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>12</mn></math>, así que en este paso obtiene el par incorrecto <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>12</mn><mo>,</mo><mn>15</mn><mo>)</mo></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Comprobar el par incorrecto</strong></p>
-            <p>Verificamos el par <m:math><m:mrow><m:mo>(</m:mo><m:mn>12</m:mn><m:mo>,</m:mo><m:mn>15</m:mn><m:mo>)</m:mo></m:mrow></m:math> en las ecuaciones iniciales.</p>
+            <p>Verificamos el par <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>12</mn><mo>,</mo><mn>15</mn><mo>)</mo></mrow></math> en las ecuaciones iniciales.</p>
             <p>En la segunda ecuación:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mn>12</m:mn><m:mo>+</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:mn>27</m:mn><m:mo>≠</m:mo><m:mn>25</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mn>12</mn><mo>+</mo><mn>15</mn><mo>=</mo><mn>27</mn><mo>≠</mo><mn>25</mn>
+                </mrow>
+              </math>
             </p>
             <p>En la primera ecuación:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mn>6000</m:mn><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>9000</m:mn><m:mo>×</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:mn>72&#160;000</m:mn><m:mo>+</m:mo><m:mn>135&#160;000</m:mn><m:mo>=</m:mo><m:mn>207&#160;000</m:mn><m:mo>≠</m:mo><m:mn>195&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mn>6000</mn><mo>×</mo><mn>12</mn><mo>+</mo><mn>9000</mn><mo>×</mo><mn>15</mn><mo>=</mo><mn>72&#160;000</mn><mo>+</mo><mn>135&#160;000</mn><mo>=</mo><mn>207&#160;000</mn><mo>≠</mo><mn>195&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, ese par no satisface simultáneamente las dos ecuaciones.</p>
           </li>

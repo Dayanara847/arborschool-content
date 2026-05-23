@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q57_v1" title="Q57_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q57_v1" title="Q57_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,11 +14,11 @@
   <qti-item-body>
     <p>
       Un estanque de agua se está vaciando y su volumen, medido en litros, se modela mediante la función
-      <m:math>
-        <m:mi>V</m:mi><m:mo>(</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1500</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>t</m:mi>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>V</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>1500</mn><mo>-</mo><mn>5</mn><mi>t</mi>
+      </math>,
       donde
-      <m:math><m:mi>t</m:mi></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi></math>
       representa el tiempo, en minutos, transcurrido desde que se abre la llave.
     </p>
     <p>
@@ -29,27 +29,27 @@
       <qti-simple-choice identifier="ChoiceA">
         Al abrir la llave, el estanque contiene 5 litros de agua y cada minuto se agregan 1500 litros.
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">
-          Incorrecto. En la función <m:math><m:mi>V</m:mi><m:mo>(</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1500</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>t</m:mi></m:math>, al inicio <m:math><m:mi>t</m:mi><m:mo>=</m:mo><m:mn>0</m:mn></m:math>, por lo que <m:math><m:mi>V</m:mi><m:mo>(</m:mo><m:mn>0</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1500</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>0</m:mn><m:mo>=</m:mo><m:mn>1500</m:mn></m:math>. Además, el coeficiente de <m:math><m:mi>t</m:mi></m:math> es <m:math><m:mo>-</m:mo><m:mn>5</m:mn></m:math>, así que el volumen disminuye en 5 litros por minuto, no se agregan 1500 litros por minuto.
+          Incorrecto. En la función <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>1500</mn><mo>-</mo><mn>5</mn><mi>t</mi></math>, al inicio <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi><mo>=</mo><mn>0</mn></math>, por lo que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>(</mo><mn>0</mn><mo>)</mo><mo>=</mo><mn>1500</mn><mo>-</mo><mn>5</mn><mo>·</mo><mn>0</mn><mo>=</mo><mn>1500</mn></math>. Además, el coeficiente de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>-</mo><mn>5</mn></math>, así que el volumen disminuye en 5 litros por minuto, no se agregan 1500 litros por minuto.
         </qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         Al momento de abrir la llave, el estanque tiene 1500 litros de agua y, mientras la llave permanece abierta, el volumen de agua disminuye en 5 litros por cada minuto.
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">
-          ¡Correcto! Al inicio, <m:math><m:mi>t</m:mi><m:mo>=</m:mo><m:mn>0</m:mn></m:math>, entonces <m:math><m:mi>V</m:mi><m:mo>(</m:mo><m:mn>0</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1500</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>0</m:mn><m:mo>=</m:mo><m:mn>1500</m:mn></m:math>. Además, en <m:math><m:mi>V</m:mi><m:mo>(</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1500</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>t</m:mi></m:math>, el coeficiente <m:math><m:mo>-</m:mo><m:mn>5</m:mn></m:math> indica que el volumen baja 5 litros por minuto mientras la llave permanece abierta.
+          ¡Correcto! Al inicio, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi><mo>=</mo><mn>0</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>(</mo><mn>0</mn><mo>)</mo><mo>=</mo><mn>1500</mn><mo>-</mo><mn>5</mn><mo>·</mo><mn>0</mn><mo>=</mo><mn>1500</mn></math>. Además, en <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>1500</mn><mo>-</mo><mn>5</mn><mi>t</mi></math>, el coeficiente <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>-</mo><mn>5</mn></math> indica que el volumen baja 5 litros por minuto mientras la llave permanece abierta.
         </qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         Al momento de abrir la llave, el estanque está vacío y se llena a razón de 5 litros por minuto hasta llegar a 1500 litros.
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">
-          Incorrecto. Al inicio, <m:math><m:mi>t</m:mi><m:mo>=</m:mo><m:mn>0</m:mn></m:math>, y se obtiene <m:math><m:mi>V</m:mi><m:mo>(</m:mo><m:mn>0</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1500</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>0</m:mn><m:mo>=</m:mo><m:mn>1500</m:mn></m:math>, así que el estanque no está vacío. Además, como el término que acompaña a <m:math><m:mi>t</m:mi></m:math> es negativo, el modelo representa una disminución de 5 litros por minuto, no un llenado.
+          Incorrecto. Al inicio, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi><mo>=</mo><mn>0</mn></math>, y se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>(</mo><mn>0</mn><mo>)</mo><mo>=</mo><mn>1500</mn><mo>-</mo><mn>5</mn><mo>·</mo><mn>0</mn><mo>=</mo><mn>1500</mn></math>, así que el estanque no está vacío. Además, como el término que acompaña a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi></math> es negativo, el modelo representa una disminución de 5 litros por minuto, no un llenado.
         </qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         Al momento de abrir la llave, el estanque contiene 1500 litros de agua y, mientras la llave permanece abierta, el volumen de agua aumenta en 5 litros por minuto.
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">
-          Incorrecto. Es cierto que al inicio <m:math><m:mi>V</m:mi><m:mo>(</m:mo><m:mn>0</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1500</m:mn></m:math>, pero la variación por minuto no es un aumento. En la función <m:math><m:mi>V</m:mi><m:mo>(</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1500</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>t</m:mi></m:math>, el coeficiente de <m:math><m:mi>t</m:mi></m:math> es <m:math><m:mo>-</m:mo><m:mn>5</m:mn></m:math>, por lo que el volumen disminuye en 5 litros por minuto. Por ejemplo, <m:math><m:mi>V</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1500</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>1495</m:mn></m:math>, que es menor que 1500.
+          Incorrecto. Es cierto que al inicio <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>(</mo><mn>0</mn><mo>)</mo><mo>=</mo><mn>1500</mn></math>, pero la variación por minuto no es un aumento. En la función <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>1500</mn><mo>-</mo><mn>5</mn><mi>t</mi></math>, el coeficiente de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>-</mo><mn>5</mn></math>, por lo que el volumen disminuye en 5 litros por minuto. Por ejemplo, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>(</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>1500</mn><mo>-</mo><mn>5</mn><mo>=</mo><mn>1495</mn></math>, que es menor que 1500.
         </qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -59,34 +59,34 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar el volumen inicial</strong></p>
-            <p>El volumen inicial se obtiene evaluando la función en <m:math><m:mi>t</m:mi><m:mo>=</m:mo><m:mn>0</m:mn></m:math>.</p>
+            <p>El volumen inicial se obtiene evaluando la función en <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi><mo>=</mo><mn>0</mn></math>.</p>
             <p>
-              <m:math>
-                <m:mi>V</m:mi><m:mo>(</m:mo><m:mn>0</m:mn><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mn>1500</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>0</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>1500</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>V</mi><mo>(</mo><mn>0</mn><mo>)</mo>
+                <mo>=</mo>
+                <mn>1500</mn><mo>-</mo><mn>5</mn><mo>·</mo><mn>0</mn>
+                <mo>=</mo>
+                <mn>1500</mn>
+              </math>
             </p>
             <p>Entonces, al abrir la llave, el estanque tiene 1500 litros de agua.</p>
           </li>
           <li>
             <p><strong>Paso 2: Interpretar la tasa de cambio</strong></p>
-            <p>En la expresión <m:math><m:mi>V</m:mi><m:mo>(</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1500</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>t</m:mi></m:math>, el número que multiplica a <m:math><m:mi>t</m:mi></m:math> es <m:math><m:mo>-</m:mo><m:mn>5</m:mn></m:math>.</p>
+            <p>En la expresión <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>1500</mn><mo>-</mo><mn>5</mn><mi>t</mi></math>, el número que multiplica a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>-</mo><mn>5</mn></math>.</p>
             <p>Ese valor indica que por cada minuto que pasa, el volumen cambia en −5 litros, es decir, disminuye en 5 litros por minuto.</p>
           </li>
           <li>
             <p><strong>Paso 3: Verificar con un ejemplo concreto</strong></p>
             <p>Si transcurre 1 minuto, entonces:</p>
             <p>
-              <m:math>
-                <m:mi>V</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mn>1500</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>1</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>1495</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>V</mi><mo>(</mo><mn>1</mn><mo>)</mo>
+                <mo>=</mo>
+                <mn>1500</mn><mo>-</mo><mn>5</mn><mo>·</mo><mn>1</mn>
+                <mo>=</mo>
+                <mn>1495</mn>
+              </math>
             </p>
             <p>Como 1495 es menor que 1500, el volumen efectivamente está bajando.</p>
           </li>

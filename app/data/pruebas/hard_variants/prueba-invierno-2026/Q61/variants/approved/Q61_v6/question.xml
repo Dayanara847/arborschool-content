@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q61_v6" title="Q61_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q61_v6" title="Q61_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -9,21 +9,21 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       Considera las siguientes 11 estaturas, medidas en centímetros:
-      <m:math>
-        <m:mrow>
-          <m:mn>148</m:mn><m:mo>,</m:mo>
-          <m:mn>150</m:mn><m:mo>,</m:mo>
-          <m:mn>150</m:mn><m:mo>,</m:mo>
-          <m:mn>152</m:mn><m:mo>,</m:mo>
-          <m:mn>155</m:mn><m:mo>,</m:mo>
-          <m:mn>160</m:mn><m:mo>,</m:mo>
-          <m:mn>162</m:mn><m:mo>,</m:mo>
-          <m:mn>165</m:mn><m:mo>,</m:mo>
-          <m:mn>168</m:mn><m:mo>,</m:mo>
-          <m:mn>170</m:mn><m:mo>y</m:mo>
-          <m:mn>175</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>148</mn><mo>,</mo>
+          <mn>150</mn><mo>,</mo>
+          <mn>150</mn><mo>,</mo>
+          <mn>152</mn><mo>,</mo>
+          <mn>155</mn><mo>,</mo>
+          <mn>160</mn><mo>,</mo>
+          <mn>162</mn><mo>,</mo>
+          <mn>165</mn><mo>,</mo>
+          <mn>168</mn><mo>,</mo>
+          <mn>170</mn><mo>y</mo>
+          <mn>175</mn>
+        </mrow>
+      </math>
       
       En el siguiente diagrama de caja se representan estas estaturas.
     </p>
@@ -62,78 +62,78 @@
             <p><strong>Paso 1: Ordenar y ubicar los datos</strong></p>
             <p>Las 11 estaturas ya están ordenadas:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>148</m:mn><m:mo>,</m:mo>
-                  <m:mn>150</m:mn><m:mo>,</m:mo>
-                  <m:mn>150</m:mn><m:mo>,</m:mo>
-                  <m:mn>152</m:mn><m:mo>,</m:mo>
-                  <m:mn>155</m:mn><m:mo>,</m:mo>
-                  <m:mn>160</m:mn><m:mo>,</m:mo>
-                  <m:mn>162</m:mn><m:mo>,</m:mo>
-                  <m:mn>165</m:mn><m:mo>,</m:mo>
-                  <m:mn>168</m:mn><m:mo>,</m:mo>
-                  <m:mn>170</m:mn><m:mo>,</m:mo>
-                  <m:mn>175</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>148</mn><mo>,</mo>
+                  <mn>150</mn><mo>,</mo>
+                  <mn>150</mn><mo>,</mo>
+                  <mn>152</mn><mo>,</mo>
+                  <mn>155</mn><mo>,</mo>
+                  <mn>160</mn><mo>,</mo>
+                  <mn>162</mn><mo>,</mo>
+                  <mn>165</mn><mo>,</mo>
+                  <mn>168</mn><mo>,</mo>
+                  <mn>170</mn><mo>,</mo>
+                  <mn>175</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Identificar la mediana</strong></p>
             <p>Como hay 11 datos, la mediana es el dato que ocupa la posición central:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>11</m:mn><m:mo>+</m:mo><m:mn>1</m:mn>
-                    </m:mrow>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mrow>
+                      <mn>11</mn><mo>+</mo><mn>1</mn>
+                    </mrow>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>6</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, la mediana es el sexto dato:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>160</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>160</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Hallar el primer cuartil, Q1</strong></p>
             <p>Se toma la mitad inferior, sin incluir la mediana:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>148</m:mn><m:mo>,</m:mo>
-                  <m:mn>150</m:mn><m:mo>,</m:mo>
-                  <m:mn>150</m:mn><m:mo>,</m:mo>
-                  <m:mn>152</m:mn><m:mo>,</m:mo>
-                  <m:mn>155</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>148</mn><mo>,</mo>
+                  <mn>150</mn><mo>,</mo>
+                  <mn>150</mn><mo>,</mo>
+                  <mn>152</mn><mo>,</mo>
+                  <mn>155</mn>
+                </mrow>
+              </math>
             </p>
             <p>El dato central de esos 5 valores es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>150</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>150</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto,</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>Q</m:mi><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>150</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>Q</mi><mn>1</mn><mo>=</mo><mn>150</mn>
+                </mrow>
+              </math>
             </p>
             <p>El primer cuartil representa el valor máximo del 25% inferior.</p>
           </li>
@@ -141,31 +141,31 @@
             <p><strong>Paso 4: Hallar el tercer cuartil, Q3</strong></p>
             <p>Se toma la mitad superior, sin incluir la mediana:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>162</m:mn><m:mo>,</m:mo>
-                  <m:mn>165</m:mn><m:mo>,</m:mo>
-                  <m:mn>168</m:mn><m:mo>,</m:mo>
-                  <m:mn>170</m:mn><m:mo>,</m:mo>
-                  <m:mn>175</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>162</mn><mo>,</mo>
+                  <mn>165</mn><mo>,</mo>
+                  <mn>168</mn><mo>,</mo>
+                  <mn>170</mn><mo>,</mo>
+                  <mn>175</mn>
+                </mrow>
+              </math>
             </p>
             <p>El dato central de esos 5 valores es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>168</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>168</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto,</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>Q</m:mi><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>168</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>Q</mi><mn>3</mn><mo>=</mo><mn>168</mn>
+                </mrow>
+              </math>
             </p>
             <p>El tercer cuartil representa el valor mínimo del 25% superior.</p>
           </li>

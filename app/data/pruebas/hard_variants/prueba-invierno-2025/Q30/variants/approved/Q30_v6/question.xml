@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q30_v6" title="Q30_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q30_v6" title="Q30_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,25 +14,25 @@
   <qti-item-body>
     <p>
       En un museo de arte hay un panel informativo que muestra la fórmula de Euler para ciertos poliedros:
-      <m:math>
-        <m:mi>C</m:mi>
-        <m:mo>+</m:mo>
-        <m:mi>V</m:mi>
-        <m:mo>=</m:mo>
-        <m:mi>A</m:mi>
-        <m:mo>+</m:mo>
-        <m:mn>2</m:mn>
-      </m:math>, donde C es la cantidad de caras, V es la cantidad de vértices y A es la cantidad de aristas del poliedro.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>C</mi>
+        <mo>+</mo>
+        <mi>V</mi>
+        <mo>=</mo>
+        <mi>A</mi>
+        <mo>+</mo>
+        <mn>2</mn>
+      </math>, donde C es la cantidad de caras, V es la cantidad de vértices y A es la cantidad de aristas del poliedro.
     </p>
     <p>
       Debajo del panel se describe una escultura poliedral en una lista: «Esta escultura tiene 12 caras y 18 aristas y cumple la fórmula de Euler mostrada arriba».
       ¿Cuántos vértices tiene esa escultura?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
-      <qti-simple-choice identifier="ChoiceA">6<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>V</m:mi><m:mo>=</m:mo><m:mn>6</m:mn></m:math>, entonces <m:math><m:mi>C</m:mi><m:mo>+</m:mo><m:mi>V</m:mi><m:mo>=</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>18</m:mn></m:math>. Pero <m:math><m:mi>A</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>18</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:math>. Como <m:math><m:mn>18</m:mn><m:mo>≠</m:mo><m:mn>20</m:mn></m:math>, esa opción no cumple la fórmula.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">8<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al reemplazar <m:math><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>12</m:mn></m:math> y <m:math><m:mi>A</m:mi><m:mo>=</m:mo><m:mn>18</m:mn></m:math> en <m:math><m:mi>C</m:mi><m:mo>+</m:mo><m:mi>V</m:mi><m:mo>=</m:mo><m:mi>A</m:mi><m:mo>+</m:mo><m:mn>2</m:mn></m:math>, se obtiene <m:math><m:mn>12</m:mn><m:mo>+</m:mo><m:mi>V</m:mi><m:mo>=</m:mo><m:mn>18</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:math>. Entonces <m:math><m:mi>V</m:mi><m:mo>=</m:mo><m:mn>20</m:mn><m:mo>−</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:math>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">20<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>V</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:math>, entonces <m:math><m:mi>C</m:mi><m:mo>+</m:mo><m:mi>V</m:mi><m:mo>=</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>32</m:mn></m:math>. Pero <m:math><m:mi>A</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>18</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:math>. Como <m:math><m:mn>32</m:mn><m:mo>≠</m:mo><m:mn>20</m:mn></m:math>, esa opción no cumple la fórmula.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">32<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>V</m:mi><m:mo>=</m:mo><m:mn>32</m:mn></m:math>, entonces <m:math><m:mi>C</m:mi><m:mo>+</m:mo><m:mi>V</m:mi><m:mo>=</m:mo><m:mn>12</m:mn><m:mo>+</m:mo><m:mn>32</m:mn><m:mo>=</m:mo><m:mn>44</m:mn></m:math>. Pero <m:math><m:mi>A</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>18</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:math>. Como <m:math><m:mn>44</m:mn><m:mo>≠</m:mo><m:mn>20</m:mn></m:math>, esa opción no cumple la fórmula.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">6<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>=</mo><mn>6</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>+</mo><mi>V</mi><mo>=</mo><mn>12</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>18</mn></math>. Pero <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>A</mi><mo>+</mo><mn>2</mn><mo>=</mo><mn>18</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>20</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn><mo>≠</mo><mn>20</mn></math>, esa opción no cumple la fórmula.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">8<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al reemplazar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>=</mo><mn>12</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>A</mi><mo>=</mo><mn>18</mn></math> en <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>+</mo><mi>V</mi><mo>=</mo><mi>A</mi><mo>+</mo><mn>2</mn></math>, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn><mo>+</mo><mi>V</mi><mo>=</mo><mn>18</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>20</mn></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>=</mo><mn>20</mn><mo>−</mo><mn>12</mn><mo>=</mo><mn>8</mn></math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">20<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>=</mo><mn>20</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>+</mo><mi>V</mi><mo>=</mo><mn>12</mn><mo>+</mo><mn>20</mn><mo>=</mo><mn>32</mn></math>. Pero <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>A</mi><mo>+</mo><mn>2</mn><mo>=</mo><mn>18</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>20</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>32</mn><mo>≠</mo><mn>20</mn></math>, esa opción no cumple la fórmula.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">32<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>=</mo><mn>32</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>+</mo><mi>V</mi><mo>=</mo><mn>12</mn><mo>+</mo><mn>32</mn><mo>=</mo><mn>44</mn></math>. Pero <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>A</mi><mo>+</mo><mn>2</mn><mo>=</mo><mn>18</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>20</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>44</mn><mo>≠</mo><mn>20</mn></math>, esa opción no cumple la fórmula.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -40,21 +40,21 @@
         <ol>
           <li>
             <p><strong>Paso 1: Escribir la fórmula de Euler</strong></p>
-            <p>La fórmula entregada es <m:math><m:mi>C</m:mi><m:mo>+</m:mo><m:mi>V</m:mi><m:mo>=</m:mo><m:mi>A</m:mi><m:mo>+</m:mo><m:mn>2</m:mn></m:math>.</p>
+            <p>La fórmula entregada es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>+</mo><mi>V</mi><mo>=</mo><mi>A</mi><mo>+</mo><mn>2</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Reemplazar los datos del problema</strong></p>
-            <p>La escultura tiene 12 caras y 18 aristas, por lo tanto <m:math><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>12</m:mn></m:math> y <m:math><m:mi>A</m:mi><m:mo>=</m:mo><m:mn>18</m:mn></m:math>.</p>
-            <p>Al sustituir, queda <m:math><m:mn>12</m:mn><m:mo>+</m:mo><m:mi>V</m:mi><m:mo>=</m:mo><m:mn>18</m:mn><m:mo>+</m:mo><m:mn>2</m:mn></m:math>.</p>
+            <p>La escultura tiene 12 caras y 18 aristas, por lo tanto <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>=</mo><mn>12</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>A</mi><mo>=</mo><mn>18</mn></math>.</p>
+            <p>Al sustituir, queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn><mo>+</mo><mi>V</mi><mo>=</mo><mn>18</mn><mo>+</mo><mn>2</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Simplificar el lado derecho</strong></p>
-            <p><m:math><m:mn>18</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:math>, así que la ecuación queda <m:math><m:mn>12</m:mn><m:mo>+</m:mo><m:mi>V</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>20</mn></math>, así que la ecuación queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn><mo>+</mo><mi>V</mi><mo>=</mo><mn>20</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Despejar la cantidad de vértices</strong></p>
-            <p>Restamos 12 en ambos lados: <m:math><m:mi>V</m:mi><m:mo>=</m:mo><m:mn>20</m:mn><m:mo>−</m:mo><m:mn>12</m:mn></m:math>.</p>
-            <p>Entonces <m:math><m:mi>V</m:mi><m:mo>=</m:mo><m:mn>8</m:mn></m:math>.</p>
+            <p>Restamos 12 en ambos lados: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>=</mo><mn>20</mn><mo>−</mo><mn>12</mn></math>.</p>
+            <p>Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>=</mo><mn>8</mn></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

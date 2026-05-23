@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q26_v4" title="Q26_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q26_v4" title="Q26_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,41 +13,41 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>Considere el siguiente modelo para un costo total, en pesos:
-      <m:math>
-        <m:mrow>
-          <m:mo>(</m:mo>
-          <m:mfrac>
-            <m:mn>45&#160;000</m:mn>
-            <m:mn>15</m:mn>
-          </m:mfrac>
-          <m:mo>+</m:mo>
-          <m:mfrac>
-            <m:mn>30&#160;000</m:mn>
-            <m:mn>20</m:mn>
-          </m:mfrac>
-          <m:mo>)</m:mo>
-          <m:mo>⋅</m:mo>
-          <m:mi>x</m:mi>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo>
+          <mfrac>
+            <mn>45&#160;000</mn>
+            <mn>15</mn>
+          </mfrac>
+          <mo>+</mo>
+          <mfrac>
+            <mn>30&#160;000</mn>
+            <mn>20</mn>
+          </mfrac>
+          <mo>)</mo>
+          <mo>⋅</mo>
+          <mi>x</mi>
+        </mrow>
+      </math>
     </p>
     <p>¿Cuál de las siguientes situaciones es coherente con este modelo?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
         Una tienda vende bidones de detergente. Un bidón de 15 litros cuesta 45 000 pesos y un bidón de 20 litros cuesta 30 000 pesos. Una empresa necesita en total x litros de detergente, sumando lo que compra en bidones de 15 litros y en bidones de 20 litros, y paga el mismo precio por litro que en los bidones.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El modelo suma los precios por litro de ambos bidones y luego multiplica por <m:math><m:mi>x</m:mi></m:math>, es decir, representa <m:math><m:mrow><m:mn>3000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1500</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>4500</m:mn><m:mi>x</m:mi></m:mrow></m:math>. En esta opción, <m:math><m:mi>x</m:mi></m:math> es el total de litros comprados entre ambos tipos de bidón, no <m:math><m:mi>x</m:mi></m:math> litros en cada tipo. Un contraejemplo concreto es <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>35</m:mn></m:mrow></m:math>: si se compran 15 litros en bidones de 15 litros y 20 litros en bidones de 20 litros, el costo total es <m:math><m:mrow><m:mn>45&#160;000</m:mn><m:mo>+</m:mo><m:mn>30&#160;000</m:mn><m:mo>=</m:mo><m:mn>75&#160;000</m:mn></m:mrow></m:math> pesos, pero el modelo entrega <m:math><m:mrow><m:mn>4500</m:mn><m:mo>×</m:mo><m:mn>35</m:mn><m:mo>=</m:mo><m:mn>157&#160;500</m:mn></m:mrow></m:math> pesos. No coincide.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El modelo suma los precios por litro de ambos bidones y luego multiplica por <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, es decir, representa <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3000</mn><mi>x</mi><mo>+</mo><mn>1500</mn><mi>x</mi><mo>=</mo><mn>4500</mn><mi>x</mi></mrow></math>. En esta opción, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> es el total de litros comprados entre ambos tipos de bidón, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> litros en cada tipo. Un contraejemplo concreto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>35</mn></mrow></math>: si se compran 15 litros en bidones de 15 litros y 20 litros en bidones de 20 litros, el costo total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>45&#160;000</mn><mo>+</mo><mn>30&#160;000</mn><mo>=</mo><mn>75&#160;000</mn></mrow></math> pesos, pero el modelo entrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4500</mn><mo>×</mo><mn>35</mn><mo>=</mo><mn>157&#160;500</mn></mrow></math> pesos. No coincide.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         Una tienda vende bidones de detergente. Un bidón de 15 litros cuesta 45 000 pesos y un bidón de 20 litros cuesta 30 000 pesos. Una empresa compra x litros de detergente en bidones de 15 litros y x litros en bidones de 20 litros, pagando el mismo precio por litro que en los bidones.
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El precio por litro del bidón de 15 litros es <m:math><m:mrow><m:mn>45&#160;000</m:mn><m:mo>÷</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:mn>3000</m:mn></m:mrow></m:math> pesos por litro y el del bidón de 20 litros es <m:math><m:mrow><m:mn>30&#160;000</m:mn><m:mo>÷</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>1500</m:mn></m:mrow></m:math> pesos por litro. Si se compran <m:math><m:mi>x</m:mi></m:math> litros del primer tipo y <m:math><m:mi>x</m:mi></m:math> litros del segundo tipo, el costo total es <m:math><m:mrow><m:mn>3000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1500</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>4500</m:mn><m:mi>x</m:mi></m:mrow></m:math>, exactamente el modelo dado.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El precio por litro del bidón de 15 litros es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>45&#160;000</mn><mo>÷</mo><mn>15</mn><mo>=</mo><mn>3000</mn></mrow></math> pesos por litro y el del bidón de 20 litros es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>30&#160;000</mn><mo>÷</mo><mn>20</mn><mo>=</mo><mn>1500</mn></mrow></math> pesos por litro. Si se compran <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> litros del primer tipo y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> litros del segundo tipo, el costo total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3000</mn><mi>x</mi><mo>+</mo><mn>1500</mn><mi>x</mi><mo>=</mo><mn>4500</mn><mi>x</mi></mrow></math>, exactamente el modelo dado.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         Una empresa compra detergente a dos proveedores. En el primero, cada litro cuesta 15 pesos y en el segundo, cada litro cuesta 20 pesos. En total compra 45 000 litros al primer proveedor y 30 000 litros al segundo, y esta misma compra completa se repite x veces al año.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. En esta opción, el costo de una compra completa es <m:math><m:mrow><m:mn>15</m:mn><m:mo>×</m:mo><m:mn>45&#160;000</m:mn><m:mo>+</m:mo><m:mn>20</m:mn><m:mo>×</m:mo><m:mn>30&#160;000</m:mn><m:mo>=</m:mo><m:mn>675&#160;000</m:mn><m:mo>+</m:mo><m:mn>600&#160;000</m:mn><m:mo>=</m:mo><m:mn>1&#160;275&#160;000</m:mn></m:mrow></m:math> pesos. Si la compra se repite <m:math><m:mi>x</m:mi></m:math> veces al año, el modelo sería <m:math><m:mrow><m:mn>1&#160;275&#160;000</m:mn><m:mi>x</m:mi></m:mrow></m:math>, no <m:math><m:mrow><m:mn>4500</m:mn><m:mi>x</m:mi></m:mrow></m:math>. Por lo tanto, no es coherente con la expresión dada.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. En esta opción, el costo de una compra completa es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>15</mn><mo>×</mo><mn>45&#160;000</mn><mo>+</mo><mn>20</mn><mo>×</mo><mn>30&#160;000</mn><mo>=</mo><mn>675&#160;000</mn><mo>+</mo><mn>600&#160;000</mn><mo>=</mo><mn>1&#160;275&#160;000</mn></mrow></math> pesos. Si la compra se repite <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> veces al año, el modelo sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1&#160;275&#160;000</mn><mi>x</mi></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4500</mn><mi>x</mi></mrow></math>. Por lo tanto, no es coherente con la expresión dada.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
         Una tienda ofrece bidones de detergente de 15 litros a 45 000 pesos cada uno y bidones de 20 litros a 30 000 pesos cada uno. Una empresa compra x bidones de 15 litros y x bidones de 20 litros.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si se compran <m:math><m:mi>x</m:mi></m:math> bidones de 15 litros y <m:math><m:mi>x</m:mi></m:math> bidones de 20 litros, el costo total es <m:math><m:mrow><m:mn>45&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>30&#160;000</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>75&#160;000</m:mn><m:mi>x</m:mi></m:mrow></m:math> pesos. El modelo dado es <m:math><m:mrow><m:mn>4500</m:mn><m:mi>x</m:mi></m:mrow></m:math>, porque usa precios por litro, no precios por bidón. Entonces esta situación no corresponde a la expresión.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si se compran <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> bidones de 15 litros y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> bidones de 20 litros, el costo total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>45&#160;000</mn><mi>x</mi><mo>+</mo><mn>30&#160;000</mn><mi>x</mi><mo>=</mo><mn>75&#160;000</mn><mi>x</mi></mrow></math> pesos. El modelo dado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4500</mn><mi>x</mi></mrow></math>, porque usa precios por litro, no precios por bidón. Entonces esta situación no corresponde a la expresión.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -58,143 +58,143 @@
             <p><strong>Paso 1: Interpretar cada fracción del modelo</strong></p>
             <p>La expresión dada es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mfrac>
-                    <m:mn>45&#160;000</m:mn>
-                    <m:mn>15</m:mn>
-                  </m:mfrac>
-                  <m:mo>+</m:mo>
-                  <m:mfrac>
-                    <m:mn>30&#160;000</m:mn>
-                    <m:mn>20</m:mn>
-                  </m:mfrac>
-                  <m:mo>)</m:mo>
-                  <m:mo>⋅</m:mo>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo>
+                  <mfrac>
+                    <mn>45&#160;000</mn>
+                    <mn>15</mn>
+                  </mfrac>
+                  <mo>+</mo>
+                  <mfrac>
+                    <mn>30&#160;000</mn>
+                    <mn>20</mn>
+                  </mfrac>
+                  <mo>)</mo>
+                  <mo>⋅</mo>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p>Cada fracción representa un precio por litro:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>45&#160;000</m:mn>
-                    <m:mn>15</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>3000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>45&#160;000</mn>
+                    <mn>15</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>3000</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>30&#160;000</m:mn>
-                    <m:mn>20</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>1500</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>30&#160;000</mn>
+                    <mn>20</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>1500</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Simplificar el modelo</strong></p>
             <p>Se suman ambos precios por litro:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3000</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>1500</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>4500</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3000</mn>
+                  <mo>+</mo>
+                  <mn>1500</mn>
+                  <mo>=</mo>
+                  <mn>4500</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces el modelo completo es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>4500</m:mn>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4500</mn>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
-            <p><strong>Paso 3: Traducir el significado de</strong> <strong><m:math><m:mrow><m:mn>4500</m:mn><m:mi>x</m:mi></m:mrow></m:math></strong></p>
+            <p><strong>Paso 3: Traducir el significado de</strong> <strong><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4500</mn><mi>x</mi></mrow></math></strong></p>
             <p>La expresión equivale a sumar:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3000</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>1500</m:mn>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3000</mn>
+                  <mi>x</mi>
+                  <mo>+</mo>
+                  <mn>1500</mn>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
-            <p>Eso significa: comprar <strong><m:math><m:mi>x</m:mi></m:math> litros</strong> al precio de 3 000 pesos por litro y además <strong><m:math><m:mi>x</m:mi></m:math> litros</strong> al precio de 1 500 pesos por litro.</p>
+            <p>Eso significa: comprar <strong><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> litros</strong> al precio de 3 000 pesos por litro y además <strong><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> litros</strong> al precio de 1 500 pesos por litro.</p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar con las alternativas</strong></p>
-            <p><strong>Opción A:</strong> habla de un total de <m:math><m:mi>x</m:mi></m:math> litros entre ambos tipos. Eso no obliga a que sean <m:math><m:mi>x</m:mi></m:math> litros en cada tipo, por lo que no coincide con el modelo.</p>
-            <p><strong>Opción B:</strong> dice exactamente que se compran <m:math><m:mi>x</m:mi></m:math> litros en bidones de 15 litros y <m:math><m:mi>x</m:mi></m:math> litros en bidones de 20 litros, pagando el precio por litro correspondiente. Esto produce:</p>
+            <p><strong>Opción A:</strong> habla de un total de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> litros entre ambos tipos. Eso no obliga a que sean <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> litros en cada tipo, por lo que no coincide con el modelo.</p>
+            <p><strong>Opción B:</strong> dice exactamente que se compran <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> litros en bidones de 15 litros y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> litros en bidones de 20 litros, pagando el precio por litro correspondiente. Esto produce:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3000</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>1500</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>4500</m:mn>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3000</mn>
+                  <mi>x</mi>
+                  <mo>+</mo>
+                  <mn>1500</mn>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mn>4500</mn>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p><strong>Opción C:</strong> genera el costo:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mn>15</m:mn>
-                  <m:mo>⋅</m:mo>
-                  <m:mn>45&#160;000</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>20</m:mn>
-                  <m:mo>⋅</m:mo>
-                  <m:mn>30&#160;000</m:mn>
-                  <m:mo>)</m:mo>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>1&#160;275&#160;000</m:mn>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo>
+                  <mn>15</mn>
+                  <mo>⋅</mo>
+                  <mn>45&#160;000</mn>
+                  <mo>+</mo>
+                  <mn>20</mn>
+                  <mo>⋅</mo>
+                  <mn>30&#160;000</mn>
+                  <mo>)</mo>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mn>1&#160;275&#160;000</mn>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p>No coincide.</p>
             <p><strong>Opción D:</strong> genera el costo:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>45&#160;000</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>30&#160;000</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>75&#160;000</m:mn>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>45&#160;000</mn>
+                  <mi>x</mi>
+                  <mo>+</mo>
+                  <mn>30&#160;000</mn>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mn>75&#160;000</mn>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p>Tampoco coincide.</p>
           </li>

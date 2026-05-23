@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd" identifier="hiring-stats-eng-marketing" title="Estadísticas de selección Ingeniería y Marketing" adaptive="false" time-dependent="false">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd" identifier="hiring-stats-eng-marketing" title="Estadísticas de selección Ingeniería y Marketing" adaptive="false" time-dependent="false">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -50,10 +50,10 @@
     </div>
     <qti-choice-interaction max-choices="1" response-identifier="RESPONSE">
       <qti-prompt>¿Cuál de las siguientes afirmaciones es verdadera?</qti-prompt>
-      <qti-simple-choice identifier="ChoiceA">Del total de los hombres que postularon, exactamente un 20% fue contratado.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK" show-hide="show"><strong>¡Correcto!</strong> Del total de hombres que postularon, fueron <m:math><m:mn>120</m:mn></m:math> en Ingeniería y <m:math><m:mn>80</m:mn></m:math> en Marketing, es decir, en total <m:math><m:mrow><m:mn>120</m:mn><m:mo>+</m:mo><m:mn>80</m:mn><m:mo>=</m:mo><m:mn>200</m:mn></m:mrow></m:math> hombres postulantes. De ellos, se contrataron <m:math><m:mrow><m:mn>30</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>40</m:mn></m:mrow></m:math> hombres. El porcentaje de hombres contratados es <m:math><m:mrow><m:mfrac><m:mn>40</m:mn><m:mn>200</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow></m:math>, que corresponde a un <m:math><m:mn>20</m:mn></m:math><span>%</span> del total de hombres que postularon.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">En Ingeniería se contrató al 30% del total de quienes postularon a ese departamento.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK" show-hide="show">Incorrecto. En Ingeniería postularon <m:math><m:mrow><m:mn>120</m:mn><m:mo>+</m:mo><m:mn>80</m:mn><m:mo>=</m:mo><m:mn>200</m:mn></m:mrow></m:math> personas en total (hombres y mujeres). En ese departamento se contrataron <m:math><m:mrow><m:mn>30</m:mn><m:mo>+</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>50</m:mn></m:mrow></m:math> personas. El porcentaje contratado en Ingeniería es <m:math><m:mrow><m:mfrac><m:mn>50</m:mn><m:mn>200</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:mrow></m:math>, es decir, un <m:math><m:mn>25</m:mn></m:math><span>%</span>, no un <m:math><m:mn>30</m:mn></m:math><span>%</span>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">Exactamente un 20% de las mujeres que fueron contratadas corresponden al departamento de Ingeniería.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK" show-hide="show">Incorrecto. En Ingeniería se contrataron <m:math><m:mn>20</m:mn></m:math> mujeres. En Marketing se contrataron <m:math><m:mn>60</m:mn></m:math> mujeres. En total, las mujeres contratadas son <m:math><m:mrow><m:mn>20</m:mn><m:mo>+</m:mo><m:mn>60</m:mn><m:mo>=</m:mo><m:mn>80</m:mn></m:mrow></m:math>. El porcentaje de mujeres contratadas que corresponde a Ingeniería es <m:math><m:mrow><m:mfrac><m:mn>20</m:mn><m:mn>80</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:mrow></m:math>, es decir, un <m:math><m:mn>25</m:mn></m:math><span>%</span>, no un <m:math><m:mn>20</m:mn></m:math><span>%</span>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">En Marketing se contrató al 50% de los hombres y al 50% de las mujeres postulantes a ese departamento.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK" show-hide="show">Incorrecto. En Marketing postularon <m:math><m:mn>80</m:mn></m:math> hombres y se contrataron <m:math><m:mn>10</m:mn></m:math> de ellos, por lo que el porcentaje de hombres contratados en Marketing es <m:math><m:mrow><m:mfrac><m:mn>10</m:mn><m:mn>80</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>8</m:mn></m:mfrac></m:mrow></m:math>, es decir, un <m:math><m:mn>12,5</m:mn></m:math><span>%</span>, que es menor que un <m:math><m:mn>50</m:mn></m:math><span>%</span>. En cambio, en Marketing postularon <m:math><m:mn>120</m:mn></m:math> mujeres y se contrataron <m:math><m:mn>60</m:mn></m:math>, por lo que el porcentaje de mujeres contratadas en Marketing es <m:math><m:mrow><m:mfrac><m:mn>60</m:mn><m:mn>120</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>2</m:mn></m:mfrac></m:mrow></m:math>, es decir, un <m:math><m:mn>50</m:mn></m:math><span>%</span>. Por lo tanto, no se contrató al <m:math><m:mn>50</m:mn></m:math><span>%</span> de los hombres postulantes a Marketing.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">Del total de los hombres que postularon, exactamente un 20% fue contratado.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK" show-hide="show"><strong>¡Correcto!</strong> Del total de hombres que postularon, fueron <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>120</mn></math> en Ingeniería y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>80</mn></math> en Marketing, es decir, en total <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>120</mn><mo>+</mo><mn>80</mn><mo>=</mo><mn>200</mn></mrow></math> hombres postulantes. De ellos, se contrataron <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>30</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>40</mn></mrow></math> hombres. El porcentaje de hombres contratados es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>40</mn><mn>200</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>5</mn></mfrac></mrow></math>, que corresponde a un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math><span>%</span> del total de hombres que postularon.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">En Ingeniería se contrató al 30% del total de quienes postularon a ese departamento.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK" show-hide="show">Incorrecto. En Ingeniería postularon <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>120</mn><mo>+</mo><mn>80</mn><mo>=</mo><mn>200</mn></mrow></math> personas en total (hombres y mujeres). En ese departamento se contrataron <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>30</mn><mo>+</mo><mn>20</mn><mo>=</mo><mn>50</mn></mrow></math> personas. El porcentaje contratado en Ingeniería es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>50</mn><mn>200</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac></mrow></math>, es decir, un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn></math><span>%</span>, no un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math><span>%</span>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">Exactamente un 20% de las mujeres que fueron contratadas corresponden al departamento de Ingeniería.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK" show-hide="show">Incorrecto. En Ingeniería se contrataron <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math> mujeres. En Marketing se contrataron <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn></math> mujeres. En total, las mujeres contratadas son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mo>+</mo><mn>60</mn><mo>=</mo><mn>80</mn></mrow></math>. El porcentaje de mujeres contratadas que corresponde a Ingeniería es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>20</mn><mn>80</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac></mrow></math>, es decir, un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn></math><span>%</span>, no un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math><span>%</span>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">En Marketing se contrató al 50% de los hombres y al 50% de las mujeres postulantes a ese departamento.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK" show-hide="show">Incorrecto. En Marketing postularon <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>80</mn></math> hombres y se contrataron <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> de ellos, por lo que el porcentaje de hombres contratados en Marketing es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>10</mn><mn>80</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>8</mn></mfrac></mrow></math>, es decir, un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12,5</mn></math><span>%</span>, que es menor que un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math><span>%</span>. En cambio, en Marketing postularon <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>120</mn></math> mujeres y se contrataron <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn></math>, por lo que el porcentaje de mujeres contratadas en Marketing es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>60</mn><mn>120</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></math>, es decir, un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math><span>%</span>. Por lo tanto, no se contrató al <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math><span>%</span> de los hombres postulantes a Marketing.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -81,51 +81,51 @@
             <p><strong>Calcular totales por sexo</strong></p>
             <p>Total de hombres que postularon:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>120</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>80</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>200</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>120</mn>
+                  <mo>+</mo>
+                  <mn>80</mn>
+                  <mo>=</mo>
+                  <mn>200</mn>
+                </mrow>
+              </math>
             </p>
             <p>Total de hombres contratados:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>30</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>10</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>40</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>30</mn>
+                  <mo>+</mo>
+                  <mn>10</mn>
+                  <mo>=</mo>
+                  <mn>40</mn>
+                </mrow>
+              </math>
             </p>
             <p>Total de mujeres que postularon:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>80</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>120</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>200</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>80</mn>
+                  <mo>+</mo>
+                  <mn>120</mn>
+                  <mo>=</mo>
+                  <mn>200</mn>
+                </mrow>
+              </math>
             </p>
             <p>Total de mujeres contratadas:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>20</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>60</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>80</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>20</mn>
+                  <mo>+</mo>
+                  <mn>60</mn>
+                  <mo>=</mo>
+                  <mn>80</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
@@ -133,129 +133,129 @@
             <p><strong>Opción A:</strong> "Del total de los hombres que postularon, exactamente un 20% fue contratado."</p>
             <p>El porcentaje de hombres contratados es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>40</m:mn>
-                    <m:mn>200</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>40</mn>
+                    <mn>200</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
-            <p>Como <m:math><m:mfrac><m:mn>1</m:mn><m:mn>5</m:mn></m:mfrac></m:math> corresponde a un <m:math><m:mn>20</m:mn></m:math><span>%</span>, la afirmación de la opción A es verdadera.</p>
+            <p>Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>5</mn></mfrac></math> corresponde a un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math><span>%</span>, la afirmación de la opción A es verdadera.</p>
             <p><strong>Opción B:</strong> "En Ingeniería se contrató al 30% del total de quienes postularon a ese departamento."</p>
             <p>En Ingeniería postularon:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>120</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>80</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>200</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>120</mn>
+                  <mo>+</mo>
+                  <mn>80</mn>
+                  <mo>=</mo>
+                  <mn>200</mn>
+                </mrow>
+              </math>
             </p>
             <p>En Ingeniería se contrataron:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>30</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>20</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>50</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>30</mn>
+                  <mo>+</mo>
+                  <mn>20</mn>
+                  <mo>=</mo>
+                  <mn>50</mn>
+                </mrow>
+              </math>
             </p>
             <p>El porcentaje contratado en Ingeniería es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>50</m:mn>
-                    <m:mn>200</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>50</mn>
+                    <mn>200</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>4</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
-            <p>Esto corresponde a un <m:math><m:mn>25</m:mn></m:math><span>%</span>, no a un <m:math><m:mn>30</m:mn></m:math><span>%</span>, por lo que la opción B es falsa.</p>
+            <p>Esto corresponde a un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn></math><span>%</span>, no a un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math><span>%</span>, por lo que la opción B es falsa.</p>
             <p><strong>Opción C:</strong> "Exactamente un 20% de las mujeres que fueron contratadas corresponden al departamento de Ingeniería."</p>
             <p>Total de mujeres contratadas:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>20</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>60</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>80</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>20</mn>
+                  <mo>+</mo>
+                  <mn>60</mn>
+                  <mo>=</mo>
+                  <mn>80</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Mujeres contratadas en Ingeniería: <m:math><m:mn>20</m:mn></m:math>.</p>
+            <p>Mujeres contratadas en Ingeniería: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math>.</p>
             <p>El porcentaje de mujeres contratadas que están en Ingeniería es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>20</m:mn>
-                    <m:mn>80</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>20</mn>
+                    <mn>80</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>4</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
-            <p>Esto corresponde a un <m:math><m:mn>25</m:mn></m:math><span>%</span>, no a un <m:math><m:mn>20</m:mn></m:math><span>%</span>, por lo que la opción C es falsa.</p>
+            <p>Esto corresponde a un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn></math><span>%</span>, no a un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math><span>%</span>, por lo que la opción C es falsa.</p>
             <p><strong>Opción D:</strong> "En Marketing se contrató al 50% de los hombres y al 50% de las mujeres postulantes a ese departamento."</p>
-            <p>En Marketing postularon <m:math><m:mn>80</m:mn></m:math> hombres y se contrataron <m:math><m:mn>10</m:mn></m:math>. El porcentaje de hombres contratados en Marketing es:</p>
+            <p>En Marketing postularon <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>80</mn></math> hombres y se contrataron <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math>. El porcentaje de hombres contratados en Marketing es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>10</m:mn>
-                    <m:mn>80</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>8</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>10</mn>
+                    <mn>80</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>8</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
-            <p>Esto corresponde a un <m:math><m:mn>12,5</m:mn></m:math><span>%</span>, que es distinto de un <m:math><m:mn>50</m:mn></m:math><span>%</span>.</p>
-            <p>En Marketing postularon <m:math><m:mn>120</m:mn></m:math> mujeres y se contrataron <m:math><m:mn>60</m:mn></m:math>. El porcentaje de mujeres contratadas en Marketing es:</p>
+            <p>Esto corresponde a un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12,5</mn></math><span>%</span>, que es distinto de un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math><span>%</span>.</p>
+            <p>En Marketing postularon <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>120</mn></math> mujeres y se contrataron <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn></math>. El porcentaje de mujeres contratadas en Marketing es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>60</m:mn>
-                    <m:mn>120</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>60</mn>
+                    <mn>120</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>2</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
-            <p>Esto sí corresponde a un <m:math><m:mn>50</m:mn></m:math><span>%</span>, pero la afirmación exige que tanto hombres como mujeres tengan un <m:math><m:mn>50</m:mn></m:math><span>%</span> de contratación, y eso no se cumple para los hombres. Por lo tanto, la opción D es falsa.</p>
+            <p>Esto sí corresponde a un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math><span>%</span>, pero la afirmación exige que tanto hombres como mujeres tengan un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math><span>%</span> de contratación, y eso no se cumple para los hombres. Por lo tanto, la opción D es falsa.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

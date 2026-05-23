@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q22_v3" title="Q22_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q22_v3" title="Q22_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,24 +8,24 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En cualquier prisma recto de base rectangular, el cuadrado de la longitud de la diagonal espacial es igual a la suma de los cuadrados de las longitudes de sus tres aristas.</p>
-    <p>Considera un prisma recto de base rectangular cuya diagonal espacial mide <m:math><m:msqrt><m:mn>125</m:mn></m:msqrt></m:math> cm y dos de sus aristas miden 5 cm y 8 cm.</p>
+    <p>Considera un prisma recto de base rectangular cuya diagonal espacial mide <math xmlns="http://www.w3.org/1998/Math/MathML"><msqrt><mn>125</mn></msqrt></math> cm y dos de sus aristas miden 5 cm y 8 cm.</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>¿Cuánto mide la arista faltante?</qti-prompt>
       <qti-simple-choice identifier="ChoiceA">
         
         9 cm
-      <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si la arista faltante midiera 9 cm, entonces <m:math><m:mrow><m:msup><m:mn>5</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>8</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>9</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>25</m:mn><m:mo>+</m:mo><m:mn>64</m:mn><m:mo>+</m:mo><m:mn>81</m:mn><m:mo>=</m:mo><m:mn>170</m:mn></m:mrow></m:math>. Pero el cuadrado de la diagonal espacial es <m:math><m:mrow><m:msup><m:msqrt><m:mn>125</m:mn></m:msqrt><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>125</m:mn></m:mrow></m:math>. Como <m:math><m:mrow><m:mn>170</m:mn><m:mo>≠</m:mo><m:mn>125</m:mn></m:mrow></m:math>, 9 cm no satisface el problema.</qti-feedback-inline></qti-simple-choice>
+      <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si la arista faltante midiera 9 cm, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>+</mo><msup><mn>8</mn><mn>2</mn></msup><mo>+</mo><msup><mn>9</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn><mo>+</mo><mn>64</mn><mo>+</mo><mn>81</mn><mo>=</mo><mn>170</mn></mrow></math>. Pero el cuadrado de la diagonal espacial es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><msqrt><mn>125</mn></msqrt><mn>2</mn></msup><mo>=</mo><mn>125</mn></mrow></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>170</mn><mo>≠</mo><mn>125</mn></mrow></math>, 9 cm no satisface el problema.</qti-feedback-inline></qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         6 cm
-      <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La diagonal espacial cumple <m:math><m:mrow><m:msup><m:mn>5</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>8</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>25</m:mn><m:mo>+</m:mo><m:mn>64</m:mn><m:mo>+</m:mo><m:mn>36</m:mn><m:mo>=</m:mo><m:mn>125</m:mn></m:mrow></m:math>. Entonces el cuadrado de la diagonal es 125 y la diagonal mide <m:math><m:msqrt><m:mn>125</m:mn></m:msqrt></m:math> cm, exactamente como dice el enunciado.</qti-feedback-inline></qti-simple-choice>
+      <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La diagonal espacial cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>+</mo><msup><mn>8</mn><mn>2</mn></msup><mo>+</mo><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn><mo>+</mo><mn>64</mn><mo>+</mo><mn>36</mn><mo>=</mo><mn>125</mn></mrow></math>. Entonces el cuadrado de la diagonal es 125 y la diagonal mide <math xmlns="http://www.w3.org/1998/Math/MathML"><msqrt><mn>125</mn></msqrt></math> cm, exactamente como dice el enunciado.</qti-feedback-inline></qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         
         10 cm
-      <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si la arista faltante midiera 10 cm, entonces <m:math><m:mrow><m:msup><m:mn>5</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>8</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>25</m:mn><m:mo>+</m:mo><m:mn>64</m:mn><m:mo>+</m:mo><m:mn>100</m:mn><m:mo>=</m:mo><m:mn>189</m:mn></m:mrow></m:math>. Pero el cuadrado de la diagonal espacial debe ser <m:math><m:mn>125</m:mn></m:math>. Como <m:math><m:mrow><m:mn>189</m:mn><m:mo>≠</m:mo><m:mn>125</m:mn></m:mrow></m:math>, 10 cm no es la arista faltante.</qti-feedback-inline></qti-simple-choice>
+      <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si la arista faltante midiera 10 cm, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>+</mo><msup><mn>8</mn><mn>2</mn></msup><mo>+</mo><msup><mn>10</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn><mo>+</mo><mn>64</mn><mo>+</mo><mn>100</mn><mo>=</mo><mn>189</mn></mrow></math>. Pero el cuadrado de la diagonal espacial debe ser <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>125</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>189</mn><mo>≠</mo><mn>125</mn></mrow></math>, 10 cm no es la arista faltante.</qti-feedback-inline></qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
         
         11 cm
-      <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si la arista faltante midiera 11 cm, entonces <m:math><m:mrow><m:msup><m:mn>5</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>8</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>11</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>25</m:mn><m:mo>+</m:mo><m:mn>64</m:mn><m:mo>+</m:mo><m:mn>121</m:mn><m:mo>=</m:mo><m:mn>210</m:mn></m:mrow></m:math>. Pero el cuadrado de la diagonal espacial es <m:math><m:mn>125</m:mn></m:math>. Como <m:math><m:mrow><m:mn>210</m:mn><m:mo>≠</m:mo><m:mn>125</m:mn></m:mrow></m:math>, 11 cm no cumple la condición del problema.</qti-feedback-inline></qti-simple-choice>
+      <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si la arista faltante midiera 11 cm, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>+</mo><msup><mn>8</mn><mn>2</mn></msup><mo>+</mo><msup><mn>11</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn><mo>+</mo><mn>64</mn><mo>+</mo><mn>121</mn><mo>=</mo><mn>210</mn></mrow></math>. Pero el cuadrado de la diagonal espacial es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>125</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>210</mn><mo>≠</mo><mn>125</mn></mrow></math>, 11 cm no cumple la condición del problema.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
   <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
     <qti-content-body>
@@ -34,27 +34,27 @@
         <li>
           <p><strong>Paso 1: Escribir la relación dada en el enunciado</strong></p>
           <p>En un prisma recto de base rectangular, el cuadrado de la diagonal espacial es igual a la suma de los cuadrados de las tres aristas.</p>
-          <p>Si la arista faltante es <m:math><m:mi>x</m:mi></m:math>, entonces:</p>
-          <p><m:math><m:mrow><m:msup><m:msqrt><m:mn>125</m:mn></m:msqrt><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mn>5</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>8</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math></p>
+          <p>Si la arista faltante es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, entonces:</p>
+          <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><msqrt><mn>125</mn></msqrt><mn>2</mn></msup><mo>=</mo><msup><mn>5</mn><mn>2</mn></msup><mo>+</mo><msup><mn>8</mn><mn>2</mn></msup><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math></p>
         </li>
         <li>
           <p><strong>Paso 2: Calcular los cuadrados conocidos</strong></p>
-          <p><m:math><m:mrow><m:msup><m:msqrt><m:mn>125</m:mn></m:msqrt><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>125</m:mn></m:mrow></m:math></p>
-          <p><m:math><m:mrow><m:msup><m:mn>5</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>25</m:mn></m:mrow></m:math></p>
-          <p><m:math><m:mrow><m:msup><m:mn>8</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>64</m:mn></m:mrow></m:math></p>
+          <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><msqrt><mn>125</mn></msqrt><mn>2</mn></msup><mo>=</mo><mn>125</mn></mrow></math></p>
+          <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn></mrow></math></p>
+          <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>8</mn><mn>2</mn></msup><mo>=</mo><mn>64</mn></mrow></math></p>
           <p>Reemplazando:</p>
-          <p><m:math><m:mrow><m:mn>125</m:mn><m:mo>=</m:mo><m:mn>25</m:mn><m:mo>+</m:mo><m:mn>64</m:mn><m:mo>+</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math></p>
+          <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>125</mn><mo>=</mo><mn>25</mn><mo>+</mo><mn>64</mn><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math></p>
         </li>
         <li>
           <p><strong>Paso 3: Sumar y despejar</strong></p>
-          <p><m:math><m:mrow><m:mn>25</m:mn><m:mo>+</m:mo><m:mn>64</m:mn><m:mo>=</m:mo><m:mn>89</m:mn></m:mrow></m:math></p>
+          <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>25</mn><mo>+</mo><mn>64</mn><mo>=</mo><mn>89</mn></mrow></math></p>
           <p>Entonces:</p>
-          <p><m:math><m:mrow><m:mn>125</m:mn><m:mo>=</m:mo><m:mn>89</m:mn><m:mo>+</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math></p>
-          <p><m:math><m:mrow><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>125</m:mn><m:mo>−</m:mo><m:mn>89</m:mn><m:mo>=</m:mo><m:mn>36</m:mn></m:mrow></m:math></p>
+          <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>125</mn><mo>=</mo><mn>89</mn><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math></p>
+          <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>125</mn><mo>−</mo><mn>89</mn><mo>=</mo><mn>36</mn></mrow></math></p>
         </li>
         <li>
           <p><strong>Paso 4: Obtener la longitud de la arista</strong></p>
-          <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:msqrt><m:mn>36</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math></p>
+          <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><msqrt><mn>36</mn></msqrt><mo>=</mo><mn>6</mn></mrow></math></p>
           <p>Como se trata de una longitud, se toma el valor positivo.</p>
         </li>
         <li>

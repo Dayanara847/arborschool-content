@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q62_v1" title="Probabilidad_simple_taller_musica" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q62_v1" title="Probabilidad_simple_taller_musica" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -17,43 +17,43 @@
       <p>Si se elige al azar un integrante del taller, ¿cuál de las siguientes fracciones representa la probabilidad de que el estudiante elegido sea avanzado y toque piano?</p>
       <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
         <qti-simple-choice identifier="ChoiceA">
-          <m:math>
-            <m:mfrac>
-              <m:mn>5</m:mn>
-              <m:mn>26</m:mn>
-            </m:mfrac>
-          </m:math>
-          <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! En piano hay 3 principiantes y 5 avanzados, o sea 8 estudiantes. El total del taller es 8 de guitarra + 8 de piano + 5 de batería + 5 de violín = 26. Como los estudiantes avanzados que tocan piano son 5, la probabilidad pedida es <m:math><m:mfrac><m:mn>5</m:mn><m:mn>26</m:mn></m:mfrac></m:math>.</qti-feedback-inline>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mfrac>
+              <mn>5</mn>
+              <mn>26</mn>
+            </mfrac>
+          </math>
+          <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! En piano hay 3 principiantes y 5 avanzados, o sea 8 estudiantes. El total del taller es 8 de guitarra + 8 de piano + 5 de batería + 5 de violín = 26. Como los estudiantes avanzados que tocan piano son 5, la probabilidad pedida es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>5</mn><mn>26</mn></mfrac></math>.</qti-feedback-inline>
         </qti-simple-choice>
         
         <qti-simple-choice identifier="ChoiceB">
-          <m:math>
-            <m:mfrac>
-              <m:mn>8</m:mn>
-              <m:mn>26</m:mn>
-            </m:mfrac>
-          </m:math>
-          <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. La fracción <m:math><m:mfrac><m:mn>8</m:mn><m:mn>26</m:mn></m:mfrac></m:math> cuenta a todos los estudiantes que tocan piano, porque en piano hay 3 principiantes y 5 avanzados, es decir, 8 en total. Pero el problema pide solo los avanzados que tocan piano, y esos son 5. Como el total del taller es 26, la probabilidad correcta es <m:math><m:mfrac><m:mn>5</m:mn><m:mn>26</m:mn></m:mfrac></m:math>, no <m:math><m:mfrac><m:mn>8</m:mn><m:mn>26</m:mn></m:mfrac></m:math>.</qti-feedback-inline>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mfrac>
+              <mn>8</mn>
+              <mn>26</mn>
+            </mfrac>
+          </math>
+          <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. La fracción <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>8</mn><mn>26</mn></mfrac></math> cuenta a todos los estudiantes que tocan piano, porque en piano hay 3 principiantes y 5 avanzados, es decir, 8 en total. Pero el problema pide solo los avanzados que tocan piano, y esos son 5. Como el total del taller es 26, la probabilidad correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>5</mn><mn>26</mn></mfrac></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>8</mn><mn>26</mn></mfrac></math>.</qti-feedback-inline>
         </qti-simple-choice>
         
         <qti-simple-choice identifier="ChoiceC">
-          <m:math>
-            <m:mfrac>
-              <m:mn>11</m:mn>
-              <m:mn>26</m:mn>
-            </m:mfrac>
-          </m:math>
-          <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El denominador 26 sí coincide con el total de integrantes del taller, pero el numerador debe contar solamente a los estudiantes que cumplen simultáneamente las dos condiciones: ser avanzados y tocar piano. En el enunciado, esos estudiantes son exactamente 5. Por eso el numerador correcto es 5 y no 11. La probabilidad pedida es <m:math><m:mfrac><m:mn>5</m:mn><m:mn>26</m:mn></m:mfrac></m:math>, de modo que <m:math><m:mfrac><m:mn>11</m:mn><m:mn>26</m:mn></m:mfrac></m:math> no representa el evento solicitado.</qti-feedback-inline>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mfrac>
+              <mn>11</mn>
+              <mn>26</mn>
+            </mfrac>
+          </math>
+          <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El denominador 26 sí coincide con el total de integrantes del taller, pero el numerador debe contar solamente a los estudiantes que cumplen simultáneamente las dos condiciones: ser avanzados y tocar piano. En el enunciado, esos estudiantes son exactamente 5. Por eso el numerador correcto es 5 y no 11. La probabilidad pedida es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>5</mn><mn>26</mn></mfrac></math>, de modo que <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>11</mn><mn>26</mn></mfrac></math> no representa el evento solicitado.</qti-feedback-inline>
         </qti-simple-choice>
         
         <qti-simple-choice identifier="ChoiceD">
-          <m:math>
-            <m:mfrac>
-              <m:mn>5</m:mn>
-              <m:mn>8</m:mn>
-            </m:mfrac>
-          </m:math>
-          <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La fracción <m:math><m:mfrac><m:mn>5</m:mn><m:mn>8</m:mn></m:mfrac></m:math> usa como denominador a los estudiantes que tocan piano, porque en piano hay 3 principiantes y 5 avanzados, o sea 8 en total. Sin embargo, el problema dice que se elige al azar un integrante del taller, así que el total posible debe ser todo el taller: 8 de guitarra + 8 de piano + 5 de batería + 5 de violín = 26. Por eso la probabilidad correcta es <m:math><m:mfrac><m:mn>5</m:mn><m:mn>26</m:mn></m:mfrac></m:math>, no <m:math><m:mfrac><m:mn>5</m:mn><m:mn>8</m:mn></m:mfrac></m:math>.</qti-feedback-inline>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mfrac>
+              <mn>5</mn>
+              <mn>8</mn>
+            </mfrac>
+          </math>
+          <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La fracción <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>5</mn><mn>8</mn></mfrac></math> usa como denominador a los estudiantes que tocan piano, porque en piano hay 3 principiantes y 5 avanzados, o sea 8 en total. Sin embargo, el problema dice que se elige al azar un integrante del taller, así que el total posible debe ser todo el taller: 8 de guitarra + 8 de piano + 5 de batería + 5 de violín = 26. Por eso la probabilidad correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>5</mn><mn>26</mn></mfrac></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>5</mn><mn>8</mn></mfrac></math>.</qti-feedback-inline>
         </qti-simple-choice>
       </qti-choice-interaction>
     </div>
@@ -83,16 +83,16 @@
             <p>Casos favorables = 5.</p>
             <p>Total de casos = 26.</p>
             <p>Entonces, la probabilidad es:</p>
-            <m:math>
-              <m:mfrac>
-                <m:mn>5</m:mn>
-                <m:mn>26</m:mn>
-              </m:mfrac>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mfrac>
+                <mn>5</mn>
+                <mn>26</mn>
+              </mfrac>
+            </math>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La fracción correcta es <m:math><m:mfrac><m:mn>5</m:mn><m:mn>26</m:mn></m:mfrac></m:math>, que corresponde a la alternativa A.</p>
+            <p>La fracción correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>5</mn><mn>26</mn></mfrac></math>, que corresponde a la alternativa A.</p>
           </li>
         </ol>
       </qti-content-body>

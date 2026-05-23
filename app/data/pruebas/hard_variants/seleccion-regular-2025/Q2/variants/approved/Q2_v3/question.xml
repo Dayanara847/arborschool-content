@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q2_v3" title="Q2_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q2_v3" title="Q2_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -16,13 +16,13 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>
         ¿Cuál de los siguientes procedimientos representa la operación
-        <m:math>
-          <m:mrow>
-            <m:mo>-</m:mo><m:mn>4</m:mn>
-            <m:mo>+</m:mo>
-            <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>7</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>-</mo><mn>4</mn>
+            <mo>+</mo>
+            <mo>(</mo><mo>-</mo><mn>7</mn><mo>)</mo>
+          </mrow>
+        </math>
         usando esta recta numérica vertical?
       </qti-prompt>
       
@@ -41,13 +41,13 @@
             <p><strong>Paso 1: Identificar dónde se comienza</strong></p>
             <p>La operación es</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo><m:mn>4</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>7</m:mn><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo><mn>4</mn>
+                  <mo>+</mo>
+                  <mo>(</mo><mo>-</mo><mn>7</mn><mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>En una recta numérica, el primer número indica el punto de partida. Por lo tanto, se debe comenzar en <strong>-4</strong>.</p>
           </li>
@@ -59,40 +59,40 @@
             <p><strong>Paso 3: Contar el desplazamiento</strong></p>
             <p>Desde <strong>-4</strong>, al bajar 7 unidades, se recorre:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo><m:mn>4</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mo>-</m:mo><m:mn>5</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mo>-</m:mo><m:mn>6</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mo>-</m:mo><m:mn>7</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mo>-</m:mo><m:mn>8</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mo>-</m:mo><m:mn>9</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mo>-</m:mo><m:mn>10</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mo>-</m:mo><m:mn>11</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo><mn>4</mn>
+                  <mo>,</mo>
+                  <mo>-</mo><mn>5</mn>
+                  <mo>,</mo>
+                  <mo>-</mo><mn>6</mn>
+                  <mo>,</mo>
+                  <mo>-</mo><mn>7</mn>
+                  <mo>,</mo>
+                  <mo>-</mo><mn>8</mn>
+                  <mo>,</mo>
+                  <mo>-</mo><mn>9</mn>
+                  <mo>,</mo>
+                  <mo>-</mo><mn>10</mn>
+                  <mo>,</mo>
+                  <mo>-</mo><mn>11</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, el punto de llegada es <strong>-11</strong>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar con la operación</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo><m:mn>4</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>7</m:mn><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mo>-</m:mo><m:mn>11</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo><mn>4</mn>
+                  <mo>+</mo>
+                  <mo>(</mo><mo>-</mo><mn>7</mn><mo>)</mo>
+                  <mo>=</mo>
+                  <mo>-</mo><mn>11</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

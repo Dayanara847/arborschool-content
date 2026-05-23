@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q60_v5" title="Q60_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q60_v5" title="Q60_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -17,17 +17,17 @@
       <br />
       Además, los valores mínimos, cuartiles, mediana y máximos son los siguientes (en seguidores):<br />
       Curso A: mínimo 
-      <m:math><m:mn>80</m:mn></m:math>, primer cuartil 
-      <m:math><m:mn>140</m:mn></m:math>, mediana 
-      <m:math><m:mn>210</m:mn></m:math>, tercer cuartil 
-      <m:math><m:mn>260</m:mn></m:math> y máximo 
-      <m:math><m:mn>500</m:mn></m:math>.<br />
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>80</mn></math>, primer cuartil 
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>140</mn></math>, mediana 
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>210</mn></math>, tercer cuartil 
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>260</mn></math> y máximo 
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>500</mn></math>.<br />
       Curso B: mínimo 
-      <m:math><m:mn>100</m:mn></m:math>, primer cuartil 
-      <m:math><m:mn>200</m:mn></m:math>, mediana 
-      <m:math><m:mn>290</m:mn></m:math>, tercer cuartil 
-      <m:math><m:mn>340</m:mn></m:math> y máximo 
-      <m:math><m:mn>520</m:mn></m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn></math>, primer cuartil 
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>200</mn></math>, mediana 
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>290</mn></math>, tercer cuartil 
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>340</mn></math> y máximo 
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>520</mn></math>.
     </p>
     <p>
       ¿Cuál de las siguientes afirmaciones se puede deducir a partir de esta información sobre ambos cursos?
@@ -36,13 +36,13 @@
       
       <qti-simple-choice identifier="ChoiceA">
         En el Curso A, la mitad de los estudiantes tiene exactamente 
-        <m:math><m:mn>210</m:mn></m:math> seguidores.
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>210</mn></math> seguidores.
       <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Que la mediana del Curso A sea 210 indica que los datos quedan divididos en dos grupos respecto de ese valor: al menos el 50 % tiene 210 seguidores o menos y al menos el 50 % tiene 210 seguidores o más. Eso no permite concluir que la mitad de los estudiantes tenga exactamente 210 seguidores.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         Al menos el 
-        <m:math><m:mn>50</m:mn><m:mo>%</m:mo></m:math> de los estudiantes del Curso B tiene más seguidores que al menos el 
-        <m:math><m:mn>50</m:mn><m:mo>%</m:mo></m:math> de los estudiantes del Curso A.
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn><mo>%</mo></math> de los estudiantes del Curso B tiene más seguidores que al menos el 
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn><mo>%</mo></math> de los estudiantes del Curso A.
       <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Como la mediana del Curso A es 210, existe un grupo de al menos el 50 % de sus estudiantes con 210 seguidores o menos. Como la mediana del Curso B es 290, existe un grupo de al menos el 50 % de sus estudiantes con 290 seguidores o más. Y como 290 es mayor que 210, cada estudiante de ese grupo del Curso B tiene más seguidores que todos los estudiantes de ese grupo del Curso A. Por eso sí se puede deducir que al menos el 50 % de los estudiantes del Curso B tiene más seguidores que al menos el 50 % de los estudiantes del Curso A.</qti-feedback-inline>
       </qti-simple-choice>
       
@@ -53,9 +53,9 @@
       
       <qti-simple-choice identifier="ChoiceD">
         En el Curso B, aproximadamente el 
-        <m:math><m:mn>75</m:mn><m:mo>%</m:mo></m:math> de los estudiantes tiene entre 
-        <m:math><m:mn>200</m:mn></m:math> y 
-        <m:math><m:mn>340</m:mn></m:math> seguidores.
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>75</mn><mo>%</mo></math> de los estudiantes tiene entre 
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>200</mn></math> y 
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>340</mn></math> seguidores.
       <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. En un diagrama de caja, el intervalo entre el primer cuartil y el tercer cuartil contiene aproximadamente el 50 % central de los datos, no el 75 %. En el Curso B, entre 200 y 340 seguidores está el 50 % central de los estudiantes.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -79,13 +79,13 @@
             <p>La mediana del Curso A es 210. Entonces, existe un grupo que representa al menos el 50 % de los estudiantes del Curso A cuyos valores son menores o iguales que 210.</p>
             <p>La mediana del Curso B es 290. Entonces, existe un grupo que representa al menos el 50 % de los estudiantes del Curso B cuyos valores son mayores o iguales que 290.</p>
             <p>Como
-              <m:math>
-                <m:mrow>
-                  <m:mn>290</m:mn>
-                  <m:mo>&gt;</m:mo>
-                  <m:mn>210</m:mn>
-                </m:mrow>
-              </m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>290</mn>
+                  <mo>&gt;</mo>
+                  <mn>210</mn>
+                </mrow>
+              </math>,
               cada estudiante de ese grupo del Curso B tiene más seguidores que cualquier estudiante del grupo considerado del Curso A.
             </p>
             <p>Por eso sí se puede deducir que al menos el 50 % de los estudiantes del Curso B tiene más seguidores que al menos el 50 % de los estudiantes del Curso A.</p>
@@ -95,26 +95,26 @@
             <p><strong>Paso 4: Revisar la alternativa C</strong></p>
             <p>Calculamos los rangos intercuartílicos:</p>
             <p>Curso A:
-              <m:math>
-                <m:mrow>
-                  <m:mn>260</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>140</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>120</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>260</mn>
+                  <mo>−</mo>
+                  <mn>140</mn>
+                  <mo>=</mo>
+                  <mn>120</mn>
+                </mrow>
+              </math>
             </p>
             <p>Curso B:
-              <m:math>
-                <m:mrow>
-                  <m:mn>340</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>200</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>140</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>340</mn>
+                  <mo>−</mo>
+                  <mn>200</mn>
+                  <mo>=</mo>
+                  <mn>140</mn>
+                </mrow>
+              </math>
             </p>
             <p>Como 120 es menor que 140, el rango intercuartílico del Curso A no es mayor que el del Curso B.</p>
             <p>Entonces, la alternativa C es falsa.</p>

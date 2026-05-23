@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q23_v14" title="Q23_v14" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q23_v14" title="Q23_v14" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -13,14 +13,14 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>En una campaña de donaciones de 2022 se recaudaron 92 480 mil pesos. Esta cantidad es un 
-      <m:math>
-        <m:mn>6</m:mn><m:mo>%</m:mo>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>6</mn><mo>%</mo>
+      </math>
       mayor que lo recaudado en 2021.</p>
     <p>Se quiere conocer cuánto se recaudó en 2021 utilizando el dato de 2022.</p>
     <p>¿Cuál de las siguientes afirmaciones describe correctamente cómo calcular lo recaudado en 2021?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
-      <qti-simple-choice identifier="ChoiceA">Para encontrar lo recaudado en 2021, hay que dividir 92 480 por 1,06, porque lo recaudado en 2022 corresponde al 106 % de lo recaudado en 2021.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Si 2022 es 6 % mayor que 2021, entonces 2022 representa el 106 % de 2021. Por eso se cumple <m:math><m:mrow><m:mn>1,06</m:mn><m:mo>×</m:mo><m:mtext>monto 2021</m:mtext><m:mo>=</m:mo><m:mn>92&#160;480</m:mn></m:mrow></m:math>, y despejando resulta <m:math><m:mrow><m:mtext>monto 2021</m:mtext><m:mo>=</m:mo><m:mfrac><m:mn>92&#160;480</m:mn><m:mn>1,06</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>87&#160;245,283...</m:mn></m:mrow></m:math> mil pesos.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">Para encontrar lo recaudado en 2021, hay que dividir 92 480 por 1,06, porque lo recaudado en 2022 corresponde al 106 % de lo recaudado en 2021.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Si 2022 es 6 % mayor que 2021, entonces 2022 representa el 106 % de 2021. Por eso se cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,06</mn><mo>×</mo><mtext>monto 2021</mtext><mo>=</mo><mn>92&#160;480</mn></mrow></math>, y despejando resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mtext>monto 2021</mtext><mo>=</mo><mfrac><mn>92&#160;480</mn><mn>1,06</mn></mfrac><mo>=</mo><mn>87&#160;245,283...</mn></mrow></math> mil pesos.</qti-feedback-inline></qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">Para encontrar lo recaudado en 2021, hay que calcular el 6 % de 92 480 y usar ese resultado como lo recaudado en 2021.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. El 6 % de 92 480 es 5 548,8, pero ese valor no puede ser lo recaudado en 2021 porque 5 548,8 aumentado en 6 % da 5 881,728, que no es 92 480. Además, 2021 debe ser una cantidad cercana a 92 480, no solo su 6 %.</qti-feedback-inline></qti-simple-choice>
       
@@ -37,59 +37,59 @@
             <p>Si en 2022 se recaudó un 6 % más que en 2021, entonces lo recaudado en 2022 corresponde al 106 % de lo recaudado en 2021.</p>
             <p>En forma decimal, 106 % es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>106</m:mn>
-                  <m:mo>%</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>106</m:mn>
-                    <m:mn>100</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>1,06</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>106</mn>
+                  <mo>%</mo>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>106</mn>
+                    <mn>100</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>1,06</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Plantear la relación entre 2021 y 2022</strong></p>
-            <p>Sea <m:math><m:mi>x</m:mi></m:math> lo recaudado en 2021, en miles de pesos.</p>
+            <p>Sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> lo recaudado en 2021, en miles de pesos.</p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1,06</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>92&#160;480</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1,06</mn>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mn>92&#160;480</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Despejar el valor de 2021</strong></p>
-            <p>Para encontrar <m:math><m:mi>x</m:mi></m:math>, se divide por <m:math><m:mn>1,06</m:mn></m:math>:</p>
+            <p>Para encontrar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, se divide por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,06</mn></math>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>92&#160;480</m:mn>
-                    <m:mn>1,06</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>92&#160;480</mn>
+                    <mn>1,06</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>87&#160;245,283...</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mn>87&#160;245,283...</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, en 2021 se recaudaron aproximadamente 87 245,283 mil pesos.</p>
           </li>
@@ -97,27 +97,27 @@
             <p><strong>Paso 4: Verificar</strong></p>
             <p>Calculamos el 6 % de 87 245,283...</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,06</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>87&#160;245,283...</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>5&#160;234,716...</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,06</mn>
+                  <mo>×</mo>
+                  <mn>87&#160;245,283...</mn>
+                  <mo>=</mo>
+                  <mn>5&#160;234,716...</mn>
+                </mrow>
+              </math>
             </p>
             <p>Sumando:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>87&#160;245,283...</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>5&#160;234,716...</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>92&#160;480</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>87&#160;245,283...</mn>
+                  <mo>+</mo>
+                  <mn>5&#160;234,716...</mn>
+                  <mo>=</mo>
+                  <mn>92&#160;480</mn>
+                </mrow>
+              </math>
             </p>
             <p>La verificación coincide con el dato de 2022.</p>
           </li>

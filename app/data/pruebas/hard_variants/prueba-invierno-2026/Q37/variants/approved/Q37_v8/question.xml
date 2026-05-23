@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q37_v8" title="Q37_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q37_v8" title="Q37_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -9,41 +9,41 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       Un estudiante quiere encontrar el número real x que hace verdadera la igualdad
-      <m:math>
-        <m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>52</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>8</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>=</mo><mn>52</mn>
+      </math>
       y realiza el siguiente procedimiento:
       <br />
       Paso 1:
-      <m:math>
-        <m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>52</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>8</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>=</mo><mn>52</mn>
+      </math>
       <br />
       Paso 2:
-      <m:math>
-        <m:mn>8</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>52</m:mn><m:mo>−</m:mo><m:mn>4</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>8</mn><mi>x</mi><mo>=</mo><mn>52</mn><mo>−</mo><mn>4</mn>
+      </math>
       <br />
       Paso 3:
-      <m:math>
-        <m:mn>8</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>48</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>8</mn><mi>x</mi><mo>=</mo><mn>48</mn>
+      </math>
       <br />
       Paso 4:
-      <m:math>
-        <m:mi>x</m:mi><m:mo>=</m:mo><m:mn>52</m:mn><m:mo>÷</m:mo><m:mn>8</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>x</mi><mo>=</mo><mn>52</mn><mo>÷</mo><mn>8</mn>
+      </math>
       <br />
       En ¿cuál de los pasos anteriores aparece el primer error en la resolución de la ecuación?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
-      <qti-simple-choice identifier="ChoiceA">En el Paso 2.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En el Paso 2 se pasa de <m:math><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>52</m:mn></m:math> a <m:math><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>52</m:mn><m:mo>−</m:mo><m:mn>4</m:mn></m:math>, lo que corresponde a restar <m:math><m:mn>4</m:mn></m:math> en ambos lados. Esa transformación es válida, porque <m:math><m:mn>52</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>48</m:mn></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">En el Paso 2.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En el Paso 2 se pasa de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>=</mo><mn>52</mn></math> a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mi>x</mi><mo>=</mo><mn>52</mn><mo>−</mo><mn>4</mn></math>, lo que corresponde a restar <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> en ambos lados. Esa transformación es válida, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>52</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>48</mn></math>.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceB">En el Paso 3.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. El Paso 3 también es correcto, porque desde <m:math><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>52</m:mn><m:mo>−</m:mo><m:mn>4</m:mn></m:math> se obtiene <m:math><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>48</m:mn></m:math>, ya que <m:math><m:mn>52</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>48</m:mn></m:math>. Por lo tanto, el primer error no está en ese paso.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">En el Paso 4.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Hasta el Paso 3 se tiene <m:math><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>48</m:mn></m:math>. Para despejar <m:math><m:mi>x</m:mi></m:math>, se debe dividir ambos lados por <m:math><m:mn>8</m:mn></m:math>, obteniendo <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>48</m:mn><m:mo>÷</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:math>. En el Paso 4 aparece <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>52</m:mn><m:mo>÷</m:mo><m:mn>8</m:mn></m:math>, pero ese <m:math><m:mn>52</m:mn></m:math> ya no corresponde, porque antes se había obtenido <m:math><m:mn>48</m:mn></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">En el Paso 3.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. El Paso 3 también es correcto, porque desde <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mi>x</mi><mo>=</mo><mn>52</mn><mo>−</mo><mn>4</mn></math> se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mi>x</mi><mo>=</mo><mn>48</mn></math>, ya que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>52</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>48</mn></math>. Por lo tanto, el primer error no está en ese paso.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">En el Paso 4.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Hasta el Paso 3 se tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mi>x</mi><mo>=</mo><mn>48</mn></math>. Para despejar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, se debe dividir ambos lados por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>, obteniendo <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>48</mn><mo>÷</mo><mn>8</mn><mo>=</mo><mn>6</mn></math>. En el Paso 4 aparece <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>52</mn><mo>÷</mo><mn>8</mn></math>, pero ese <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>52</mn></math> ya no corresponde, porque antes se había obtenido <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>48</mn></math>.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">No hay error; el procedimiento es correcto.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Sí hay un error. Desde el Paso 3, <m:math><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>48</m:mn></m:math>, por lo que al dividir por <m:math><m:mn>8</m:mn></m:math> debe resultar <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>48</m:mn><m:mo>÷</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:math>. El Paso 4 escribe <m:math><m:mn>52</m:mn><m:mo>÷</m:mo><m:mn>8</m:mn></m:math>, que no coincide con la igualdad anterior.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">No hay error; el procedimiento es correcto.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Sí hay un error. Desde el Paso 3, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mi>x</mi><mo>=</mo><mn>48</mn></math>, por lo que al dividir por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> debe resultar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>48</mn><mo>÷</mo><mn>8</mn><mo>=</mo><mn>6</mn></math>. El Paso 4 escribe <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>52</mn><mo>÷</mo><mn>8</mn></math>, que no coincide con la igualdad anterior.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -51,27 +51,27 @@
         <ol>
           <li>
             <p><strong>Paso 1: Escribir la ecuación original</strong></p>
-            <p><m:math><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>52</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>=</mo><mn>52</mn></math></p>
           </li>
           <li>
             <p><strong>Paso 2: Restar 4 en ambos lados</strong></p>
-            <p>Para aislar el término con <m:math><m:mi>x</m:mi></m:math>, se resta <m:math><m:mn>4</m:mn></m:math> en ambos miembros:</p>
-            <p><m:math><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>52</m:mn><m:mo>−</m:mo><m:mn>4</m:mn></m:math></p>
+            <p>Para aislar el término con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, se resta <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> en ambos miembros:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>52</mn><mo>−</mo><mn>4</mn></math></p>
             <p>Entonces:</p>
-            <p><m:math><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>48</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mi>x</mi><mo>=</mo><mn>48</mn></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Dividir ambos lados por 8</strong></p>
-            <p>Como <m:math><m:mn>8</m:mn></m:math> está multiplicando a <m:math><m:mi>x</m:mi></m:math>, se divide ambos lados por <m:math><m:mn>8</m:mn></m:math>:</p>
-            <p><m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>48</m:mn><m:mo>÷</m:mo><m:mn>8</m:mn></m:math></p>
-            <p>Y como <m:math><m:mn>48</m:mn><m:mo>÷</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:math>, resulta:</p>
-            <p><m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>6</m:mn></m:math></p>
+            <p>Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> está multiplicando a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, se divide ambos lados por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>48</mn><mo>÷</mo><mn>8</mn></math></p>
+            <p>Y como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>48</mn><mo>÷</mo><mn>8</mn><mo>=</mo><mn>6</mn></math>, resulta:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>6</mn></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Identificar el primer error del procedimiento dado</strong></p>
             <p>Los pasos 2 y 3 del estudiante son correctos. El primer error aparece cuando escribe:</p>
-            <p><m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>52</m:mn><m:mo>÷</m:mo><m:mn>8</m:mn></m:math></p>
-            <p>En ese momento ya se había obtenido <m:math><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>48</m:mn></m:math>, así que debía usar <m:math><m:mn>48</m:mn></m:math> y no <m:math><m:mn>52</m:mn></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>52</mn><mo>÷</mo><mn>8</mn></math></p>
+            <p>En ese momento ya se había obtenido <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mi>x</mi><mo>=</mo><mn>48</mn></math>, así que debía usar <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>48</mn></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>52</mn></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

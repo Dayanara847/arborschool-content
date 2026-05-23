@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v5" title="Q35_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v5" title="Q35_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -15,23 +15,23 @@
     <p>Para una salida escolar, cada estudiante paga en total $120 000, que corresponden a una entrada al museo a precio completo y a un pasaje en bus con un descuento de 30 % sobre su precio original.</p>
     <p>En el siguiente sistema de ecuaciones se modela la situación anterior, donde T es el precio de la entrada al museo y E es otra cantidad desconocida:</p>
     <p>
-      <m:math>
-        <m:mi>T</m:mi>
-        <m:mo>=</m:mo>
-        <m:mn>0,25</m:mn>
-        <m:mo>·</m:mo>
-        <m:mn>120&#160;000</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>T</mi>
+        <mo>=</mo>
+        <mn>0,25</mn>
+        <mo>·</mo>
+        <mn>120&#160;000</mn>
+      </math>
     </p>
     <p>
-      <m:math>
-        <m:mi>T</m:mi>
-        <m:mo>+</m:mo>
-        <m:mn>0,70</m:mn>
-        <m:mi>E</m:mi>
-        <m:mo>=</m:mo>
-        <m:mn>120&#160;000</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>T</mi>
+        <mo>+</mo>
+        <mn>0,70</mn>
+        <mi>E</mi>
+        <mo>=</mo>
+        <mn>120&#160;000</mn>
+      </math>
       ¿Qué representa E en el sistema de ecuaciones?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -49,37 +49,37 @@
             <p>Si al pasaje en bus se le aplica un descuento de 30 %, entonces se paga el 70 % de su precio original.</p>
             <p>Por eso, si E representa el precio original del pasaje, el precio con descuento se expresa como:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,70</m:mn>
-                  <m:mi>E</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,70</mn>
+                  <mi>E</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Interpretar la primera ecuación</strong></p>
             <p>La primera ecuación es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>T</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,25</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>120&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>T</mi>
+                  <mo>=</mo>
+                  <mn>0,25</mn>
+                  <mo>·</mo>
+                  <mn>120&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>T</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>30&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>T</mi>
+                  <mo>=</mo>
+                  <mn>30&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Esto indica que la entrada al museo cuesta 30 000.</p>
           </li>
@@ -87,16 +87,16 @@
             <p><strong>Interpretar la segunda ecuación</strong></p>
             <p>La segunda ecuación es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>T</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>0,70</m:mn>
-                  <m:mi>E</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>120&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>T</mi>
+                  <mo>+</mo>
+                  <mn>0,70</mn>
+                  <mi>E</mi>
+                  <mo>=</mo>
+                  <mn>120&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Como T es el precio de la entrada a precio completo y 0,70E es el pasaje con descuento, esta ecuación suma ambos pagos para obtener el total de 120 000.</p>
           </li>
@@ -109,42 +109,42 @@
             <p><strong>Comprobación numérica</strong></p>
             <p>Reemplazando T = 30 000 en la segunda ecuación:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>30&#160;000</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>0,70</m:mn>
-                  <m:mi>E</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>120&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>30&#160;000</mn>
+                  <mo>+</mo>
+                  <mn>0,70</mn>
+                  <mi>E</mi>
+                  <mo>=</mo>
+                  <mn>120&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Restando 30 000 a ambos lados:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,70</m:mn>
-                  <m:mi>E</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>90&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,70</mn>
+                  <mi>E</mi>
+                  <mo>=</mo>
+                  <mn>90&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Dividiendo por 0,70:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>E</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>90&#160;000</m:mn>
-                    <m:mn>0,70</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>128&#160;571,43</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>E</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>90&#160;000</mn>
+                    <mn>0,70</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>128&#160;571,43</mn>
+                </mrow>
+              </math>
             </p>
             <p>Ese valor corresponde al precio original del pasaje, y su 70 % es 90 000, que es el precio pagado por el pasaje con descuento.</p>
           </li>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v9" title="Q7_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v9" title="Q7_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,9 +14,9 @@
   <qti-item-body>
     <p>En una jarra hay 12 vasos de jugo preparados para todo el día. En tres anotaciones desordenadas se describe lo que ocurre:</p>
     <ul>
-      <li>«Por la tarde, uso <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math> del jugo que queda en la jarra para la once».</li>
+      <li>«Por la tarde, uso <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math> del jugo que queda en la jarra para la once».</li>
       <li>«Al final del día, un vaso de jugo se derrama y se pierde».</li>
-      <li>«En la mañana, sirvo <m:math><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac></m:math> del jugo de la jarra para el desayuno».</li>
+      <li>«En la mañana, sirvo <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>3</mn></mfrac></math> del jugo de la jarra para el desayuno».</li>
     </ul>
     <p>Se entiende que las acciones ocurren en el orden lógico: mañana, tarde y final del día.</p>
     <p>¿Cuántos vasos de jugo quedan en la jarra al final del día?</p>
@@ -25,21 +25,21 @@
       
       <qti-simple-choice identifier="ChoiceA">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v9-img0.png" alt="Opción A: jarra con 3 vasos de jugo visibles, representando 3 vasos de jugo restantes." />
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si al inicio hay <m:math><m:mn>12</m:mn></m:math> vasos, en la mañana se sirve <m:math><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>·</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:math> y quedan <m:math><m:mn>12</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:math>. En la tarde se usa <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:math> y quedan <m:math><m:mn>8</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:math>. Luego se derrama <m:math><m:mn>1</m:mn></m:math> vaso, así que quedan <m:math><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:math>. Por lo tanto, no quedan 3 vasos.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si al inicio hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math> vasos, en la mañana se sirve <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>·</mo><mn>12</mn><mo>=</mo><mn>4</mn></math> y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>8</mn></math>. En la tarde se usa <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>·</mo><mn>8</mn><mo>=</mo><mn>2</mn></math> y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>6</mn></math>. Luego se derrama <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> vaso, así que quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>5</mn></math>. Por lo tanto, no quedan 3 vasos.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v9-img1.png" alt="Opción B: jarra con 5 vasos de jugo visibles, representando 5 vasos de jugo restantes." />
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En la mañana se sirve <m:math><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>·</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:math> y quedan <m:math><m:mn>12</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:math>. En la tarde se usa <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:math> y quedan <m:math><m:mn>8</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:math>. Al final se pierde <m:math><m:mn>1</m:mn></m:math> vaso, entonces quedan <m:math><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:math> vasos.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En la mañana se sirve <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>·</mo><mn>12</mn><mo>=</mo><mn>4</mn></math> y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>8</mn></math>. En la tarde se usa <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>·</mo><mn>8</mn><mo>=</mo><mn>2</mn></math> y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>6</mn></math>. Al final se pierde <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> vaso, entonces quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>5</mn></math> vasos.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v9-img2.png" alt="Opción C: jarra con 6 vasos de jugo visibles, representando 6 vasos de jugo restantes." />
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Después de servir en la mañana <m:math><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>·</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:math>, quedan <m:math><m:mn>8</m:mn></m:math> vasos. En la tarde se usa <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:math> y quedan <m:math><m:mn>6</m:mn></m:math> vasos en ese momento. Pero el enunciado además dice que al final del día se derrama <m:math><m:mn>1</m:mn></m:math> vaso, así que el total final es <m:math><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:math>. Por lo tanto, no quedan 6 vasos al final del día.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Después de servir en la mañana <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>·</mo><mn>12</mn><mo>=</mo><mn>4</mn></math>, quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> vasos. En la tarde se usa <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>·</mo><mn>8</mn><mo>=</mo><mn>2</mn></math> y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> vasos en ese momento. Pero el enunciado además dice que al final del día se derrama <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> vaso, así que el total final es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>5</mn></math>. Por lo tanto, no quedan 6 vasos al final del día.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v9-img3.png" alt="Opción D: jarra con 4 vasos de jugo visibles, representando 4 vasos de jugo restantes." />
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Siguiendo el orden mañana, tarde y final del día: primero se sirve <m:math><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>·</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:math> y quedan <m:math><m:mn>8</m:mn></m:math>; luego se usa <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:math> y quedan <m:math><m:mn>6</m:mn></m:math>; finalmente se derrama <m:math><m:mn>1</m:mn></m:math> vaso y quedan <m:math><m:mn>5</m:mn></m:math>. Como <m:math><m:mn>5</m:mn><m:mo>≠</m:mo><m:mn>4</m:mn></m:math>, esta opción no satisface el problema.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Siguiendo el orden mañana, tarde y final del día: primero se sirve <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>·</mo><mn>12</mn><mo>=</mo><mn>4</mn></math> y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>; luego se usa <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>·</mo><mn>8</mn><mo>=</mo><mn>2</mn></math> y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>; finalmente se derrama <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> vaso y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>≠</mo><mn>4</mn></math>, esta opción no satisface el problema.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -52,29 +52,29 @@
           </li>
           <li>
             <p><strong>Paso 2: Calcular lo que se sirve en la mañana</strong></p>
-            <p>Al comienzo hay <m:math><m:mn>12</m:mn></m:math> vasos.</p>
-            <p>En la mañana se sirve <m:math><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac></m:math> del jugo de la jarra:</p>
-            <p><m:math><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>·</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:math></p>
+            <p>Al comienzo hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math> vasos.</p>
+            <p>En la mañana se sirve <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>3</mn></mfrac></math> del jugo de la jarra:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>·</mo><mn>12</mn><mo>=</mo><mn>4</mn></math></p>
             <p>Entonces quedan:</p>
-            <p><m:math><m:mn>12</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>8</mn></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular lo que se usa en la tarde</strong></p>
-            <p>Ahora quedan <m:math><m:mn>8</m:mn></m:math> vasos.</p>
-            <p>En la tarde se usa <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math> de lo que queda:</p>
-            <p><m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:math></p>
+            <p>Ahora quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> vasos.</p>
+            <p>En la tarde se usa <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math> de lo que queda:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>·</mo><mn>8</mn><mo>=</mo><mn>2</mn></math></p>
             <p>Entonces quedan:</p>
-            <p><m:math><m:mn>8</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>6</mn></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Considerar lo que ocurre al final del día</strong></p>
-            <p>Al final del día se derrama <m:math><m:mn>1</m:mn></m:math> vaso.</p>
+            <p>Al final del día se derrama <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> vaso.</p>
             <p>Por lo tanto, quedan:</p>
-            <p><m:math><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>5</mn></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>Al final del día quedan <m:math><m:mn>5</m:mn></m:math> vasos de jugo en la jarra.</p>
+            <p>Al final del día quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> vasos de jugo en la jarra.</p>
             <p>La alternativa correcta es la <strong>opción B</strong>.</p>
           </li>
         </ol>

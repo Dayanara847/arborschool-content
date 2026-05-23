@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q14_v6" title="Q14_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q14_v6" title="Q14_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -12,7 +12,7 @@
     </qti-default-value>
   </qti-outcome-declaration>
   <qti-item-body>
-    <p>Un parque de diversiones publica la siguiente promoción para la compra de pulseras de acceso diario: "Pase diario: por cada <m:math><m:mn>4</m:mn></m:math> pulseras, solo pagas 3".</p>
+    <p>Un parque de diversiones publica la siguiente promoción para la compra de pulseras de acceso diario: "Pase diario: por cada <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> pulseras, solo pagas 3".</p>
     <p>Cuatro amigos deciden comprar juntos esta promoción para obtener una pulsera cada uno y acuerdan dividir el total a pagar en partes iguales.</p>
     <p>¿Cuál de las siguientes afirmaciones describe correctamente cuánto menos pagó cada amigo por su pulsera, en comparación con el precio normal sin promoción?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
@@ -31,98 +31,98 @@
           </li>
           <li>
             <p><strong>Paso 2: Representar el precio normal de una pulsera</strong></p>
-            <p>Sea <m:math><m:mi>p</m:mi></m:math> el precio normal de una pulsera.</p>
+            <p>Sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> el precio normal de una pulsera.</p>
             <p>Entonces, el precio normal de 4 pulseras es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>4</m:mn><m:mi>p</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4</mn><mi>p</mi>
+                </mrow>
+              </math>
             </p>
             <p>Con la promoción, el total a pagar por 4 pulseras es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mi>p</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mi>p</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Dividir el total entre los 4 amigos</strong></p>
             <p>Cada amigo paga:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>3</m:mn><m:mi>p</m:mi>
-                    </m:mrow>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>3</m:mn>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                  <m:mi>p</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mrow>
+                      <mn>3</mn><mi>p</mi>
+                    </mrow>
+                    <mn>4</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>3</mn>
+                    <mn>4</mn>
+                  </mfrac>
+                  <mi>p</mi>
+                </mrow>
+              </math>
             </p>
-            <p>Es decir, cada uno paga <m:math><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac></m:math> del precio normal.</p>
+            <p>Es decir, cada uno paga <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>4</mn></mfrac></math> del precio normal.</p>
           </li>
           <li>
             <p><strong>Paso 4: Calcular cuánto menos paga cada amigo</strong></p>
             <p>La diferencia entre el precio normal y el precio con promoción para cada amigo es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>p</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mfrac>
-                    <m:mn>3</m:mn>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                  <m:mi>p</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mrow>
-                    <m:mrow>
-                      <m:mn>1</m:mn>
-                      <m:mo>−</m:mo>
-                      <m:mfrac>
-                        <m:mn>3</m:mn>
-                        <m:mn>4</m:mn>
-                      </m:mfrac>
-                    </m:mrow>
-                    <m:mi>p</m:mi>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                  <m:mi>p</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>p</mi>
+                  <mo>−</mo>
+                  <mfrac>
+                    <mn>3</mn>
+                    <mn>4</mn>
+                  </mfrac>
+                  <mi>p</mi>
+                  <mo>=</mo>
+                  <mrow>
+                    <mrow>
+                      <mn>1</mn>
+                      <mo>−</mo>
+                      <mfrac>
+                        <mn>3</mn>
+                        <mn>4</mn>
+                      </mfrac>
+                    </mrow>
+                    <mi>p</mi>
+                  </mrow>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>4</mn>
+                  </mfrac>
+                  <mi>p</mi>
+                </mrow>
+              </math>
             </p>
-            <p>Por lo tanto, cada amigo paga <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math> menos que el precio normal de una pulsera.</p>
+            <p>Por lo tanto, cada amigo paga <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math> menos que el precio normal de una pulsera.</p>
           </li>
           <li>
             <p><strong>Paso 5: Expresar el ahorro como porcentaje</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,25</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>25</m:mn><m:mo>%</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>4</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>0,25</mn>
+                  <mo>=</mo>
+                  <mn>25</mn><mo>%</mo>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

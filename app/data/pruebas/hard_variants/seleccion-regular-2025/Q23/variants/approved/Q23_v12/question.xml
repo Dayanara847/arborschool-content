@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q23_v12" title="Q23_v12" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q23_v12" title="Q23_v12" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,22 +14,22 @@
   <qti-item-body>
     <p>En un laboratorio se estudia una colonia de bacterias sometida a un antibiótico que, cada hora, reduce la población a 3/10 de la cantidad que había al comienzo de esa hora. Si N₀ representa la cantidad inicial de bacterias, la cantidad después de 2 horas se puede escribir como la siguiente igualdad:</p>
     <p>
-      <m:math>
-        <m:mrow>
-          <m:msub><m:mi>N</m:mi><m:mn>0</m:mn></m:msub>
-          <m:mo>·</m:mo>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac><m:mn>3</m:mn><m:mn>10</m:mn></m:mfrac>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-          <m:mo>=</m:mo>
-          <m:msub><m:mi>N</m:mi><m:mn>0</m:mn></m:msub>
-          <m:mo>·</m:mo>
-          <m:mfrac><m:mn>9</m:mn><m:mn>100</m:mn></m:mfrac>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <msub><mi>N</mi><mn>0</mn></msub>
+          <mo>·</mo>
+          <msup>
+            <mrow>
+              <mfrac><mn>3</mn><mn>10</mn></mfrac>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+          <mo>=</mo>
+          <msub><mi>N</mi><mn>0</mn></msub>
+          <mo>·</mo>
+          <mfrac><mn>9</mn><mn>100</mn></mfrac>
+        </mrow>
+      </math>
       
       Para justificar este modelo, se afirma que (3/10)² es igual a 9/100. ¿Cuál de las siguientes explicaciones justifica correctamente esta igualdad?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
@@ -48,91 +48,91 @@
         <ol>
           <li>
             <p><strong>Paso 1: Interpretar lo que ocurre cada hora</strong></p>
-            <p>El enunciado dice que en cada hora la población queda reducida a <m:math><m:mfrac><m:mn>3</m:mn><m:mn>10</m:mn></m:mfrac></m:math> de la que había al comienzo de esa hora.</p>
+            <p>El enunciado dice que en cada hora la población queda reducida a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>10</mn></mfrac></math> de la que había al comienzo de esa hora.</p>
             <p>Entonces, después de 1 hora, la cantidad de bacterias es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msub><m:mi>N</m:mi><m:mn>0</m:mn></m:msub>
-                  <m:mo>·</m:mo>
-                  <m:mfrac><m:mn>3</m:mn><m:mn>10</m:mn></m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msub><mi>N</mi><mn>0</mn></msub>
+                  <mo>·</mo>
+                  <mfrac><mn>3</mn><mn>10</mn></mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Expresar la cantidad después de 2 horas</strong></p>
-            <p>En la segunda hora vuelve a quedar solo <m:math><m:mfrac><m:mn>3</m:mn><m:mn>10</m:mn></m:mfrac></m:math> de la cantidad que había al inicio de esa hora. Por eso se multiplica otra vez por <m:math><m:mfrac><m:mn>3</m:mn><m:mn>10</m:mn></m:mfrac></m:math>:</p>
+            <p>En la segunda hora vuelve a quedar solo <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>10</mn></mfrac></math> de la cantidad que había al inicio de esa hora. Por eso se multiplica otra vez por <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>10</mn></mfrac></math>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msub><m:mi>N</m:mi><m:mn>0</m:mn></m:msub>
-                  <m:mo>·</m:mo>
-                  <m:mfrac><m:mn>3</m:mn><m:mn>10</m:mn></m:mfrac>
-                  <m:mo>·</m:mo>
-                  <m:mfrac><m:mn>3</m:mn><m:mn>10</m:mn></m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:msub><m:mi>N</m:mi><m:mn>0</m:mn></m:msub>
-                  <m:mo>·</m:mo>
-                  <m:msup>
-                    <m:mrow>
-                      <m:mfrac><m:mn>3</m:mn><m:mn>10</m:mn></m:mfrac>
-                    </m:mrow>
-                    <m:mn>2</m:mn>
-                  </m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msub><mi>N</mi><mn>0</mn></msub>
+                  <mo>·</mo>
+                  <mfrac><mn>3</mn><mn>10</mn></mfrac>
+                  <mo>·</mo>
+                  <mfrac><mn>3</mn><mn>10</mn></mfrac>
+                  <mo>=</mo>
+                  <msub><mi>N</mi><mn>0</mn></msub>
+                  <mo>·</mo>
+                  <msup>
+                    <mrow>
+                      <mfrac><mn>3</mn><mn>10</mn></mfrac>
+                    </mrow>
+                    <mn>2</mn>
+                  </msup>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular el cuadrado de la fracción</strong></p>
             <p>Al elevar una fracción al cuadrado, se elevan al cuadrado el numerador y el denominador:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mrow>
-                      <m:mfrac><m:mn>3</m:mn><m:mn>10</m:mn></m:mfrac>
-                    </m:mrow>
-                    <m:mn>2</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup>
-                    <m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac><m:mn>9</m:mn><m:mn>100</m:mn></m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mrow>
+                      <mfrac><mn>3</mn><mn>10</mn></mfrac>
+                    </mrow>
+                    <mn>2</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <mfrac>
+                    <msup><mn>3</mn><mn>2</mn></msup>
+                    <msup><mn>10</mn><mn>2</mn></msup>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac><mn>9</mn><mn>100</mn></mfrac>
+                </mrow>
+              </math>
             </p>
-            <p>Esto ocurre porque <m:math><m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup></m:math> = 9 y <m:math><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup></m:math> = 100.</p>
+            <p>Esto ocurre porque <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>3</mn><mn>2</mn></msup></math> = 9 y <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>2</mn></msup></math> = 100.</p>
           </li>
           <li>
             <p><strong>Paso 4: Sustituir en el modelo</strong></p>
             <p>Entonces, después de 2 horas, la cantidad de bacterias es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msub><m:mi>N</m:mi><m:mn>0</m:mn></m:msub>
-                  <m:mo>·</m:mo>
-                  <m:msup>
-                    <m:mrow>
-                      <m:mfrac><m:mn>3</m:mn><m:mn>10</m:mn></m:mfrac>
-                    </m:mrow>
-                    <m:mn>2</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:msub><m:mi>N</m:mi><m:mn>0</m:mn></m:msub>
-                  <m:mo>·</m:mo>
-                  <m:mfrac><m:mn>9</m:mn><m:mn>100</m:mn></m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msub><mi>N</mi><mn>0</mn></msub>
+                  <mo>·</mo>
+                  <msup>
+                    <mrow>
+                      <mfrac><mn>3</mn><mn>10</mn></mfrac>
+                    </mrow>
+                    <mn>2</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <msub><mi>N</mi><mn>0</mn></msub>
+                  <mo>·</mo>
+                  <mfrac><mn>9</mn><mn>100</mn></mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La explicación correcta es la alternativa B: al elevar <m:math><m:mfrac><m:mn>3</m:mn><m:mn>10</m:mn></m:mfrac></m:math> al cuadrado, se elevan al cuadrado tanto el numerador como el denominador, obteniendo <m:math><m:mfrac><m:mn>9</m:mn><m:mn>100</m:mn></m:mfrac></m:math>.</p>
+            <p>La explicación correcta es la alternativa B: al elevar <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>10</mn></mfrac></math> al cuadrado, se elevan al cuadrado tanto el numerador como el denominador, obteniendo <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>9</mn><mn>100</mn></mfrac></math>.</p>
           </li>
         </ol>
       </qti-content-body>

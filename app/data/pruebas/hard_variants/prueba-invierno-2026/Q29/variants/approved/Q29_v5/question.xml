@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q29_v5" title="Q29_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q29_v5" title="Q29_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,26 +13,26 @@
       <p>• 5 botellas: 4500 pesos.</p>
       <p>• 8 botellas: 7200 pesos.</p>
     </div>
-    <p>Si <m:math><m:mi>x</m:mi></m:math> es la cantidad de botellas compradas, ¿cuál expresión da el precio, en pesos, por <m:math><m:mi>x</m:mi></m:math> botellas?</p>
+    <p>Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> es la cantidad de botellas compradas, ¿cuál expresión da el precio, en pesos, por <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> botellas?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <p><m:math><m:mfrac><m:mn>900</m:mn><m:mi>x</m:mi></m:mfrac></m:math></p>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Con <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:math>, esta expresión da <m:math><m:mfrac><m:mn>900</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>450</m:mn></m:math> pesos, pero en el registro 2 botellas cuestan 1800 pesos. Por lo tanto, <m:math><m:mfrac><m:mn>900</m:mn><m:mi>x</m:mi></m:mfrac></m:math> no representa el precio.</qti-feedback-inline>
+        <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>900</mn><mi>x</mi></mfrac></math></p>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>2</mn></math>, esta expresión da <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>900</mn><mn>2</mn></mfrac><mo>=</mo><mn>450</mn></math> pesos, pero en el registro 2 botellas cuestan 1800 pesos. Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>900</mn><mi>x</mi></mfrac></math> no representa el precio.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <p><m:math><m:mn>900</m:mn><m:mi>x</m:mi></m:math></p>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El precio por botella es constante: <m:math><m:mfrac><m:mn>1800</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>900</m:mn></m:math>, <m:math><m:mfrac><m:mn>4500</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>900</m:mn></m:math> y <m:math><m:mfrac><m:mn>7200</m:mn><m:mn>8</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>900</m:mn></m:math>. Entonces, para <m:math><m:mi>x</m:mi></m:math> botellas, el precio es <m:math><m:mn>900</m:mn><m:mi>x</m:mi></m:math> pesos.</qti-feedback-inline>
+        <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>900</mn><mi>x</mi></math></p>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El precio por botella es constante: <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1800</mn><mn>2</mn></mfrac><mo>=</mo><mn>900</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>4500</mn><mn>5</mn></mfrac><mo>=</mo><mn>900</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>7200</mn><mn>8</mn></mfrac><mo>=</mo><mn>900</mn></math>. Entonces, para <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> botellas, el precio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>900</mn><mi>x</mi></math> pesos.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <p><m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>900</m:mn></m:math></p>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Con <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>5</m:mn></m:math>, esta expresión da <m:math><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>900</m:mn><m:mo>=</m:mo><m:mn>905</m:mn></m:math> pesos, pero en el registro 5 botellas cuestan 4500 pesos. Por lo tanto, <m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>900</m:mn></m:math> no representa el precio.</qti-feedback-inline>
+        <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mn>900</mn></math></p>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>5</mn></math>, esta expresión da <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>+</mo><mn>900</mn><mo>=</mo><mn>905</mn></math> pesos, pero en el registro 5 botellas cuestan 4500 pesos. Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mn>900</mn></math> no representa el precio.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <p><m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1800</m:mn></m:math></p>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Con <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>8</m:mn></m:math>, esta expresión da <m:math><m:mn>8</m:mn><m:mo>+</m:mo><m:mn>1800</m:mn><m:mo>=</m:mo><m:mn>1808</m:mn></m:math> pesos, pero en el registro 8 botellas cuestan 7200 pesos. Por lo tanto, <m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1800</m:mn></m:math> no representa el precio.</qti-feedback-inline>
+        <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mn>1800</mn></math></p>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>8</mn></math>, esta expresión da <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mo>+</mo><mn>1800</mn><mo>=</mo><mn>1808</mn></math> pesos, pero en el registro 8 botellas cuestan 7200 pesos. Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mn>1800</mn></math> no representa el precio.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -46,27 +46,27 @@
           <li>
             <p><strong>Paso 2: Calcular el precio de 1 botella usando los datos</strong></p>
             <p>Con 2 botellas:</p>
-            <p><m:math><m:mfrac><m:mn>1800</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>900</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1800</mn><mn>2</mn></mfrac><mo>=</mo><mn>900</mn></math></p>
             <p>Con 5 botellas:</p>
-            <p><m:math><m:mfrac><m:mn>4500</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>900</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>4500</mn><mn>5</mn></mfrac><mo>=</mo><mn>900</mn></math></p>
             <p>Con 8 botellas:</p>
-            <p><m:math><m:mfrac><m:mn>7200</m:mn><m:mn>8</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>900</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>7200</mn><mn>8</mn></mfrac><mo>=</mo><mn>900</mn></math></p>
             <p>En los tres casos, cada botella cuesta 900 pesos.</p>
           </li>
           <li>
-            <p><strong>Paso 3: Escribir la expresión para <m:math><m:mi>x</m:mi></m:math> botellas</strong></p>
-            <p>Si 1 botella cuesta 900 pesos, entonces <m:math><m:mi>x</m:mi></m:math> botellas cuestan:</p>
-            <p><m:math><m:mn>900</m:mn><m:mi>x</m:mi></m:math></p>
+            <p><strong>Paso 3: Escribir la expresión para <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> botellas</strong></p>
+            <p>Si 1 botella cuesta 900 pesos, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> botellas cuestan:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>900</mn><mi>x</mi></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar con un dato del enunciado</strong></p>
-            <p>Si <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>5</m:mn></m:math>, entonces:</p>
-            <p><m:math><m:mn>900</m:mn><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>4500</m:mn></m:math></p>
+            <p>Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>5</mn></math>, entonces:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>900</mn><mn>5</mn><mo>=</mo><mn>4500</mn></math></p>
             <p>Coincide exactamente con el registro de 5 botellas.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La expresión correcta es <m:math><m:mn>900</m:mn><m:mi>x</m:mi></m:math>, que corresponde a la alternativa B.</p>
+            <p>La expresión correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>900</mn><mi>x</mi></math>, que corresponde a la alternativa B.</p>
           </li>
         </ol>
       </qti-content-body>

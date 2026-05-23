@@ -6,6 +6,8 @@ import { cn } from "@/lib/utils";
 import katex from "katex";
 import "katex/dist/katex.min.css";
 
+const MATHML_NAMESPACE = "http://www.w3.org/1998/Math/MathML";
+
 // -----------------------------------------------------------------------------
 // Types
 // -----------------------------------------------------------------------------
@@ -137,10 +139,39 @@ function parseQTIXml(qtiXml: string): ParsedQTI | null {
 /** Re-export parser for use by QuestionPreviewCard. */
 export { parseQTIXml };
 
+function normalizeMathMlMarkup(html: string): string {
+  if (
+    !html ||
+    (!html.includes("<m:") && !html.includes("<mml:"))
+  ) {
+    return html;
+  }
+
+  let normalized = html.replace(
+    /\sxmlns:(?:m|mml)=(["'])http:\/\/www\.w3\.org\/1998\/Math\/MathML\1/gi,
+    "",
+  );
+
+  normalized = normalized.replace(
+    /<(\/?)(?:m|mml):([a-z][\w.-]*)([^>]*)>/gi,
+    "<$1$2$3>",
+  );
+
+  normalized = normalized.replace(
+    /<math(?![^>]*\bxmlns=)([^>]*)>/gi,
+    `<math xmlns="${MATHML_NAMESPACE}"$1>`,
+  );
+
+  return normalized;
+}
+
 function extractContent(element: Element): string {
-  let html = element.innerHTML;
-  html = html.replace(/<qti-([^>]+)>/g, "<span data-qti-$1>");
-  html = html.replace(/<\/qti-([^>]+)>/g, "</span>");
+  let html = normalizeMathMlMarkup(element.innerHTML);
+  html = html.replace(
+    /<qti-([a-z0-9-]+)([^>]*)>/gi,
+    '<span data-qti-tag="$1"$2>',
+  );
+  html = html.replace(/<\/qti-[a-z0-9-]+>/gi, "</span>");
   return html.trim();
 }
 
@@ -150,11 +181,14 @@ function extractContent(element: Element): string {
 
 function renderMath(text: string): string {
   if (!text) return text;
+  const normalized = normalizeMathMlMarkup(text);
 
   // QTI content uses native MathML (<math> elements) for math.
   // Skip LaTeX $...$ processing to avoid misinterpreting
   // currency dollar signs (e.g. "$15.000") as LaTeX delimiters.
-  if (text.includes("<math")) return text;
+  if (/<math\b/i.test(normalized)) return normalized;
+
+  text = normalized;
 
   text = text.replace(/\$\$([\s\S]+?)\$\$/g, (_, latex) => {
     try {

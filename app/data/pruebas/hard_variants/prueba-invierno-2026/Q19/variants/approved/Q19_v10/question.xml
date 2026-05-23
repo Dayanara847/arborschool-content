@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q19_v10" title="Radicales_equivalentes_Q19_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q19_v10" title="Radicales_equivalentes_Q19_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,73 +13,73 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>Selecciona la expresión equivalente a 
-      <m:math>
-        <m:mrow>
-          <m:mfrac>
-            <m:mn>1</m:mn>
-            <m:mn>2</m:mn>
-          </m:mfrac>
-          <m:mo>·</m:mo>
-          <m:mn>6</m:mn>
-          <m:msqrt>
-            <m:mn>2</m:mn>
-          </m:msqrt>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mfrac>
+            <mn>1</mn>
+            <mn>2</mn>
+          </mfrac>
+          <mo>·</mo>
+          <mn>6</mn>
+          <msqrt>
+            <mn>2</mn>
+          </msqrt>
+        </mrow>
+      </math>
       escrita de forma simplificada.</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:msqrt>
-            <m:mn>18</m:mn>
-          </m:msqrt>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msqrt>
+            <mn>18</mn>
+          </msqrt>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La expresión dada es 1/2 · 6√2 = 3√2. En cambio, √18 = √(9·2) = 3√2 no está escrita de forma simplificada, porque el radical todavía puede descomponerse. La forma simplificada es 3√2.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mn>3</m:mn>
-            <m:msqrt>
-              <m:mn>2</m:mn>
-            </m:msqrt>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>3</mn>
+            <msqrt>
+              <mn>2</mn>
+            </msqrt>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al multiplicar 1/2 por 6√2 se obtiene (6√2)/2 = 3√2. Además, en 3√2 el radical ya está simplificado, porque 2 no tiene factores cuadrados perfectos distintos de 1.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>6</m:mn>
-            <m:msqrt>
-              <m:mrow>
-                <m:mfrac>
-                  <m:mn>2</m:mn>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-              </m:mrow>
-            </m:msqrt>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>6</mn>
+            <msqrt>
+              <mrow>
+                <mfrac>
+                  <mn>2</mn>
+                  <mn>2</mn>
+                </mfrac>
+              </mrow>
+            </msqrt>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta opción vale 6√(2/2) = 6√1 = 6. La expresión del enunciado vale 1/2 · 6√2 = 3√2, y 6 no es igual a 3√2.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mfrac>
-              <m:mrow>
-                <m:mn>6</m:mn>
-                <m:msqrt>
-                  <m:mn>2</m:mn>
-                </m:msqrt>
-              </m:mrow>
-              <m:mn>2</m:mn>
-            </m:mfrac>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mfrac>
+              <mrow>
+                <mn>6</mn>
+                <msqrt>
+                  <mn>2</mn>
+                </msqrt>
+              </mrow>
+              <mn>2</mn>
+            </mfrac>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La expresión (6√2)/2 sí es equivalente al enunciado, pero no está escrita de forma simplificada. Al dividir 6 entre 2 se obtiene 3, por lo tanto (6√2)/2 = 3√2. La forma simplificada es 3√2.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -90,92 +90,92 @@
           <li>
             <p><strong>Paso 1: Identificar la expresión a simplificar</strong></p>
             <p>La expresión dada es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mfrac>
-                  <m:mn>1</m:mn>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>·</m:mo>
-                <m:mn>6</m:mn>
-                <m:msqrt>
-                  <m:mn>2</m:mn>
-                </m:msqrt>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mfrac>
+                  <mn>1</mn>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>·</mo>
+                <mn>6</mn>
+                <msqrt>
+                  <mn>2</mn>
+                </msqrt>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 2: Multiplicar la fracción por el coeficiente</strong></p>
             <p>Como</p>
-            <m:math>
-              <m:mrow>
-                <m:mfrac>
-                  <m:mn>1</m:mn>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>·</m:mo>
-                <m:mn>6</m:mn>
-                <m:msqrt>
-                  <m:mn>2</m:mn>
-                </m:msqrt>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mn>6</m:mn>
-                    <m:msqrt>
-                      <m:mn>2</m:mn>
-                    </m:msqrt>
-                  </m:mrow>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mfrac>
+                  <mn>1</mn>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>·</mo>
+                <mn>6</mn>
+                <msqrt>
+                  <mn>2</mn>
+                </msqrt>
+                <mo>=</mo>
+                <mfrac>
+                  <mrow>
+                    <mn>6</mn>
+                    <msqrt>
+                      <mn>2</mn>
+                    </msqrt>
+                  </mrow>
+                  <mn>2</mn>
+                </mfrac>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 3: Simplificar el coeficiente</strong></p>
             <p>Se divide 6 entre 2:</p>
-            <m:math>
-              <m:mrow>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mn>6</m:mn>
-                    <m:msqrt>
-                      <m:mn>2</m:mn>
-                    </m:msqrt>
-                  </m:mrow>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mrow>
-                  <m:mn>3</m:mn>
-                  <m:msqrt>
-                    <m:mn>2</m:mn>
-                  </m:msqrt>
-                </m:mrow>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mfrac>
+                  <mrow>
+                    <mn>6</mn>
+                    <msqrt>
+                      <mn>2</mn>
+                    </msqrt>
+                  </mrow>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mrow>
+                  <mn>3</mn>
+                  <msqrt>
+                    <mn>2</mn>
+                  </msqrt>
+                </mrow>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 4: Verificar que el radical esté simplificado</strong></p>
             <p>El número 2 no tiene factores cuadrados perfectos distintos de 1, por lo que</p>
-            <m:math>
-              <m:msqrt>
-                <m:mn>2</m:mn>
-              </m:msqrt>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <msqrt>
+                <mn>2</mn>
+              </msqrt>
+            </math>
             <p>ya está en forma simplificada.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
             <p>La expresión equivalente escrita de forma simplificada es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>3</m:mn>
-                <m:msqrt>
-                  <m:mn>2</m:mn>
-                </m:msqrt>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>3</mn>
+                <msqrt>
+                  <mn>2</mn>
+                </msqrt>
+              </mrow>
+            </math>
             <p>Por lo tanto, la alternativa correcta es <strong>ChoiceB</strong>.</p>
           </li>
         </ol>

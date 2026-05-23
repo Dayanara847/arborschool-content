@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v8" title="Q7_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v8" title="Q7_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -9,9 +9,9 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>Una familia tiene un saco con 12 kilos de arroz. Durante la semana ocurre lo siguiente:</p>
     <ul>
-      <li>Primero regala parte del arroz y, después de hacerlo, en el saco queda <m:math><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac></m:math> del arroz inicial.</li>
+      <li>Primero regala parte del arroz y, después de hacerlo, en el saco queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>4</mn></mfrac></math> del arroz inicial.</li>
       <li>En otro momento compra 3 kilos de arroz y los agrega al mismo saco.</li>
-      <li>Más tarde, de la cantidad que hay en ese momento en el saco, usa la <m:math><m:mfrac><m:mn>1</m:mn><m:mn>2</m:mn></m:mfrac></m:math> parte para cocinar.</li>
+      <li>Más tarde, de la cantidad que hay en ese momento en el saco, usa la <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>2</mn></mfrac></math> parte para cocinar.</li>
       <li>Finalmente, 1 kilo de arroz se humedece y se debe botar.</li>
     </ul>
     <p>Al terminar todo este proceso, ¿cuántos kilos de arroz quedan en buen estado en el saco?</p>
@@ -20,24 +20,24 @@
       <qti-simple-choice identifier="ChoiceA">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v8-img0.png" alt="Dibujo de un saco de arroz etiquetado con '2 kg', representando que quedan exactamente 2 kilos de arroz en buen estado dentro del saco." />
         <p>2 kilos de arroz</p>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El cálculo completo da <m:math><m:mrow><m:mn>12</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow></m:math> kilos; luego <m:math><m:mrow><m:mn>9</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math>; después queda la mitad: <m:math><m:mrow><m:mn>12</m:mn><m:mo>−</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>; finalmente <m:math><m:mrow><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:mrow></m:math>. Por lo tanto, no quedan 2 kilos.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El cálculo completo da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>×</mo><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>=</mo><mn>9</mn></mrow></math> kilos; luego <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>12</mn></mrow></math>; después queda la mitad: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mn>12</mn><mo>=</mo><mn>6</mn></mrow></math>; finalmente <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>5</mn></mrow></math>. Por lo tanto, no quedan 2 kilos.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v8-img1.png" alt="Dibujo de un saco de arroz etiquetado con '4 kg', representando que quedan exactamente 4 kilos de arroz en buen estado dentro del saco." />
         <p>4 kilos de arroz</p>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Después de regalar arroz queda <m:math><m:mrow><m:mn>12</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow></m:math> kilos. Al agregar 3 kilos hay <m:math><m:mrow><m:mn>9</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math> kilos. Luego usa la mitad, así que quedan <m:math><m:mrow><m:mn>12</m:mn><m:mo>÷</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math> kilos. Al botar 1 kilo quedan <m:math><m:mrow><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:mrow></m:math>. Por lo tanto, no quedan 4 kilos.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Después de regalar arroz queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>×</mo><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>=</mo><mn>9</mn></mrow></math> kilos. Al agregar 3 kilos hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>12</mn></mrow></math> kilos. Luego usa la mitad, así que quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>÷</mo><mn>2</mn><mo>=</mo><mn>6</mn></mrow></math> kilos. Al botar 1 kilo quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>5</mn></mrow></math>. Por lo tanto, no quedan 4 kilos.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v8-img2.png" alt="Dibujo de un saco de arroz etiquetado con '5 kg', representando que quedan exactamente 5 kilos de arroz en buen estado dentro del saco, después de todos los pasos descritos." />
         <p>5 kilos de arroz</p>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Del arroz inicial quedan <m:math><m:mrow><m:mn>12</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow></m:math> kilos. Luego agrega 3 kilos: <m:math><m:mrow><m:mn>9</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math>. Después usa la mitad, por lo que quedan <m:math><m:mrow><m:mn>12</m:mn><m:mo>÷</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math> kilos. Finalmente bota 1 kilo: <m:math><m:mrow><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:mrow></m:math>. Quedan 5 kilos de arroz en buen estado.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Del arroz inicial quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>×</mo><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>=</mo><mn>9</mn></mrow></math> kilos. Luego agrega 3 kilos: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>12</mn></mrow></math>. Después usa la mitad, por lo que quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>÷</mo><mn>2</mn><mo>=</mo><mn>6</mn></mrow></math> kilos. Finalmente bota 1 kilo: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>5</mn></mrow></math>. Quedan 5 kilos de arroz en buen estado.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v8-img3.png" alt="Dibujo de un saco de arroz etiquetado con '6 kg', representando que quedan 6 kilos de arroz en buen estado en el saco al finalizar, sin considerar la pérdida del kilo húmedo." />
         <p>6 kilos de arroz</p>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Antes de botar el arroz húmedo sí hay <m:math><m:mrow><m:mn>12</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow></m:math> kilos, luego <m:math><m:mrow><m:mn>9</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math>, y al usar la mitad quedan <m:math><m:mrow><m:mn>12</m:mn><m:mo>÷</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math> kilos. Pero el enunciado dice que finalmente 1 kilo se humedece y se debe botar, entonces <m:math><m:mrow><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:mrow></m:math>. Por lo tanto, no quedan 6 kilos al terminar todo el proceso.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Antes de botar el arroz húmedo sí hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>×</mo><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>=</mo><mn>9</mn></mrow></math> kilos, luego <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>12</mn></mrow></math>, y al usar la mitad quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>÷</mo><mn>2</mn><mo>=</mo><mn>6</mn></mrow></math> kilos. Pero el enunciado dice que finalmente 1 kilo se humedece y se debe botar, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>5</mn></mrow></math>. Por lo tanto, no quedan 6 kilos al terminar todo el proceso.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -46,25 +46,25 @@
         <ol>
           <li>
             <p><strong>Paso 1: Calcular cuánto arroz queda después de regalar</strong></p>
-            <p>El saco tenía 12 kilos al inicio y, después de regalar, queda <m:math><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac></m:math> del arroz inicial.</p>
-            <p><m:math><m:mrow><m:mn>12</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>36</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow></m:math></p>
+            <p>El saco tenía 12 kilos al inicio y, después de regalar, queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>4</mn></mfrac></math> del arroz inicial.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>×</mo><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>36</mn><mn>4</mn></mfrac><mo>=</mo><mn>9</mn></mrow></math></p>
             <p>En ese momento quedan 9 kilos.</p>
           </li>
           <li>
             <p><strong>Paso 2: Sumar los 3 kilos que compra</strong></p>
-            <p><m:math><m:mrow><m:mn>9</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>12</mn></mrow></math></p>
             <p>Ahora hay 12 kilos en el saco.</p>
           </li>
           <li>
             <p><strong>Paso 3: Restar la mitad que usa para cocinar</strong></p>
             <p>Usa la mitad de 12 kilos:</p>
-            <p><m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mn>12</mn><mo>=</mo><mn>6</mn></mrow></math></p>
             <p>Si usa 6 kilos, entonces quedan:</p>
-            <p><m:math><m:mrow><m:mn>12</m:mn><m:mo>−</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>6</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Restar el kilo que se humedece</strong></p>
-            <p><m:math><m:mrow><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>5</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

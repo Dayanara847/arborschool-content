@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q11_v7" title="Q11_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q11_v7" title="Q11_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,9 +14,9 @@
   <qti-item-body>
     <p>Para analizar el rendimiento de un atleta se describe la siguiente relación:</p>
     <div>
-      <p>En cada segundo de carrera, el atleta avanza <m:math><m:mn>4000</m:mn></m:math> centímetros. Para calcular la distancia recorrida en centímetros, se multiplica el número de segundos por <m:math><m:mn>4000</m:mn></m:math>.</p>
+      <p>En cada segundo de carrera, el atleta avanza <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4000</mn></math> centímetros. Para calcular la distancia recorrida en centímetros, se multiplica el número de segundos por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4000</mn></math>.</p>
     </div>
-    <p>Si el atleta corre durante <m:math><m:mn>45</m:mn></m:math> segundos y se sabe que <m:math><m:mn>1</m:mn></m:math> metro equivale a <m:math><m:mn>100</m:mn></m:math> centímetros, ¿cuántos metros recorre en total?</p>
+    <p>Si el atleta corre durante <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>45</mn></math> segundos y se sabe que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> metro equivale a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn></math> centímetros, ¿cuántos metros recorre en total?</p>
     <p>Elige una opción.</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-prompt>Selecciona la cantidad de metros que recorre el atleta.</qti-prompt>
@@ -31,18 +31,18 @@
         <ol>
           <li>
             <p><strong>Paso 1: Calcular la distancia en centímetros</strong></p>
-            <p>El atleta avanza <m:math><m:mn>4000</m:mn></m:math> centímetros por cada segundo.</p>
-            <p>En <m:math><m:mn>45</m:mn></m:math> segundos recorre:</p>
+            <p>El atleta avanza <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4000</mn></math> centímetros por cada segundo.</p>
+            <p>En <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>45</mn></math> segundos recorre:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>4000</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>45</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>180&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4000</mn>
+                  <mo>×</mo>
+                  <mn>45</mn>
+                  <mo>=</mo>
+                  <mn>180&#160;000</mn>
+                </mrow>
+              </math>
               centímetros.
             </p>
           </li>
@@ -50,27 +50,27 @@
             <p><strong>Paso 2: Convertir centímetros a metros</strong></p>
             <p>Sabemos que:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1</m:mn>
-                  <m:mtext> metro </m:mtext>
-                  <m:mo>=</m:mo>
-                  <m:mn>100</m:mn>
-                  <m:mtext> centímetros</m:mtext>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1</mn>
+                  <mtext> metro </mtext>
+                  <mo>=</mo>
+                  <mn>100</mn>
+                  <mtext> centímetros</mtext>
+                </mrow>
+              </math>
             </p>
-            <p>Entonces, para pasar de centímetros a metros, se divide por <m:math><m:mn>100</m:mn></m:math>:</p>
+            <p>Entonces, para pasar de centímetros a metros, se divide por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn></math>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>180&#160;000</m:mn>
-                  <m:mo>÷</m:mo>
-                  <m:mn>100</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>1800</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>180&#160;000</mn>
+                  <mo>÷</mo>
+                  <mn>100</mn>
+                  <mo>=</mo>
+                  <mn>1800</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

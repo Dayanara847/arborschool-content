@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q59_v7" title="Q59_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q59_v7" title="Q59_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -12,33 +12,33 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mn>18</m:mn>
-          <m:mtext> mm</m:mtext>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>18</mn>
+          <mtext> mm</mtext>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El promedio se obtiene sumando las cuatro precipitaciones y dividiendo por 4: 12 + 18 + 24 + 30 = 84, y 84 ÷ 4 = 21. Por eso, 18 mm no corresponde al promedio.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mn>21</m:mn>
-          <m:mtext> mm</m:mtext>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>21</mn>
+          <mtext> mm</mtext>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El promedio de precipitaciones es 21 mm, porque 12 + 18 + 24 + 30 = 84 y 84 ÷ 4 = 21.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mn>42</m:mn>
-          <m:mtext> mm</m:mtext>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>42</mn>
+          <mtext> mm</mtext>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La suma de las precipitaciones es 84 mm, pero el promedio no es 42 mm. Para hallar el promedio hay que dividir 84 entre 4 meses: 84 ÷ 4 = 21. Entonces, 42 mm no corresponde al promedio.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mn>84</m:mn>
-          <m:mtext> mm</m:mtext>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>84</mn>
+          <mtext> mm</mtext>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. 84 mm corresponde a la suma total de las precipitaciones de los cuatro meses, porque 12 + 18 + 24 + 30 = 84. El promedio se obtiene dividiendo esa suma entre 4: 84 ÷ 4 = 21. Por eso, 84 mm no es el promedio.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -53,19 +53,19 @@
           <li>
             <p><strong>Paso 2: Sumar las precipitaciones de los cuatro meses</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>18</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>24</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>30</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>84</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12</mn>
+                  <mo>+</mo>
+                  <mn>18</mn>
+                  <mo>+</mo>
+                  <mn>24</mn>
+                  <mo>+</mo>
+                  <mn>30</mn>
+                  <mo>=</mo>
+                  <mn>84</mn>
+                </mrow>
+              </math>
             </p>
             <p>La precipitación total en los cuatro meses es 84 mm.</p>
           </li>
@@ -73,15 +73,15 @@
             <p><strong>Paso 3: Dividir por la cantidad de meses</strong></p>
             <p>Como son 4 meses, el promedio se calcula dividiendo el total entre 4.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>84</m:mn>
-                  <m:mo>÷</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>21</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>84</mn>
+                  <mo>÷</mo>
+                  <mn>4</mn>
+                  <mo>=</mo>
+                  <mn>21</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q60_v8" title="Q60_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q60_v8" title="Q60_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -12,8 +12,8 @@
     </qti-default-value>
   </qti-outcome-declaration>
   <qti-item-body>
-    <p>En una fábrica de piezas metálicas, la desviación de la longitud de una pieza respecto del promedio se define como <m:math><m:mi>x</m:mi><m:mo>−</m:mo><m:mi>p</m:mi></m:math>, donde <m:math><m:mi>x</m:mi></m:math> es la longitud de la pieza y <m:math><m:mi>p</m:mi></m:math> es el promedio de las longitudes del grupo. Estas desviaciones pueden ser positivas o negativas.</p>
-    <p>Considera las longitudes (en cm, con dos decimales) de cinco piezas producidas consecutivamente: 12,40; 12,52; 12,55; 12,60 y 12,63. El promedio de estas longitudes es 12,54. Si se calcula la desviación <m:math><m:mi>x</m:mi><m:mo>−</m:mo><m:mi>p</m:mi></m:math> para cada una de estas cinco longitudes, ¿cuál es la mediana de las desviaciones obtenidas?</p>
+    <p>En una fábrica de piezas metálicas, la desviación de la longitud de una pieza respecto del promedio se define como <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>−</mo><mi>p</mi></math>, donde <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> es la longitud de la pieza y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> es el promedio de las longitudes del grupo. Estas desviaciones pueden ser positivas o negativas.</p>
+    <p>Considera las longitudes (en cm, con dos decimales) de cinco piezas producidas consecutivamente: 12,40; 12,52; 12,55; 12,60 y 12,63. El promedio de estas longitudes es 12,54. Si se calcula la desviación <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>−</mo><mi>p</mi></math> para cada una de estas cinco longitudes, ¿cuál es la mediana de las desviaciones obtenidas?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">0<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Las desviaciones son −0,14; −0,02; 0,01; 0,06 y 0,09, porque 12,40 − 12,54 = −0,14; 12,52 − 12,54 = −0,02; 12,55 − 12,54 = 0,01; 12,60 − 12,54 = 0,06; 12,63 − 12,54 = 0,09. La mediana es el valor central de esa lista ordenada, y ese valor es 0,01, no 0.</qti-feedback-inline></qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">0,01<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al calcular las desviaciones se obtiene −0,14; −0,02; 0,01; 0,06 y 0,09. Como ya están ordenadas de menor a mayor, la mediana es la tercera desviación, que es 0,01.</qti-feedback-inline></qti-simple-choice>
@@ -28,88 +28,88 @@
             <p><strong>Paso 1: Calcular cada desviación</strong></p>
             <p>La desviación se define como:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mi>p</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                  <mo>−</mo>
+                  <mi>p</mi>
+                </mrow>
+              </math>
             </p>
             <p>Como el promedio es 12,54, restamos 12,54 a cada longitud.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12,40</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>12,54</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>−0,14</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12,40</mn>
+                  <mo>−</mo>
+                  <mn>12,54</mn>
+                  <mo>=</mo>
+                  <mn>−0,14</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12,52</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>12,54</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>−0,02</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12,52</mn>
+                  <mo>−</mo>
+                  <mn>12,54</mn>
+                  <mo>=</mo>
+                  <mn>−0,02</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12,55</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>12,54</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,01</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12,55</mn>
+                  <mo>−</mo>
+                  <mn>12,54</mn>
+                  <mo>=</mo>
+                  <mn>0,01</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12,60</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>12,54</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,06</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12,60</mn>
+                  <mo>−</mo>
+                  <mn>12,54</mn>
+                  <mo>=</mo>
+                  <mn>0,06</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12,63</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>12,54</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,09</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12,63</mn>
+                  <mo>−</mo>
+                  <mn>12,54</mn>
+                  <mo>=</mo>
+                  <mn>0,09</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Escribir las desviaciones ordenadas</strong></p>
             <p>Las desviaciones obtenidas son:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>−0,14</m:mn>
-                  <m:mo>;</m:mo>
-                  <m:mn>−0,02</m:mn>
-                  <m:mo>;</m:mo>
-                  <m:mn>0,01</m:mn>
-                  <m:mo>;</m:mo>
-                  <m:mn>0,06</m:mn>
-                  <m:mo>;</m:mo>
-                  <m:mn>0,09</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>−0,14</mn>
+                  <mo>;</mo>
+                  <mn>−0,02</mn>
+                  <mo>;</mo>
+                  <mn>0,01</mn>
+                  <mo>;</mo>
+                  <mn>0,06</mn>
+                  <mo>;</mo>
+                  <mn>0,09</mn>
+                </mrow>
+              </math>
             </p>
             <p>Ya están ordenadas de menor a mayor.</p>
           </li>
@@ -118,9 +118,9 @@
             <p>Como hay cinco datos, la mediana es el valor central, es decir, el tercer dato de la lista ordenada.</p>
             <p>El tercer valor es:</p>
             <p>
-              <m:math>
-                <m:mn>0,01</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>0,01</mn>
+              </math>
             </p>
           </li>
           <li>

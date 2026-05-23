@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q9_v9" title="Q9_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q9_v9" title="Q9_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -43,50 +43,50 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mn>7</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>+</m:mo><m:mn>9</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>7</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>9</mn>
+          </mrow>
+        </math>
         (puntos)
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión solo suma los puntajes de una torre, un caballo y un peón: 7 + 8 + 9 = 24. Pero en el problema se capturaron 3 torres, 5 caballos y 6 peones, así que deben considerarse esas cantidades.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>)</m:mo>
-            <m:mo>⋅</m:mo>
-            <m:mo>(</m:mo><m:mn>7</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>+</m:mo><m:mn>9</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>6</mn><mo>)</mo>
+            <mo>⋅</mo>
+            <mo>(</mo><mn>7</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>9</mn><mo>)</mo>
+          </mrow>
+        </math>
         (puntos)
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión calcula primero 3 + 5 + 6 = 14 y 7 + 8 + 9 = 24, y luego 14 × 24 = 336. Ese resultado no representa el puntaje total, porque mezcla todas las cantidades con todos los puntajes al mismo tiempo, en vez de multiplicar cada tipo de ficha por su puntaje correspondiente.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>3</m:mn><m:mo>⋅</m:mo><m:mn>7</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>5</m:mn><m:mo>⋅</m:mo><m:mn>8</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>6</m:mn><m:mo>⋅</m:mo><m:mn>9</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>3</mn><mo>⋅</mo><mn>7</mn>
+            <mo>+</mo>
+            <mn>5</mn><mo>⋅</mo><mn>8</mn>
+            <mo>+</mo>
+            <mn>6</mn><mo>⋅</mo><mn>9</mn>
+          </mrow>
+        </math>
         (puntos)
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Esta expresión multiplica cada cantidad de fichas por su puntaje correspondiente: 3 × 7 = 21, 5 × 8 = 40 y 6 × 9 = 54. Luego suma esos aportes: 21 + 40 + 54 = 115. Por eso representa correctamente el puntaje total.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>3</m:mn><m:mo>⋅</m:mo><m:mn>8</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>5</m:mn><m:mo>⋅</m:mo><m:mn>9</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>6</m:mn><m:mo>⋅</m:mo><m:mn>7</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>3</mn><mo>⋅</mo><mn>8</mn>
+            <mo>+</mo>
+            <mn>5</mn><mo>⋅</mo><mn>9</mn>
+            <mo>+</mo>
+            <mn>6</mn><mo>⋅</mo><mn>7</mn>
+          </mrow>
+        </math>
         (puntos)
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión usa puntajes que no corresponden a cada ficha. Calcula 3 × 8 = 24, 5 × 9 = 45 y 6 × 7 = 42, y luego 24 + 45 + 42 = 111. Pero según la tabla, la torre vale 7, el caballo vale 8 y el peón vale 9, por lo que esas multiplicaciones no representan la situación dada.</qti-feedback-inline>
       </qti-simple-choice>
@@ -103,43 +103,43 @@
           <li>
             <p><strong>Calcular el aporte de cada tipo de ficha</strong></p>
             <p>Torres:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>3</m:mn><m:mo>⋅</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>21</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>3</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>21</mn>
+              </mrow>
+            </math>
             <p>Caballos:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>5</m:mn><m:mo>⋅</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>40</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>5</mn><mo>⋅</mo><mn>8</mn><mo>=</mo><mn>40</mn>
+              </mrow>
+            </math>
             <p>Peones:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>6</m:mn><m:mo>⋅</m:mo><m:mn>9</m:mn><m:mo>=</m:mo><m:mn>54</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>6</mn><mo>⋅</mo><mn>9</mn><mo>=</mo><mn>54</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Sumar los puntajes obtenidos</strong></p>
-            <m:math>
-              <m:mrow>
-                <m:mn>21</m:mn><m:mo>+</m:mo><m:mn>40</m:mn><m:mo>+</m:mo><m:mn>54</m:mn><m:mo>=</m:mo><m:mn>115</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>21</mn><mo>+</mo><mn>40</mn><mo>+</mo><mn>54</mn><mo>=</mo><mn>115</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Escribir la expresión que permite hacer ese cálculo</strong></p>
-            <m:math>
-              <m:mrow>
-                <m:mn>3</m:mn><m:mo>⋅</m:mo><m:mn>7</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>5</m:mn><m:mo>⋅</m:mo><m:mn>8</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>6</m:mn><m:mo>⋅</m:mo><m:mn>9</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>3</mn><mo>⋅</mo><mn>7</mn>
+                <mo>+</mo>
+                <mn>5</mn><mo>⋅</mo><mn>8</mn>
+                <mo>+</mo>
+                <mn>6</mn><mo>⋅</mo><mn>9</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

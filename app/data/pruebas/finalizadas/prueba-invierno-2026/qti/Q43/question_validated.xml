@@ -1,7 +1,7 @@
 <qti-assessment-item
   xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xmlns:m="http://www.w3.org/1998/Math/MathML"
+ 
   xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd"
   identifier="choice-chorro-agua-cuadratica"
   title="Altura del chorro de agua"
@@ -30,44 +30,44 @@
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" max-choices="1">
       <qti-prompt>¿Cuál de las siguientes afirmaciones es verdadera respecto al gráfico?</qti-prompt>
-      <qti-simple-choice identifier="ChoiceA">La distancia horizontal máxima recorrida por el chorro de agua es <m:math>
-          <m:mn>25</m:mn>
-        </m:math> cm.
-        <qti-feedback-inline identifier="FeedbackA" outcome-identifier="FEEDBACK">Incorrecto. En la gráfica, el chorro de agua comienza en la distancia horizontal <m:math><m:mn>0</m:mn></m:math> cm y vuelve a tocar el eje horizontal en <m:math><m:mn>60</m:mn></m:math> cm. Por lo tanto, la distancia horizontal máxima recorrida por el chorro es <m:math><m:mn>60</m:mn></m:math> cm, no <m:math><m:mn>25</m:mn></m:math> cm.</qti-feedback-inline>
+      <qti-simple-choice identifier="ChoiceA">La distancia horizontal máxima recorrida por el chorro de agua es <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>25</mn>
+        </math> cm.
+        <qti-feedback-inline identifier="FeedbackA" outcome-identifier="FEEDBACK">Incorrecto. En la gráfica, el chorro de agua comienza en la distancia horizontal <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> cm y vuelve a tocar el eje horizontal en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn></math> cm. Por lo tanto, la distancia horizontal máxima recorrida por el chorro es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn></math> cm, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn></math> cm.</qti-feedback-inline>
       </qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">La altura máxima alcanzada por el chorro de agua es <m:math>
-          <m:mn>60</m:mn>
-        </m:math> cm.
-        <qti-feedback-inline identifier="FeedbackB" outcome-identifier="FEEDBACK">Incorrecto. El punto más alto de la parábola se observa en el vértice, que está a una altura de aproximadamente <m:math><m:mn>25</m:mn></m:math> cm sobre el eje horizontal. El valor <m:math><m:mn>60</m:mn></m:math> corresponde a la distancia horizontal máxima, no a la altura máxima.</qti-feedback-inline>
+      <qti-simple-choice identifier="ChoiceB">La altura máxima alcanzada por el chorro de agua es <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>60</mn>
+        </math> cm.
+        <qti-feedback-inline identifier="FeedbackB" outcome-identifier="FEEDBACK">Incorrecto. El punto más alto de la parábola se observa en el vértice, que está a una altura de aproximadamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn></math> cm sobre el eje horizontal. El valor <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn></math> corresponde a la distancia horizontal máxima, no a la altura máxima.</qti-feedback-inline>
       </qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">La altura alcanzada por el chorro de agua, luego de recorrer <m:math>
-          <m:mn>10</m:mn>
-        </m:math> cm horizontales es igual a la altura alcanzada a los <m:math>
-          <m:mn>50</m:mn>
-        </m:math> cm.
-        <qti-feedback-inline identifier="FeedbackC" outcome-identifier="FEEDBACK">¡Correcto! La gráfica es una parábola simétrica respecto a la vertical que pasa por el vértice. El vértice se encuentra en <m:math><m:mn>30</m:mn></m:math> cm de distancia horizontal. Los puntos que están a la misma distancia horizontal del vértice tienen la misma altura. Como <m:math><m:mn>10</m:mn></m:math> cm y <m:math><m:mn>50</m:mn></m:math> cm están ambos a <m:math><m:mn>20</m:mn></m:math> cm del vértice (<m:math><m:mn>30</m:mn><m:mo>-</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:math> y <m:math><m:mn>50</m:mn><m:mo>-</m:mo><m:mn>30</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:math>), sus alturas son iguales en la gráfica.</qti-feedback-inline>
+      <qti-simple-choice identifier="ChoiceC">La altura alcanzada por el chorro de agua, luego de recorrer <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>10</mn>
+        </math> cm horizontales es igual a la altura alcanzada a los <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>50</mn>
+        </math> cm.
+        <qti-feedback-inline identifier="FeedbackC" outcome-identifier="FEEDBACK">¡Correcto! La gráfica es una parábola simétrica respecto a la vertical que pasa por el vértice. El vértice se encuentra en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> cm de distancia horizontal. Los puntos que están a la misma distancia horizontal del vértice tienen la misma altura. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> cm y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math> cm están ambos a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math> cm del vértice (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn><mo>-</mo><mn>10</mn><mo>=</mo><mn>20</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn><mo>-</mo><mn>30</mn><mo>=</mo><mn>20</mn></math>), sus alturas son iguales en la gráfica.</qti-feedback-inline>
       </qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">La altura máxima del chorro de agua se alcanza cuando este ha recorrido <m:math>
-          <m:mn>60</m:mn>
-        </m:math> cm horizontalmente.
-        <qti-feedback-inline identifier="FeedbackD" outcome-identifier="FEEDBACK">Incorrecto. La altura máxima se alcanza en el vértice de la parábola, que se observa en la gráfica a una distancia horizontal de <m:math><m:mn>30</m:mn></m:math> cm, donde la altura es aproximadamente <m:math><m:mn>25</m:mn></m:math> cm. En <m:math><m:mn>60</m:mn></m:math> cm la altura es <m:math><m:mn>0</m:mn></m:math> cm, ya que el chorro vuelve a tocar el eje horizontal.</qti-feedback-inline>
+      <qti-simple-choice identifier="ChoiceD">La altura máxima del chorro de agua se alcanza cuando este ha recorrido <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>60</mn>
+        </math> cm horizontalmente.
+        <qti-feedback-inline identifier="FeedbackD" outcome-identifier="FEEDBACK">Incorrecto. La altura máxima se alcanza en el vértice de la parábola, que se observa en la gráfica a una distancia horizontal de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> cm, donde la altura es aproximadamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn></math> cm. En <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn></math> cm la altura es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> cm, ya que el chorro vuelve a tocar el eje horizontal.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
         <p><strong>Cómo identificar la afirmación verdadera a partir de la gráfica</strong></p>
         <ol>
-          <li>Observa primero los puntos donde el chorro de agua toca el eje horizontal (altura <m:math><m:mn>0</m:mn></m:math> cm). En la gráfica, esto ocurre en <m:math><m:mn>0</m:mn></m:math> cm y en <m:math><m:mn>60</m:mn></m:math> cm de distancia horizontal. Por lo tanto, la distancia horizontal máxima recorrida por el chorro es <m:math><m:mn>60</m:mn></m:math> cm, no <m:math><m:mn>25</m:mn></m:math>. Así, la opción A es falsa.</li>
-          <li>Identifica el vértice de la parábola, que representa la altura máxima del chorro. En la gráfica, el vértice está sobre la distancia horizontal <m:math><m:mn>30</m:mn></m:math> cm y su altura es aproximadamente <m:math><m:mn>25</m:mn></m:math> cm. Por eso, la altura máxima no es <m:math><m:mn>60</m:mn></m:math> cm, sino cerca de <m:math><m:mn>25</m:mn></m:math> cm. La opción B es falsa.</li>
-          <li>La parábola es simétrica respecto a la recta vertical que pasa por el vértice. Esa recta está en <m:math><m:mn>30</m:mn></m:math> cm de distancia horizontal. Dos puntos que estén a la misma distancia horizontal de <m:math><m:mn>30</m:mn></m:math> cm tendrán la misma altura.</li>
-          <li>Compara ahora las distancias horizontales <m:math><m:mn>10</m:mn></m:math> cm y <m:math><m:mn>50</m:mn></m:math> cm con el vértice:
+          <li>Observa primero los puntos donde el chorro de agua toca el eje horizontal (altura <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> cm). En la gráfica, esto ocurre en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> cm y en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn></math> cm de distancia horizontal. Por lo tanto, la distancia horizontal máxima recorrida por el chorro es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn></math> cm, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn></math>. Así, la opción A es falsa.</li>
+          <li>Identifica el vértice de la parábola, que representa la altura máxima del chorro. En la gráfica, el vértice está sobre la distancia horizontal <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> cm y su altura es aproximadamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn></math> cm. Por eso, la altura máxima no es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn></math> cm, sino cerca de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn></math> cm. La opción B es falsa.</li>
+          <li>La parábola es simétrica respecto a la recta vertical que pasa por el vértice. Esa recta está en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> cm de distancia horizontal. Dos puntos que estén a la misma distancia horizontal de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> cm tendrán la misma altura.</li>
+          <li>Compara ahora las distancias horizontales <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> cm y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math> cm con el vértice:
             <ol>
-              <li>Desde el vértice a <m:math><m:mn>10</m:mn></m:math> cm: <m:math><m:mn>30</m:mn><m:mo>-</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:math> cm.</li>
-              <li>Desde el vértice a <m:math><m:mn>50</m:mn></m:math> cm: <m:math><m:mn>50</m:mn><m:mo>-</m:mo><m:mn>30</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:math> cm.</li>
+              <li>Desde el vértice a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> cm: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn><mo>-</mo><mn>10</mn><mo>=</mo><mn>20</mn></math> cm.</li>
+              <li>Desde el vértice a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math> cm: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn><mo>-</mo><mn>30</mn><mo>=</mo><mn>20</mn></math> cm.</li>
             </ol>
-            Como ambas distancias al vértice son iguales (<m:math><m:mn>20</m:mn></m:math> cm), los puntos correspondientes en la parábola tienen la misma altura. Por lo tanto, la altura del chorro a los <m:math><m:mn>10</m:mn></m:math> cm es igual a la altura a los <m:math><m:mn>50</m:mn></m:math> cm. La opción C es verdadera.</li>
-          <li>Finalmente, revisa la opción D. Afirma que la altura máxima se alcanza a los <m:math><m:mn>60</m:mn></m:math> cm. Sin embargo, en <m:math><m:mn>60</m:mn></m:math> cm la gráfica muestra altura <m:math><m:mn>0</m:mn></m:math> cm, mientras que el máximo está en <m:math><m:mn>30</m:mn></m:math> cm con altura cercana a <m:math><m:mn>25</m:mn></m:math> cm. Por eso, la opción D es falsa.</li>
-          <li>Con todo lo anterior, la única afirmación correcta es que la altura alcanzada por el chorro de agua luego de recorrer <m:math><m:mn>10</m:mn></m:math> cm horizontales es igual a la altura alcanzada a los <m:math><m:mn>50</m:mn></m:math> cm, es decir, la alternativa C.</li>
+            Como ambas distancias al vértice son iguales (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math> cm), los puntos correspondientes en la parábola tienen la misma altura. Por lo tanto, la altura del chorro a los <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> cm es igual a la altura a los <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math> cm. La opción C es verdadera.</li>
+          <li>Finalmente, revisa la opción D. Afirma que la altura máxima se alcanza a los <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn></math> cm. Sin embargo, en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn></math> cm la gráfica muestra altura <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> cm, mientras que el máximo está en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> cm con altura cercana a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn></math> cm. Por eso, la opción D es falsa.</li>
+          <li>Con todo lo anterior, la única afirmación correcta es que la altura alcanzada por el chorro de agua luego de recorrer <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> cm horizontales es igual a la altura alcanzada a los <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math> cm, es decir, la alternativa C.</li>
         </ol>
       </qti-content-body>
     </qti-feedback-block>
