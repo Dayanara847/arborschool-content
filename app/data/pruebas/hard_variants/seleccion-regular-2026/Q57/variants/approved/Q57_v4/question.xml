@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q57_v4" title="Q57_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q57_v4" title="Q57_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,9 +14,9 @@
   <qti-item-body>
     <p>
       Se modela la cantidad de agua que queda en un estanque (en litros), luego de abrir una llave de desagüe, mediante la función
-      <m:math>
-        <m:mi>A</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>900</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>x</m:mi>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>900</mn><mo>-</mo><mn>5</mn><mi>x</mi>
+      </math>,
       donde A(x) representa la cantidad de agua en el estanque y x el número de minutos transcurridos desde que se abre la llave.
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -50,17 +50,17 @@
           <li>
             <p><strong>Paso 1: Identificar el valor inicial</strong></p>
             <p>La función es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>A</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>900</m:mn><m:mo>−</m:mo><m:mn>5</m:mn><m:mi>x</m:mi>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>900</mn><mo>−</mo><mn>5</mn><mi>x</mi>
+              </mrow>
+            </math>
             <p>Para saber cuánta agua hay al inicio, se evalúa en <strong>x = 0</strong>:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>A</m:mi><m:mo>(</m:mo><m:mn>0</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>900</m:mn><m:mo>−</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>0</m:mn><m:mo>=</m:mo><m:mn>900</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>A</mi><mo>(</mo><mn>0</mn><mo>)</mo><mo>=</mo><mn>900</mn><mo>−</mo><mn>5</mn><mo>·</mo><mn>0</mn><mo>=</mo><mn>900</mn>
+              </mrow>
+            </math>
             <p>Entonces, el estanque comienza con 900 litros.</p>
           </li>
           <li>
@@ -71,17 +71,17 @@
           <li>
             <p><strong>Paso 3: Verificar con un valor concreto</strong></p>
             <p>Si han pasado 10 minutos, entonces:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>A</m:mi><m:mo>(</m:mo><m:mn>10</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>900</m:mn><m:mo>−</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>900</m:mn><m:mo>−</m:mo><m:mn>50</m:mn><m:mo>=</m:mo><m:mn>850</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>A</mi><mo>(</mo><mn>10</mn><mo>)</mo><mo>=</mo><mn>900</mn><mo>−</mo><mn>5</mn><mo>·</mo><mn>10</mn><mo>=</mo><mn>900</mn><mo>−</mo><mn>50</mn><mo>=</mo><mn>850</mn>
+              </mrow>
+            </math>
             <p>Como al inicio había 900 litros y después de 10 minutos hay 850 litros, la diferencia es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>900</m:mn><m:mo>−</m:mo><m:mn>850</m:mn><m:mo>=</m:mo><m:mn>50</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>900</mn><mo>−</mo><mn>850</mn><mo>=</mo><mn>50</mn>
+              </mrow>
+            </math>
             <p>Por lo tanto, después de 10 minutos hay 50 litros menos que al inicio.</p>
           </li>
           <li>

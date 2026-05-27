@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q45_v7" title="Q45_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q45_v7" title="Q45_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -8,58 +8,58 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>El área de la siguiente figura, formada por 8 cuadrados congruentes entre sí, es 
-      <m:math>
-        <m:mrow>
-          <m:mn>200</m:mn>
-          <m:mo />
-          <m:msup>
-            <m:mi>cm</m:mi>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>200</mn>
+          <mo />
+          <msup>
+            <mi>cm</mi>
+            <mn>2</mn>
+          </msup>
+        </mrow>
+      </math>.
     </p>
     <p>
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q45-Q45_v7-img0.png" alt="Rectángulo formado por 8 cuadrados congruentes organizados en 2 filas y 4 columnas (malla 2×4). El área total de la figura es 200 cm², indicada junto a la figura." />
     </p>
     <p>Un estudiante realiza el siguiente procedimiento para determinar el perímetro de la figura, pudiendo cometer algún error.</p>
     <p>Paso 1: se determina el área de cada cuadrado dividiendo el área total por la cantidad de cuadrados, obteniéndose 
-      <m:math>
-        <m:mrow>
-          <m:mn>25</m:mn>
-          <m:mo />
-          <m:msup>
-            <m:mi>cm</m:mi>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>25</mn>
+          <mo />
+          <msup>
+            <mi>cm</mi>
+            <mn>2</mn>
+          </msup>
+        </mrow>
+      </math>.
     </p>
     <p>Paso 2: se determina la medida del lado de un cuadrado calculando la raíz cuadrada de la medida de su área, obteniéndose 
-      <m:math>
-        <m:mrow>
-          <m:mn>5</m:mn>
-          <m:mo />
-          <m:mi>cm</m:mi>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>5</mn>
+          <mo />
+          <mi>cm</mi>
+        </mrow>
+      </math>.
     </p>
     <p>Paso 3: se determina que el perímetro es la suma de la medida de todos los lados de los cuadrados que conforman la figura, concluyéndose que se debe sumar la medida de 28 lados.</p>
     <p>Paso 4: se calcula el perímetro multiplicando 
-      <m:math>
-        <m:mrow>
-          <m:mn>28</m:mn>
-          <m:mo>·</m:mo>
-          <m:mn>5</m:mn>
-        </m:mrow>
-      </m:math>, obteniéndose 
-      <m:math>
-        <m:mrow>
-          <m:mn>140</m:mn>
-          <m:mo />
-          <m:mi>cm</m:mi>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>28</mn>
+          <mo>·</mo>
+          <mn>5</mn>
+        </mrow>
+      </math>, obteniéndose 
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>140</mn>
+          <mo />
+          <mi>cm</mi>
+        </mrow>
+      </math>.
       A partir de lo anterior, considera las siguientes afirmaciones sobre la corrección de cada paso. ¿Cuál de ellas es INCORRECTA?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -80,36 +80,36 @@
             <p><strong>Paso 1: calcular el área de cada cuadrado</strong></p>
             <p>La figura está formada por 8 cuadrados congruentes y su área total es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>200</m:mn>
-                  <m:mo />
-                  <m:msup>
-                    <m:mi>cm</m:mi>
-                    <m:mn>2</m:mn>
-                  </m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>200</mn>
+                  <mo />
+                  <msup>
+                    <mi>cm</mi>
+                    <mn>2</mn>
+                  </msup>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, el área de cada cuadrado es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>200</m:mn>
-                  <m:mo>÷</m:mo>
-                  <m:mn>8</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>25</m:mn>
-                </m:mrow>
-              </m:math>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mi>cm</m:mi>
-                    <m:mn>2</m:mn>
-                  </m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>200</mn>
+                  <mo>÷</mo>
+                  <mn>8</mn>
+                  <mo>=</mo>
+                  <mn>25</mn>
+                </mrow>
+              </math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mi>cm</mi>
+                    <mn>2</mn>
+                  </msup>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, el Paso 1 es correcto.</p>
           </li>
@@ -117,32 +117,32 @@
             <p><strong>Paso 2: calcular la medida del lado de cada cuadrado</strong></p>
             <p>Si el área de un cuadrado es 25 cm², entonces la longitud de su lado es la raíz cuadrada de 25:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msqrt>
-                    <m:mn>25</m:mn>
-                  </m:msqrt>
-                  <m:mo>=</m:mo>
-                  <m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>
-              <m:math>
-                <m:mrow>
-                  <m:mi>cm</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msqrt>
+                    <mn>25</mn>
+                  </msqrt>
+                  <mo>=</mo>
+                  <mn>5</mn>
+                </mrow>
+              </math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>cm</mi>
+                </mrow>
+              </math>
             </p>
             <p>Además, se verifica porque:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>25</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn>
+                  <mo>·</mo>
+                  <mn>5</mn>
+                  <mo>=</mo>
+                  <mn>25</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, el Paso 2 es correcto.</p>
           </li>
@@ -153,59 +153,59 @@
             <p>Contraejemplo concreto: si se forman 2 cuadrados de lado 5 cm pegados por un lado, entonces:</p>
             <p>La suma de todos los lados de ambos cuadrados sería:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>8</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>40</m:mn>
-                </m:mrow>
-              </m:math>
-              <m:math>
-                <m:mrow>
-                  <m:mi>cm</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>8</mn>
+                  <mo>·</mo>
+                  <mn>5</mn>
+                  <mo>=</mo>
+                  <mn>40</mn>
+                </mrow>
+              </math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>cm</mi>
+                </mrow>
+              </math>
             </p>
             <p>Pero el perímetro real de la figura formada es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>6</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>30</m:mn>
-                </m:mrow>
-              </m:math>
-              <m:math>
-                <m:mrow>
-                  <m:mi>cm</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>6</mn>
+                  <mo>·</mo>
+                  <mn>5</mn>
+                  <mo>=</mo>
+                  <mn>30</mn>
+                </mrow>
+              </math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>cm</mi>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, la afirmación “todos los lados de todos los cuadrados forman el perímetro” es falsa. Por lo tanto, el Paso 3 es incorrecto.</p>
           </li>
           <li>
             <p><strong>Paso 4: analizar la afirmación sobre la multiplicación</strong></p>
             <p>Multiplicar la cantidad de lados del contorno por la longitud de cada lado sí es una forma correcta de obtener el perímetro cuando ya se ha contado bien el contorno.</p>
-            <p>Es decir, si el contorno tiene <m:math><m:mrow><m:mi>n</m:mi></m:mrow></m:math> lados y cada lado mide 5 cm, entonces:</p>
+            <p>Es decir, si el contorno tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi></mrow></math> lados y cada lado mide 5 cm, entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>P</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mi>n</m:mi>
-                  <m:mo>·</m:mo>
-                  <m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>
-              <m:math>
-                <m:mrow>
-                  <m:mi>cm</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>P</mi>
+                  <mo>=</mo>
+                  <mi>n</mi>
+                  <mo>·</mo>
+                  <mn>5</mn>
+                </mrow>
+              </math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>cm</mi>
+                </mrow>
+              </math>
             </p>
             <p>Por eso, la idea expresada en la alternativa D es correcta.</p>
           </li>

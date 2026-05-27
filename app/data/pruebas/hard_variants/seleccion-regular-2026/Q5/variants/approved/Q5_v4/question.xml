@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q5_v4" title="Q5_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q5_v4" title="Q5_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -13,117 +13,117 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>Para resolver la expresión 
-      <m:math>
-        <m:mrow>
-          <m:mo>-</m:mo>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mrow>
-              <m:mfrac>
-                <m:mn>3</m:mn>
-                <m:mn>4</m:mn>
-              </m:mfrac>
-              <m:mo>+</m:mo>
-              <m:mo>-</m:mo>
-              <m:mfrac>
-                <m:mn>5</m:mn>
-                <m:mn>8</m:mn>
-              </m:mfrac>
-            </m:mrow>
-            <m:mo>)</m:mo>
-          </m:mrow>
-          <m:mo>-</m:mo>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mrow>
-              <m:mfrac>
-                <m:mn>2</m:mn>
-                <m:mn>3</m:mn>
-              </m:mfrac>
-              <m:mo>⋅</m:mo>
-              <m:mo>-</m:mo>
-              <m:mfrac>
-                <m:mn>9</m:mn>
-                <m:mn>10</m:mn>
-              </m:mfrac>
-            </m:mrow>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:mrow>
-      </m:math>, una persona realiza el siguiente procedimiento, cometiendo un error.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>-</mo>
+          <mrow>
+            <mo>(</mo>
+            <mrow>
+              <mfrac>
+                <mn>3</mn>
+                <mn>4</mn>
+              </mfrac>
+              <mo>+</mo>
+              <mo>-</mo>
+              <mfrac>
+                <mn>5</mn>
+                <mn>8</mn>
+              </mfrac>
+            </mrow>
+            <mo>)</mo>
+          </mrow>
+          <mo>-</mo>
+          <mrow>
+            <mo>(</mo>
+            <mrow>
+              <mfrac>
+                <mn>2</mn>
+                <mn>3</mn>
+              </mfrac>
+              <mo>⋅</mo>
+              <mo>-</mo>
+              <mfrac>
+                <mn>9</mn>
+                <mn>10</mn>
+              </mfrac>
+            </mrow>
+            <mo>)</mo>
+          </mrow>
+        </mrow>
+      </math>, una persona realiza el siguiente procedimiento, cometiendo un error.</p>
 
     <p>Paso 1: desarrolla los paréntesis interiores, obteniendo 
-      <m:math>
-        <m:mrow>
-          <m:mo>-</m:mo>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mfrac>
-              <m:mn>1</m:mn>
-              <m:mn>8</m:mn>
-            </m:mfrac>
-            <m:mo>)</m:mo>
-          </m:mrow>
-          <m:mo>-</m:mo>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mo>-</m:mo>
-            <m:mfrac>
-              <m:mn>3</m:mn>
-              <m:mn>5</m:mn>
-            </m:mfrac>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:mrow>
-      </m:math>.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>-</mo>
+          <mrow>
+            <mo>(</mo>
+            <mfrac>
+              <mn>1</mn>
+              <mn>8</mn>
+            </mfrac>
+            <mo>)</mo>
+          </mrow>
+          <mo>-</mo>
+          <mrow>
+            <mo>(</mo>
+            <mo>-</mo>
+            <mfrac>
+              <mn>3</mn>
+              <mn>5</mn>
+            </mfrac>
+            <mo>)</mo>
+          </mrow>
+        </mrow>
+      </math>.</p>
 
     <p>Paso 2: elimina el primer paréntesis, obteniendo 
-      <m:math>
-        <m:mrow>
-          <m:mo>-</m:mo>
-          <m:mfrac>
-            <m:mn>1</m:mn>
-            <m:mn>8</m:mn>
-          </m:mfrac>
-          <m:mo>-</m:mo>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mo>-</m:mo>
-            <m:mfrac>
-              <m:mn>3</m:mn>
-              <m:mn>5</m:mn>
-            </m:mfrac>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:mrow>
-      </m:math>.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>-</mo>
+          <mfrac>
+            <mn>1</mn>
+            <mn>8</mn>
+          </mfrac>
+          <mo>-</mo>
+          <mrow>
+            <mo>(</mo>
+            <mo>-</mo>
+            <mfrac>
+              <mn>3</mn>
+              <mn>5</mn>
+            </mfrac>
+            <mo>)</mo>
+          </mrow>
+        </mrow>
+      </math>.</p>
 
     <p>Paso 3: elimina el segundo paréntesis, obteniendo 
-      <m:math>
-        <m:mrow>
-          <m:mo>-</m:mo>
-          <m:mfrac>
-            <m:mn>1</m:mn>
-            <m:mn>8</m:mn>
-          </m:mfrac>
-          <m:mo>-</m:mo>
-          <m:mfrac>
-            <m:mn>3</m:mn>
-            <m:mn>5</m:mn>
-          </m:mfrac>
-        </m:mrow>
-      </m:math>.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>-</mo>
+          <mfrac>
+            <mn>1</mn>
+            <mn>8</mn>
+          </mfrac>
+          <mo>-</mo>
+          <mfrac>
+            <mn>3</mn>
+            <mn>5</mn>
+          </mfrac>
+        </mrow>
+      </math>.</p>
 
     <p>Paso 4: suma las fracciones anteriores y obtiene 
-      <m:math>
-        <m:mrow>
-          <m:mo>-</m:mo>
-          <m:mfrac>
-            <m:mn>29</m:mn>
-            <m:mn>40</m:mn>
-          </m:mfrac>
-        </m:mrow>
-      </m:math>. 
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>-</mo>
+          <mfrac>
+            <mn>29</mn>
+            <mn>40</mn>
+          </mfrac>
+        </mrow>
+      </math>. 
       
       
       
@@ -205,205 +205,205 @@
             <p><strong>Resolver las operaciones dentro de los paréntesis</strong></p>
             <p>Primer paréntesis:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>3</m:mn>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                  <m:mo>+</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mo>-</m:mo>
-                    <m:mfrac>
-                      <m:mn>5</m:mn>
-                      <m:mn>8</m:mn>
-                    </m:mfrac>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>6</m:mn>
-                    <m:mn>8</m:mn>
-                  </m:mfrac>
-                  <m:mo>-</m:mo>
-                  <m:mfrac>
-                    <m:mn>5</m:mn>
-                    <m:mn>8</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>8</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>3</mn>
+                    <mn>4</mn>
+                  </mfrac>
+                  <mo>+</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mo>-</mo>
+                    <mfrac>
+                      <mn>5</mn>
+                      <mn>8</mn>
+                    </mfrac>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>6</mn>
+                    <mn>8</mn>
+                  </mfrac>
+                  <mo>-</mo>
+                  <mfrac>
+                    <mn>5</mn>
+                    <mn>8</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>8</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Segundo paréntesis:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mo>⋅</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mo>-</m:mo>
-                    <m:mfrac>
-                      <m:mn>9</m:mn>
-                      <m:mn>10</m:mn>
-                    </m:mfrac>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>-18</m:mn>
-                    <m:mn>30</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mrow>
-                    <m:mo>-</m:mo>
-                    <m:mfrac>
-                      <m:mn>3</m:mn>
-                      <m:mn>5</m:mn>
-                    </m:mfrac>
-                  </m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mo>⋅</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mo>-</mo>
+                    <mfrac>
+                      <mn>9</mn>
+                      <mn>10</mn>
+                    </mfrac>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>-18</mn>
+                    <mn>30</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mrow>
+                    <mo>-</mo>
+                    <mfrac>
+                      <mn>3</mn>
+                      <mn>5</mn>
+                    </mfrac>
+                  </mrow>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, el Paso 1 del procedimiento dado está correcto.</p>
           </li>
           <li>
             <p><strong>Reemplazar en la expresión original</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mfrac>
-                      <m:mn>1</m:mn>
-                      <m:mn>8</m:mn>
-                    </m:mfrac>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>-</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mo>-</m:mo>
-                    <m:mfrac>
-                      <m:mn>3</m:mn>
-                      <m:mn>5</m:mn>
-                    </m:mfrac>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mfrac>
+                      <mn>1</mn>
+                      <mn>8</mn>
+                    </mfrac>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>-</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mo>-</mo>
+                    <mfrac>
+                      <mn>3</mn>
+                      <mn>5</mn>
+                    </mfrac>
+                    <mo>)</mo>
+                  </mrow>
+                </mrow>
+              </math>
             </p>
             <p>Eliminar el primer paréntesis da:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>8</m:mn>
-                  </m:mfrac>
-                  <m:mo>-</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mo>-</m:mo>
-                    <m:mfrac>
-                      <m:mn>3</m:mn>
-                      <m:mn>5</m:mn>
-                    </m:mfrac>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>8</mn>
+                  </mfrac>
+                  <mo>-</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mo>-</mo>
+                    <mfrac>
+                      <mn>3</mn>
+                      <mn>5</mn>
+                    </mfrac>
+                    <mo>)</mo>
+                  </mrow>
+                </mrow>
+              </math>
             </p>
             <p>Esto coincide con el Paso 2, así que el manejo de signos ahí también es correcto.</p>
           </li>
           <li>
             <p><strong>Eliminar correctamente el segundo paréntesis</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mo>-</m:mo>
-                    <m:mfrac>
-                      <m:mn>3</m:mn>
-                      <m:mn>5</m:mn>
-                    </m:mfrac>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mo>+</m:mo>
-                  <m:mfrac>
-                    <m:mn>3</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mo>-</mo>
+                    <mfrac>
+                      <mn>3</mn>
+                      <mn>5</mn>
+                    </mfrac>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <mo>+</mo>
+                  <mfrac>
+                    <mn>3</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, la expresión correcta debió quedar:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>8</m:mn>
-                  </m:mfrac>
-                  <m:mo>+</m:mo>
-                  <m:mfrac>
-                    <m:mn>3</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>8</mn>
+                  </mfrac>
+                  <mo>+</mo>
+                  <mfrac>
+                    <mn>3</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Aquí está el error del procedimiento: en el Paso 3 escribieron signo negativo en lugar de positivo.</p>
           </li>
           <li>
             <p><strong>Calcular el valor correcto de la expresión</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>8</m:mn>
-                  </m:mfrac>
-                  <m:mo>+</m:mo>
-                  <m:mfrac>
-                    <m:mn>3</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mrow>
-                    <m:mo>-</m:mo>
-                    <m:mfrac>
-                      <m:mn>5</m:mn>
-                      <m:mn>40</m:mn>
-                    </m:mfrac>
-                  </m:mrow>
-                  <m:mo>+</m:mo>
-                  <m:mfrac>
-                    <m:mn>24</m:mn>
-                    <m:mn>40</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>19</m:mn>
-                    <m:mn>40</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>8</mn>
+                  </mfrac>
+                  <mo>+</mo>
+                  <mfrac>
+                    <mn>3</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mrow>
+                    <mo>-</mo>
+                    <mfrac>
+                      <mn>5</mn>
+                      <mn>40</mn>
+                    </mfrac>
+                  </mrow>
+                  <mo>+</mo>
+                  <mfrac>
+                    <mn>24</mn>
+                    <mn>40</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>19</mn>
+                    <mn>40</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>El valor correcto de la expresión es <strong>19/40</strong>.</p>
           </li>

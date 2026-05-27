@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q9_v4" title="Q9_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q9_v4" title="Q9_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -12,18 +12,18 @@
     </qti-default-value>
   </qti-outcome-declaration>
   <qti-item-body>
-    <p>El costo total de una compra se puede calcular sumando los productos entre la cantidad de artículos y su precio unitario, es decir, <m:math><m:mrow><m:mi>cantidad</m:mi><m:mo>·</m:mo><m:mi>precio</m:mi></m:mrow></m:math> para cada tipo de artículo.</p>
+    <p>El costo total de una compra se puede calcular sumando los productos entre la cantidad de artículos y su precio unitario, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>cantidad</mi><mo>·</mo><mi>precio</mi></mrow></math> para cada tipo de artículo.</p>
     <p>Observa la siguiente expresión, que representa el costo total de una compra de entradas en un parque de diversiones:</p>
     <p>
-      <m:math>
-        <m:mrow>
-          <m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3000</m:mn>
-          <m:mo>+</m:mo>
-          <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5000</m:mn>
-          <m:mo>+</m:mo>
-          <m:mn>1</m:mn><m:mo>·</m:mo><m:mn>2000</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>2</mn><mo>·</mo><mn>3000</mn>
+          <mo>+</mo>
+          <mn>3</mn><mo>·</mo><mn>5000</mn>
+          <mo>+</mo>
+          <mn>1</mn><mo>·</mo><mn>2000</mn>
+        </mrow>
+      </math>
       <span> (en pesos)</span>
     </p>
     <ul>
@@ -43,19 +43,19 @@
           <tr>
             <td>Infantil</td>
             <td>
-              <m:math><m:mn>3000</m:mn></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3000</mn></math>
             </td>
           </tr>
           <tr>
             <td>Adulto</td>
             <td>
-              <m:math><m:mn>5000</m:mn></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5000</mn></math>
             </td>
           </tr>
           <tr>
             <td>Adulto mayor</td>
             <td>
-              <m:math><m:mn>2000</m:mn></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2000</mn></math>
             </td>
           </tr>
         </tbody>
@@ -69,21 +69,21 @@
       
       <qti-simple-choice identifier="ChoiceA">
         Una familia compra en total 6 entradas de distintos tipos. Primero suma los precios de los tres tipos de entrada y luego multiplica ese resultado por 6 para obtener el costo total.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta situación corresponde a calcular <m:math><m:mrow><m:mn>6</m:mn><m:mo>·</m:mo><m:mo>(</m:mo><m:mn>3000</m:mn><m:mo>+</m:mo><m:mn>5000</m:mn><m:mo>+</m:mo><m:mn>2000</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>6</m:mn><m:mo>·</m:mo><m:mn>10&#160;000</m:mn><m:mo>=</m:mo><m:mn>60&#160;000</m:mn></m:mrow></m:math>, pero la expresión dada es <m:math><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3000</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5000</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>·</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>6000</m:mn><m:mo>+</m:mo><m:mn>15&#160;000</m:mn><m:mo>+</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>23&#160;000</m:mn></m:mrow></m:math>. No representan el mismo cálculo.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta situación corresponde a calcular <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>·</mo><mo>(</mo><mn>3000</mn><mo>+</mo><mn>5000</mn><mo>+</mo><mn>2000</mn><mo>)</mo><mo>=</mo><mn>6</mn><mo>·</mo><mn>10&#160;000</mn><mo>=</mo><mn>60&#160;000</mn></mrow></math>, pero la expresión dada es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>·</mo><mn>3000</mn><mo>+</mo><mn>3</mn><mo>·</mo><mn>5000</mn><mo>+</mo><mn>1</mn><mo>·</mo><mn>2000</mn><mo>=</mo><mn>6000</mn><mo>+</mo><mn>15&#160;000</mn><mo>+</mo><mn>2000</mn><mo>=</mo><mn>23&#160;000</mn></mrow></math>. No representan el mismo cálculo.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
         Una familia compra 2 entradas de adulto de $5000, 3 entradas infantiles de $3000 y 1 entrada de adulto mayor de $2000; el costo total se obtiene multiplicando cada cantidad de entradas por su precio y sumando los resultados.
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esa situación representa <m:math><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>5000</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3000</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>·</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>10&#160;000</m:mn><m:mo>+</m:mo><m:mn>9000</m:mn><m:mo>+</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>21&#160;000</m:mn></m:mrow></m:math>. La expresión del enunciado es <m:math><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3000</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5000</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>·</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>23&#160;000</m:mn></m:mrow></m:math>, por lo que no coincide.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esa situación representa <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>·</mo><mn>5000</mn><mo>+</mo><mn>3</mn><mo>·</mo><mn>3000</mn><mo>+</mo><mn>1</mn><mo>·</mo><mn>2000</mn><mo>=</mo><mn>10&#160;000</mn><mo>+</mo><mn>9000</mn><mo>+</mo><mn>2000</mn><mo>=</mo><mn>21&#160;000</mn></mrow></math>. La expresión del enunciado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>·</mo><mn>3000</mn><mo>+</mo><mn>3</mn><mo>·</mo><mn>5000</mn><mo>+</mo><mn>1</mn><mo>·</mo><mn>2000</mn><mo>=</mo><mn>23&#160;000</mn></mrow></math>, por lo que no coincide.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         Una familia compra 2 entradas infantiles de $3000, 3 entradas de adulto de $5000 y 1 entrada de adulto mayor de $2000; el costo total se obtiene multiplicando cada cantidad de entradas por su precio correspondiente y sumando los resultados.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! La situación coincide exactamente con la expresión: <m:math><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3000</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5000</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>·</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>6000</m:mn><m:mo>+</m:mo><m:mn>15&#160;000</m:mn><m:mo>+</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>23&#160;000</m:mn></m:mrow></m:math>. Cada cantidad está asociada al precio correcto de su tipo de entrada.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! La situación coincide exactamente con la expresión: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>·</mo><mn>3000</mn><mo>+</mo><mn>3</mn><mo>·</mo><mn>5000</mn><mo>+</mo><mn>1</mn><mo>·</mo><mn>2000</mn><mo>=</mo><mn>6000</mn><mo>+</mo><mn>15&#160;000</mn><mo>+</mo><mn>2000</mn><mo>=</mo><mn>23&#160;000</mn></mrow></math>. Cada cantidad está asociada al precio correcto de su tipo de entrada.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         Una familia compra 2 entradas infantiles de $3000, 3 entradas de adulto de $5000 y 1 entrada de adulto mayor de $2000; para calcular el costo total, multiplica solo las 2 entradas infantiles por $3000 y luego suma por separado 3, 5000, 1 y 2000.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esa situación describe el cálculo <m:math><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3000</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>5000</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>6000</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>5000</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>13&#160;004</m:mn></m:mrow></m:math>. La expresión dada exige multiplicar cada cantidad por su precio: <m:math><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3000</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5000</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>·</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>23&#160;000</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esa situación describe el cálculo <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>·</mo><mn>3000</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>5000</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>2000</mn><mo>=</mo><mn>6000</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>5000</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>2000</mn><mo>=</mo><mn>13&#160;004</mn></mrow></math>. La expresión dada exige multiplicar cada cantidad por su precio: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>·</mo><mn>3000</mn><mo>+</mo><mn>3</mn><mo>·</mo><mn>5000</mn><mo>+</mo><mn>1</mn><mo>·</mo><mn>2000</mn><mo>=</mo><mn>23&#160;000</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -95,50 +95,50 @@
             <p>Según la tabla, una entrada infantil cuesta 3000 pesos, una de adulto cuesta 5000 pesos y una de adulto mayor cuesta 2000 pesos.</p>
             <p>Entonces, en la expresión</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3000</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5000</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>1</m:mn><m:mo>·</m:mo><m:mn>2000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mo>·</mo><mn>3000</mn>
+                  <mo>+</mo>
+                  <mn>3</mn><mo>·</mo><mn>5000</mn>
+                  <mo>+</mo>
+                  <mn>1</mn><mo>·</mo><mn>2000</mn>
+                </mrow>
+              </math>
             </p>
             <p>el primer producto representa 2 entradas infantiles, el segundo representa 3 entradas de adulto y el tercero representa 1 entrada de adulto mayor.</p>
           </li>
           <li>
             <p><strong>Paso 2: Verificar el costo de cada tipo de entrada</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3000</m:mn><m:mo>=</m:mo><m:mn>6000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mo>·</mo><mn>3000</mn><mo>=</mo><mn>6000</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>5000</m:mn><m:mo>=</m:mo><m:mn>15&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mo>·</mo><mn>5000</mn><mo>=</mo><mn>15&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1</m:mn><m:mo>·</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>2000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1</mn><mo>·</mo><mn>2000</mn><mo>=</mo><mn>2000</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Sumar los resultados</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>6000</m:mn><m:mo>+</m:mo><m:mn>15&#160;000</m:mn><m:mo>+</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>23&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>6000</mn><mo>+</mo><mn>15&#160;000</mn><mo>+</mo><mn>2000</mn><mo>=</mo><mn>23&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>El costo total de la compra es 23 000 pesos.</p>
           </li>

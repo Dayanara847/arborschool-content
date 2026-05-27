@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q8_v1" title="Q8_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q8_v1" title="Q8_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -10,18 +10,18 @@
     <p>
       Se tiene la siguiente ficha de preparación del batido:<br />
       • Cantidad de vasos de batido a preparar: 
-      <m:math><m:mn>160</m:mn></m:math>.<br />
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>160</mn></math>.<br />
       • Ingredientes por vaso:<br />
         • 
-      <m:math><m:mfrac><m:mn>1</m:mn><m:mn>2</m:mn></m:mfrac></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>2</mn></mfrac></math>
       taza de leche de coco.<br />
         • 
-      <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math>
       de taza de pulpa de mango.<br />
       • Equivalencia de medida: 
-      <m:math><m:mn>1</m:mn></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>
       taza = 
-      <m:math><m:mn>250</m:mn></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>250</mn></math>
       mL.
     </p>
     <p>
@@ -30,12 +30,12 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-prompt>Elige una alternativa.</qti-prompt>
       
-      <qti-simple-choice identifier="ChoiceA"><m:math><m:mn>10&#160;000</m:mn></m:math> mL<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Cada vaso usa 1/2 taza de leche de coco, es decir, 125 mL porque <m:math><m:mn>250</m:mn><m:mo>÷</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>125</m:mn></m:math>. Para 160 vasos se necesita <m:math><m:mn>160</m:mn><m:mo>×</m:mo><m:mn>125</m:mn><m:mo>=</m:mo><m:mn>20&#160;000</m:mn></m:math> mL. Por lo tanto, <m:math><m:mn>10&#160;000</m:mn></m:math> mL no alcanza.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB"><m:math><m:mn>20&#160;000</m:mn></m:math> mL<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Cada vaso requiere 1/2 taza de leche de coco. Como 1 taza = 250 mL, entonces 1/2 taza = 125 mL. Para 160 vasos: <m:math><m:mn>160</m:mn><m:mo>×</m:mo><m:mn>125</m:mn><m:mo>=</m:mo><m:mn>20&#160;000</m:mn></m:math> mL. Por eso se necesitan <m:math><m:mn>20&#160;000</m:mn></m:math> mL en total.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10&#160;000</mn></math> mL<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Cada vaso usa 1/2 taza de leche de coco, es decir, 125 mL porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>250</mn><mo>÷</mo><mn>2</mn><mo>=</mo><mn>125</mn></math>. Para 160 vasos se necesita <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>160</mn><mo>×</mo><mn>125</mn><mo>=</mo><mn>20&#160;000</mn></math> mL. Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10&#160;000</mn></math> mL no alcanza.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn></math> mL<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Cada vaso requiere 1/2 taza de leche de coco. Como 1 taza = 250 mL, entonces 1/2 taza = 125 mL. Para 160 vasos: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>160</mn><mo>×</mo><mn>125</mn><mo>=</mo><mn>20&#160;000</mn></math> mL. Por eso se necesitan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn></math> mL en total.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceC"><m:math><m:mn>30&#160;000</m:mn></m:math> mL<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La leche de coco por vaso es 1/2 taza, no más. Como 1 taza = 250 mL, entonces 1/2 taza = 125 mL. Para 160 vasos: <m:math><m:mn>160</m:mn><m:mo>×</m:mo><m:mn>125</m:mn><m:mo>=</m:mo><m:mn>20&#160;000</m:mn></m:math> mL. Por lo tanto, <m:math><m:mn>30&#160;000</m:mn></m:math> mL es mayor que la cantidad necesaria.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30&#160;000</mn></math> mL<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La leche de coco por vaso es 1/2 taza, no más. Como 1 taza = 250 mL, entonces 1/2 taza = 125 mL. Para 160 vasos: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>160</mn><mo>×</mo><mn>125</mn><mo>=</mo><mn>20&#160;000</mn></math> mL. Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30&#160;000</mn></math> mL es mayor que la cantidad necesaria.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD"><m:math><m:mn>40&#160;000</m:mn></m:math> mL<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si se usaran <m:math><m:mn>40&#160;000</m:mn></m:math> mL para 160 vasos, eso correspondería a <m:math><m:mn>40&#160;000</m:mn><m:mo>÷</m:mo><m:mn>160</m:mn><m:mo>=</m:mo><m:mn>250</m:mn></m:math> mL por vaso, o sea, 1 taza por vaso. Pero el enunciado indica 1/2 taza por vaso, que equivale a 125 mL. La cantidad correcta es <m:math><m:mn>160</m:mn><m:mo>×</m:mo><m:mn>125</m:mn><m:mo>=</m:mo><m:mn>20&#160;000</m:mn></m:math> mL.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD"><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40&#160;000</mn></math> mL<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si se usaran <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40&#160;000</mn></math> mL para 160 vasos, eso correspondería a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40&#160;000</mn><mo>÷</mo><mn>160</mn><mo>=</mo><mn>250</mn></math> mL por vaso, o sea, 1 taza por vaso. Pero el enunciado indica 1/2 taza por vaso, que equivale a 125 mL. La cantidad correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>160</mn><mo>×</mo><mn>125</mn><mo>=</mo><mn>20&#160;000</mn></math> mL.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -45,12 +45,12 @@
             <p><strong>Paso 1: Identificar la cantidad de leche de coco por vaso</strong></p>
             <p>Cada vaso lleva</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mn>1</m:mn>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>1</mn>
+                  <mn>2</mn>
+                </mfrac>
+              </math>
               taza de leche de coco.
             </p>
           </li>
@@ -58,27 +58,27 @@
             <p><strong>Paso 2: Convertir esa cantidad a mL</strong></p>
             <p>El enunciado indica que</p>
             <p>
-              <m:math>
-                <m:mn>1</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>1</mn>
+              </math>
               taza =
-              <m:math>
-                <m:mn>250</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>250</mn>
+              </math>
               mL.
             </p>
             <p>Entonces,</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mn>1</m:mn>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>×</m:mo>
-                <m:mn>250</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>125</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>1</mn>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>×</mo>
+                <mn>250</mn>
+                <mo>=</mo>
+                <mn>125</mn>
+              </math>
             </p>
             <p>Cada vaso necesita 125 mL de leche de coco.</p>
           </li>
@@ -86,18 +86,18 @@
             <p><strong>Paso 3: Multiplicar por la cantidad total de vasos</strong></p>
             <p>Se preparan 160 vasos, por lo tanto:</p>
             <p>
-              <m:math>
-                <m:mn>160</m:mn>
-                <m:mo>×</m:mo>
-                <m:mn>125</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>20&#160;000</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>160</mn>
+                <mo>×</mo>
+                <mn>125</mn>
+                <mo>=</mo>
+                <mn>20&#160;000</mn>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Concluir</strong></p>
-            <p>Se necesitan <m:math><m:mn>20&#160;000</m:mn></m:math> mL de leche de coco para preparar todos los vasos de batido.</p>
+            <p>Se necesitan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn></math> mL de leche de coco para preparar todos los vasos de batido.</p>
             <p>La alternativa correcta es la <strong>B</strong>.</p>
           </li>
         </ol>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v6" title="Q18_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v6" title="Q18_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -10,16 +10,16 @@
     </p>
     <p>
       Para modelar el número de reproducciones al cabo de 3 días, se usa la expresión
-      <m:math>
-        <m:mrow>
-          <m:mn>800</m:mn>
-          <m:mo>·</m:mo>
-          <m:msup>
-            <m:mn>2</m:mn>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>800</mn>
+          <mo>·</mo>
+          <msup>
+            <mn>2</mn>
+            <mn>3</mn>
+          </msup>
+        </mrow>
+      </math>.
     </p>
     <p>
       ¿Cuál de las siguientes explicaciones NO justifica correctamente la presencia del exponente 3 en esta expresión?
@@ -28,29 +28,29 @@
       
       <qti-simple-choice identifier="ChoiceA">
         Porque durante 3 días el número de reproducciones se duplica: al pasar del día 0 al 1 se multiplica por 2 una vez, del 1 al 2 una segunda vez y del 2 al 3 una tercera vez, lo que se representa con
-        <m:math>
-          <m:msup>
-            <m:mn>2</m:mn>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>2</mn>
+            <mn>3</mn>
+          </msup>
+        </math>.
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         Porque
-        <m:math>
-          <m:msup>
-            <m:mn>2</m:mn>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>2</mn>
+            <mn>3</mn>
+          </msup>
+        </math>
         significa que cada día se suman
-        <m:math>
-          <m:mrow>
-            <m:mn>3</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>3</mn>
+            <mo>·</mo>
+            <mn>2</mn>
+          </mrow>
+        </math>
         reproducciones al total, y por eso aparece el 3 en el exponente.
       </qti-simple-choice>
       
@@ -60,46 +60,46 @@
       
       <qti-simple-choice identifier="ChoiceD">
         Porque al cabo de 3 días se han aplicado tres duplicaciones al valor inicial: primero hay 800 reproducciones, luego
-        <m:math>
-          <m:mrow>
-            <m:mn>800</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn>
-          </m:mrow>
-        </m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>800</mn>
+            <mo>·</mo>
+            <mn>2</mn>
+          </mrow>
+        </math>,
         después
-        <m:math>
-          <m:mrow>
-            <m:mn>800</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>800</mn>
+            <mo>·</mo>
+            <mn>2</mn>
+            <mo>·</mo>
+            <mn>2</mn>
+          </mrow>
+        </math>
         y finalmente
-        <m:math>
-          <m:mrow>
-            <m:mn>800</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn>
-          </m:mrow>
-        </m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>800</mn>
+            <mo>·</mo>
+            <mn>2</mn>
+            <mo>·</mo>
+            <mn>2</mn>
+            <mo>·</mo>
+            <mn>2</mn>
+          </mrow>
+        </math>,
         que se escribe como
-        <m:math>
-          <m:mrow>
-            <m:mn>800</m:mn>
-            <m:mo>·</m:mo>
-            <m:msup>
-              <m:mn>2</m:mn>
-              <m:mn>3</m:mn>
-            </m:msup>
-          </m:mrow>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>800</mn>
+            <mo>·</mo>
+            <msup>
+              <mn>2</mn>
+              <mn>3</mn>
+            </msup>
+          </mrow>
+        </math>.
       </qti-simple-choice>
     </qti-choice-interaction>
   </qti-item-body>

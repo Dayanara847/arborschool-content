@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q24_v5" title="Q24_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q24_v5" title="Q24_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -21,28 +21,28 @@
       <br />
       
       ¿Según esta información, cuál fila permite escribir el trinomio 
-      <m:math>
-        <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-        <m:mo>+</m:mo>
-        <m:mn>3</m:mn><m:mi>x</m:mi>
-        <m:mo>-</m:mo>
-        <m:mn>10</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup><mi>x</mi><mn>2</mn></msup>
+        <mo>+</mo>
+        <mn>3</mn><mi>x</mi>
+        <mo>-</mo>
+        <mn>10</mn>
+      </math>
       en la forma 
-      <m:math>
-        <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>m</m:mi><m:mo>)</m:mo>
-        <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>)</m:mo>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mo>(</mo><mi>x</mi><mo>+</mo><mi>m</mi><mo>)</mo>
+        <mo>(</mo><mi>x</mi><mo>+</mo><mi>n</mi><mo>)</mo>
+      </math>
       ?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
-      <qti-simple-choice identifier="ChoiceA">Fila 1<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mo>(</m:mo><m:mi>m</m:mi><m:mo>,</m:mo><m:mi>n</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math>, entonces <m:math><m:mi>m</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>7</m:mn></m:math> y <m:math><m:mi>m</m:mi><m:mo>·</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>10</m:mn></m:math>. Pero el trinomio <m:math><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>10</m:mn></m:math> requiere suma <m:math><m:mn>3</m:mn></m:math> y producto <m:math><m:mn>-</m:mn><m:mn>10</m:mn></m:math>, por lo tanto esta fila no sirve.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">Fila 2<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En la fila 2, <m:math><m:mi>m</m:mi><m:mo>=</m:mo><m:mn>5</m:mn></m:math> y <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>-</m:mn><m:mn>2</m:mn></m:math>. Se verifica que <m:math><m:mi>m</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mo>(</m:mo><m:mn>-</m:mn><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>3</m:mn></m:math> y <m:math><m:mi>m</m:mi><m:mo>·</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mo>(</m:mo><m:mn>-</m:mn><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>-</m:mn><m:mn>10</m:mn></m:math>. Entonces <m:math><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mo>(</m:mo><m:mn>-</m:mn><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math> corresponde al trinomio dado.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">Fila 1<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>m</mi><mo>,</mo><mi>n</mi><mo>)</mo><mo>=</mo><mo>(</mo><mn>5</mn><mo>,</mo><mn>2</mn><mo>)</mo></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>+</mo><mi>n</mi><mo>=</mo><mn>5</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>7</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>·</mo><mi>n</mi><mo>=</mo><mn>5</mn><mo>·</mo><mn>2</mn><mo>=</mo><mn>10</mn></math>. Pero el trinomio <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>10</mn></math> requiere suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> y producto <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-</mn><mn>10</mn></math>, por lo tanto esta fila no sirve.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">Fila 2<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En la fila 2, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>=</mo><mn>5</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>-</mn><mn>2</mn></math>. Se verifica que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>+</mo><mi>n</mi><mo>=</mo><mn>5</mn><mo>+</mo><mo>(</mo><mn>-</mn><mn>2</mn><mo>)</mo><mo>=</mo><mn>3</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>·</mo><mi>n</mi><mo>=</mo><mn>5</mn><mo>·</mo><mo>(</mo><mn>-</mn><mn>2</mn><mo>)</mo><mo>=</mo><mn>-</mn><mn>10</mn></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mo>(</mo><mn>-</mn><mn>2</mn><mo>)</mo><mo>)</mo><mo>=</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo></math> corresponde al trinomio dado.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceC">Fila 3<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mo>(</m:mo><m:mi>m</m:mi><m:mo>,</m:mo><m:mi>n</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>10</m:mn><m:mo>,</m:mo><m:mn>-</m:mn><m:mn>1</m:mn><m:mo>)</m:mo></m:math>, entonces <m:math><m:mi>m</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mo>(</m:mo><m:mn>-</m:mn><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>9</m:mn></m:math> y <m:math><m:mi>m</m:mi><m:mo>·</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>·</m:mo><m:mo>(</m:mo><m:mn>-</m:mn><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>-</m:mn><m:mn>10</m:mn></m:math>. Aunque el producto coincide, la suma es <m:math><m:mn>9</m:mn></m:math> y no <m:math><m:mn>3</m:mn></m:math>, por lo tanto esta fila no permite la factorización pedida.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">Fila 3<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>m</mi><mo>,</mo><mi>n</mi><mo>)</mo><mo>=</mo><mo>(</mo><mn>10</mn><mo>,</mo><mn>-</mn><mn>1</mn><mo>)</mo></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>+</mo><mi>n</mi><mo>=</mo><mn>10</mn><mo>+</mo><mo>(</mo><mn>-</mn><mn>1</mn><mo>)</mo><mo>=</mo><mn>9</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>·</mo><mi>n</mi><mo>=</mo><mn>10</mn><mo>·</mo><mo>(</mo><mn>-</mn><mn>1</mn><mo>)</mo><mo>=</mo><mn>-</mn><mn>10</mn></math>. Aunque el producto coincide, la suma es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, por lo tanto esta fila no permite la factorización pedida.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">Fila 4<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mo>(</m:mo><m:mi>m</m:mi><m:mo>,</m:mo><m:mi>n</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math>, entonces <m:math><m:mi>m</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:math>, pero <m:math><m:mi>m</m:mi><m:mo>·</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>1</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:math>. El trinomio dado requiere producto <m:math><m:mn>-</m:mn><m:mn>10</m:mn></m:math>, así que esta fila no corresponde.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">Fila 4<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>m</mi><mo>,</mo><mi>n</mi><mo>)</mo><mo>=</mo><mo>(</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>)</mo></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>+</mo><mi>n</mi><mo>=</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>3</mn></math>, pero <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>·</mo><mi>n</mi><mo>=</mo><mn>1</mn><mo>·</mo><mn>2</mn><mo>=</mo><mn>2</mn></math>. El trinomio dado requiere producto <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-</mn><mn>10</mn></math>, así que esta fila no corresponde.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -50,26 +50,26 @@
         <ol>
           <li>
             <p><strong>Paso 1: Recordar la forma del producto</strong></p>
-            <p>Si un trinomio se escribe como <m:math><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>m</m:mi><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>)</m:mo></m:math>, al desarrollar se obtiene <m:math><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mo>(</m:mo><m:mi>m</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>)</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>m</m:mi><m:mo>·</m:mo><m:mi>n</m:mi></m:math>.</p>
+            <p>Si un trinomio se escribe como <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>x</mi><mo>+</mo><mi>m</mi><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mi>n</mi><mo>)</mo></math>, al desarrollar se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mo>(</mo><mi>m</mi><mo>+</mo><mi>n</mi><mo>)</mo><mi>x</mi><mo>+</mo><mi>m</mi><mo>·</mo><mi>n</mi></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Comparar con el trinomio dado</strong></p>
-            <p>El trinomio es <m:math><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>10</m:mn></m:math>.</p>
+            <p>El trinomio es <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>10</mn></math>.</p>
             <p>Por comparación, deben cumplirse simultáneamente estas dos condiciones:</p>
-            <p><m:math><m:mi>m</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>3</m:mn></m:math> y <m:math><m:mi>m</m:mi><m:mo>·</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>-</m:mn><m:mn>10</m:mn></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>+</mo><mi>n</mi><mo>=</mo><mn>3</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>·</mo><mi>n</mi><mo>=</mo><mn>-</mn><mn>10</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Revisar cada fila</strong></p>
-            <p><em>Fila 1:</em> suma <m:math><m:mn>7</m:mn></m:math>, producto <m:math><m:mn>10</m:mn></m:math>. No coincide.</p>
-            <p><em>Fila 2:</em> suma <m:math><m:mn>3</m:mn></m:math>, producto <m:math><m:mn>-</m:mn><m:mn>10</m:mn></m:math>. Sí coincide.</p>
-            <p><em>Fila 3:</em> suma <m:math><m:mn>9</m:mn></m:math>, producto <m:math><m:mn>-</m:mn><m:mn>10</m:mn></m:math>. No coincide en la suma.</p>
-            <p><em>Fila 4:</em> suma <m:math><m:mn>3</m:mn></m:math>, producto <m:math><m:mn>2</m:mn></m:math>. No coincide en el producto.</p>
+            <p><em>Fila 1:</em> suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math>, producto <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math>. No coincide.</p>
+            <p><em>Fila 2:</em> suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, producto <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-</mn><mn>10</mn></math>. Sí coincide.</p>
+            <p><em>Fila 3:</em> suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math>, producto <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-</mn><mn>10</mn></math>. No coincide en la suma.</p>
+            <p><em>Fila 4:</em> suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, producto <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>. No coincide en el producto.</p>
           </li>
           <li>
             <p><strong>Paso 4: Escribir la factorización</strong></p>
-            <p>La fila correcta es la fila 2, donde <m:math><m:mi>m</m:mi><m:mo>=</m:mo><m:mn>5</m:mn></m:math> y <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>-</m:mn><m:mn>2</m:mn></m:math>.</p>
+            <p>La fila correcta es la fila 2, donde <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>=</mo><mn>5</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>-</mn><mn>2</mn></math>.</p>
             <p>Entonces:</p>
-            <p><m:math><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>10</mn><mo>=</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q37_v1" title="Q37_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q37_v1" title="Q37_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,52 +14,52 @@
   <qti-item-body>
     <p>
       Considera la función 
-      <m:math>
-        <m:mi>f</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>3</mn>
+      </math>
       , definida en el conjunto de los números reales.
       En un registro se tienen los siguientes pares (x, f(x)):
       <br />
       ( 
-      <m:math><m:mn>2</m:mn></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>
       , 
-      <m:math><m:mn>11</m:mn></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11</mn></math>
       ) ; ( ?, 
-      <m:math><m:mn>35</m:mn></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>35</mn></math>
       ).
       <br />
       ¿Qué valor de 
-      <m:math><m:mi>x</m:mi></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>
       debe ir en el lugar del signo de interrogación para que se cumpla 
-      <m:math>
-        <m:mi>f</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>35</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>35</mn>
+      </math>
       ?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mfrac><m:mn>35</m:mn><m:mn>4</m:mn></m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>35</m:mn><m:mn>4</m:mn></m:mfrac></m:math>, entonces <m:math><m:mi>f</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mfrac><m:mn>35</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>35</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>38</m:mn></m:math>. Como <m:math><m:mn>38</m:mn><m:mo>≠</m:mo><m:mn>35</m:mn></m:math>, esta opción no satisface el problema.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>35</mn><mn>4</mn></mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mfrac><mn>35</mn><mn>4</mn></mfrac></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>4</mn><mo>·</mo><mfrac><mn>35</mn><mn>4</mn></mfrac><mo>+</mo><mn>3</mn><mo>=</mo><mn>35</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>38</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>38</mn><mo>≠</mo><mn>35</mn></math>, esta opción no satisface el problema.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mn>8</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>8</m:mn></m:math>, entonces <m:math><m:mi>f</m:mi><m:mo>(</m:mo><m:mn>8</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>32</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>35</m:mn></m:math>. Por lo tanto, el valor que debe ir en el signo de interrogación es <m:math><m:mn>8</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>8</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>8</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>f</mi><mo>(</mo><mn>8</mn><mo>)</mo><mo>=</mo><mn>4</mn><mo>·</mo><mn>8</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>32</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>35</mn></math>. Por lo tanto, el valor que debe ir en el signo de interrogación es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mfrac><m:mn>19</m:mn><m:mn>2</m:mn></m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>19</m:mn><m:mn>2</m:mn></m:mfrac></m:math>, entonces <m:math><m:mi>f</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mfrac><m:mn>19</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>19</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>38</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>41</m:mn></m:math>. Como <m:math><m:mn>41</m:mn><m:mo>≠</m:mo><m:mn>35</m:mn></m:math>, esta opción no es correcta.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>19</mn><mn>2</mn></mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mfrac><mn>19</mn><mn>2</mn></mfrac></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>4</mn><mo>·</mo><mfrac><mn>19</mn><mn>2</mn></mfrac><mo>+</mo><mn>3</mn><mo>=</mo><mn>2</mn><mo>·</mo><mn>19</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>38</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>41</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>41</mn><mo>≠</mo><mn>35</mn></math>, esta opción no es correcta.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mo>-</m:mo><m:mn>8</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>8</m:mn></m:math>, entonces <m:math><m:mi>f</m:mi><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>8</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mo>-</m:mo><m:mn>8</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>32</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>29</m:mn></m:math>. Como <m:math><m:mo>-</m:mo><m:mn>29</m:mn><m:mo>≠</m:mo><m:mn>35</m:mn></m:math>, esta opción no satisface la condición pedida.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>-</mo><mn>8</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mo>-</mo><mn>8</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>f</mi><mo>(</mo><mo>-</mo><mn>8</mn><mo>)</mo><mo>=</mo><mn>4</mn><mo>·</mo><mo>-</mo><mn>8</mn><mo>+</mo><mn>3</mn><mo>=</mo><mo>-</mo><mn>32</mn><mo>+</mo><mn>3</mn><mo>=</mo><mo>-</mo><mn>29</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>-</mo><mn>29</mn><mo>≠</mo><mn>35</mn></math>, esta opción no satisface la condición pedida.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -68,27 +68,27 @@
         <ol>
           <li>
             <p><strong>Paso 1: Escribir la condición del problema</strong></p>
-            <p>La función es <m:math><m:mi>f</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn></m:math> y se pide que <m:math><m:mi>f</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>35</m:mn></m:math>.</p>
-            <p>Entonces debemos resolver la ecuación <m:math><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>35</m:mn></m:math>.</p>
+            <p>La función es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>3</mn></math> y se pide que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>35</mn></math>.</p>
+            <p>Entonces debemos resolver la ecuación <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo>=</mo><mn>35</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Restar 3 en ambos lados</strong></p>
-            <p><m:math><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>35</m:mn><m:mo>-</m:mo><m:mn>3</m:mn></m:math></p>
-            <p>Por lo tanto, <m:math><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>32</m:mn></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>35</mn><mo>-</mo><mn>3</mn></math></p>
+            <p>Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mi>x</mi><mo>=</mo><mn>32</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Dividir por 4 en ambos lados</strong></p>
-            <p><m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>32</m:mn><m:mn>4</m:mn></m:mfrac></m:math></p>
-            <p>Entonces, <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>8</m:mn></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mfrac><mn>32</mn><mn>4</mn></mfrac></math></p>
+            <p>Entonces, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>8</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar en la función</strong></p>
-            <p><m:math><m:mi>f</m:mi><m:mo>(</m:mo><m:mn>8</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>32</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>35</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>f</mi><mo>(</mo><mn>8</mn><mo>)</mo><mo>=</mo><mn>4</mn><mo>·</mo><mn>8</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>32</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>35</mn></math></p>
             <p>La verificación confirma que el valor encontrado cumple exactamente lo pedido.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El valor de <m:math><m:mi>x</m:mi></m:math> que debe ir en el signo de interrogación es <m:math><m:mn>8</m:mn></m:math>, que corresponde a la alternativa B.</p>
+            <p>El valor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> que debe ir en el signo de interrogación es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>, que corresponde a la alternativa B.</p>
           </li>
         </ol>
       </qti-content-body>

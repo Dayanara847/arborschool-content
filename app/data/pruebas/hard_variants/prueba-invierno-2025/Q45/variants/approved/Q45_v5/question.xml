@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q45_v5" title="Q45_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q45_v5" title="Q45_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -16,81 +16,81 @@
       <qti-prompt>¿Cuál de las siguientes expresiones permite determinar el volumen de material utilizado en el bloque, dependiendo de la altura x del modelo?</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mrow>
-              <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi>
-              <m:mo>+</m:mo>
-              <m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>1,5</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi>
-            </m:mrow>
-            <m:mo>)</m:mo>
-            <m:mtext> </m:mtext>
-            <m:msup>
-              <m:mtext>cm</m:mtext>
-              <m:mn>3</m:mn>
-            </m:msup>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mrow>
+              <mn>2</mn><mi>x</mi><mo>·</mo>
+              <mn>2</mn><mi>x</mi><mo>·</mo>
+              <mn>2</mn><mi>x</mi>
+              <mo>+</mo>
+              <mi>x</mi><mo>·</mo>
+              <mn>1,5</mn><mi>x</mi><mo>·</mo>
+              <mn>2</mn><mi>x</mi>
+            </mrow>
+            <mo>)</mo>
+            <mtext> </mtext>
+            <msup>
+              <mtext>cm</mtext>
+              <mn>3</mn>
+            </msup>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El volumen de material se obtiene restando el volumen del túnel al volumen del bloque exterior, no sumándolos. Bloque exterior: 2x·2x·2x = 8x³ cm³. Túnel: x·1,5x·2x = 3x³ cm³. Entonces el material es 8x³ − 3x³ = 5x³ cm³, no 8x³ + 3x³ = 11x³ cm³.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mrow>
-              <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi>
-              <m:mo>-</m:mo>
-              <m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>1,5</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi>
-            </m:mrow>
-            <m:mo>)</m:mo>
-            <m:mtext> </m:mtext>
-            <m:msup>
-              <m:mtext>cm</m:mtext>
-              <m:mn>3</m:mn>
-            </m:msup>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mrow>
+              <mn>2</mn><mi>x</mi><mo>·</mo>
+              <mn>2</mn><mi>x</mi><mo>·</mo>
+              <mn>2</mn><mi>x</mi>
+              <mo>-</mo>
+              <mi>x</mi><mo>·</mo>
+              <mn>1,5</mn><mi>x</mi><mo>·</mo>
+              <mn>2</mn><mi>x</mi>
+            </mrow>
+            <mo>)</mo>
+            <mtext> </mtext>
+            <msup>
+              <mtext>cm</mtext>
+              <mn>3</mn>
+            </msup>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El volumen de material es volumen exterior menos volumen del túnel. Bloque exterior: 2x·2x·2x = 8x³ cm³. Túnel: x·1,5x·2x = 3x³ cm³. Entonces el volumen del material es 8x³ − 3x³ = 5x³ cm³, que corresponde exactamente a esta expresión.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-            <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-            <m:mn>2</m:mn><m:mi>x</m:mi>
-            <m:mtext> </m:mtext>
-            <m:msup>
-              <m:mtext>cm</m:mtext>
-              <m:mn>3</m:mn>
-            </m:msup>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>2</mn><mi>x</mi><mo>·</mo>
+            <mn>2</mn><mi>x</mi><mo>·</mo>
+            <mn>2</mn><mi>x</mi>
+            <mtext> </mtext>
+            <msup>
+              <mtext>cm</mtext>
+              <mn>3</mn>
+            </msup>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión calcula solo el volumen del bloque exterior completo: 2x·2x·2x = 8x³ cm³. Pero el problema pide el volumen de material utilizado, y al bloque se le vació un túnel de volumen x·1,5x·2x = 3x³ cm³. Por eso falta restar ese volumen: 8x³ − 3x³ = 5x³ cm³.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-            <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-            <m:mn>1,5</m:mn><m:mi>x</m:mi>
-            <m:mtext> </m:mtext>
-            <m:msup>
-              <m:mtext>cm</m:mtext>
-              <m:mn>3</m:mn>
-            </m:msup>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>2</mn><mi>x</mi><mo>·</mo>
+            <mn>2</mn><mi>x</mi><mo>·</mo>
+            <mn>1,5</mn><mi>x</mi>
+            <mtext> </mtext>
+            <msup>
+              <mtext>cm</mtext>
+              <mn>3</mn>
+            </msup>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión da 2x·2x·1,5x = 6x³ cm³, pero no representa el volumen de material del bloque con túnel. El sólido exterior tiene volumen 2x·2x·2x = 8x³ cm³ y el túnel tiene volumen x·1,5x·2x = 3x³ cm³. Entonces el volumen pedido es 8x³ − 3x³ = 5x³ cm³, no 6x³ cm³.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -107,16 +107,16 @@
             <p><strong>Paso 2: Calcular el volumen del bloque exterior</strong></p>
             <p>El bloque exterior mide <em>2x</em> cm de alto, <em>2x</em> cm de ancho y <em>2x</em> cm de profundidad.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi><m:mo>=</m:mo>
-                  <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-                  <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-                  <m:mn>2</m:mn><m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>8</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi><mo>=</mo>
+                  <mn>2</mn><mi>x</mi><mo>·</mo>
+                  <mn>2</mn><mi>x</mi><mo>·</mo>
+                  <mn>2</mn><mi>x</mi>
+                  <mo>=</mo>
+                  <mn>8</mn><msup><mi>x</mi><mn>3</mn></msup>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, el volumen exterior es <strong>8x³ cm³</strong>.</p>
           </li>
@@ -124,32 +124,32 @@
             <p><strong>Paso 3: Calcular el volumen del túnel</strong></p>
             <p>El túnel tiene sección rectangular de <em>x</em> cm de alto por <em>1,5x</em> cm de ancho y profundidad <em>2x</em> cm.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi><m:mo>=</m:mo>
-                  <m:mi>x</m:mi><m:mo>·</m:mo>
-                  <m:mn>1,5</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-                  <m:mn>2</m:mn><m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi><mo>=</mo>
+                  <mi>x</mi><mo>·</mo>
+                  <mn>1,5</mn><mi>x</mi><mo>·</mo>
+                  <mn>2</mn><mi>x</mi>
+                  <mo>=</mo>
+                  <mn>3</mn><msup><mi>x</mi><mn>3</mn></msup>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, el volumen del túnel es <strong>3x³ cm³</strong>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Restar para obtener el volumen de material</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi><m:mo>=</m:mo>
-                  <m:mn>8</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-                  <m:mo>−</m:mo>
-                  <m:mn>3</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>5</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi><mo>=</mo>
+                  <mn>8</mn><msup><mi>x</mi><mn>3</mn></msup>
+                  <mo>−</mo>
+                  <mn>3</mn><msup><mi>x</mi><mn>3</mn></msup>
+                  <mo>=</mo>
+                  <mn>5</mn><msup><mi>x</mi><mn>3</mn></msup>
+                </mrow>
+              </math>
             </p>
             <p>El volumen de material utilizado es <strong>5x³ cm³</strong>.</p>
           </li>
@@ -157,19 +157,19 @@
             <p><strong>Conclusión</strong></p>
             <p>La expresión correcta es la que representa:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-                  <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-                  <m:mn>2</m:mn><m:mi>x</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mi>x</m:mi><m:mo>·</m:mo>
-                  <m:mn>1,5</m:mn><m:mi>x</m:mi><m:mo>·</m:mo>
-                  <m:mn>2</m:mn><m:mi>x</m:mi>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo>
+                  <mn>2</mn><mi>x</mi><mo>·</mo>
+                  <mn>2</mn><mi>x</mi><mo>·</mo>
+                  <mn>2</mn><mi>x</mi>
+                  <mo>−</mo>
+                  <mi>x</mi><mo>·</mo>
+                  <mn>1,5</mn><mi>x</mi><mo>·</mo>
+                  <mn>2</mn><mi>x</mi>
+                  <mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, la alternativa correcta es <strong>ChoiceB</strong>.</p>
           </li>

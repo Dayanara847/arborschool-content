@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q49_v8" title="Q49_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q49_v8" title="Q49_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -16,31 +16,31 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
         Camila afirma que se necesitan 
-        <m:math>
-          <m:mrow>
-            <m:mn>2</m:mn><m:msqrt><m:mn>50</m:mn></m:msqrt><m:mo>+</m:mo><m:mn>10</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>2</mn><msqrt><mn>50</mn></msqrt><mo>+</mo><mn>10</mn>
+          </mrow>
+        </math>
         cm de alambre.
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si los catetos miden lo mismo y el área es 50 cm², entonces el cateto cumple 50 = lado × lado ÷ 2, por lo que lado² = 100 y lado = 10. El perímetro es 10 + 10 + 10√2, es decir, 20 + 10√2. En cambio, 2√50 + 10 = 10√2 + 10, que no coincide con 20 + 10√2.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         Diego afirma que se necesitan 
-        <m:math>
-          <m:mrow>
-            <m:mn>20</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>20</mn><mo>+</mo><mn>10</mn><msqrt><mn>2</mn></msqrt>
+          </mrow>
+        </math>
         cm de alambre.
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si los catetos son iguales y el área es 50 cm², entonces 50 = lado × lado ÷ 2, de modo que lado² = 100 y lado = 10. La hipotenusa de un triángulo rectángulo isósceles de catetos 10 y 10 es 10√2. Por eso, el perímetro total es 10 + 10 + 10√2 = 20 + 10√2.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         Fernanda afirma que se necesitan 
-        <m:math>
-          <m:mrow>
-            <m:mn>100</m:mn><m:mo>+</m:mo><m:mn>50</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>100</mn><mo>+</mo><mn>50</mn><msqrt><mn>2</mn></msqrt>
+          </mrow>
+        </math>
         cm de alambre.
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Del área 50 cm² se obtiene 50 = lado × lado ÷ 2, luego lado² = 100 y lado = 10. Entonces la hipotenusa vale 10√2 y el perímetro correcto es 10 + 10 + 10√2 = 20 + 10√2. La expresión 100 + 50√2 no es igual a 20 + 10√2, así que no corresponde al alambre necesario para cercarlo completamente.</qti-feedback-inline>
       </qti-simple-choice>
@@ -55,51 +55,51 @@
         <ol>
           <li>
             <p><strong>Paso 1: Representar los lados iguales</strong></p>
-            <p>Como el triángulo es rectángulo isósceles, sus dos catetos tienen la misma medida. Llamemos <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math> a cada cateto.</p>
+            <p>Como el triángulo es rectángulo isósceles, sus dos catetos tienen la misma medida. Llamemos <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math> a cada cateto.</p>
           </li>
           <li>
             <p><strong>Paso 2: Usar la fórmula del área del triángulo rectángulo</strong></p>
             <p>El área de un triángulo rectángulo es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>A</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mi>base</m:mi><m:mo>×</m:mo><m:mi>altura</m:mi></m:mrow><m:mn>2</m:mn></m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>A</mi><mo>=</mo><mfrac><mrow><mi>base</mi><mo>×</mo><mi>altura</mi></mrow><mn>2</mn></mfrac>
+                </mrow>
+              </math>
             </p>
-            <p>En este caso, base y altura son iguales a <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math>, y el área es 50 cm². Entonces:</p>
+            <p>En este caso, base y altura son iguales a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math>, y el área es 50 cm². Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>50</m:mn><m:mo>=</m:mo><m:mfrac><m:mrow><m:mi>x</m:mi><m:mo>×</m:mo><m:mi>x</m:mi></m:mrow><m:mn>2</m:mn></m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>50</mn><mo>=</mo><mfrac><mrow><mi>x</mi><mo>×</mo><mi>x</mi></mrow><mn>2</mn></mfrac>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>50</m:mn><m:mo>=</m:mo><m:mfrac><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mn>2</m:mn></m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>50</mn><mo>=</mo><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>2</mn></mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular la medida de cada cateto</strong></p>
             <p>Multiplicamos ambos lados por 2:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>100</m:mn><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>100</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup>
+                </mrow>
+              </math>
             </p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi><m:mo>=</m:mo><m:msqrt><m:mn>100</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>10</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi><mo>=</mo><msqrt><mn>100</mn></msqrt><mo>=</mo><mn>10</mn>
+                </mrow>
+              </math>
             </p>
             <p>Como una longitud es positiva, cada cateto mide 10 cm.</p>
           </li>
@@ -107,43 +107,43 @@
             <p><strong>Paso 4: Calcular la hipotenusa</strong></p>
             <p>Aplicamos Pitágoras:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup><m:mi>h</m:mi><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup><mi>h</mi><mn>2</mn></msup><mo>=</mo><msup><mn>10</mn><mn>2</mn></msup><mo>+</mo><msup><mn>10</mn><mn>2</mn></msup>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup><m:mi>h</m:mi><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>100</m:mn><m:mo>+</m:mo><m:mn>100</m:mn><m:mo>=</m:mo><m:mn>200</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup><mi>h</mi><mn>2</mn></msup><mo>=</mo><mn>100</mn><mo>+</mo><mn>100</mn><mo>=</mo><mn>200</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>h</m:mi><m:mo>=</m:mo><m:msqrt><m:mn>200</m:mn></m:msqrt><m:mo>=</m:mo><m:msqrt><m:mrow><m:mn>100</m:mn><m:mo>×</m:mo><m:mn>2</m:mn></m:mrow></m:msqrt><m:mo>=</m:mo><m:mn>10</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>h</mi><mo>=</mo><msqrt><mn>200</mn></msqrt><mo>=</mo><msqrt><mrow><mn>100</mn><mo>×</mo><mn>2</mn></mrow></msqrt><mo>=</mo><mn>10</mn><msqrt><mn>2</mn></msqrt>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 5: Calcular el perímetro</strong></p>
             <p>El alambre necesario para cercarlo completamente es el perímetro:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>P</m:mi><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>P</mi><mo>=</mo><mn>10</mn><mo>+</mo><mn>10</mn><mo>+</mo><mn>10</mn><msqrt><mn>2</mn></msqrt>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>P</m:mi><m:mo>=</m:mo><m:mn>20</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>P</mi><mo>=</mo><mn>20</mn><mo>+</mo><mn>10</mn><msqrt><mn>2</mn></msqrt>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

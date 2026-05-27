@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q4_v11" title="Q4_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q4_v11" title="Q4_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -9,86 +9,86 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration>
   <qti-item-body>
     <p>En una cuenta bancaria se aplica la siguiente regla para actualizar el saldo de una persona: se toma el doble negativo de un monto que corresponde al producto de dos cargos, y luego se resta una fracción cuyo numerador es la diferencia entre un abono fijo y el producto de otros dos cargos, dividida por un número fijo. Para un caso particular, esta regla se representa mediante la expresión
-      <m:math>
-        <m:mrow>
-          <m:mo>-</m:mo>
-          <m:mn>2</m:mn>
-          <m:mo>(</m:mo>
-          <m:mn>7</m:mn>
-          <m:mo>·</m:mo>
-          <m:mn>3</m:mn>
-          <m:mo>)</m:mo>
-          <m:mo>-</m:mo>
-          <m:mfrac>
-            <m:mrow>
-              <m:mn>50</m:mn>
-              <m:mo>-</m:mo>
-              <m:mn>4</m:mn>
-              <m:mo>·</m:mo>
-              <m:mn>5</m:mn>
-            </m:mrow>
-            <m:mn>10</m:mn>
-          </m:mfrac>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>-</mo>
+          <mn>2</mn>
+          <mo>(</mo>
+          <mn>7</mn>
+          <mo>·</mo>
+          <mn>3</mn>
+          <mo>)</mo>
+          <mo>-</mo>
+          <mfrac>
+            <mrow>
+              <mn>50</mn>
+              <mo>-</mo>
+              <mn>4</mn>
+              <mo>·</mo>
+              <mn>5</mn>
+            </mrow>
+            <mn>10</mn>
+          </mfrac>
+        </mrow>
+      </math>.
       Para calcular el valor de esta expresión, se realizan los siguientes pasos, cometiéndose un error.</p>
     <p>Paso 1: se calcula el producto -2(7·3), obteniéndose
-      <m:math>
-        <m:mrow>
-          <m:mo>(</m:mo>
-          <m:mo>-</m:mo>
-          <m:mn>42</m:mn>
-          <m:mo>-</m:mo>
-          <m:mfrac>
-            <m:mrow>
-              <m:mn>50</m:mn>
-              <m:mo>-</m:mo>
-              <m:mn>4</m:mn>
-              <m:mo>·</m:mo>
-              <m:mn>5</m:mn>
-            </m:mrow>
-            <m:mn>10</m:mn>
-          </m:mfrac>
-          <m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo>
+          <mo>-</mo>
+          <mn>42</mn>
+          <mo>-</mo>
+          <mfrac>
+            <mrow>
+              <mn>50</mn>
+              <mo>-</mo>
+              <mn>4</mn>
+              <mo>·</mo>
+              <mn>5</mn>
+            </mrow>
+            <mn>10</mn>
+          </mfrac>
+          <mo>)</mo>
+        </mrow>
+      </math>.
     </p>
     <p>Paso 2: se resuelve el paréntesis (50-4·5), obteniéndose
-      <m:math>
-        <m:mrow>
-          <m:mo>(</m:mo>
-          <m:mo>-</m:mo>
-          <m:mn>42</m:mn>
-          <m:mo>-</m:mo>
-          <m:mfrac>
-            <m:mrow>
-              <m:mn>230</m:mn>
-            </m:mrow>
-            <m:mn>10</m:mn>
-          </m:mfrac>
-          <m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo>
+          <mo>-</mo>
+          <mn>42</mn>
+          <mo>-</mo>
+          <mfrac>
+            <mrow>
+              <mn>230</mn>
+            </mrow>
+            <mn>10</mn>
+          </mfrac>
+          <mo>)</mo>
+        </mrow>
+      </math>.
     </p>
     <p>Paso 3: se calcula la fracción del paso anterior, obteniéndose
-      <m:math>
-        <m:mrow>
-          <m:mo>(</m:mo>
-          <m:mo>-</m:mo>
-          <m:mn>42</m:mn>
-          <m:mo>-</m:mo>
-          <m:mn>23</m:mn>
-          <m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo>
+          <mo>-</mo>
+          <mn>42</mn>
+          <mo>-</mo>
+          <mn>23</mn>
+          <mo>)</mo>
+        </mrow>
+      </math>.
     </p>
     <p>Paso 4: se resuelve la resta final, obteniéndose
-      <m:math>
-        <m:mrow>
-          <m:mo>-</m:mo>
-          <m:mn>65</m:mn>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>-</mo>
+          <mn>65</mn>
+        </mrow>
+      </math>.
     </p>
     <p>¿En cuál de los pasos se cometió el error?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -108,166 +108,166 @@
           <li>
             <p><strong>Calcular el primer producto</strong></p>
             <p>En la expresión
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>(</m:mo>
-                  <m:mn>7</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>)</m:mo>
-                  <m:mo>-</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>50</m:mn>
-                      <m:mo>-</m:mo>
-                      <m:mn>4</m:mn>
-                      <m:mo>·</m:mo>
-                      <m:mn>5</m:mn>
-                    </m:mrow>
-                    <m:mn>10</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo>
+                  <mn>2</mn>
+                  <mo>(</mo>
+                  <mn>7</mn>
+                  <mo>·</mo>
+                  <mn>3</mn>
+                  <mo>)</mo>
+                  <mo>-</mo>
+                  <mfrac>
+                    <mrow>
+                      <mn>50</mn>
+                      <mo>-</mo>
+                      <mn>4</mn>
+                      <mo>·</mo>
+                      <mn>5</mn>
+                    </mrow>
+                    <mn>10</mn>
+                  </mfrac>
+                </mrow>
+              </math>,
               primero se obtiene
-              <m:math>
-                <m:mrow>
-                  <m:mn>7</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>21</m:mn>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>7</mn>
+                  <mo>·</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mn>21</mn>
+                </mrow>
+              </math>.
             </p>
             <p>Luego,
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>21</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mo>-</m:mo>
-                  <m:mn>42</m:mn>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo>
+                  <mn>2</mn>
+                  <mo>·</mo>
+                  <mn>21</mn>
+                  <mo>=</mo>
+                  <mo>-</mo>
+                  <mn>42</mn>
+                </mrow>
+              </math>.
             </p>
             <p>Entonces el Paso 1 está correcto.</p>
           </li>
           <li>
             <p><strong>Resolver correctamente el numerador de la fracción</strong></p>
             <p>En el numerador aparece
-              <m:math>
-                <m:mrow>
-                  <m:mn>50</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>50</mn>
+                  <mo>-</mo>
+                  <mn>4</mn>
+                  <mo>·</mo>
+                  <mn>5</mn>
+                </mrow>
+              </math>.
             </p>
             <p>Por prioridad de operaciones, primero se multiplica:
-              <m:math>
-                <m:mrow>
-                  <m:mn>4</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>20</m:mn>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4</mn>
+                  <mo>·</mo>
+                  <mn>5</mn>
+                  <mo>=</mo>
+                  <mn>20</mn>
+                </mrow>
+              </math>.
             </p>
             <p>Después se resta:
-              <m:math>
-                <m:mrow>
-                  <m:mn>50</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mn>20</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>30</m:mn>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>50</mn>
+                  <mo>-</mo>
+                  <mn>20</mn>
+                  <mo>=</mo>
+                  <mn>30</mn>
+                </mrow>
+              </math>.
             </p>
             <p>Por lo tanto, escribir
-              <m:math>
-                <m:mrow>
-                  <m:mn>230</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>230</mn>
+                </mrow>
+              </math>
               en el numerador es incorrecto. Aquí se comete el error, es decir, en el <strong>Paso 2</strong>.
             </p>
           </li>
           <li>
             <p><strong>Continuar el cálculo correcto</strong></p>
             <p>La fracción correcta es
-              <m:math>
-                <m:mfrac>
-                  <m:mn>30</m:mn>
-                  <m:mn>10</m:mn>
-                </m:mfrac>
-              </m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>30</mn>
+                  <mn>10</mn>
+                </mfrac>
+              </math>,
               y entonces
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>30</m:mn>
-                    <m:mn>10</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>30</mn>
+                    <mn>10</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                </mrow>
+              </math>.
             </p>
           </li>
           <li>
             <p><strong>Obtener el valor correcto de la expresión</strong></p>
             <p>La expresión queda:
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo>
-                  <m:mn>42</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo>
+                  <mn>42</mn>
+                  <mo>-</mo>
+                  <mn>3</mn>
+                </mrow>
+              </math>.
             </p>
             <p>Finalmente,
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo>
-                  <m:mn>42</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mo>-</m:mo>
-                  <m:mn>45</m:mn>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo>
+                  <mn>42</mn>
+                  <mo>-</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mo>-</mo>
+                  <mn>45</mn>
+                </mrow>
+              </math>.
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
             <p>El procedimiento dado se equivoca en el <strong>Paso 2</strong>, porque
-              <m:math>
-                <m:mrow>
-                  <m:mn>50</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>30</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>50</mn>
+                  <mo>-</mo>
+                  <mn>4</mn>
+                  <mo>·</mo>
+                  <mn>5</mn>
+                  <mo>=</mo>
+                  <mn>30</mn>
+                </mrow>
+              </math>
               y no
-              <m:math>
-                <m:mrow>
-                  <m:mn>230</m:mn>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>230</mn>
+                </mrow>
+              </math>.
               La alternativa correcta es la <strong>B</strong>.
             </p>
           </li>

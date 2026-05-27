@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q24_v1" title="Q24_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q24_v1" title="Q24_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,66 +13,66 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>El área de un rectángulo depende de una variable
-      <m:math>
-        <m:mi>x</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>x</mi>
+      </math>
       y está dada por la función
-      <m:math>
-        <m:mi>A</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-        <m:mo>=</m:mo>
-        <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-        <m:mo>+</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-        <m:mo>-</m:mo><m:mn>15</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+        <mo>=</mo>
+        <msup><mi>x</mi><mn>2</mn></msup>
+        <mo>+</mo><mn>2</mn><mi>x</mi>
+        <mo>-</mo><mn>15</mn>
+      </math>
       (en
-      <m:math>
-        <m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup><mi>m</mi><mn>2</mn></msup>
+      </math>
       ).
       Si se desea escribir esta área como el producto de dos medidas lineales de los lados del rectángulo, de la forma
-      <m:math>
-        <m:mrow>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>a</m:mi><m:mo>)</m:mo>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo><mi>x</mi><mo>+</mo><mi>a</mi><mo>)</mo>
+          <mo>(</mo><mi>x</mi><mo>+</mo><mi>b</mi><mo>)</mo>
+        </mrow>
+      </math>
       donde
-      <m:math>
-        <m:mi>a</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>a</mi>
+      </math>
       y
-      <m:math>
-        <m:mi>b</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>b</mi>
+      </math>
       pueden ser números positivos o negativos, ¿cuál de las siguientes expresiones podría representar dichas longitudes?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>15</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al desarrollar esta opción se obtiene <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>15</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:mn>15</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:mn>14</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>15</m:mn></m:mrow></m:math>, que no coincide con <m:math><m:mrow><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>15</m:mn></m:mrow></m:math>. Por lo tanto, no representa la factorización del área dada.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo>
+          <mo>(</mo><mi>x</mi><mo>-</mo><mn>15</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al desarrollar esta opción se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>15</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>15</mn><mi>x</mi><mo>+</mo><mi>x</mi><mo>-</mo><mn>15</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>14</mn><mi>x</mi><mo>-</mo><mn>15</mn></mrow></math>, que no coincide con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>15</mn></mrow></math>. Por lo tanto, no representa la factorización del área dada.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al desarrollar se obtiene <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>15</m:mn></m:mrow></m:math>, que coincide exactamente con el área dada. Además, para que estas expresiones representen longitudes de un rectángulo, ambas deben ser positivas: <m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>&gt;</m:mo><m:mn>0</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>&gt;</m:mo><m:mn>0</m:mn></m:mrow></m:math>; en particular, se requiere <m:math><m:mrow><m:mi>x</m:mi><m:mo>&gt;</m:mo><m:mn>3</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+          <mo>(</mo><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al desarrollar se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>5</mn><mi>x</mi><mo>-</mo><mn>15</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>15</mn></mrow></math>, que coincide exactamente con el área dada. Además, para que estas expresiones representen longitudes de un rectángulo, ambas deben ser positivas: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mn>5</mn><mo>&gt;</mo><mn>0</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>-</mo><mn>3</mn><mo>&gt;</mo><mn>0</mn></mrow></math>; en particular, se requiere <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>&gt;</mo><mn>3</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>)</m:mo>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Al desarrollar esta opción se obtiene <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow></m:math>. El término independiente es <m:math><m:mn>-8</m:mn></m:math>, no <m:math><m:mn>-15</m:mn></m:math>. Por lo tanto, no representa la factorización del área dada.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo>
+          <mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Al desarrollar esta opción se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>8</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>8</mn></mrow></math>. El término independiente es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-8</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-15</mn></math>. Por lo tanto, no representa la factorización del área dada.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al desarrollar esta opción se obtiene <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>15</m:mn></m:mrow></m:math>, que no coincide con <m:math><m:mrow><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>15</m:mn></m:mrow></m:math>. Por lo tanto, no representa la factorización del área dada.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mi>x</mi><mo>-</mo><mn>5</mn><mo>)</mo>
+          <mo>(</mo><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al desarrollar esta opción se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>5</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>15</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>15</mn></mrow></math>, que no coincide con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>15</mn></mrow></math>. Por lo tanto, no representa la factorización del área dada.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -83,61 +83,61 @@
             <p><strong>Paso 1: Identificar la expresión del área</strong></p>
             <p>La función dada es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>A</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-                  <m:mo>-</m:mo><m:mn>15</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+                  <mo>=</mo>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                  <mo>+</mo><mn>2</mn><mi>x</mi>
+                  <mo>-</mo><mn>15</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Se busca escribirla como producto de dos binomios lineales en <m:math><m:mi>x</m:mi></m:math>, por ejemplo de la forma <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>a</m:mi><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo></m:mrow></m:math>, donde <m:math><m:mi>a</m:mi></m:math> y <m:math><m:mi>b</m:mi></m:math> pueden ser positivos o negativos.</p>
+            <p>Se busca escribirla como producto de dos binomios lineales en <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, por ejemplo de la forma <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mi>a</mi><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mi>b</mi><mo>)</mo></mrow></math>, donde <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi></math> pueden ser positivos o negativos.</p>
           </li>
           <li>
             <p><strong>Paso 2: Buscar dos números que cumplan las condiciones</strong></p>
-            <p>Al factorizar un trinomio de la forma <m:math><m:mrow><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mi>p</m:mi><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>q</m:mi></m:mrow></m:math>, se necesitan dos números que:</p>
-            <p>Sumen <m:math><m:mn>2</m:mn></m:math> y multipliquen <m:math><m:mn>-15</m:mn></m:math>.</p>
-            <p>Probamos pares de factores de <m:math><m:mn>-15</m:mn></m:math>:</p>
-            <p><m:math><m:mrow><m:mn>1</m:mn><m:mo>·</m:mo><m:mn>-15</m:mn><m:mo>=</m:mo><m:mn>-15</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>-15</m:mn><m:mo>=</m:mo><m:mn>-14</m:mn></m:mrow></m:math>.</p>
-            <p><m:math><m:mrow><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>-3</m:mn><m:mo>=</m:mo><m:mn>-15</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>-3</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:mrow></m:math>.</p>
-            <p>Entonces los números que sirven son <m:math><m:mn>5</m:mn></m:math> y <m:math><m:mn>-3</m:mn></m:math>.</p>
+            <p>Al factorizar un trinomio de la forma <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>p</mi><mi>x</mi><mo>+</mo><mi>q</mi></mrow></math>, se necesitan dos números que:</p>
+            <p>Sumen <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> y multipliquen <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-15</mn></math>.</p>
+            <p>Probamos pares de factores de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-15</mn></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>·</mo><mn>-15</mn><mo>=</mo><mn>-15</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>+</mo><mn>-15</mn><mo>=</mo><mn>-14</mn></mrow></math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>·</mo><mn>-3</mn><mo>=</mo><mn>-15</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>+</mo><mn>-3</mn><mo>=</mo><mn>2</mn></mrow></math>.</p>
+            <p>Entonces los números que sirven son <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-3</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Escribir la factorización</strong></p>
             <p>Por lo tanto:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-                  <m:mo>-</m:mo><m:mn>15</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                  <mo>+</mo><mn>2</mn><mi>x</mi>
+                  <mo>-</mo><mn>15</mn>
+                  <mo>=</mo>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+                  <mo>(</mo><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar desarrollando</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>-</m:mo><m:mn>3</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo><m:mn>5</m:mn><m:mi>x</m:mi>
-                  <m:mo>-</m:mo><m:mn>15</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-                  <m:mo>-</m:mo><m:mn>15</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+                  <mo>(</mo><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo>
+                  <mo>=</mo>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                  <mo>-</mo><mn>3</mn><mi>x</mi>
+                  <mo>+</mo><mn>5</mn><mi>x</mi>
+                  <mo>-</mo><mn>15</mn>
+                  <mo>=</mo>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                  <mo>+</mo><mn>2</mn><mi>x</mi>
+                  <mo>-</mo><mn>15</mn>
+                </mrow>
+              </math>
             </p>
             <p>La expresión coincide exactamente con el área dada.</p>
           </li>
@@ -145,21 +145,21 @@
             <p><strong>Paso 5: Interpretar los factores como longitudes</strong></p>
             <p>Desde el punto de vista algebraico, la factorización es correcta. Sin embargo, para que los factores representen longitudes de los lados de un rectángulo, sus valores deben ser positivos.</p>
             <p>Entonces se requiere:</p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>&gt;</m:mo><m:mn>0</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>&gt;</m:mo><m:mn>0</m:mn></m:mrow></m:math>.</p>
-            <p>La condición más restrictiva es <m:math><m:mrow><m:mi>x</m:mi><m:mo>&gt;</m:mo><m:mn>3</m:mn></m:mrow></m:math>. Bajo esa condición, ambas expresiones pueden representar longitudes positivas.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mn>5</mn><mo>&gt;</mo><mn>0</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>-</mo><mn>3</mn><mo>&gt;</mo><mn>0</mn></mrow></math>.</p>
+            <p>La condición más restrictiva es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>&gt;</mo><mn>3</mn></mrow></math>. Bajo esa condición, ambas expresiones pueden representar longitudes positivas.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
             <p>La expresión que podría representar las longitudes de los lados del rectángulo es la alternativa B:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+                  <mo>(</mo><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo>
+                </mrow>
+              </math>
             </p>
-            <p>y esto es válido como interpretación geométrica cuando <m:math><m:mrow><m:mi>x</m:mi><m:mo>&gt;</m:mo><m:mn>3</m:mn></m:mrow></m:math>.</p>
+            <p>y esto es válido como interpretación geométrica cuando <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>&gt;</mo><mn>3</mn></mrow></math>.</p>
           </li>
         </ol>
       </qti-content-body>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v9" title="Q27_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v9" title="Q27_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -19,62 +19,62 @@
       La siguiente imagen ilustra este registro:
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2025/Q27-Q27_v9-img0.png" alt="Dibujo esquemático de dos tarjetas de transporte juntas y, a un lado, un recuadro que dice: 2 tarjetas → 84 minutos de viaje en total." />
       Si 
-      <m:math>
-        <m:mi>x</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>x</mi>
+      </math>
       representa el número de tarjetas y 
-      <m:math>
-        <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+      </math>
       el tiempo total de viaje en minutos, ¿cuál de las siguientes expresiones es consistente con la información del registro?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mfrac>
-              <m:mn>84</m:mn>
-              <m:mn>2</m:mn>
-            </m:mfrac>
-            <m:mo>)</m:mo>
-          </m:mrow>
-          <m:mi>x</m:mi>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Si 2 tarjetas permiten 84 minutos en total, entonces 1 tarjeta permite <m:math><m:mfrac><m:mn>84</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>42</m:mn></m:math> minutos. Por lo tanto, con <m:math><m:mi>x</m:mi></m:math> tarjetas, el tiempo total es <m:math><m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mrow><m:mo>(</m:mo><m:mfrac><m:mn>84</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>)</m:mo></m:mrow><m:mi>x</m:mi></m:math>, es decir, <m:math><m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>42</m:mn><m:mi>x</m:mi></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>
+          <mrow>
+            <mo>(</mo>
+            <mfrac>
+              <mn>84</mn>
+              <mn>2</mn>
+            </mfrac>
+            <mo>)</mo>
+          </mrow>
+          <mi>x</mi>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Si 2 tarjetas permiten 84 minutos en total, entonces 1 tarjeta permite <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>84</mn><mn>2</mn></mfrac><mo>=</mo><mn>42</mn></math> minutos. Por lo tanto, con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> tarjetas, el tiempo total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mrow><mo>(</mo><mfrac><mn>84</mn><mn>2</mn></mfrac><mo>)</mo></mrow><mi>x</mi></math>, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>42</mn><mi>x</mi></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mfrac>
-              <m:mn>2</m:mn>
-              <m:mn>84</m:mn>
-            </m:mfrac>
-            <m:mo>)</m:mo>
-          </m:mrow>
-          <m:mi>x</m:mi>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Del registro se obtiene que 1 tarjeta permite <m:math><m:mfrac><m:mn>84</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>42</m:mn></m:math> minutos, no <m:math><m:mfrac><m:mn>2</m:mn><m:mn>84</m:mn></m:mfrac></m:math>. Además, si se prueba con <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:math>, esta expresión da <m:math><m:mi>T</m:mi><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mrow><m:mo>(</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>84</m:mn></m:mfrac><m:mo>)</m:mo></m:mrow><m:mn>2</m:mn><m:mo>=</m:mo><m:mfrac><m:mn>4</m:mn><m:mn>84</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>21</m:mn></m:mfrac></m:math> minuto, y eso no coincide con los 84 minutos del registro.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>
+          <mrow>
+            <mo>(</mo>
+            <mfrac>
+              <mn>2</mn>
+              <mn>84</mn>
+            </mfrac>
+            <mo>)</mo>
+          </mrow>
+          <mi>x</mi>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Del registro se obtiene que 1 tarjeta permite <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>84</mn><mn>2</mn></mfrac><mo>=</mo><mn>42</mn></math> minutos, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>84</mn></mfrac></math>. Además, si se prueba con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>2</mn></math>, esta expresión da <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>(</mo><mn>2</mn><mo>)</mo><mo>=</mo><mrow><mo>(</mo><mfrac><mn>2</mn><mn>84</mn></mfrac><mo>)</mo></mrow><mn>2</mn><mo>=</mo><mfrac><mn>4</mn><mn>84</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>21</mn></mfrac></math> minuto, y eso no coincide con los 84 minutos del registro.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo>
-          <m:mi>x</m:mi><m:mo>+</m:mo><m:mn>84</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si la expresión fuera <m:math><m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>84</m:mn></m:math>, al reemplazar <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:math> se obtiene <m:math><m:mi>T</m:mi><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>84</m:mn><m:mo>=</m:mo><m:mn>86</m:mn></m:math> minutos. Pero el registro dice que 2 tarjetas permiten 84 minutos, no 86.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>
+          <mi>x</mi><mo>+</mo><mn>84</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si la expresión fuera <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mi>x</mi><mo>+</mo><mn>84</mn></math>, al reemplazar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>2</mn></math> se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>(</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>2</mn><mo>+</mo><mn>84</mn><mo>=</mo><mn>86</mn></math> minutos. Pero el registro dice que 2 tarjetas permiten 84 minutos, no 86.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo>
-          <m:mi>x</m:mi><m:mo>−</m:mo><m:mn>84</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si la expresión fuera <m:math><m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>84</m:mn></m:math>, al reemplazar <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:math> se obtiene <m:math><m:mi>T</m:mi><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>−</m:mo><m:mn>84</m:mn><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>82</m:mn></m:math> minutos. Eso no coincide con los 84 minutos del registro.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>
+          <mi>x</mi><mo>−</mo><mn>84</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si la expresión fuera <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mi>x</mi><mo>−</mo><mn>84</mn></math>, al reemplazar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>2</mn></math> se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>(</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>2</mn><mo>−</mo><mn>84</mn><mo>=</mo><mo>−</mo><mn>82</mn></math> minutos. Eso no coincide con los 84 minutos del registro.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -89,48 +89,48 @@
             <p><strong>Paso 2: Calcular cuántos minutos corresponde a 1 tarjeta</strong></p>
             <p>Como 2 tarjetas equivalen a 84 minutos, se divide por 2:</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mn>84</m:mn>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mn>42</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>84</mn>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mn>42</mn>
+              </math>
             </p>
             <p>Entonces, cada tarjeta permite 42 minutos.</p>
           </li>
           <li>
             <p><strong>Paso 3: Expresar el tiempo total para x tarjetas</strong></p>
-            <p>Si cada tarjeta aporta 42 minutos, entonces con <m:math><m:mi>x</m:mi></m:math> tarjetas el tiempo total es:</p>
+            <p>Si cada tarjeta aporta 42 minutos, entonces con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> tarjetas el tiempo total es:</p>
             <p>
-              <m:math>
-                <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>42</m:mn><m:mi>x</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>42</mn><mi>x</mi>
+              </math>
             </p>
             <p>Esto es equivalente a:</p>
             <p>
-              <m:math>
-                <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mfrac>
-                    <m:mn>84</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-                <m:mi>x</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>
+                <mrow>
+                  <mo>(</mo>
+                  <mfrac>
+                    <mn>84</mn>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mo>)</mo>
+                </mrow>
+                <mi>x</mi>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar con el dato original</strong></p>
-            <p>Si <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:math>, entonces:</p>
+            <p>Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>2</mn></math>, entonces:</p>
             <p>
-              <m:math>
-                <m:mi>T</m:mi><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>42</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>84</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>T</mi><mo>(</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>42</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>84</mn>
+              </math>
             </p>
             <p>Coincide exactamente con la información del registro.</p>
           </li>

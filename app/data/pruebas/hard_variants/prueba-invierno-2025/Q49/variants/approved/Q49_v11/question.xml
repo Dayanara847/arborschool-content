@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q49_v11" title="Q49_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q49_v11" title="Q49_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -15,72 +15,72 @@
     <p>Se fabrican baldosas triangulares, todas con forma de triángulo rectángulo isósceles de cateto 5 cm. Un triángulo rectángulo isósceles grande tiene un área igual a la suma de las áreas de 4 de estas baldosas. ¿Cuál es el perímetro del triángulo grande?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>10</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>5</m:mn>
-            <m:msqrt>
-              <m:mn>2</m:mn>
-            </m:msqrt>
-            <m:mo>)</m:mo>
-            <m:mi>c</m:mi>
-            <m:mi>m</m:mi>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Como el triángulo grande también es rectángulo isósceles, primero se calcula su área: cada baldosa tiene área <m:math><m:mrow><m:mfrac><m:mn>25</m:mn><m:mn>2</m:mn></m:mfrac><m:mspace width="0.2em"/><m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>, por lo tanto 4 baldosas suman <m:math><m:mrow><m:mn>50</m:mn><m:mspace width="0.2em"/><m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>. Si el cateto del triángulo grande es <m:math><m:mi>x</m:mi></m:math>, entonces su área cumple <m:math><m:mrow><m:mfrac><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>50</m:mn></m:mrow></m:math>, de donde <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math>. Así, su perímetro es <m:math><m:mrow><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>20</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt></m:mrow></m:math> <m:math><m:mrow><m:mi>c</m:mi><m:mi>m</m:mi></m:mrow></m:math>. La opción propuesta es menor que ese valor.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>10</mn>
+            <mo>+</mo>
+            <mn>5</mn>
+            <msqrt>
+              <mn>2</mn>
+            </msqrt>
+            <mo>)</mo>
+            <mi>c</mi>
+            <mi>m</mi>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Como el triángulo grande también es rectángulo isósceles, primero se calcula su área: cada baldosa tiene área <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>25</mn><mn>2</mn></mfrac><mspace width="0.2em"/><msup><mi>c</mi><mn>2</mn></msup></mrow></math>, por lo tanto 4 baldosas suman <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>50</mn><mspace width="0.2em"/><msup><mi>c</mi><mn>2</mn></msup></mrow></math>. Si el cateto del triángulo grande es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, entonces su área cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>2</mn></mfrac><mo>=</mo><mn>50</mn></mrow></math>, de donde <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>10</mn></mrow></math>. Así, su perímetro es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>+</mo><mn>10</mn><mo>+</mo><mn>10</mn><msqrt><mn>2</mn></msqrt><mo>=</mo><mn>20</mn><mo>+</mo><mn>10</mn><msqrt><mn>2</mn></msqrt></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>c</mi><mi>m</mi></mrow></math>. La opción propuesta es menor que ese valor.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>20</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>10</m:mn>
-            <m:msqrt>
-              <m:mn>2</m:mn>
-            </m:msqrt>
-            <m:mo>)</m:mo>
-            <m:mi>c</m:mi>
-            <m:mi>m</m:mi>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Cada baldosa es un triángulo rectángulo isósceles de cateto 5 cm, así que su área es <m:math><m:mrow><m:mfrac><m:mrow><m:mn>5</m:mn><m:mo>×</m:mo><m:mn>5</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>25</m:mn><m:mn>2</m:mn></m:mfrac></m:mrow></m:math> <m:math><m:mrow><m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>. Entonces 4 baldosas tienen área <m:math><m:mrow><m:mn>50</m:mn><m:mspace width="0.2em"/><m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>. Como el triángulo grande también es rectángulo isósceles, si su cateto mide <m:math><m:mi>x</m:mi></m:math>, se cumple <m:math><m:mrow><m:mfrac><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>50</m:mn></m:mrow></m:math>. De ahí resulta <m:math><m:mrow><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>100</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math>. Su hipotenusa mide <m:math><m:mrow><m:mn>10</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt></m:mrow></m:math>, por lo tanto su perímetro es <m:math><m:mrow><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>20</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt></m:mrow></m:math> <m:math><m:mrow><m:mi>c</m:mi><m:mi>m</m:mi></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>20</mn>
+            <mo>+</mo>
+            <mn>10</mn>
+            <msqrt>
+              <mn>2</mn>
+            </msqrt>
+            <mo>)</mo>
+            <mi>c</mi>
+            <mi>m</mi>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Cada baldosa es un triángulo rectángulo isósceles de cateto 5 cm, así que su área es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>5</mn><mo>×</mo><mn>5</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mn>25</mn><mn>2</mn></mfrac></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>c</mi><mn>2</mn></msup></mrow></math>. Entonces 4 baldosas tienen área <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>50</mn><mspace width="0.2em"/><msup><mi>c</mi><mn>2</mn></msup></mrow></math>. Como el triángulo grande también es rectángulo isósceles, si su cateto mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, se cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>2</mn></mfrac><mo>=</mo><mn>50</mn></mrow></math>. De ahí resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>100</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>10</mn></mrow></math>. Su hipotenusa mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><msqrt><mn>2</mn></msqrt></mrow></math>, por lo tanto su perímetro es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>+</mo><mn>10</mn><mo>+</mo><mn>10</mn><msqrt><mn>2</mn></msqrt><mo>=</mo><mn>20</mn><mo>+</mo><mn>10</mn><msqrt><mn>2</mn></msqrt></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>c</mi><mi>m</mi></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>10</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>10</m:mn>
-            <m:msqrt>
-              <m:mn>2</m:mn>
-            </m:msqrt>
-            <m:mo>)</m:mo>
-            <m:mi>c</m:mi>
-            <m:mi>m</m:mi>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El triángulo grande tiene área igual a la de 4 baldosas, es decir, <m:math><m:mrow><m:mn>50</m:mn><m:mspace width="0.2em"/><m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>. Como también es rectángulo isósceles, su cateto <m:math><m:mi>x</m:mi></m:math> cumple <m:math><m:mrow><m:mfrac><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>50</m:mn></m:mrow></m:math>, de donde <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math>. Entonces sus lados miden <m:math><m:mrow><m:mn>10</m:mn><m:mo>,</m:mo><m:mn>10</m:mn><m:mo>,</m:mo><m:mn>10</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt></m:mrow></m:math>. Al sumar, el perímetro correcto es <m:math><m:mrow><m:mn>20</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt></m:mrow></m:math> <m:math><m:mrow><m:mi>c</m:mi><m:mi>m</m:mi></m:mrow></m:math>. En esta opción falta considerar uno de los catetos de <m:math><m:mn>10</m:mn></m:math> <m:math><m:mrow><m:mi>c</m:mi><m:mi>m</m:mi></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>10</mn>
+            <mo>+</mo>
+            <mn>10</mn>
+            <msqrt>
+              <mn>2</mn>
+            </msqrt>
+            <mo>)</mo>
+            <mi>c</mi>
+            <mi>m</mi>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El triángulo grande tiene área igual a la de 4 baldosas, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>50</mn><mspace width="0.2em"/><msup><mi>c</mi><mn>2</mn></msup></mrow></math>. Como también es rectángulo isósceles, su cateto <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>2</mn></mfrac><mo>=</mo><mn>50</mn></mrow></math>, de donde <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>10</mn></mrow></math>. Entonces sus lados miden <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>,</mo><mn>10</mn><mo>,</mo><mn>10</mn><msqrt><mn>2</mn></msqrt></mrow></math>. Al sumar, el perímetro correcto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mo>+</mo><mn>10</mn><msqrt><mn>2</mn></msqrt></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>c</mi><mi>m</mi></mrow></math>. En esta opción falta considerar uno de los catetos de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>c</mi><mi>m</mi></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>40</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>20</m:mn>
-            <m:msqrt>
-              <m:mn>2</m:mn>
-            </m:msqrt>
-            <m:mo>)</m:mo>
-            <m:mi>c</m:mi>
-            <m:mi>m</m:mi>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Cada baldosa tiene área <m:math><m:mrow><m:mfrac><m:mn>25</m:mn><m:mn>2</m:mn></m:mfrac><m:mspace width="0.2em"/><m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>, por lo que 4 baldosas suman <m:math><m:mrow><m:mn>50</m:mn><m:mspace width="0.2em"/><m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>. Si el triángulo grande es rectángulo isósceles de cateto <m:math><m:mi>x</m:mi></m:math>, entonces <m:math><m:mrow><m:mfrac><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>50</m:mn></m:mrow></m:math> y se obtiene <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math>. Por eso el perímetro correcto es <m:math><m:mrow><m:mn>20</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt></m:mrow></m:math> <m:math><m:mrow><m:mi>c</m:mi><m:mi>m</m:mi></m:mrow></m:math>. La opción <m:math><m:mrow><m:mn>40</m:mn><m:mo>+</m:mo><m:mn>20</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt></m:mrow></m:math> <m:math><m:mrow><m:mi>c</m:mi><m:mi>m</m:mi></m:mrow></m:math> correspondería a un triángulo rectángulo isósceles de cateto <m:math><m:mn>20</m:mn></m:math> <m:math><m:mrow><m:mi>c</m:mi><m:mi>m</m:mi></m:mrow></m:math>, cuya área sería <m:math><m:mrow><m:mfrac><m:msup><m:mn>20</m:mn><m:mn>2</m:mn></m:msup><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>200</m:mn></m:mrow></m:math> <m:math><m:mrow><m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>, no <m:math><m:mrow><m:mn>50</m:mn><m:mspace width="0.2em"/><m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>40</mn>
+            <mo>+</mo>
+            <mn>20</mn>
+            <msqrt>
+              <mn>2</mn>
+            </msqrt>
+            <mo>)</mo>
+            <mi>c</mi>
+            <mi>m</mi>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Cada baldosa tiene área <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>25</mn><mn>2</mn></mfrac><mspace width="0.2em"/><msup><mi>c</mi><mn>2</mn></msup></mrow></math>, por lo que 4 baldosas suman <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>50</mn><mspace width="0.2em"/><msup><mi>c</mi><mn>2</mn></msup></mrow></math>. Si el triángulo grande es rectángulo isósceles de cateto <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>2</mn></mfrac><mo>=</mo><mn>50</mn></mrow></math> y se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>10</mn></mrow></math>. Por eso el perímetro correcto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mo>+</mo><mn>10</mn><msqrt><mn>2</mn></msqrt></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>c</mi><mi>m</mi></mrow></math>. La opción <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mo>+</mo><mn>20</mn><msqrt><mn>2</mn></msqrt></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>c</mi><mi>m</mi></mrow></math> correspondería a un triángulo rectángulo isósceles de cateto <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>c</mi><mi>m</mi></mrow></math>, cuya área sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><msup><mn>20</mn><mn>2</mn></msup><mn>2</mn></mfrac><mo>=</mo><mn>200</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>c</mi><mn>2</mn></msup></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>50</mn><mspace width="0.2em"/><msup><mi>c</mi><mn>2</mn></msup></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="FB_NoResponse" outcome-identifier="FEEDBACK" show-hide="show">
@@ -96,140 +96,140 @@
             <p><strong>Calcular el área de una baldosa</strong></p>
             <p>Cada baldosa es un triángulo rectángulo isósceles de cateto 5 cm.</p>
             <p>Entonces su área es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mn>5</m:mn>
-                    <m:mo>×</m:mo>
-                    <m:mn>5</m:mn>
-                  </m:mrow>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mn>25</m:mn>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-              </m:mrow>
-            </m:math>
-            <p>Por lo tanto, una baldosa tiene área <m:math><m:mrow><m:mfrac><m:mn>25</m:mn><m:mn>2</m:mn></m:mfrac><m:mspace width="0.2em"/><m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>.</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mfrac>
+                  <mrow>
+                    <mn>5</mn>
+                    <mo>×</mo>
+                    <mn>5</mn>
+                  </mrow>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mfrac>
+                  <mn>25</mn>
+                  <mn>2</mn>
+                </mfrac>
+              </mrow>
+            </math>
+            <p>Por lo tanto, una baldosa tiene área <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>25</mn><mn>2</mn></mfrac><mspace width="0.2em"/><msup><mi>c</mi><mn>2</mn></msup></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Calcular el área del triángulo grande</strong></p>
             <p>El enunciado dice que el área del triángulo grande es igual a la suma de las áreas de 4 baldosas:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>4</m:mn>
-                <m:mo>×</m:mo>
-                <m:mfrac>
-                  <m:mn>25</m:mn>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mn>100</m:mn>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mn>50</m:mn>
-              </m:mrow>
-            </m:math>
-            <p>Entonces el triángulo grande tiene área <m:math><m:mrow><m:mn>50</m:mn><m:mspace width="0.2em"/><m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>.</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>4</mn>
+                <mo>×</mo>
+                <mfrac>
+                  <mn>25</mn>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mfrac>
+                  <mn>100</mn>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mn>50</mn>
+              </mrow>
+            </math>
+            <p>Entonces el triángulo grande tiene área <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>50</mn><mspace width="0.2em"/><msup><mi>c</mi><mn>2</mn></msup></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Plantear el área del triángulo grande</strong></p>
-            <p>Como el triángulo grande también es rectángulo isósceles, si su cateto mide <m:math><m:mi>x</m:mi></m:math>, su área es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mi>x</m:mi>
-                    <m:mo>×</m:mo>
-                    <m:mi>x</m:mi>
-                  </m:mrow>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mn>50</m:mn>
-              </m:mrow>
-            </m:math>
+            <p>Como el triángulo grande también es rectángulo isósceles, si su cateto mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, su área es:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mfrac>
+                  <mrow>
+                    <mi>x</mi>
+                    <mo>×</mo>
+                    <mi>x</mi>
+                  </mrow>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mn>50</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Encontrar el cateto del triángulo grande</strong></p>
             <p>De la igualdad anterior se obtiene:</p>
-            <m:math>
-              <m:mrow>
-                <m:mfrac>
-                  <m:msup>
-                    <m:mi>x</m:mi>
-                    <m:mn>2</m:mn>
-                  </m:msup>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mn>50</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mfrac>
+                  <msup>
+                    <mi>x</mi>
+                    <mn>2</mn>
+                  </msup>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mn>50</mn>
+              </mrow>
+            </math>
             <p>Multiplicando por 2:</p>
-            <m:math>
-              <m:mrow>
-                <m:msup>
-                  <m:mi>x</m:mi>
-                  <m:mn>2</m:mn>
-                </m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>100</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup>
+                  <mi>x</mi>
+                  <mn>2</mn>
+                </msup>
+                <mo>=</mo>
+                <mn>100</mn>
+              </mrow>
+            </math>
             <p>Como una longitud es positiva:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>x</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>10</m:mn>
-              </m:mrow>
-            </m:math>
-            <p>Entonces cada cateto del triángulo grande mide <m:math><m:mrow><m:mn>10</m:mn><m:mspace width="0.2em"/><m:mi>c</m:mi><m:mi>m</m:mi></m:mrow></m:math>.</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>x</mi>
+                <mo>=</mo>
+                <mn>10</mn>
+              </mrow>
+            </math>
+            <p>Entonces cada cateto del triángulo grande mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mspace width="0.2em"/><mi>c</mi><mi>m</mi></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Calcular la hipotenusa</strong></p>
-            <p>En un triángulo rectángulo isósceles de cateto <m:math><m:mrow><m:mn>10</m:mn><m:mspace width="0.2em"/><m:mi>c</m:mi><m:mi>m</m:mi></m:mrow></m:math>, la hipotenusa mide:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>10</m:mn>
-                <m:msqrt>
-                  <m:mn>2</m:mn>
-                </m:msqrt>
-              </m:mrow>
-            </m:math>
+            <p>En un triángulo rectángulo isósceles de cateto <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mspace width="0.2em"/><mi>c</mi><mi>m</mi></mrow></math>, la hipotenusa mide:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>10</mn>
+                <msqrt>
+                  <mn>2</mn>
+                </msqrt>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Calcular el perímetro</strong></p>
             <p>El perímetro es la suma de sus tres lados:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>10</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>10</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>10</m:mn>
-                <m:msqrt>
-                  <m:mn>2</m:mn>
-                </m:msqrt>
-                <m:mo>=</m:mo>
-                <m:mn>20</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>10</m:mn>
-                <m:msqrt>
-                  <m:mn>2</m:mn>
-                </m:msqrt>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>10</mn>
+                <mo>+</mo>
+                <mn>10</mn>
+                <mo>+</mo>
+                <mn>10</mn>
+                <msqrt>
+                  <mn>2</mn>
+                </msqrt>
+                <mo>=</mo>
+                <mn>20</mn>
+                <mo>+</mo>
+                <mn>10</mn>
+                <msqrt>
+                  <mn>2</mn>
+                </msqrt>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El perímetro del triángulo grande es <m:math><m:mrow><m:mo>(</m:mo><m:mn>20</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt><m:mo>)</m:mo><m:mspace width="0.2em"/><m:mi>c</m:mi><m:mi>m</m:mi></m:mrow></m:math>.</p>
+            <p>El perímetro del triángulo grande es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>20</mn><mo>+</mo><mn>10</mn><msqrt><mn>2</mn></msqrt><mo>)</mo><mspace width="0.2em"/><mi>c</mi><mi>m</mi></mrow></math>.</p>
             <p>La alternativa correcta es <strong>B</strong>.</p>
           </li>
         </ol>

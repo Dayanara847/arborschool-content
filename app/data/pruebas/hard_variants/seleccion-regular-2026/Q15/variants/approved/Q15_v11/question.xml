@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v11" title="Q15_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v11" title="Q15_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -9,18 +9,18 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En un taller de matemáticas, la profesora escribe en la pizarra la siguiente expresión:</p>
     <p>
-      <m:math>
-        <m:msup>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>10</m:mn>
-            <m:mo>−</m:mo>
-            <m:mn>3</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-          <m:mn>4</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mrow>
+            <mo>(</mo>
+            <mn>10</mn>
+            <mo>−</mo>
+            <mn>3</mn>
+            <mo>)</mo>
+          </mrow>
+          <mn>4</mn>
+        </msup>
+      </math>
     </p>
     <p>Luego explica que esta expresión se obtuvo a partir del número 10 siguiendo dos instrucciones orales, una después de la otra.</p>
     <p>¿Cuál de las siguientes descripciones corresponde exactamente a la expresión escrita en la pizarra?</p>
@@ -41,34 +41,34 @@
             <p><strong>Paso 1: Leer la expresión completa</strong></p>
             <p>La expresión escrita es:</p>
             <p>
-              <m:math>
-                <m:msup>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>10</m:mn>
-                    <m:mo>−</m:mo>
-                    <m:mn>3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mn>4</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>10</mn>
+                    <mo>−</mo>
+                    <mn>3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mn>4</mn>
+                </msup>
+              </math>
             </p>
-            <p>Los paréntesis indican que primero se debe operar <m:math><m:mrow><m:mn>10</m:mn><m:mo>−</m:mo><m:mn>3</m:mn></m:mrow></m:math>.</p>
+            <p>Los paréntesis indican que primero se debe operar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>−</mo><mn>3</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Interpretar la resta dentro del paréntesis</strong></p>
             <p>Primero se parte del número 10 y se le resta 3:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>10</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>10</mn>
+                  <mo>−</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mn>7</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces la primera instrucción oral es: <strong>resta 3 al número 10</strong>.</p>
           </li>
@@ -76,31 +76,31 @@
             <p><strong>Paso 3: Interpretar el exponente 4</strong></p>
             <p>La expresión queda:</p>
             <p>
-              <m:math>
-                <m:msup>
-                  <m:mn>7</m:mn>
-                  <m:mn>4</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mn>7</mn>
+                  <mn>4</mn>
+                </msup>
+              </math>
             </p>
             <p>Elevar a 4 significa multiplicar el mismo número por sí mismo cuatro veces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mn>7</m:mn>
-                    <m:mn>4</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>7</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>7</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>7</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mn>7</mn>
+                    <mn>4</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <mn>7</mn>
+                  <mo>×</mo>
+                  <mn>7</mn>
+                  <mo>×</mo>
+                  <mn>7</mn>
+                  <mo>×</mo>
+                  <mn>7</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por eso la segunda instrucción oral es: <strong>multiplica el resultado cuatro veces por sí mismo</strong>.</p>
           </li>
@@ -109,8 +109,8 @@
             <p>La alternativa A dice exactamente: “Resta 3 al número 10 y luego multiplica el resultado cuatro veces por sí mismo”.</p>
             <p>Las otras opciones no corresponden:</p>
             <ul>
-              <li>B cambia el orden de la resta y representa <m:math><m:mrow><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>10</m:mn></m:mrow></m:math>.</li>
-              <li>C indica multiplicar por 4, que sería <m:math><m:mrow><m:mrow><m:mo>(</m:mo><m:mn>10</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow><m:mo>×</m:mo><m:mn>4</m:mn></m:mrow></m:math>, no elevar a 4.</li>
+              <li>B cambia el orden de la resta y representa <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>−</mo><mn>10</mn></mrow></math>.</li>
+              <li>C indica multiplicar por 4, que sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mo>(</mo><mn>10</mn><mo>−</mo><mn>3</mn><mo>)</mo></mrow><mo>×</mo><mn>4</mn></mrow></math>, no elevar a 4.</li>
               <li>D cambia tanto el orden como las operaciones: primero multiplica y después resta.</li>
             </ul>
           </li>

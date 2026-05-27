@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q1_v6" title="Q1_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q1_v6" title="Q1_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,30 +14,30 @@
   <qti-item-body>
     <p>
       Se considera la siguiente expresión:
-      <m:math>
-        <m:mrow>
-          <m:mn>6</m:mn>
-          <m:mo>-</m:mo>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mrow>
-              <m:mo>-</m:mo>
-              <m:mn>3</m:mn>
-            </m:mrow>
-            <m:mo>)</m:mo>
-          </m:mrow>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mrow>
-              <m:mo>-</m:mo>
-              <m:mn>2</m:mn>
-              <m:mo>-</m:mo>
-              <m:mn>5</m:mn>
-            </m:mrow>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>6</mn>
+          <mo>-</mo>
+          <mrow>
+            <mo>(</mo>
+            <mrow>
+              <mo>-</mo>
+              <mn>3</mn>
+            </mrow>
+            <mo>)</mo>
+          </mrow>
+          <mrow>
+            <mo>(</mo>
+            <mrow>
+              <mo>-</mo>
+              <mn>2</mn>
+              <mo>-</mo>
+              <mn>5</mn>
+            </mrow>
+            <mo>)</mo>
+          </mrow>
+        </mrow>
+      </math>.
       
       
       ¿Cuál de las siguientes afirmaciones describe correctamente cómo se obtiene el resultado de esta expresión?
@@ -70,101 +70,101 @@
           <li>
             <p><strong>Paso 1: Identificar la expresión</strong></p>
             <p>La expresión es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>6</m:mn>
-                <m:mo>-</m:mo>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mrow>
-                    <m:mo>-</m:mo>
-                    <m:mn>3</m:mn>
-                  </m:mrow>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mrow>
-                    <m:mo>-</m:mo>
-                    <m:mn>2</m:mn>
-                    <m:mo>-</m:mo>
-                    <m:mn>5</m:mn>
-                  </m:mrow>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>6</mn>
+                <mo>-</mo>
+                <mrow>
+                  <mo>(</mo>
+                  <mrow>
+                    <mo>-</mo>
+                    <mn>3</mn>
+                  </mrow>
+                  <mo>)</mo>
+                </mrow>
+                <mrow>
+                  <mo>(</mo>
+                  <mrow>
+                    <mo>-</mo>
+                    <mn>2</mn>
+                    <mo>-</mo>
+                    <mn>5</mn>
+                  </mrow>
+                  <mo>)</mo>
+                </mrow>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 2: Resolver el segundo paréntesis</strong></p>
             <p>Se calcula:</p>
-            <m:math>
-              <m:mrow>
-                <m:mo>-</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>-</m:mo>
-                <m:mn>5</m:mn>
-                <m:mo>=</m:mo>
-                <m:mo>-</m:mo>
-                <m:mn>7</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mo>-</mo>
+                <mn>2</mn>
+                <mo>-</mo>
+                <mn>5</mn>
+                <mo>=</mo>
+                <mo>-</mo>
+                <mn>7</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 3: Multiplicar los dos factores</strong></p>
             <p>Ahora la expresión queda:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>6</m:mn>
-                <m:mo>-</m:mo>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mo>-</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mo>-</m:mo>
-                  <m:mn>7</m:mn>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>6</mn>
+                <mo>-</mo>
+                <mrow>
+                  <mo>(</mo>
+                  <mo>-</mo>
+                  <mn>3</mn>
+                  <mo>)</mo>
+                </mrow>
+                <mrow>
+                  <mo>(</mo>
+                  <mo>-</mo>
+                  <mn>7</mn>
+                  <mo>)</mo>
+                </mrow>
+              </mrow>
+            </math>
             <p>El producto es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mo>-</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mo>-</m:mo>
-                  <m:mn>7</m:mn>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-                <m:mo>=</m:mo>
-                <m:mn>21</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mrow>
+                  <mo>(</mo>
+                  <mo>-</mo>
+                  <mn>3</mn>
+                  <mo>)</mo>
+                </mrow>
+                <mrow>
+                  <mo>(</mo>
+                  <mo>-</mo>
+                  <mn>7</mn>
+                  <mo>)</mo>
+                </mrow>
+                <mo>=</mo>
+                <mn>21</mn>
+              </mrow>
+            </math>
             <p>Esto ocurre porque el producto de dos números negativos es positivo.</p>
           </li>
           <li>
             <p><strong>Paso 4: Restar el resultado del producto a 6</strong></p>
             <p>La expresión queda:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>6</m:mn>
-                <m:mo>-</m:mo>
-                <m:mn>21</m:mn>
-                <m:mo>=</m:mo>
-                <m:mo>-</m:mo>
-                <m:mn>15</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>6</mn>
+                <mo>-</mo>
+                <mn>21</mn>
+                <mo>=</mo>
+                <mo>-</mo>
+                <mn>15</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q61_v5" title="Q61_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q61_v5" title="Q61_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceD</qti-value>
@@ -7,7 +7,7 @@
   <qti-outcome-declaration identifier="FEEDBACK" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
-    <p>En el siguiente diagrama de tallo y hojas se representan <m:math><m:mn>11</m:mn></m:math> resultados de un experimento:</p>
+    <p>En el siguiente diagrama de tallo y hojas se representan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11</mn></math> resultados de un experimento:</p>
     <p>
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q61-Q61_v5-img0.png" alt="[Diagrama de tallo y hojas horizontal titulado 'Datos'. A la izquierda se indica 'Tallo (decenas)' y a la derecha 'Hojas (unidades)'. Se muestran cinco filas ordenadas de menor a mayor:   Tallo 0 | Hojas 9   Tallo 1 | Hojas 0 0 1 1 2   Tallo 2 | Hojas 5   Tallo 3 | Hojas 0 2 5   Tallo 4 | Hojas 0   Cada número de datos se forma uniendo el tallo (decenas) con la hoja (unidades). Por lo tanto, el conjunto de datos representado es: 9, 10, 10, 11, 11, 12, 25, 30, 32, 35 y 40.]" />
     </p>
@@ -41,35 +41,35 @@
           <li>
             <p><strong>Paso 1: Escribir los datos en orden</strong></p>
             <p>Del diagrama de tallo y hojas se obtiene el conjunto:</p>
-            <p><m:math><m:mrow><m:mn>9</m:mn><m:mo>,</m:mo><m:mn>10</m:mn><m:mo>,</m:mo><m:mn>10</m:mn><m:mo>,</m:mo><m:mn>11</m:mn><m:mo>,</m:mo><m:mn>11</m:mn><m:mo>,</m:mo><m:mn>12</m:mn><m:mo>,</m:mo><m:mn>25</m:mn><m:mo>,</m:mo><m:mn>30</m:mn><m:mo>,</m:mo><m:mn>32</m:mn><m:mo>,</m:mo><m:mn>35</m:mn><m:mo>,</m:mo><m:mn>40</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>,</mo><mn>10</mn><mo>,</mo><mn>10</mn><mo>,</mo><mn>11</mn><mo>,</mo><mn>11</mn><mo>,</mo><mn>12</mn><mo>,</mo><mn>25</mn><mo>,</mo><mn>30</mn><mo>,</mo><mn>32</mn><mo>,</mo><mn>35</mn><mo>,</mo><mn>40</mn></mrow></math></p>
             <p>Ya están ordenados de menor a mayor.</p>
           </li>
           <li>
             <p><strong>Paso 2: Hallar la mediana</strong></p>
-            <p>Como hay <m:math><m:mn>11</m:mn></m:math> datos, la mediana es el dato que ocupa la posición central:</p>
-            <p><m:math><m:mrow><m:mfrac><m:mrow><m:mn>11</m:mn><m:mo>+</m:mo><m:mn>1</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math></p>
-            <p>El 6.º dato es <m:math><m:mn>12</m:mn></m:math>. Entonces, la mediana es <m:math><m:mn>12</m:mn></m:math>.</p>
+            <p>Como hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11</mn></math> datos, la mediana es el dato que ocupa la posición central:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>11</mn><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>6</mn></mrow></math></p>
+            <p>El 6.º dato es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math>. Entonces, la mediana es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Hallar el primer cuartil</strong></p>
             <p>La mitad inferior, sin incluir la mediana, es:</p>
-            <p><m:math><m:mrow><m:mn>9</m:mn><m:mo>,</m:mo><m:mn>10</m:mn><m:mo>,</m:mo><m:mn>10</m:mn><m:mo>,</m:mo><m:mn>11</m:mn><m:mo>,</m:mo><m:mn>11</m:mn></m:mrow></m:math></p>
-            <p>El valor central de esos cinco datos es el 3.º, que es <m:math><m:mn>10</m:mn></m:math>. Por lo tanto, <m:math><m:mrow><m:mi>Q</m:mi><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>,</mo><mn>10</mn><mo>,</mo><mn>10</mn><mo>,</mo><mn>11</mn><mo>,</mo><mn>11</mn></mrow></math></p>
+            <p>El valor central de esos cinco datos es el 3.º, que es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math>. Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Q</mi><mn>1</mn><mo>=</mo><mn>10</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Hallar el tercer cuartil</strong></p>
             <p>La mitad superior, sin incluir la mediana, es:</p>
-            <p><m:math><m:mrow><m:mn>25</m:mn><m:mo>,</m:mo><m:mn>30</m:mn><m:mo>,</m:mo><m:mn>32</m:mn><m:mo>,</m:mo><m:mn>35</m:mn><m:mo>,</m:mo><m:mn>40</m:mn></m:mrow></m:math></p>
-            <p>El valor central de esos cinco datos es el 3.º, que es <m:math><m:mn>32</m:mn></m:math>. Por lo tanto, <m:math><m:mrow><m:mi>Q</m:mi><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>32</m:mn></m:mrow></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>25</mn><mo>,</mo><mn>30</mn><mo>,</mo><mn>32</mn><mo>,</mo><mn>35</mn><mo>,</mo><mn>40</mn></mrow></math></p>
+            <p>El valor central de esos cinco datos es el 3.º, que es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>32</mn></math>. Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Q</mi><mn>3</mn><mo>=</mo><mn>32</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 5: Formar el resumen de cinco números</strong></p>
             <p>Se obtiene:</p>
-            <p><m:math><m:mrow><m:mi>mínimo</m:mi><m:mo>=</m:mo><m:mn>9</m:mn><m:mo>,</m:mo><m:mi>Q</m:mi><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>,</m:mo><m:mi>mediana</m:mi><m:mo>=</m:mo><m:mn>12</m:mn><m:mo>,</m:mo><m:mi>Q</m:mi><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>32</m:mn><m:mo>,</m:mo><m:mi>máximo</m:mi><m:mo>=</m:mo><m:mn>40</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>mínimo</mi><mo>=</mo><mn>9</mn><mo>,</mo><mi>Q</mi><mn>1</mn><mo>=</mo><mn>10</mn><mo>,</mo><mi>mediana</mi><mo>=</mo><mn>12</mn><mo>,</mo><mi>Q</mi><mn>3</mn><mo>=</mo><mn>32</mn><mo>,</mo><mi>máximo</mi><mo>=</mo><mn>40</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El diagrama de caja correcto es el que muestra mínimo <m:math><m:mn>9</m:mn></m:math>, <m:math><m:mrow><m:mi>Q</m:mi><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math>, mediana <m:math><m:mn>12</m:mn></m:math>, <m:math><m:mrow><m:mi>Q</m:mi><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>32</m:mn></m:mrow></m:math> y máximo <m:math><m:mn>40</m:mn></m:math>. Esa corresponde a la <strong>alternativa D</strong>.</p>
+            <p>El diagrama de caja correcto es el que muestra mínimo <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Q</mi><mn>1</mn><mo>=</mo><mn>10</mn></mrow></math>, mediana <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Q</mi><mn>3</mn><mo>=</mo><mn>32</mn></mrow></math> y máximo <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn></math>. Esa corresponde a la <strong>alternativa D</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q50_v2" title="Q50_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q50_v2" title="Q50_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -15,13 +15,13 @@
     <p>En el plano cartesiano de la figura adjunta se dibujan dos flechas que parten del origen.</p>
     <p>
       La flecha negra apunta hacia el Noreste, llegando aproximadamente al punto
-      <m:math>
-        <m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo>
+      </math>,
       y la flecha gris apunta hacia el Noroeste, llegando aproximadamente al punto
-      <m:math>
-        <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mo>(</mo><mo>-</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo>
+      </math>.
       Se sabe que la flecha gris se obtuvo mediante una reflexión de la flecha negra.
       ¿Respecto de cuál de las siguientes rectas o ejes se aplicó esta reflexión?
     </p>
@@ -30,20 +30,20 @@
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
-      <qti-simple-choice identifier="ChoiceA">Una reflexión con respecto al eje X.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Reflejar un punto respecto del eje X cambia el signo de la coordenada <m:math><m:mi>y</m:mi></m:math> y mantiene la coordenada <m:math><m:mi>x</m:mi></m:math>. Así, <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math> se transforma en <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>, que no coincide con <m:math><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">Una reflexión con respecto al eje X.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Reflejar un punto respecto del eje X cambia el signo de la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> y mantiene la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>. Así, <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></math> se transforma en <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>3</mn><mo>)</mo></math>, que no coincide con <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mo>-</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></math>.</qti-feedback-inline></qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">Una reflexión con respecto a la recta
-        <m:math>
-          <m:mi>y</m:mi><m:mo>=</m:mo><m:mi>x</m:mi>
-        </m:math>.
-      <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Reflejar respecto de la recta <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mi>x</m:mi></m:math> intercambia las coordenadas. Entonces <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math> queda igual, porque al intercambiar se obtiene nuevamente <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>. Eso no produce el punto <m:math><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">Una reflexión con respecto al eje Y.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Reflejar un punto respecto del eje Y cambia el signo de la coordenada <m:math><m:mi>x</m:mi></m:math> y mantiene la coordenada <m:math><m:mi>y</m:mi></m:math>. Por eso, <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math> se transforma en <m:math><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>, exactamente el punto donde termina la flecha gris.</qti-feedback-inline></qti-simple-choice>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>y</mi><mo>=</mo><mi>x</mi>
+        </math>.
+      <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Reflejar respecto de la recta <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mi>x</mi></math> intercambia las coordenadas. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></math> queda igual, porque al intercambiar se obtiene nuevamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></math>. Eso no produce el punto <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mo>-</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">Una reflexión con respecto al eje Y.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Reflejar un punto respecto del eje Y cambia el signo de la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> y mantiene la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math>. Por eso, <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></math> se transforma en <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mo>-</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></math>, exactamente el punto donde termina la flecha gris.</qti-feedback-inline></qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">Una reflexión con respecto a la recta
-        <m:math>
-          <m:mi>y</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mi>x</m:mi>
-        </m:math>.
-      <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Reflejar respecto de la recta <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mi>x</m:mi></m:math> transforma <m:math><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo></m:math> en <m:math><m:mo>(</m:mo><m:mo>-</m:mo><m:mi>y</m:mi><m:mo>,</m:mo><m:mo>-</m:mo><m:mi>x</m:mi><m:mo>)</m:mo></m:math>. Entonces <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math> se transforma en <m:math><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>, que no coincide con <m:math><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>.</qti-feedback-inline></qti-simple-choice>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>y</mi><mo>=</mo><mo>-</mo><mi>x</mi>
+        </math>.
+      <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Reflejar respecto de la recta <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mo>-</mo><mi>x</mi></math> transforma <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></math> en <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mo>-</mo><mi>y</mi><mo>,</mo><mo>-</mo><mi>x</mi><mo>)</mo></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></math> se transforma en <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mo>-</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>3</mn><mo>)</mo></math>, que no coincide con <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mo>-</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></math>.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -51,23 +51,23 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar el punto inicial y su imagen</strong></p>
-            <p>La flecha negra termina en el punto <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math> y la flecha gris termina en el punto <m:math><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>.</p>
+            <p>La flecha negra termina en el punto <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></math> y la flecha gris termina en el punto <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mo>-</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Comparar las coordenadas</strong></p>
-            <p>La coordenada <m:math><m:mi>y</m:mi></m:math> se mantiene igual: <m:math><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:math>.</p>
-            <p>La coordenada <m:math><m:mi>x</m:mi></m:math> cambia de signo: <m:math><m:mn>3</m:mn></m:math> pasa a <m:math><m:mo>-</m:mo><m:mn>3</m:mn></m:math>.</p>
+            <p>La coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> se mantiene igual: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn><mo>=</mo><mn>3</mn></math>.</p>
+            <p>La coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> cambia de signo: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> pasa a <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>-</mo><mn>3</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Relacionar ese cambio con una reflexión conocida</strong></p>
-            <p>La reflexión respecto del eje Y transforma cualquier punto <m:math><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo></m:math> en <m:math><m:mo>(</m:mo><m:mo>-</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo></m:math>.</p>
-            <p>Aplicando esa regla al punto <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>, se obtiene <m:math><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>.</p>
+            <p>La reflexión respecto del eje Y transforma cualquier punto <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></math> en <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mo>-</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></math>.</p>
+            <p>Aplicando esa regla al punto <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></math>, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mo>-</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar que las otras opciones no coinciden</strong></p>
-            <p>Respecto del eje X: <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math> pasa a <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>.</p>
-            <p>Respecto de la recta <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mi>x</m:mi></m:math>: <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math> queda en <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>.</p>
-            <p>Respecto de la recta <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mi>x</m:mi></m:math>: <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math> pasa a <m:math><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>.</p>
+            <p>Respecto del eje X: <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></math> pasa a <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>3</mn><mo>)</mo></math>.</p>
+            <p>Respecto de la recta <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mi>x</mi></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></math> queda en <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></math>.</p>
+            <p>Respecto de la recta <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mo>-</mo><mi>x</mi></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></math> pasa a <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mo>-</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>3</mn><mo>)</mo></math>.</p>
             <p>Ninguna de esas transformaciones produce el punto final de la flecha gris.</p>
           </li>
           <li>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v6" title="Q7_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v6" title="Q7_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -10,28 +10,28 @@
     <p>En un estuche hay 12 lápices. La persona hace lo siguiente:</p>
     <ul>
       <li>Separa 
-        <m:math>
-          <m:mfrac>
-            <m:mn>1</m:mn>
-            <m:mn>2</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>1</mn>
+            <mn>2</mn>
+          </mfrac>
+        </math>
         del total de lápices para una caja distinta.</li>
       <li>De los lápices que quedan en el estuche, presta 
-        <m:math>
-          <m:mfrac>
-            <m:mn>1</m:mn>
-            <m:mn>3</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>1</mn>
+            <mn>3</mn>
+          </mfrac>
+        </math>
         a un compañero.</li>
       <li>De los lápices que aún quedan en el estuche, guarda 
-        <m:math>
-          <m:mfrac>
-            <m:mn>1</m:mn>
-            <m:mn>4</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>1</mn>
+            <mn>4</mn>
+          </mfrac>
+        </math>
         en su escritorio (ya no están en el estuche).</li>
       <li>Al final, dos de los lápices que quedan en el estuche se rompen y se botan.</li>
     </ul>
@@ -44,21 +44,21 @@
       
       <qti-simple-choice identifier="ChoiceA">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v6-img1.png" alt="Estuche abierto similar al del enunciado, con todas las cavidades vacías y ningún lápiz visible, representando 0 lápices en el estuche." />
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al calcular paso a paso se obtiene: <m:math><m:mrow><m:mn>12</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math> lápices se separan y quedan <m:math><m:mrow><m:mn>12</m:mn><m:mo>−</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>. Luego se presta <m:math><m:mrow><m:mn>6</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>2</m:mn></m:mrow></m:math> y quedan <m:math><m:mrow><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math>. Después guarda <m:math><m:mrow><m:mn>4</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math> y quedan <m:math><m:mrow><m:mn>4</m:mn><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math>. Finalmente se botan 2 y queda <m:math><m:mrow><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>. No quedan 0 lápices.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al calcular paso a paso se obtiene: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>×</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>=</mo><mn>6</mn></mrow></math> lápices se separan y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>6</mn></mrow></math>. Luego se presta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>×</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mn>2</mn></mrow></math> y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow></math>. Después guarda <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>×</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mn>1</mn></mrow></math> y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>3</mn></mrow></math>. Finalmente se botan 2 y queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>1</mn></mrow></math>. No quedan 0 lápices.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v6-img2.png" alt="Estuche abierto similar al del enunciado, con un solo lápiz en buen estado ubicado en el extremo izquierdo y el resto de las cavidades vacías, representando 1 lápiz en el estuche." />
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La cantidad final es 1. Primero se separa la mitad de 12: <m:math><m:mrow><m:mn>12</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>, por lo que quedan <m:math><m:mrow><m:mn>12</m:mn><m:mo>−</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>. Luego presta un tercio de 6: <m:math><m:mrow><m:mn>6</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>2</m:mn></m:mrow></m:math>, y quedan <m:math><m:mrow><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math>. Después guarda un cuarto de 4: <m:math><m:mrow><m:mn>4</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>, y quedan <m:math><m:mrow><m:mn>4</m:mn><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math>. Finalmente se botan 2 y queda <m:math><m:mrow><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math> lápiz en buen estado.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La cantidad final es 1. Primero se separa la mitad de 12: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>×</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>=</mo><mn>6</mn></mrow></math>, por lo que quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>6</mn></mrow></math>. Luego presta un tercio de 6: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>×</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mn>2</mn></mrow></math>, y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow></math>. Después guarda un cuarto de 4: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>×</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mn>1</mn></mrow></math>, y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>3</mn></mrow></math>. Finalmente se botan 2 y queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>1</mn></mrow></math> lápiz en buen estado.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v6-img0.png" alt="Estuche abierto similar al del enunciado, con dos lápices en buen estado contiguos en el lado izquierdo y el resto de las cavidades vacías, representando 2 lápices en el estuche." />
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Antes del último paso quedan 3 lápices, porque después de separar, prestar y guardar se obtiene: <m:math><m:mrow><m:mn>12</m:mn><m:mo>−</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>, luego <m:math><m:mrow><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math>, y después <m:math><m:mrow><m:mn>4</m:mn><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math>. Pero el enunciado agrega un último paso: se rompen y se botan 2 de esos 3. Entonces queda <m:math><m:mrow><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>. No quedan 2 lápices.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Antes del último paso quedan 3 lápices, porque después de separar, prestar y guardar se obtiene: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>6</mn></mrow></math>, luego <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow></math>, y después <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>3</mn></mrow></math>. Pero el enunciado agrega un último paso: se rompen y se botan 2 de esos 3. Entonces queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>1</mn></mrow></math>. No quedan 2 lápices.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v6-img4.png" alt="Estuche abierto similar al del enunciado, con tres lápices contiguos en el lado izquierdo y el resto de las cavidades vacías, representando 3 lápices en el estuche." />
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La cantidad 3 aparece antes del último paso, no al final. En efecto, después de separar la mitad de 12 quedan 6; luego al prestar un tercio de 6 quedan 4; después al guardar un cuarto de 4 quedan 3. Eso se resume en: <m:math><m:mrow><m:mn>12</m:mn><m:mo>−</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>, <m:math><m:mrow><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math>, <m:math><m:mrow><m:mn>4</m:mn><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math>. Pero aún falta que 2 se rompen y se botan, por lo que queda <m:math><m:mrow><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>. No quedan 3 lápices en buen estado.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La cantidad 3 aparece antes del último paso, no al final. En efecto, después de separar la mitad de 12 quedan 6; luego al prestar un tercio de 6 quedan 4; después al guardar un cuarto de 4 quedan 3. Eso se resume en: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>6</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>3</mn></mrow></math>. Pero aún falta que 2 se rompen y se botan, por lo que queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>1</mn></mrow></math>. No quedan 3 lápices en buen estado.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -69,31 +69,31 @@
             <p><strong>Paso 1: Separar la mitad del total</strong></p>
             <p>Al comienzo hay 12 lápices.</p>
             <p>La mitad de 12 es:</p>
-            <p><m:math><m:mrow><m:mn>12</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>×</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>=</mo><mn>6</mn></mrow></math></p>
             <p>Esos 6 lápices se van a otra caja, así que en el estuche quedan:</p>
-            <p><m:math><m:mrow><m:mn>12</m:mn><m:mo>−</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>6</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 2: Prestar un tercio de los que quedan</strong></p>
             <p>Ahora hay 6 lápices en el estuche.</p>
             <p>Un tercio de 6 es:</p>
-            <p><m:math><m:mrow><m:mn>6</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>2</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>×</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mn>2</mn></mrow></math></p>
             <p>Esos 2 lápices se prestan, así que quedan:</p>
-            <p><m:math><m:mrow><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Guardar un cuarto de los que quedan en el escritorio</strong></p>
             <p>Ahora hay 4 lápices en el estuche.</p>
             <p>Un cuarto de 4 es:</p>
-            <p><m:math><m:mrow><m:mn>4</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>×</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mn>1</mn></mrow></math></p>
             <p>Ese lápiz se guarda en el escritorio, así que en el estuche quedan:</p>
-            <p><m:math><m:mrow><m:mn>4</m:mn><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>3</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Botar los lápices que se rompen</strong></p>
             <p>Al final, de los 3 lápices que quedan en el estuche, 2 se rompen y se botan.</p>
             <p>Entonces queda:</p>
-            <p><m:math><m:mrow><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>1</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

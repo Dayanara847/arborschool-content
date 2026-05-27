@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q30_v3" title="Q30_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q30_v3" title="Q30_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,25 +8,25 @@
   <qti-item-body>
     <p>
       Para cierta marca de alimentos, la cantidad diaria 
-      <m:math>
-        <m:mi>p</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>p</mi>
+      </math>
       de gramos de comida que debe comer un perro adulto se modela mediante la expresión 
-      <m:math>
-        <m:mi>p</m:mi>
-        <m:mo>=</m:mo>
-        <m:mn>30</m:mn>
-        <m:mo>⋅</m:mo>
-        <m:mi>m</m:mi>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>p</mi>
+        <mo>=</mo>
+        <mn>30</mn>
+        <mo>⋅</mo>
+        <mi>m</mi>
+      </math>,
       donde 
-      <m:math>
-        <m:mi>m</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>m</mi>
+      </math>
       es la masa del perro, en kilogramos. En este modelo, el número 
-      <m:math>
-        <m:mn>30</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>30</mn>
+      </math>
       es una constante.
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q48_v9" title="Q48_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q48_v9" title="Q48_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -9,20 +9,20 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En una academia se indica que 4 sesiones de repaso equivalen a 10 horas de estudio.</p>
     <p>Para calcular cuántas horas de estudio T se completan al asistir a x sesiones, se puede utilizar la fórmula 
-      <m:math>
-        <m:mrow>
-          <m:mi>T</m:mi>
-          <m:mo>=</m:mo>
-          <m:mfrac>
-            <m:mrow>
-              <m:mn>10</m:mn>
-              <m:mo>⋅</m:mo>
-              <m:mi>x</m:mi>
-            </m:mrow>
-            <m:mn>4</m:mn>
-          </m:mfrac>
-        </m:mrow>
-      </m:math>, donde x representa la cantidad de sesiones asistidas.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mi>T</mi>
+          <mo>=</mo>
+          <mfrac>
+            <mrow>
+              <mn>10</mn>
+              <mo>⋅</mo>
+              <mi>x</mi>
+            </mrow>
+            <mn>4</mn>
+          </mfrac>
+        </mrow>
+      </math>, donde x representa la cantidad de sesiones asistidas.</p>
     <p>Un estudiante asiste a varias sesiones de repaso y, además, realiza 3 horas fijas de estudio individual, logrando en total 13,5 horas de estudio. Intenta usar la fórmula anterior y resuelve así:<br />
       (1) Escribe la ecuación: (10x/4) + 3 = 13,5.<br />
       (2) Para «eliminar el 4», dice que multiplica ambos lados por 4 y anota: 10x + 3 = 54.<br />
@@ -46,39 +46,39 @@
             <p><strong>Paso 1: Plantear correctamente la ecuación</strong></p>
             <p>La fórmula dada para las horas de estudio por asistir a <em>x</em> sesiones es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>T</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>10</m:mn>
-                      <m:mo>⋅</m:mo>
-                      <m:mi>x</m:mi>
-                    </m:mrow>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>T</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mn>10</mn>
+                      <mo>⋅</mo>
+                      <mi>x</mi>
+                    </mrow>
+                    <mn>4</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Como además realiza 3 horas fijas de estudio individual y el total es 13,5 horas, la ecuación correcta es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>10</m:mn>
-                      <m:mo>⋅</m:mo>
-                      <m:mi>x</m:mi>
-                    </m:mrow>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                  <m:mo>+</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>13,5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mrow>
+                      <mn>10</mn>
+                      <mo>⋅</mo>
+                      <mi>x</mi>
+                    </mrow>
+                    <mn>4</mn>
+                  </mfrac>
+                  <mo>+</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mn>13,5</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, el paso (1) está bien planteado.</p>
           </li>
@@ -86,43 +86,43 @@
             <p><strong>Paso 2: Multiplicar correctamente ambos lados por 4</strong></p>
             <p>Si se quiere eliminar el denominador, se debe multiplicar <strong>cada término de ambos lados</strong> por 4:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>4</m:mn>
-                  <m:mo>⋅</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mfrac>
-                      <m:mrow>
-                        <m:mn>10</m:mn>
-                        <m:mo>⋅</m:mo>
-                        <m:mi>x</m:mi>
-                      </m:mrow>
-                      <m:mn>4</m:mn>
-                    </m:mfrac>
-                    <m:mo>+</m:mo>
-                    <m:mn>3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>⋅</m:mo>
-                  <m:mn>13,5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4</mn>
+                  <mo>⋅</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mfrac>
+                      <mrow>
+                        <mn>10</mn>
+                        <mo>⋅</mo>
+                        <mi>x</mi>
+                      </mrow>
+                      <mn>4</mn>
+                    </mfrac>
+                    <mo>+</mo>
+                    <mn>3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <mn>4</mn>
+                  <mo>⋅</mo>
+                  <mn>13,5</mn>
+                </mrow>
+              </math>
             </p>
             <p>Esto da:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>10</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>12</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>54</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>10</mn>
+                  <mi>x</mi>
+                  <mo>+</mo>
+                  <mn>12</mn>
+                  <mo>=</mo>
+                  <mn>54</mn>
+                </mrow>
+              </math>
             </p>
             <p>Aquí está el principal error conceptual del estudiante: escribió <strong>10x + 3 = 54</strong>, pero el término 3 también debía multiplicarse por 4, por lo que debía quedar 12.</p>
           </li>
@@ -130,79 +130,79 @@
             <p><strong>Paso 3: Resolver la ecuación correcta</strong></p>
             <p>Desde</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>10</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>12</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>54</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>10</mn>
+                  <mi>x</mi>
+                  <mo>+</mo>
+                  <mn>12</mn>
+                  <mo>=</mo>
+                  <mn>54</mn>
+                </mrow>
+              </math>
             </p>
             <p>restamos 12 en ambos lados:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>10</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>54</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>12</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>42</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>10</mn>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mn>54</mn>
+                  <mo>−</mo>
+                  <mn>12</mn>
+                  <mo>=</mo>
+                  <mn>42</mn>
+                </mrow>
+              </math>
             </p>
             <p>Ahora dividimos por 10:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>42</m:mn>
-                    <m:mn>10</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>4,2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>42</mn>
+                    <mn>10</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>4,2</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar el resultado</strong></p>
-            <p>Reemplazamos <m:math><m:mi>x</m:mi></m:math> por <m:math><m:mn>4,2</m:mn></m:math> en la ecuación original:</p>
+            <p>Reemplazamos <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4,2</mn></math> en la ecuación original:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>10</m:mn>
-                      <m:mo>⋅</m:mo>
-                      <m:mn>4,2</m:mn>
-                    </m:mrow>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                  <m:mo>+</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>42</m:mn>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                  <m:mo>+</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>10,5</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>13,5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mrow>
+                      <mn>10</mn>
+                      <mo>⋅</mo>
+                      <mn>4,2</mn>
+                    </mrow>
+                    <mn>4</mn>
+                  </mfrac>
+                  <mo>+</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>42</mn>
+                    <mn>4</mn>
+                  </mfrac>
+                  <mo>+</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mn>10,5</mn>
+                  <mo>+</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mn>13,5</mn>
+                </mrow>
+              </math>
             </p>
             <p>La verificación funciona.</p>
           </li>

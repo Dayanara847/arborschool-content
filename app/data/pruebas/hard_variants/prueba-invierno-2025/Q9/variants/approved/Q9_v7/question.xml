@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q9_v7" title="Q9_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q9_v7" title="Q9_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -16,51 +16,51 @@
       
       <qti-simple-choice identifier="ChoiceA">
         <p>
-          <m:math>
-            <m:mn>0,75</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>1400</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>1,5</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>900</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>0,5</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>1100</m:mn>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>0,75</mn><mo>·</mo><mo>$</mo><mn>1400</mn>
+            <mo>+</mo>
+            <mn>1,5</mn><mo>·</mo><mo>$</mo><mn>900</mn>
+            <mo>+</mo>
+            <mn>0,5</mn><mo>·</mo><mo>$</mo><mn>1100</mn>
+          </math>
         </p>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión asigna precios que no corresponden a los jugos indicados: multiplica 0,75 por 1400 y 1,5 por 900. Al calcular, da 0,75 × 1400 + 1,5 × 900 + 0,5 × 1100 = 1050 + 1350 + 550 = 2950, pero para representar el problema debe aparecer 0,75 × 900 para naranja, 1,5 × 1400 para manzana y 0,5 × 1100 para piña.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         <p>
-          <m:math>
-            <m:mn>0,75</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>900</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>1,5</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>1400</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>0,5</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>1100</m:mn>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>0,75</mn><mo>·</mo><mo>$</mo><mn>900</mn>
+            <mo>+</mo>
+            <mn>1,5</mn><mo>·</mo><mo>$</mo><mn>1400</mn>
+            <mo>+</mo>
+            <mn>0,5</mn><mo>·</mo><mo>$</mo><mn>1100</mn>
+          </math>
         </p>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta expresión usa cada cantidad con su precio por litro correspondiente: naranja 0,75 × 900 = 675, manzana 1,5 × 1400 = 2100 y piña 0,5 × 1100 = 550. Entonces el monto total es 675 + 2100 + 550 = 3325.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         <p>
-          <m:math>
-            <m:mn>2,75</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>900</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>1,2</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>1400</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>0,2</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>1100</m:mn>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>2,75</mn><mo>·</mo><mo>$</mo><mn>900</mn>
+            <mo>+</mo>
+            <mn>1,2</mn><mo>·</mo><mo>$</mo><mn>1400</mn>
+            <mo>+</mo>
+            <mn>0,2</mn><mo>·</mo><mo>$</mo><mn>1100</mn>
+          </math>
         </p>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Las cantidades de esta expresión no coinciden con el enunciado. El problema indica 0,75 litros de naranja, 1,5 litros de manzana y 0,5 litros de piña, no 2,75, 1,2 y 0,2. Además, al sumar esas cantidades se obtiene 2,75 + 1,2 + 0,2 = 4,15 litros, que es distinto de 0,75 + 1,5 + 0,5 = 2,75 litros.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         <p>
-          <m:math>
-            <m:mn>2,75</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>900</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>1,5</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>1400</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>0,5</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>1100</m:mn>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>2,75</mn><mo>·</mo><mo>$</mo><mn>900</mn>
+            <mo>+</mo>
+            <mn>1,5</mn><mo>·</mo><mo>$</mo><mn>1400</mn>
+            <mo>+</mo>
+            <mn>0,5</mn><mo>·</mo><mo>$</mo><mn>1100</mn>
+          </math>
         </p>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. En esta expresión aparece 2,75 × 900 para el jugo de naranja, pero el enunciado indica solo 0,75 litros de naranja. El valor 2,75 corresponde a la suma total de litros 0,75 + 1,5 + 0,5, no a la cantidad de naranja. Por eso no representa correctamente el monto total pagado por cada jugo por separado.</qti-feedback-inline>
       </qti-simple-choice>
@@ -72,56 +72,56 @@
           <li>
             <p><strong>Paso 1: Identificar la cantidad de cada jugo</strong></p>
             <p>Del enunciado se obtiene:</p>
-            <p>Naranja: <m:math><m:mn>0,75</m:mn></m:math> litros.</p>
-            <p>Manzana: <m:math><m:mn>1,5</m:mn></m:math> litros.</p>
-            <p>Piña: <m:math><m:mn>0,5</m:mn></m:math> litros.</p>
+            <p>Naranja: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,75</mn></math> litros.</p>
+            <p>Manzana: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,5</mn></math> litros.</p>
+            <p>Piña: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,5</mn></math> litros.</p>
           </li>
           <li>
             <p><strong>Paso 2: Identificar el precio por litro de cada jugo</strong></p>
             <p>Según el listado de precios:</p>
-            <p>Naranja: <m:math><m:mo>$</m:mo><m:mn>900</m:mn></m:math> por litro.</p>
-            <p>Manzana: <m:math><m:mo>$</m:mo><m:mn>1400</m:mn></m:math> por litro.</p>
-            <p>Piña: <m:math><m:mo>$</m:mo><m:mn>1100</m:mn></m:math> por litro.</p>
+            <p>Naranja: <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>$</mo><mn>900</mn></math> por litro.</p>
+            <p>Manzana: <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>$</mo><mn>1400</mn></math> por litro.</p>
+            <p>Piña: <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>$</mo><mn>1100</mn></math> por litro.</p>
           </li>
           <li>
             <p><strong>Paso 3: Escribir el costo de cada jugo</strong></p>
             <p>El costo se obtiene multiplicando cantidad por precio por litro.</p>
             <p>Naranja:
-              <m:math>
-                <m:mn>0,75</m:mn><m:mo>·</m:mo><m:mn>900</m:mn><m:mo>=</m:mo><m:mn>675</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>0,75</mn><mo>·</mo><mn>900</mn><mo>=</mo><mn>675</mn>
+              </math>
             </p>
             <p>Manzana:
-              <m:math>
-                <m:mn>1,5</m:mn><m:mo>·</m:mo><m:mn>1400</m:mn><m:mo>=</m:mo><m:mn>2100</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>1,5</mn><mo>·</mo><mn>1400</mn><mo>=</mo><mn>2100</mn>
+              </math>
             </p>
             <p>Piña:
-              <m:math>
-                <m:mn>0,5</m:mn><m:mo>·</m:mo><m:mn>1100</m:mn><m:mo>=</m:mo><m:mn>550</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>0,5</mn><mo>·</mo><mn>1100</mn><mo>=</mo><mn>550</mn>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Sumar los tres costos</strong></p>
             <p>
-              <m:math>
-                <m:mn>675</m:mn><m:mo>+</m:mo><m:mn>2100</m:mn><m:mo>+</m:mo><m:mn>550</m:mn><m:mo>=</m:mo><m:mn>3325</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>675</mn><mo>+</mo><mn>2100</mn><mo>+</mo><mn>550</mn><mo>=</mo><mn>3325</mn>
+              </math>
             </p>
-            <p>Entonces, el monto total pagado es <m:math><m:mo>$</m:mo><m:mn>3325</m:mn></m:math>.</p>
+            <p>Entonces, el monto total pagado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>$</mo><mn>3325</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 5: Comparar con las alternativas</strong></p>
             <p>La expresión que representa correctamente ese cálculo es:</p>
             <p>
-              <m:math>
-                <m:mn>0,75</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>900</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>1,5</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>1400</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>0,5</m:mn><m:mo>·</m:mo><m:mo>$</m:mo><m:mn>1100</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>0,75</mn><mo>·</mo><mo>$</mo><mn>900</mn>
+                <mo>+</mo>
+                <mn>1,5</mn><mo>·</mo><mo>$</mo><mn>1400</mn>
+                <mo>+</mo>
+                <mn>0,5</mn><mo>·</mo><mo>$</mo><mn>1100</mn>
+              </math>
             </p>
             <p>Por lo tanto, la alternativa correcta es <strong>ChoiceB</strong>.</p>
           </li>

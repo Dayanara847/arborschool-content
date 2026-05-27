@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q59_v10" title="Q59_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q59_v10" title="Q59_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -12,49 +12,49 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mn>4,5</m:mn>
-          <m:mo> </m:mo>
-          <m:msup>
-            <m:mi>m</m:mi>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>, porque se multiplica 2,5 · 3 · 0,6 usando toda la altura del molde.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>4,5</mn>
+          <mo> </mo>
+          <msup>
+            <mi>m</mi>
+            <mn>3</mn>
+          </msup>
+        </math>, porque se multiplica 2,5 · 3 · 0,6 usando toda la altura del molde.
       <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si se deja libre una capa de 5 cm, la altura ocupada no es 0,6 m, sino 0,55 m. Por eso el volumen que llena el molde es 2,5 × 3 × 0,55 = 7,5 × 0,55 = 4,125 m³, que es distinto de 4,5 m³.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mn>4,125</m:mn>
-          <m:mo> </m:mo>
-          <m:msup>
-            <m:mi>m</m:mi>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>, porque el concreto ocupará 0,55 m de altura, al restar correctamente 5 cm (0,05 m) a los 0,6 m del molde.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>4,125</mn>
+          <mo> </mo>
+          <msup>
+            <mi>m</mi>
+            <mn>3</mn>
+          </msup>
+        </math>, porque el concreto ocupará 0,55 m de altura, al restar correctamente 5 cm (0,05 m) a los 0,6 m del molde.
       <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La capa libre es 5 cm = 0,05 m, así que la altura de concreto es 0,6 − 0,05 = 0,55 m. Entonces el volumen es 2,5 × 3 × 0,55 = 7,5 × 0,55 = 4,125 m³.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mn>0,75</m:mn>
-          <m:mo> </m:mo>
-          <m:msup>
-            <m:mi>m</m:mi>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>, porque se considera que la altura ocupada es solo 0,1 m al hacer 0,6 m − 0,5 m, confundiendo 5 cm con 0,5 m.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>0,75</mn>
+          <mo> </mo>
+          <msup>
+            <mi>m</mi>
+            <mn>3</mn>
+          </msup>
+        </math>, porque se considera que la altura ocupada es solo 0,1 m al hacer 0,6 m − 0,5 m, confundiendo 5 cm con 0,5 m.
       <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Como 5 cm = 0,05 m, la altura que se debe usar es 0,6 − 0,05 = 0,55 m. Con esa altura, el volumen es 2,5 × 3 × 0,55 = 4,125 m³. El valor 0,75 m³ corresponde a 2,5 × 3 × 0,1, y no satisface la condición dada.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mn>3,375</m:mn>
-          <m:mo> </m:mo>
-          <m:msup>
-            <m:mi>m</m:mi>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>, porque se toma la altura del concreto como 0,45 m al restar mal 0,6 m − 0,05 m.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>3,375</mn>
+          <mo> </mo>
+          <msup>
+            <mi>m</mi>
+            <mn>3</mn>
+          </msup>
+        </math>, porque se toma la altura del concreto como 0,45 m al restar mal 0,6 m − 0,05 m.
       <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al dejar libre 5 cm = 0,05 m, la altura de concreto es 0,6 − 0,05 = 0,55 m, no 0,45 m. Por eso el volumen correcto es 2,5 × 3 × 0,55 = 4,125 m³. En cambio, 3,375 m³ resulta de 2,5 × 3 × 0,45, que no corresponde a la situación del problema.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -70,30 +70,30 @@
             <p><strong>Paso 2: Convertir la capa libre a metros</strong></p>
             <p>La capa que se deja libre es 5 cm. Como 100 cm = 1 m, entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn>
-                  <m:mtext> cm</m:mtext>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,05</m:mn>
-                  <m:mtext> m</m:mtext>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn>
+                  <mtext> cm</mtext>
+                  <mo>=</mo>
+                  <mn>0,05</mn>
+                  <mtext> m</mtext>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular la altura que ocupará el concreto</strong></p>
             <p>Como no se llena hasta el borde, se resta la capa libre a la altura total del molde:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,6</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>0,05</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,55</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,6</mn>
+                  <mo>−</mo>
+                  <mn>0,05</mn>
+                  <mo>=</mo>
+                  <mn>0,55</mn>
+                </mrow>
+              </math>
             </p>
             <p>La altura de concreto será 0,55 m.</p>
           </li>
@@ -101,57 +101,57 @@
             <p><strong>Paso 4: Calcular el volumen del concreto</strong></p>
             <p>El volumen de un paralelepípedo recto se obtiene multiplicando ancho × largo × altura:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>2,5</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>0,55</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi>
+                  <mo>=</mo>
+                  <mn>2,5</mn>
+                  <mo>×</mo>
+                  <mn>3</mn>
+                  <mo>×</mo>
+                  <mn>0,55</mn>
+                </mrow>
+              </math>
             </p>
             <p>Primero:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2,5</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>7,5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2,5</mn>
+                  <mo>×</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mn>7,5</mn>
+                </mrow>
+              </math>
             </p>
             <p>Luego:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>7,5</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>0,55</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>4,125</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>7,5</mn>
+                  <mo>×</mo>
+                  <mn>0,55</mn>
+                  <mo>=</mo>
+                  <mn>4,125</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
             <p>La cantidad de concreto que realmente llenará el molde es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>4,125</m:mn>
-                  <m:mo> </m:mo>
-                  <m:msup>
-                    <m:mi>m</m:mi>
-                    <m:mn>3</m:mn>
-                  </m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4,125</mn>
+                  <mo> </mo>
+                  <msup>
+                    <mi>m</mi>
+                    <mn>3</mn>
+                  </msup>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, la alternativa correcta es la opción B.</p>
           </li>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q53_v5" title="Q53_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q53_v5" title="Q53_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -12,7 +12,7 @@
     </qti-default-value>
   </qti-outcome-declaration>
   <qti-item-body>
-    <p>En una prueba, se registraron los siguientes resultados: 2 estudiantes obtuvieron <m:math><m:mn>1</m:mn></m:math> punto, 5 estudiantes obtuvieron 2 puntos, 3 estudiantes obtuvieron 3 puntos, 4 estudiantes obtuvieron 4 puntos, 1 estudiante obtuvo 5 puntos y 5 estudiantes obtuvieron 6 puntos. Según esta información, ¿de cuántos estudiantes se dispone de puntaje en el registro de la prueba?</p>
+    <p>En una prueba, se registraron los siguientes resultados: 2 estudiantes obtuvieron <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> punto, 5 estudiantes obtuvieron 2 puntos, 3 estudiantes obtuvieron 3 puntos, 4 estudiantes obtuvieron 4 puntos, 1 estudiante obtuvo 5 puntos y 5 estudiantes obtuvieron 6 puntos. Según esta información, ¿de cuántos estudiantes se dispone de puntaje en el registro de la prueba?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">6<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La cantidad de estudiantes se obtiene sumando los registros: 2 + 5 + 3 + 4 + 1 + 5 = 20. Por lo tanto, 6 no corresponde al total de estudiantes del registro.</qti-feedback-inline></qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">21<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Al sumar las cantidades de estudiantes registradas se obtiene 2 + 5 + 3 + 4 + 1 + 5 = 20. Como el total es 20, la opción 21 no satisface el problema.</qti-feedback-inline></qti-simple-choice>
@@ -43,23 +43,23 @@
             <p><strong>Paso 3: Sumar todas las cantidades</strong></p>
             <p>Se debe calcular:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>1</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>20</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn>
+                  <mo>+</mo>
+                  <mn>5</mn>
+                  <mo>+</mo>
+                  <mn>3</mn>
+                  <mo>+</mo>
+                  <mn>4</mn>
+                  <mo>+</mo>
+                  <mn>1</mn>
+                  <mo>+</mo>
+                  <mn>5</mn>
+                  <mo>=</mo>
+                  <mn>20</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

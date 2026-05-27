@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q30_v5" title="Q30_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q30_v5" title="Q30_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -12,26 +12,26 @@
     </qti-default-value>
   </qti-outcome-declaration>
   <qti-item-body>
-    <p>En una clínica veterinaria se utiliza el siguiente modelo para calcular la dosis diaria <m:math><m:mi>d</m:mi></m:math> (en mililitros) de un medicamento para un perro adulto:</p>
+    <p>En una clínica veterinaria se utiliza el siguiente modelo para calcular la dosis diaria <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi></math> (en mililitros) de un medicamento para un perro adulto:</p>
     <p>
-      <m:math>
-        <m:mi>d</m:mi>
-        <m:mo>=</m:mo>
-        <m:mn>0,025</m:mn>
-        <m:mo>·</m:mo>
-        <m:mi>m</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>d</mi>
+        <mo>=</mo>
+        <mn>0,025</mn>
+        <mo>·</mo>
+        <mi>m</mi>
+      </math>
     </p>
-    <p>donde <m:math><m:mi>m</m:mi></m:math> es la masa del perro, en kilogramos.</p>
+    <p>donde <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi></math> es la masa del perro, en kilogramos.</p>
     <p>¿Cuál afirmación interpreta correctamente el significado del parámetro o coeficiente presentado en el modelo?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
-      <qti-simple-choice identifier="ChoiceA">Que, para determinar la dosis diaria, basta con multiplicar la masa del perro en kilogramos por 0,025 para obtener directamente los mililitros de medicamento que hay que administrarle.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! El modelo indica directamente <m:math><m:mi>d</m:mi><m:mo>=</m:mo><m:mn>0,025</m:mn><m:mo>·</m:mo><m:mi>m</m:mi></m:math>. Por ejemplo, si <m:math><m:mi>m</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:math>, entonces <m:math><m:mi>d</m:mi><m:mo>=</m:mo><m:mn>0,025</m:mn><m:mo>·</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>0,5</m:mn></m:math>. Es decir, se multiplican los kilogramos del perro por <m:math><m:mn>0,025</m:mn></m:math> y se obtienen directamente los mililitros de medicamento.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">Que, para determinar la dosis diaria, basta con multiplicar la masa del perro en kilogramos por 0,025 para obtener directamente los mililitros de medicamento que hay que administrarle.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! El modelo indica directamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>0,025</mn><mo>·</mo><mi>m</mi></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>=</mo><mn>20</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>0,025</mn><mo>·</mo><mn>20</mn><mo>=</mo><mn>0,5</mn></math>. Es decir, se multiplican los kilogramos del perro por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,025</mn></math> y se obtienen directamente los mililitros de medicamento.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceB">Que, para determinar la dosis diaria, se debe multiplicar la masa del perro por 0,25 para obtener los mililitros de medicamento que hay que administrarle.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. El modelo dado usa <m:math><m:mn>0,025</m:mn></m:math>, no <m:math><m:mn>0,25</m:mn></m:math>. Por ejemplo, si <m:math><m:mi>m</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:math>, el modelo entrega <m:math><m:mi>d</m:mi><m:mo>=</m:mo><m:mn>0,025</m:mn><m:mo>·</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>0,5</m:mn></m:math>, mientras que esta afirmación daría <m:math><m:mn>0,25</m:mn><m:mo>·</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>5</m:mn></m:math>. Como <m:math><m:mn>0,5</m:mn><m:mo>≠</m:mo><m:mn>5</m:mn></m:math>, la interpretación no coincide con el modelo.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">Que, para determinar la dosis diaria, se debe multiplicar la masa del perro por 0,25 para obtener los mililitros de medicamento que hay que administrarle.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. El modelo dado usa <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,025</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,25</mn></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>=</mo><mn>20</mn></math>, el modelo entrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>0,025</mn><mo>·</mo><mn>20</mn><mo>=</mo><mn>0,5</mn></math>, mientras que esta afirmación daría <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,25</mn><mo>·</mo><mn>20</mn><mo>=</mo><mn>5</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,5</mn><mo>≠</mo><mn>5</mn></math>, la interpretación no coincide con el modelo.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceC">Que la dosis diaria de medicamento corresponde al 2,5 % de la masa del perro, expresada en mililitros.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El modelo relaciona una masa en kilogramos con una dosis en mililitros mediante el coeficiente <m:math><m:mn>0,025</m:mn></m:math>, pero esta afirmación habla de un porcentaje de la masa y luego lo expresa en mililitros. Por ejemplo, si <m:math><m:mi>m</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:math>, el modelo da <m:math><m:mi>d</m:mi><m:mo>=</m:mo><m:mn>0,025</m:mn><m:mo>·</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>0,5</m:mn></m:math> mililitros. En cambio, el <m:math><m:mn>2,5</m:mn><m:mo>%</m:mo></m:math> de <m:math><m:mn>20</m:mn></m:math> kilogramos es <m:math><m:mn>0,025</m:mn><m:mo>·</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>0,5</m:mn></m:math> kilogramos, no mililitros. Por lo tanto, esa afirmación no interpreta correctamente el coeficiente del modelo.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">Que la dosis diaria de medicamento corresponde al 2,5 % de la masa del perro, expresada en mililitros.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El modelo relaciona una masa en kilogramos con una dosis en mililitros mediante el coeficiente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,025</mn></math>, pero esta afirmación habla de un porcentaje de la masa y luego lo expresa en mililitros. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>=</mo><mn>20</mn></math>, el modelo da <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>0,025</mn><mo>·</mo><mn>20</mn><mo>=</mo><mn>0,5</mn></math> mililitros. En cambio, el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2,5</mn><mo>%</mo></math> de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math> kilogramos es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,025</mn><mo>·</mo><mn>20</mn><mo>=</mo><mn>0,5</mn></math> kilogramos, no mililitros. Por lo tanto, esa afirmación no interpreta correctamente el coeficiente del modelo.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">Que la masa del perro, medida en kilogramos, es 0,025 veces la cantidad de mililitros de medicamento que recibe diariamente.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El modelo expresa la dosis en función de la masa: <m:math><m:mi>d</m:mi><m:mo>=</m:mo><m:mn>0,025</m:mn><m:mo>·</m:mo><m:mi>m</m:mi></m:math>. Esta afirmación invierte esa relación. Por ejemplo, si <m:math><m:mi>m</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:math>, entonces <m:math><m:mi>d</m:mi><m:mo>=</m:mo><m:mn>0,025</m:mn><m:mo>·</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>0,5</m:mn></m:math>. Pero esta afirmación diría que <m:math><m:mi>m</m:mi><m:mo>=</m:mo><m:mn>0,025</m:mn><m:mo>·</m:mo><m:mi>d</m:mi><m:mo>=</m:mo><m:mn>0,025</m:mn><m:mo>·</m:mo><m:mn>0,5</m:mn><m:mo>=</m:mo><m:mn>0,0125</m:mn></m:math>, lo que contradice que <m:math><m:mi>m</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:math>. Por eso no es una interpretación correcta.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">Que la masa del perro, medida en kilogramos, es 0,025 veces la cantidad de mililitros de medicamento que recibe diariamente.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El modelo expresa la dosis en función de la masa: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>0,025</mn><mo>·</mo><mi>m</mi></math>. Esta afirmación invierte esa relación. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>=</mo><mn>20</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>0,025</mn><mo>·</mo><mn>20</mn><mo>=</mo><mn>0,5</mn></math>. Pero esta afirmación diría que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>=</mo><mn>0,025</mn><mo>·</mo><mi>d</mi><mo>=</mo><mn>0,025</mn><mo>·</mo><mn>0,5</mn><mo>=</mo><mn>0,0125</mn></math>, lo que contradice que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>=</mo><mn>20</mn></math>. Por eso no es una interpretación correcta.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -40,23 +40,23 @@
           <li>
             <p><strong>Paso 1: Leer el modelo</strong></p>
             <p>El enunciado entrega la expresión:</p>
-            <p><m:math><m:mi>d</m:mi><m:mo>=</m:mo><m:mn>0,025</m:mn><m:mo>·</m:mo><m:mi>m</m:mi></m:math></p>
-            <p>Aquí <m:math><m:mi>d</m:mi></m:math> representa la dosis diaria en mililitros y <m:math><m:mi>m</m:mi></m:math> representa la masa del perro en kilogramos.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>0,025</mn><mo>·</mo><mi>m</mi></math></p>
+            <p>Aquí <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi></math> representa la dosis diaria en mililitros y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi></math> representa la masa del perro en kilogramos.</p>
           </li>
           <li>
             <p><strong>Paso 2: Identificar el significado del coeficiente</strong></p>
-            <p>El número <m:math><m:mn>0,025</m:mn></m:math> es el coeficiente que multiplica a la masa. Eso significa que, por cada kilogramo de masa del perro, corresponden <m:math><m:mn>0,025</m:mn></m:math> mililitros de medicamento.</p>
+            <p>El número <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,025</mn></math> es el coeficiente que multiplica a la masa. Eso significa que, por cada kilogramo de masa del perro, corresponden <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,025</mn></math> mililitros de medicamento.</p>
           </li>
           <li>
             <p><strong>Paso 3: Verificar con un ejemplo concreto</strong></p>
-            <p>Si un perro tiene masa <m:math><m:mi>m</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:math> kilogramos, entonces:</p>
-            <p><m:math><m:mi>d</m:mi><m:mo>=</m:mo><m:mn>0,025</m:mn><m:mo>·</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>0,5</m:mn></m:math></p>
-            <p>Por lo tanto, para obtener la dosis diaria basta multiplicar la masa del perro por <m:math><m:mn>0,025</m:mn></m:math>.</p>
+            <p>Si un perro tiene masa <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>=</mo><mn>20</mn></math> kilogramos, entonces:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>d</mi><mo>=</mo><mn>0,025</mn><mo>·</mo><mn>20</mn><mo>=</mo><mn>0,5</mn></math></p>
+            <p>Por lo tanto, para obtener la dosis diaria basta multiplicar la masa del perro por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,025</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar con las alternativas</strong></p>
-            <p>La alternativa A expresa exactamente esa idea: multiplicar la masa del perro en kilogramos por <m:math><m:mn>0,025</m:mn></m:math> para obtener directamente los mililitros del medicamento.</p>
-            <p>La alternativa B es incorrecta porque usa <m:math><m:mn>0,25</m:mn></m:math> en lugar de <m:math><m:mn>0,025</m:mn></m:math>.</p>
+            <p>La alternativa A expresa exactamente esa idea: multiplicar la masa del perro en kilogramos por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,025</mn></math> para obtener directamente los mililitros del medicamento.</p>
+            <p>La alternativa B es incorrecta porque usa <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,25</mn></math> en lugar de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,025</mn></math>.</p>
             <p>La alternativa C es incorrecta porque interpreta la relación como un porcentaje de la masa y mezcla kilogramos con mililitros.</p>
             <p>La alternativa D es incorrecta porque invierte la relación entre las variables.</p>
           </li>

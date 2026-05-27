@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v7" title="Q35_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v7" title="Q35_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -12,8 +12,8 @@
     </qti-default-value>
   </qti-outcome-declaration>
   <qti-item-body>
-    <p>El espacio de almacenamiento en la nube que usa una persona, al que llamaremos <m:math><m:mi>S</m:mi></m:math> (en GB), depende de la cantidad de fotos almacenadas, <m:math><m:mi>f</m:mi></m:math>. Para calcular el espacio usado se sigue siempre este procedimiento: primero se resta 100 a la cantidad de fotos, luego ese resultado se divide por 50 y, finalmente, se suman 2 al resultado obtenido.</p>
-    <p>Si una persona ha usado <m:math><m:mn>4</m:mn></m:math> GB de almacenamiento, ¿cuántas fotos ha guardado?</p>
+    <p>El espacio de almacenamiento en la nube que usa una persona, al que llamaremos <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>S</mi></math> (en GB), depende de la cantidad de fotos almacenadas, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>f</mi></math>. Para calcular el espacio usado se sigue siempre este procedimiento: primero se resta 100 a la cantidad de fotos, luego ese resultado se divide por 50 y, finalmente, se suman 2 al resultado obtenido.</p>
+    <p>Si una persona ha usado <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> GB de almacenamiento, ¿cuántas fotos ha guardado?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">100<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si la persona hubiera guardado 100 fotos, al seguir el procedimiento se obtiene: 100 menos 100 es 0, 0 dividido por 50 es 0, y 0 más 2 es 2 GB. Por lo tanto, 100 fotos corresponden a 2 GB, no a 4 GB.</qti-feedback-inline></qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">102<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Si la persona hubiera guardado 102 fotos, al seguir el procedimiento se obtiene: 102 menos 100 es 2, 2 dividido por 50 es 0,04, y 0,04 más 2 es 2,04 GB. Por lo tanto, 102 fotos no corresponden a 4 GB.</qti-feedback-inline></qti-simple-choice>
@@ -26,177 +26,177 @@
         <ol>
           <li>
             <p><strong>Paso 1: Escribir el procedimiento como una expresión</strong></p>
-            <p>Si <m:math><m:mi>f</m:mi></m:math> es la cantidad de fotos y <m:math><m:mi>S</m:mi></m:math> es el espacio usado, entonces el enunciado indica:</p>
+            <p>Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>f</mi></math> es la cantidad de fotos y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>S</mi></math> es el espacio usado, entonces el enunciado indica:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>S</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mrow>
-                    <m:mfrac>
-                      <m:mrow>
-                        <m:mi>f</m:mi>
-                        <m:mo>−</m:mo>
-                        <m:mn>100</m:mn>
-                      </m:mrow>
-                      <m:mn>50</m:mn>
-                    </m:mfrac>
-                    <m:mo>+</m:mo>
-                    <m:mn>2</m:mn>
-                  </m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>S</mi>
+                  <mo>=</mo>
+                  <mrow>
+                    <mfrac>
+                      <mrow>
+                        <mi>f</mi>
+                        <mo>−</mo>
+                        <mn>100</mn>
+                      </mrow>
+                      <mn>50</mn>
+                    </mfrac>
+                    <mo>+</mo>
+                    <mn>2</mn>
+                  </mrow>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Reemplazar el dato del problema</strong></p>
-            <p>Como la persona ha usado <m:math><m:mn>4</m:mn></m:math> GB, se cumple:</p>
+            <p>Como la persona ha usado <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> GB, se cumple:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>4</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mrow>
-                    <m:mfrac>
-                      <m:mrow>
-                        <m:mi>f</m:mi>
-                        <m:mo>−</m:mo>
-                        <m:mn>100</m:mn>
-                      </m:mrow>
-                      <m:mn>50</m:mn>
-                    </m:mfrac>
-                    <m:mo>+</m:mo>
-                    <m:mn>2</m:mn>
-                  </m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4</mn>
+                  <mo>=</mo>
+                  <mrow>
+                    <mfrac>
+                      <mrow>
+                        <mi>f</mi>
+                        <mo>−</mo>
+                        <mn>100</mn>
+                      </mrow>
+                      <mn>50</mn>
+                    </mfrac>
+                    <mo>+</mo>
+                    <mn>2</mn>
+                  </mrow>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Deshacer la suma final</strong></p>
-            <p>Restamos <m:math><m:mn>2</m:mn></m:math> a ambos lados:</p>
+            <p>Restamos <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> a ambos lados:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>4</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mi>f</m:mi>
-                      <m:mo>−</m:mo>
-                      <m:mn>100</m:mn>
-                    </m:mrow>
-                    <m:mn>50</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4</mn>
+                  <mo>−</mo>
+                  <mn>2</mn>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mi>f</mi>
+                      <mo>−</mo>
+                      <mn>100</mn>
+                    </mrow>
+                    <mn>50</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mi>f</m:mi>
-                      <m:mo>−</m:mo>
-                      <m:mn>100</m:mn>
-                    </m:mrow>
-                    <m:mn>50</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mi>f</mi>
+                      <mo>−</mo>
+                      <mn>100</mn>
+                    </mrow>
+                    <mn>50</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Deshacer la división por 50</strong></p>
-            <p>Multiplicamos ambos lados por <m:math><m:mn>50</m:mn></m:math>:</p>
+            <p>Multiplicamos ambos lados por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>50</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mi>f</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mn>100</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn>
+                  <mo>×</mo>
+                  <mn>50</mn>
+                  <mo>=</mo>
+                  <mi>f</mi>
+                  <mo>−</mo>
+                  <mn>100</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>100</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mi>f</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mn>100</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>100</mn>
+                  <mo>=</mo>
+                  <mi>f</mi>
+                  <mo>−</mo>
+                  <mn>100</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 5: Deshacer la resta de 100</strong></p>
-            <p>Sumamos <m:math><m:mn>100</m:mn></m:math> a ambos lados:</p>
+            <p>Sumamos <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn></math> a ambos lados:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>100</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>100</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mi>f</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>100</mn>
+                  <mo>+</mo>
+                  <mn>100</mn>
+                  <mo>=</mo>
+                  <mi>f</mi>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>f</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>200</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>f</mi>
+                  <mo>=</mo>
+                  <mn>200</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 6: Verificar la respuesta</strong></p>
-            <p>Si <m:math><m:mi>f</m:mi><m:mo>=</m:mo><m:mn>200</m:mn></m:math>, entonces:</p>
+            <p>Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>f</mi><mo>=</mo><mn>200</mn></math>, entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>200</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>100</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>100</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>200</mn>
+                  <mo>−</mo>
+                  <mn>100</mn>
+                  <mo>=</mo>
+                  <mn>100</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>100</m:mn>
-                  <m:mo>÷</m:mo>
-                  <m:mn>50</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>100</mn>
+                  <mo>÷</mo>
+                  <mn>50</mn>
+                  <mo>=</mo>
+                  <mn>2</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>4</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn>
+                  <mo>+</mo>
+                  <mn>2</mn>
+                  <mo>=</mo>
+                  <mn>4</mn>
+                </mrow>
+              </math>
             </p>
             <p>La verificación coincide con el dato del problema.</p>
           </li>

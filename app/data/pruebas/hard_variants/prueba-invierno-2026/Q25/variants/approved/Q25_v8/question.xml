@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q25_v8" title="Q25_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q25_v8" title="Q25_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -15,17 +15,17 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-prompt>
         Se considera la expresión algebraica 
-        <m:math>
-          <m:mi>R</m:mi>
-          <m:mo>-</m:mo>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mi>n</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>3</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>R</mi>
+          <mo>-</mo>
+          <mrow>
+            <mo>(</mo>
+            <mi>n</mi>
+            <mo>+</mo>
+            <mn>3</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>,
         donde R representa el valor actual del arriendo en miles de pesos y n representa una rebaja en miles de pesos que se aplicará más adelante.
         
         ¿Cuál de las siguientes frases describe mejor lo que representa esta expresión?
@@ -58,72 +58,72 @@
             <p><strong>Paso 1: Identificar la estructura de la expresión</strong></p>
             <p>La expresión dada es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>R</m:mi>
-                  <m:mo>-</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mi>n</m:mi>
-                    <m:mo>+</m:mo>
-                    <m:mn>3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>R</mi>
+                  <mo>-</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mi>n</mi>
+                    <mo>+</mo>
+                    <mn>3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                </mrow>
+              </math>
             </p>
-            <p>Esto significa que al valor actual del arriendo, representado por <m:math><m:mi>R</m:mi></m:math>, se le resta toda la cantidad que está dentro del paréntesis.</p>
+            <p>Esto significa que al valor actual del arriendo, representado por <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>R</mi></math>, se le resta toda la cantidad que está dentro del paréntesis.</p>
           </li>
           <li>
             <p><strong>Paso 2: Interpretar el paréntesis</strong></p>
             <p>Dentro del paréntesis aparece:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>n</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>n</mi>
+                  <mo>+</mo>
+                  <mn>3</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Eso representa una rebaja total compuesta por <m:math><m:mi>n</m:mi></m:math> mil pesos más 3 mil pesos adicionales.</p>
+            <p>Eso representa una rebaja total compuesta por <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> mil pesos más 3 mil pesos adicionales.</p>
           </li>
           <li>
             <p><strong>Paso 3: Interpretar la expresión completa</strong></p>
             <p>Entonces, la expresión completa representa:</p>
-            <p>valor actual del arriendo menos una rebaja total de <m:math><m:mrow><m:mi>n</m:mi><m:mo>+</m:mo><m:mn>3</m:mn></m:mrow></m:math> mil pesos.</p>
+            <p>valor actual del arriendo menos una rebaja total de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>+</mo><mn>3</mn></mrow></math> mil pesos.</p>
             <p>Es decir, primero se calcula la rebaja total y después esa cantidad se descuenta de una vez al valor actual.</p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar con un ejemplo concreto</strong></p>
-            <p>Tomemos <m:math><m:mi>R</m:mi><m:mo>=</m:mo><m:mn>50</m:mn></m:math> y <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:math>, en miles de pesos.</p>
+            <p>Tomemos <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>R</mi><mo>=</mo><mn>50</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>4</mn></math>, en miles de pesos.</p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>50</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>4</m:mn>
-                    <m:mo>+</m:mo>
-                    <m:mn>3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mn>50</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mn>7</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>43</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>50</mn>
+                  <mo>-</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>4</mn>
+                    <mo>+</mo>
+                    <mn>3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <mn>50</mn>
+                  <mo>-</mo>
+                  <mn>7</mn>
+                  <mo>=</mo>
+                  <mn>43</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Esto muestra que se descuenta una rebaja total de 7 mil pesos, no que se reste 4 y luego se sume 3, ni que la rebaja sea <m:math><m:mrow><m:mn>4</m:mn><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow></m:math>.</p>
+            <p>Esto muestra que se descuenta una rebaja total de 7 mil pesos, no que se reste 4 y luego se sume 3, ni que la rebaja sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>-</mo><mn>3</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La frase que describe mejor la expresión es la alternativa B: se aplica una rebaja total formada por <m:math><m:mi>n</m:mi></m:math> mil pesos más 3 mil pesos adicionales, todos descontados de una vez.</p>
+            <p>La frase que describe mejor la expresión es la alternativa B: se aplica una rebaja total formada por <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> mil pesos más 3 mil pesos adicionales, todos descontados de una vez.</p>
           </li>
         </ol>
       </qti-content-body>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v9" title="Q35_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v9" title="Q35_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -14,36 +14,36 @@
   <qti-item-body>
     <p>
       Una empresa de arriendo de autos cobra a sus clientes según el siguiente modelo: el costo total
-      <m:math>
-        <m:mi>C</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>C</mi>
+      </math>
       (en miles de pesos) de un viaje se calcula sumando un cargo fijo de 15 más un recargo proporcional a los kilómetros
-      <m:math>
-        <m:mi>k</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>k</mi>
+      </math>
       recorridos por sobre 50 km, de acuerdo con la ecuación
-      <m:math>
-        <m:mi>C</m:mi>
-        <m:mo>=</m:mo>
-        <m:mn>15</m:mn>
-        <m:mo>+</m:mo>
-        <m:mfrac>
-          <m:mrow>
-            <m:mi>k</m:mi>
-            <m:mo>−</m:mo>
-            <m:mn>50</m:mn>
-          </m:mrow>
-          <m:mn>5</m:mn>
-        </m:mfrac>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>C</mi>
+        <mo>=</mo>
+        <mn>15</mn>
+        <mo>+</mo>
+        <mfrac>
+          <mrow>
+            <mi>k</mi>
+            <mo>−</mo>
+            <mn>50</mn>
+          </mrow>
+          <mn>5</mn>
+        </mfrac>
+      </math>.
       Si para cierto viaje el costo total fue de
-      <m:math>
-        <m:mn>25</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>25</mn>
+      </math>
       (es decir, 25 mil pesos), ¿cuántos kilómetros
-      <m:math>
-        <m:mi>k</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>k</mi>
+      </math>
       se recorrieron en ese viaje?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
@@ -63,118 +63,118 @@
             <p><strong>Paso 1: Reemplazar el costo total en la ecuación</strong></p>
             <p>Como el viaje costó 25 mil pesos, se tiene:</p>
             <p>
-              <m:math>
-                <m:mi>C</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>15</m:mn>
-                <m:mo>+</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mi>k</m:mi>
-                    <m:mo>−</m:mo>
-                    <m:mn>50</m:mn>
-                  </m:mrow>
-                  <m:mn>5</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>C</mi>
+                <mo>=</mo>
+                <mn>15</mn>
+                <mo>+</mo>
+                <mfrac>
+                  <mrow>
+                    <mi>k</mi>
+                    <mo>−</mo>
+                    <mn>50</mn>
+                  </mrow>
+                  <mn>5</mn>
+                </mfrac>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mn>25</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>15</m:mn>
-                <m:mo>+</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mi>k</m:mi>
-                    <m:mo>−</m:mo>
-                    <m:mn>50</m:mn>
-                  </m:mrow>
-                  <m:mn>5</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>25</mn>
+                <mo>=</mo>
+                <mn>15</mn>
+                <mo>+</mo>
+                <mfrac>
+                  <mrow>
+                    <mi>k</mi>
+                    <mo>−</mo>
+                    <mn>50</mn>
+                  </mrow>
+                  <mn>5</mn>
+                </mfrac>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Restar 15 en ambos lados</strong></p>
             <p>
-              <m:math>
-                <m:mn>25</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>15</m:mn>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mi>k</m:mi>
-                    <m:mo>−</m:mo>
-                    <m:mn>50</m:mn>
-                  </m:mrow>
-                  <m:mn>5</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>25</mn>
+                <mo>−</mo>
+                <mn>15</mn>
+                <mo>=</mo>
+                <mfrac>
+                  <mrow>
+                    <mi>k</mi>
+                    <mo>−</mo>
+                    <mn>50</mn>
+                  </mrow>
+                  <mn>5</mn>
+                </mfrac>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mn>10</m:mn>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mi>k</m:mi>
-                    <m:mo>−</m:mo>
-                    <m:mn>50</m:mn>
-                  </m:mrow>
-                  <m:mn>5</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>10</mn>
+                <mo>=</mo>
+                <mfrac>
+                  <mrow>
+                    <mi>k</mi>
+                    <mo>−</mo>
+                    <mn>50</mn>
+                  </mrow>
+                  <mn>5</mn>
+                </mfrac>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Multiplicar ambos lados por 5</strong></p>
             <p>
-              <m:math>
-                <m:mn>10</m:mn>
-                <m:mo>×</m:mo>
-                <m:mn>5</m:mn>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mi>k</m:mi>
-                    <m:mo>−</m:mo>
-                    <m:mn>50</m:mn>
-                  </m:mrow>
-                  <m:mn>5</m:mn>
-                </m:mfrac>
-                <m:mo>×</m:mo>
-                <m:mn>5</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>10</mn>
+                <mo>×</mo>
+                <mn>5</mn>
+                <mo>=</mo>
+                <mfrac>
+                  <mrow>
+                    <mi>k</mi>
+                    <mo>−</mo>
+                    <mn>50</mn>
+                  </mrow>
+                  <mn>5</mn>
+                </mfrac>
+                <mo>×</mo>
+                <mn>5</mn>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mn>50</m:mn>
-                <m:mo>=</m:mo>
-                <m:mi>k</m:mi>
-                <m:mo>−</m:mo>
-                <m:mn>50</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>50</mn>
+                <mo>=</mo>
+                <mi>k</mi>
+                <mo>−</mo>
+                <mn>50</mn>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Sumar 50 en ambos lados</strong></p>
             <p>
-              <m:math>
-                <m:mn>50</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>50</m:mn>
-                <m:mo>=</m:mo>
-                <m:mi>k</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>50</mn>
+                <mo>+</mo>
+                <mn>50</mn>
+                <mo>=</mo>
+                <mi>k</mi>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mn>100</m:mn>
-                <m:mo>=</m:mo>
-                <m:mi>k</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>100</mn>
+                <mo>=</mo>
+                <mi>k</mi>
+              </math>
             </p>
           </li>
           <li>

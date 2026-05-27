@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q36_v10" title="Q36_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q36_v10" title="Q36_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -9,59 +9,59 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       En el plano cartesiano, la recta r está dada por la ecuación 
-      <m:math>
-        <m:mrow>
-          <m:mi>x</m:mi>
-          <m:mo>+</m:mo>
-          <m:mi>y</m:mi>
-          <m:mo>=</m:mo>
-          <m:mn>5</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mi>x</mi>
+          <mo>+</mo>
+          <mi>y</mi>
+          <mo>=</mo>
+          <mn>5</mn>
+        </mrow>
+      </math>
       y la recta s por la ecuación 
-      <m:math>
-        <m:mrow>
-          <m:mn>2</m:mn>
-          <m:mi>x</m:mi>
-          <m:mo>−</m:mo>
-          <m:mi>y</m:mi>
-          <m:mo>=</m:mo>
-          <m:mn>1</m:mn>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>2</mn>
+          <mi>x</mi>
+          <mo>−</mo>
+          <mi>y</mi>
+          <mo>=</mo>
+          <mn>1</mn>
+        </mrow>
+      </math>.
       ¿En qué punto (x, y) se intersectan las rectas r y s?
     </p>
     <div>
-      <m:math>
-        <m:mrow>
-          <m:mo>{</m:mo>
-          <m:mtable>
-            <m:mtr>
-              <m:mtd>
-                <m:mi>r</m:mi>
-                <m:mo>:</m:mo>
-                <m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mi>y</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>5</m:mn>
-              </m:mtd>
-            </m:mtr>
-            <m:mtr>
-              <m:mtd>
-                <m:mi>s</m:mi>
-                <m:mo>:</m:mo>
-                <m:mn>2</m:mn>
-                <m:mi>x</m:mi>
-                <m:mo>−</m:mo>
-                <m:mi>y</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>1</m:mn>
-              </m:mtd>
-            </m:mtr>
-          </m:mtable>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>{</mo>
+          <mtable>
+            <mtr>
+              <mtd>
+                <mi>r</mi>
+                <mo>:</mo>
+                <mi>x</mi>
+                <mo>+</mo>
+                <mi>y</mi>
+                <mo>=</mo>
+                <mn>5</mn>
+              </mtd>
+            </mtr>
+            <mtr>
+              <mtd>
+                <mi>s</mi>
+                <mo>:</mo>
+                <mn>2</mn>
+                <mi>x</mi>
+                <mo>−</mo>
+                <mi>y</mi>
+                <mo>=</mo>
+                <mn>1</mn>
+              </mtd>
+            </mtr>
+          </mtable>
+        </mrow>
+      </math>
     </div>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
@@ -80,129 +80,129 @@
             <p><strong>Paso 1: Escribir el sistema</strong></p>
             <p>Las rectas se intersectan en el punto que satisface simultáneamente:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>{</m:mo>
-                  <m:mtable>
-                    <m:mtr>
-                      <m:mtd>
-                        <m:mi>x</m:mi>
-                        <m:mo>+</m:mo>
-                        <m:mi>y</m:mi>
-                        <m:mo>=</m:mo>
-                        <m:mn>5</m:mn>
-                      </m:mtd>
-                    </m:mtr>
-                    <m:mtr>
-                      <m:mtd>
-                        <m:mn>2</m:mn>
-                        <m:mi>x</m:mi>
-                        <m:mo>−</m:mo>
-                        <m:mi>y</m:mi>
-                        <m:mo>=</m:mo>
-                        <m:mn>1</m:mn>
-                      </m:mtd>
-                    </m:mtr>
-                  </m:mtable>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>{</mo>
+                  <mtable>
+                    <mtr>
+                      <mtd>
+                        <mi>x</mi>
+                        <mo>+</mo>
+                        <mi>y</mi>
+                        <mo>=</mo>
+                        <mn>5</mn>
+                      </mtd>
+                    </mtr>
+                    <mtr>
+                      <mtd>
+                        <mn>2</mn>
+                        <mi>x</mi>
+                        <mo>−</mo>
+                        <mi>y</mi>
+                        <mo>=</mo>
+                        <mn>1</mn>
+                      </mtd>
+                    </mtr>
+                  </mtable>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Sumar las dos ecuaciones</strong></p>
-            <p>Si sumamos miembro a miembro, <m:math><m:mrow><m:mo>+</m:mo><m:mi>y</m:mi></m:mrow></m:math> y <m:math><m:mrow><m:mo>−</m:mo><m:mi>y</m:mi></m:mrow></m:math> se eliminan:</p>
+            <p>Si sumamos miembro a miembro, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>+</mo><mi>y</mi></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><mi>y</mi></mrow></math> se eliminan:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mi>y</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mi>y</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>1</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                  <mo>+</mo>
+                  <mi>y</mi>
+                  <mo>+</mo>
+                  <mn>2</mn>
+                  <mi>x</mi>
+                  <mo>−</mo>
+                  <mi>y</mi>
+                  <mo>=</mo>
+                  <mn>5</mn>
+                  <mo>+</mo>
+                  <mn>1</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mn>6</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mn>2</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Reemplazar el valor de x</strong></p>
-            <p>Usamos <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:mrow></m:math> en la ecuación <m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>5</m:mn></m:mrow></m:math>:</p>
+            <p>Usamos <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow></math> en la ecuación <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>5</mn></mrow></math>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mi>y</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn>
+                  <mo>+</mo>
+                  <mi>y</mi>
+                  <mo>=</mo>
+                  <mn>5</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>y</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>y</mi>
+                  <mo>=</mo>
+                  <mn>5</mn>
+                  <mo>−</mo>
+                  <mn>2</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>y</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>y</mi>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar en la segunda ecuación</strong></p>
-            <p>Comprobamos en <m:math><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>:</p>
+            <p>Comprobamos en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>x</mi><mo>−</mo><mi>y</mi><mo>=</mo><mn>1</mn></mrow></math>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>1</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn>
+                  <mo>·</mo>
+                  <mn>2</mn>
+                  <mo>−</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mn>4</mn>
+                  <mo>−</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mn>1</mn>
+                </mrow>
+              </math>
             </p>
             <p>La igualdad se cumple.</p>
           </li>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q53_v6" title="Q53_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q53_v6" title="Q53_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,39 +14,39 @@
   <qti-item-body>
     <p>
       En un plano cartesiano se considera la circunferencia 
-      <m:math>
-        <m:mi>T</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>T</mi>
+      </math>
       de radio 
-      <m:math>
-        <m:mn>2</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>2</mn>
+      </math>
       unidades, con centro en 
-      <m:math>
-        <m:mi>C</m:mi>
-        <m:mo>(</m:mo><m:mn>-2</m:mn><m:mo>,</m:mo><m:mn>-1</m:mn><m:mo>)</m:mo>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>C</mi>
+        <mo>(</mo><mn>-2</mn><mo>,</mo><mn>-1</mn><mo>)</mo>
+      </math>.
       Esta circunferencia se traslada según un vector desconocido, obteniéndose la circunferencia 
-      <m:math>
-        <m:mi>U</m:mi>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>U</mi>
+      </math>,
       y luego 
-      <m:math>
-        <m:mi>U</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>U</mi>
+      </math>
       se refleja respecto del eje 
-      <m:math>
-        <m:mi>Y</m:mi>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>Y</mi>
+      </math>,
       obteniéndose la circunferencia 
-      <m:math>
-        <m:mi>R</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>R</mi>
+      </math>
       con centro en 
-      <m:math>
-        <m:msub><m:mi>C</m:mi><m:mi>R</m:mi></m:msub>
-        <m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msub><mi>C</mi><mi>R</mi></msub>
+        <mo>(</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>)</mo>
+      </math>.
     </p>
     <p>
       La traslación inicial fue según uno de los siguientes vectores. ¿Cuál?
@@ -55,30 +55,30 @@
       <qti-prompt>Seleccione una alternativa.</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si la traslación fuera <m:math><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math>, el centro pasaría de <m:math><m:mo>(</m:mo><m:mn>-2</m:mn><m:mo>,</m:mo><m:mn>-1</m:mn><m:mo>)</m:mo></m:math> a <m:math><m:mo>(</m:mo><m:mn>-2</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>-1</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>-1</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:math>. Al reflejar respecto del eje <m:math><m:mi>Y</m:mi></m:math>, el centro sería <m:math><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:math>, que no coincide con <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si la traslación fuera <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>)</mo></math>, el centro pasaría de <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>-2</mn><mo>,</mo><mn>-1</mn><mo>)</mo></math> a <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>-2</mn><mo>+</mo><mn>1</mn><mo>,</mo><mn>-1</mn><mo>+</mo><mn>2</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>-1</mn><mo>,</mo><mn>1</mn><mo>)</mo></math>. Al reflejar respecto del eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Y</mi></math>, el centro sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>)</mo></math>, que no coincide con <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>)</mo></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mo>(</m:mo><m:mn>-1</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si la traslación es <m:math><m:mo>(</m:mo><m:mn>-1</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math>, el centro pasa de <m:math><m:mo>(</m:mo><m:mn>-2</m:mn><m:mo>,</m:mo><m:mn>-1</m:mn><m:mo>)</m:mo></m:math> a <m:math><m:mo>(</m:mo><m:mn>-2</m:mn><m:mo>+</m:mo><m:mn>-1</m:mn><m:mo>,</m:mo><m:mn>-1</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>-3</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:math>. Al reflejar respecto del eje <m:math><m:mi>Y</m:mi></m:math>, cambia el signo de la coordenada <m:math><m:mi>x</m:mi></m:math> y queda <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:math>, exactamente el centro de <m:math><m:mi>R</m:mi></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mn>-1</mn><mo>,</mo><mn>2</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si la traslación es <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>-1</mn><mo>,</mo><mn>2</mn><mo>)</mo></math>, el centro pasa de <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>-2</mn><mo>,</mo><mn>-1</mn><mo>)</mo></math> a <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>-2</mn><mo>+</mo><mn>-1</mn><mo>,</mo><mn>-1</mn><mo>+</mo><mn>2</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>-3</mn><mo>,</mo><mn>1</mn><mo>)</mo></math>. Al reflejar respecto del eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Y</mi></math>, cambia el signo de la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> y queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>)</mo></math>, exactamente el centro de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>R</mi></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mo>(</m:mo><m:mn>-1</m:mn><m:mo>,</m:mo><m:mn>-2</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si la traslación fuera <m:math><m:mo>(</m:mo><m:mn>-1</m:mn><m:mo>,</m:mo><m:mn>-2</m:mn><m:mo>)</m:mo></m:math>, el centro pasaría de <m:math><m:mo>(</m:mo><m:mn>-2</m:mn><m:mo>,</m:mo><m:mn>-1</m:mn><m:mo>)</m:mo></m:math> a <m:math><m:mo>(</m:mo><m:mn>-2</m:mn><m:mo>+</m:mo><m:mn>-1</m:mn><m:mo>,</m:mo><m:mn>-1</m:mn><m:mo>+</m:mo><m:mn>-2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>-3</m:mn><m:mo>,</m:mo><m:mn>-3</m:mn><m:mo>)</m:mo></m:math>. Al reflejar respecto del eje <m:math><m:mi>Y</m:mi></m:math>, el centro sería <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>-3</m:mn><m:mo>)</m:mo></m:math>, que no coincide con <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mn>-1</mn><mo>,</mo><mn>-2</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si la traslación fuera <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>-1</mn><mo>,</mo><mn>-2</mn><mo>)</mo></math>, el centro pasaría de <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>-2</mn><mo>,</mo><mn>-1</mn><mo>)</mo></math> a <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>-2</mn><mo>+</mo><mn>-1</mn><mo>,</mo><mn>-1</mn><mo>+</mo><mn>-2</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>-3</mn><mo>,</mo><mn>-3</mn><mo>)</mo></math>. Al reflejar respecto del eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Y</mi></math>, el centro sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>-3</mn><mo>)</mo></math>, que no coincide con <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>)</mo></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>-2</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si la traslación fuera <m:math><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>-2</m:mn><m:mo>)</m:mo></m:math>, el centro pasaría de <m:math><m:mo>(</m:mo><m:mn>-2</m:mn><m:mo>,</m:mo><m:mn>-1</m:mn><m:mo>)</m:mo></m:math> a <m:math><m:mo>(</m:mo><m:mn>-2</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>-1</m:mn><m:mo>+</m:mo><m:mn>-2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>-1</m:mn><m:mo>,</m:mo><m:mn>-3</m:mn><m:mo>)</m:mo></m:math>. Al reflejar respecto del eje <m:math><m:mi>Y</m:mi></m:math>, el centro sería <m:math><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>-3</m:mn><m:mo>)</m:mo></m:math>, que no coincide con <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mn>1</mn><mo>,</mo><mn>-2</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si la traslación fuera <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>1</mn><mo>,</mo><mn>-2</mn><mo>)</mo></math>, el centro pasaría de <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>-2</mn><mo>,</mo><mn>-1</mn><mo>)</mo></math> a <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>-2</mn><mo>+</mo><mn>1</mn><mo>,</mo><mn>-1</mn><mo>+</mo><mn>-2</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>-1</mn><mo>,</mo><mn>-3</mn><mo>)</mo></math>. Al reflejar respecto del eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Y</mi></math>, el centro sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>1</mn><mo>,</mo><mn>-3</mn><mo>)</mo></math>, que no coincide con <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>)</mo></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -87,35 +87,35 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar el centro inicial</strong></p>
-            <p>La circunferencia <m:math><m:mi>T</m:mi></m:math> tiene centro en <m:math><m:mo>(</m:mo><m:mn>-2</m:mn><m:mo>,</m:mo><m:mn>-1</m:mn><m:mo>)</m:mo></m:math>.</p>
+            <p>La circunferencia <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi></math> tiene centro en <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>-2</mn><mo>,</mo><mn>-1</mn><mo>)</mo></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Representar la traslación con un vector desconocido</strong></p>
-            <p>Si el vector de traslación es <m:math><m:mo>(</m:mo><m:mi>a</m:mi><m:mo>,</m:mo><m:mi>b</m:mi><m:mo>)</m:mo></m:math>, entonces el centro de <m:math><m:mi>U</m:mi></m:math> es</p>
-            <p><m:math><m:mo>(</m:mo><m:mn>-2</m:mn><m:mo>+</m:mo><m:mi>a</m:mi><m:mo>,</m:mo><m:mn>-1</m:mn><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo></m:math>.</p>
+            <p>Si el vector de traslación es <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo>)</mo></math>, entonces el centro de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>U</mi></math> es</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>-2</mn><mo>+</mo><mi>a</mi><mo>,</mo><mn>-1</mn><mo>+</mo><mi>b</mi><mo>)</mo></math>.</p>
           </li>
           <li>
-            <p><strong>Paso 3: Aplicar la reflexión respecto del eje <m:math><m:mi>Y</m:mi></m:math></strong></p>
-            <p>Reflejar respecto del eje <m:math><m:mi>Y</m:mi></m:math> cambia el signo de la coordenada <m:math><m:mi>x</m:mi></m:math> y mantiene la coordenada <m:math><m:mi>y</m:mi></m:math>.</p>
-            <p>Por lo tanto, el centro de <m:math><m:mi>R</m:mi></m:math> queda</p>
-            <p><m:math><m:mo>(</m:mo><m:mo>-</m:mo><m:mo>(</m:mo><m:mn>-2</m:mn><m:mo>+</m:mo><m:mi>a</m:mi><m:mo>)</m:mo><m:mo>,</m:mo><m:mn>-1</m:mn><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo></m:math>.</p>
+            <p><strong>Paso 3: Aplicar la reflexión respecto del eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Y</mi></math></strong></p>
+            <p>Reflejar respecto del eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Y</mi></math> cambia el signo de la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> y mantiene la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math>.</p>
+            <p>Por lo tanto, el centro de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>R</mi></math> queda</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mo>-</mo><mo>(</mo><mn>-2</mn><mo>+</mo><mi>a</mi><mo>)</mo><mo>,</mo><mn>-1</mn><mo>+</mo><mi>b</mi><mo>)</mo></math>.</p>
             <p>Esto se simplifica a</p>
-            <p><m:math><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>-</m:mo><m:mi>a</m:mi><m:mo>,</m:mo><m:mn>-1</m:mn><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>2</mn><mo>-</mo><mi>a</mi><mo>,</mo><mn>-1</mn><mo>+</mo><mi>b</mi><mo>)</mo></math>.</p>
           </li>
           <li>
-            <p><strong>Paso 4: Igualar con el centro dado de <m:math><m:mi>R</m:mi></m:math></strong></p>
-            <p>El enunciado dice que el centro final es <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:math>.</p>
+            <p><strong>Paso 4: Igualar con el centro dado de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>R</mi></math></strong></p>
+            <p>El enunciado dice que el centro final es <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>)</mo></math>.</p>
             <p>Entonces debe cumplirse:</p>
-            <p><m:math><m:mn>2</m:mn><m:mo>-</m:mo><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>3</m:mn></m:math> y <m:math><m:mn>-1</m:mn><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>-</mo><mi>a</mi><mo>=</mo><mn>3</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-1</mn><mo>+</mo><mi>b</mi><mo>=</mo><mn>1</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 5: Resolver las ecuaciones</strong></p>
-            <p>De <m:math><m:mn>2</m:mn><m:mo>-</m:mo><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>3</m:mn></m:math> se obtiene <m:math><m:mo>-</m:mo><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:math>, por lo tanto <m:math><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>-1</m:mn></m:math>.</p>
-            <p>De <m:math><m:mn>-1</m:mn><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:math> se obtiene <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:math>.</p>
+            <p>De <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>-</mo><mi>a</mi><mo>=</mo><mn>3</mn></math> se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>-</mo><mi>a</mi><mo>=</mo><mn>1</mn></math>, por lo tanto <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>=</mo><mn>-1</mn></math>.</p>
+            <p>De <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-1</mn><mo>+</mo><mi>b</mi><mo>=</mo><mn>1</mn></math> se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>2</mn></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El vector de traslación es <m:math><m:mo>(</m:mo><m:mn>-1</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math>, que corresponde a la alternativa <strong>B</strong>.</p>
+            <p>El vector de traslación es <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>-1</mn><mo>,</mo><mn>2</mn><mo>)</mo></math>, que corresponde a la alternativa <strong>B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

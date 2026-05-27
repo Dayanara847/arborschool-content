@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q4_v13" title="Q4_v13" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q4_v13" title="Q4_v13" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -9,77 +9,77 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration>
   <qti-item-body>
     <p>Para calcular el valor de la expresión 
-      <m:math>
-        <m:mrow>
-          <m:mo>(</m:mo>
-          <m:mrow>
-            <m:mo>-</m:mo><m:mn>5</m:mn>
-            <m:mo>(</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-            <m:mo>-</m:mo>
-            <m:mfrac>
-              <m:mrow>
-                <m:mo>(</m:mo><m:mn>24</m:mn><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-              </m:mrow>
-              <m:mn>8</m:mn>
-            </m:mfrac>
-          </m:mrow>
-          <m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>, se realizan los siguientes pasos, cometiéndose un error.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo>
+          <mrow>
+            <mo>-</mo><mn>5</mn>
+            <mo>(</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>)</mo>
+            <mo>-</mo>
+            <mfrac>
+              <mrow>
+                <mo>(</mo><mn>24</mn><mo>-</mo><mn>4</mn><mo>·</mo><mn>2</mn><mo>)</mo>
+              </mrow>
+              <mn>8</mn>
+            </mfrac>
+          </mrow>
+          <mo>)</mo>
+        </mrow>
+      </math>, se realizan los siguientes pasos, cometiéndose un error.</p>
     <p>Paso 1: se resuelve 2·3, obteniéndose 
-      <m:math>
-        <m:mrow>
-          <m:mo>(</m:mo>
-          <m:mrow>
-            <m:mo>-</m:mo><m:mn>5</m:mn>
-            <m:mo>(</m:mo><m:mn>6</m:mn><m:mo>)</m:mo>
-            <m:mo>-</m:mo>
-            <m:mfrac>
-              <m:mrow>
-                <m:mo>(</m:mo><m:mn>24</m:mn><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-              </m:mrow>
-              <m:mn>8</m:mn>
-            </m:mfrac>
-          </m:mrow>
-          <m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo>
+          <mrow>
+            <mo>-</mo><mn>5</mn>
+            <mo>(</mo><mn>6</mn><mo>)</mo>
+            <mo>-</mo>
+            <mfrac>
+              <mrow>
+                <mo>(</mo><mn>24</mn><mo>-</mo><mn>4</mn><mo>·</mo><mn>2</mn><mo>)</mo>
+              </mrow>
+              <mn>8</mn>
+            </mfrac>
+          </mrow>
+          <mo>)</mo>
+        </mrow>
+      </math>.</p>
     <p>Paso 2: se calcula -5(6), obteniéndose 
-      <m:math>
-        <m:mrow>
-          <m:mo>(</m:mo>
-          <m:mrow>
-            <m:mn>30</m:mn>
-            <m:mo>-</m:mo>
-            <m:mfrac>
-              <m:mrow>
-                <m:mo>(</m:mo><m:mn>24</m:mn><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-              </m:mrow>
-              <m:mn>8</m:mn>
-            </m:mfrac>
-          </m:mrow>
-          <m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo>
+          <mrow>
+            <mn>30</mn>
+            <mo>-</mo>
+            <mfrac>
+              <mrow>
+                <mo>(</mo><mn>24</mn><mo>-</mo><mn>4</mn><mo>·</mo><mn>2</mn><mo>)</mo>
+              </mrow>
+              <mn>8</mn>
+            </mfrac>
+          </mrow>
+          <mo>)</mo>
+        </mrow>
+      </math>.</p>
     <p>Paso 3: se resuelve (24-4·2), obteniéndose 
-      <m:math>
-        <m:mrow>
-          <m:mo>(</m:mo>
-          <m:mrow>
-            <m:mn>30</m:mn>
-            <m:mo>-</m:mo>
-            <m:mfrac>
-              <m:mn>16</m:mn>
-              <m:mn>8</m:mn>
-            </m:mfrac>
-          </m:mrow>
-          <m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo>
+          <mrow>
+            <mn>30</mn>
+            <mo>-</mo>
+            <mfrac>
+              <mn>16</mn>
+              <mn>8</mn>
+            </mfrac>
+          </mrow>
+          <mo>)</mo>
+        </mrow>
+      </math>.</p>
     <p>Paso 4: se simplifica la fracción del paso anterior y se realiza la resta, obteniéndose 
-      <m:math>
-        <m:mn>28</m:mn>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>28</mn>
+      </math>.
       ¿En cuál de los pasos se cometió el error?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
@@ -96,44 +96,44 @@
         <ol>
           <li>
             <p><strong>Paso 1: Resolver la multiplicación dentro del paréntesis</strong></p>
-            <p>En la expresión original aparece <m:math><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn></m:mrow></m:math>. Ese cálculo es:</p>
+            <p>En la expresión original aparece <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>·</mo><mn>3</mn></mrow></math>. Ese cálculo es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>6</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, después de este paso la expresión queda correctamente como:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mrow>
-                    <m:mo>-</m:mo><m:mn>5</m:mn>
-                    <m:mo>(</m:mo><m:mn>6</m:mn><m:mo>)</m:mo>
-                    <m:mo>-</m:mo>
-                    <m:mfrac>
-                      <m:mrow>
-                        <m:mo>(</m:mo><m:mn>24</m:mn><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-                      </m:mrow>
-                      <m:mn>8</m:mn>
-                    </m:mfrac>
-                  </m:mrow>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo>
+                  <mrow>
+                    <mo>-</mo><mn>5</mn>
+                    <mo>(</mo><mn>6</mn><mo>)</mo>
+                    <mo>-</mo>
+                    <mfrac>
+                      <mrow>
+                        <mo>(</mo><mn>24</mn><mo>-</mo><mn>4</mn><mo>·</mo><mn>2</mn><mo>)</mo>
+                      </mrow>
+                      <mn>8</mn>
+                    </mfrac>
+                  </mrow>
+                  <mo>)</mo>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Revisar el producto −5(6)</strong></p>
             <p>Aquí está el error del procedimiento dado. El cálculo correcto es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>30</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo><mn>5</mn><mo>·</mo><mn>6</mn><mo>=</mo><mo>-</mo><mn>30</mn>
+                </mrow>
+              </math>
             </p>
             <p>No es correcto obtener 30. Entonces el error se comete en el Paso 2.</p>
           </li>
@@ -141,36 +141,36 @@
             <p><strong>Paso 3: Verificar el numerador de la fracción</strong></p>
             <p>Dentro del numerador aparece:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>24</m:mn><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>24</mn><mo>-</mo><mn>4</mn><mo>·</mo><mn>2</mn>
+                </mrow>
+              </math>
             </p>
             <p>Primero se resuelve la multiplicación:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>4</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>8</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4</mn><mo>·</mo><mn>2</mn><mo>=</mo><mn>8</mn>
+                </mrow>
+              </math>
             </p>
             <p>Luego:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>24</m:mn><m:mo>-</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>16</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>24</mn><mo>-</mo><mn>8</mn><mo>=</mo><mn>16</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por eso la fracción queda:</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mn>16</m:mn>
-                  <m:mn>8</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>16</mn>
+                  <mn>8</mn>
+                </mfrac>
+              </math>
             </p>
             <p>Este paso está correcto.</p>
           </li>
@@ -178,28 +178,28 @@
             <p><strong>Paso 4: Simplificar la fracción y calcular el valor correcto de toda la expresión</strong></p>
             <p>La fracción se simplifica así:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>16</m:mn>
-                    <m:mn>8</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo><m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>16</mn>
+                    <mn>8</mn>
+                  </mfrac>
+                  <mo>=</mo><mn>2</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Como en el Paso 2 el producto correcto era <m:math><m:mrow><m:mo>-</m:mo><m:mn>30</m:mn></m:mrow></m:math>, la expresión completa vale:</p>
+            <p>Como en el Paso 2 el producto correcto era <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>30</mn></mrow></math>, la expresión completa vale:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo><m:mn>30</m:mn><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>32</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo><mn>30</mn><mo>-</mo><mn>2</mn><mo>=</mo><mo>-</mo><mn>32</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El procedimiento dado se equivoca en el <strong>Paso 2</strong>, porque cambia incorrectamente <m:math><m:mrow><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>6</m:mn></m:mrow></m:math> por 30, cuando en realidad es <m:math><m:mrow><m:mo>-</m:mo><m:mn>30</m:mn></m:mrow></m:math>. Por eso la alternativa correcta es la <strong>B</strong>.</p>
+            <p>El procedimiento dado se equivoca en el <strong>Paso 2</strong>, porque cambia incorrectamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>5</mn><mo>·</mo><mn>6</mn></mrow></math> por 30, cuando en realidad es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>30</mn></mrow></math>. Por eso la alternativa correcta es la <strong>B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q32_v6" title="Q32_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q32_v6" title="Q32_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -20,33 +20,33 @@
     <p>
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/seleccion-regular-2025/Q32-Q32_v6-img1.png" alt="[Dibujar tres casillas hexagonales pequeñas formando un triángulo: dos casillas arriba y una abajo. En las casillas superiores escribir los números '4' y '5'. En la casilla inferior escribir el número '9'. A un costado, agregar el texto '4 + 5 = 9' o una flecha que indique que el número inferior es la suma de los dos superiores.]" />
       Por ejemplo, si en las casillas superiores hay un 4 y un 5, en la casilla inferior va un 9, porque 
-      <m:math>
-        <m:mrow>
-          <m:mn>4</m:mn>
-          <m:mo>+</m:mo>
-          <m:mn>5</m:mn>
-          <m:mo>=</m:mo>
-          <m:mn>9</m:mn>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>4</mn>
+          <mo>+</mo>
+          <mn>5</mn>
+          <mo>=</mo>
+          <mn>9</mn>
+        </mrow>
+      </math>.
     </p>
     <p>En la figura principal, la casilla superior derecha ya está completa con el número 7 y la casilla inferior con el número 24. Si la figura debe cumplir la misma regla mostrada en el ejemplo, ¿qué número debe ir en la casilla marcada con la letra a?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
         <p>31</p>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mrow><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>31</m:mn></m:mrow></m:math>, entonces la casilla inferior sería <m:math><m:mrow><m:mn>31</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>38</m:mn></m:mrow></m:math>, pero en la figura aparece <m:math><m:mrow><m:mn>24</m:mn></m:mrow></m:math>. Por eso, 31 no cumple la regla.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>=</mo><mn>31</mn></mrow></math>, entonces la casilla inferior sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>31</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>38</mn></mrow></math>, pero en la figura aparece <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>24</mn></mrow></math>. Por eso, 31 no cumple la regla.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         <p>17</p>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La regla indica que <m:math><m:mrow><m:mi>a</m:mi><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>24</m:mn></m:mrow></m:math>. Entonces, <m:math><m:mrow><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>24</m:mn><m:mo>−</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>17</m:mn></m:mrow></m:math>. Además, se verifica que <m:math><m:mrow><m:mn>17</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>24</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La regla indica que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>+</mo><mn>7</mn><mo>=</mo><mn>24</mn></mrow></math>. Entonces, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>=</mo><mn>24</mn><mo>−</mo><mn>7</mn><mo>=</mo><mn>17</mn></mrow></math>. Además, se verifica que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>17</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>24</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         <p>7</p>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mrow><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>7</m:mn></m:mrow></m:math>, entonces la casilla inferior sería <m:math><m:mrow><m:mn>7</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>14</m:mn></m:mrow></m:math>, no <m:math><m:mrow><m:mn>24</m:mn></m:mrow></m:math>. Por eso, 7 no satisface la condición del problema.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>=</mo><mn>7</mn></mrow></math>, entonces la casilla inferior sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>14</mn></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>24</mn></mrow></math>. Por eso, 7 no satisface la condición del problema.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
         <p>24</p>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mrow><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>24</m:mn></m:mrow></m:math>, entonces la casilla inferior sería <m:math><m:mrow><m:mn>24</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>31</m:mn></m:mrow></m:math>, pero la figura muestra <m:math><m:mrow><m:mn>24</m:mn></m:mrow></m:math> en la casilla inferior. Por eso, 24 no es el número que debe ir en <m:math><m:mrow><m:mi>a</m:mi></m:mrow></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>=</mo><mn>24</mn></mrow></math>, entonces la casilla inferior sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>24</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>31</mn></mrow></math>, pero la figura muestra <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>24</mn></mrow></math> en la casilla inferior. Por eso, 24 no es el número que debe ir en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -59,24 +59,24 @@
           </li>
           <li>
             <p><strong>Paso 2: Escribir la igualdad que representa la figura</strong></p>
-            <p>En la figura principal, arriba están <m:math><m:mrow><m:mi>a</m:mi></m:mrow></m:math> y <m:math><m:mrow><m:mn>7</m:mn></m:mrow></m:math>, y abajo está <m:math><m:mrow><m:mn>24</m:mn></m:mrow></m:math>. Entonces:</p>
-            <p><m:math><m:mrow><m:mi>a</m:mi><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>24</m:mn></m:mrow></m:math></p>
+            <p>En la figura principal, arriba están <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7</mn></mrow></math>, y abajo está <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>24</mn></mrow></math>. Entonces:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>+</mo><mn>7</mn><mo>=</mo><mn>24</mn></mrow></math></p>
           </li>
           <li>
-            <p><strong>Paso 3: Despejar el valor de <m:math><m:mrow><m:mi>a</m:mi></m:mrow></m:math></strong></p>
-            <p>Restamos <m:math><m:mrow><m:mn>7</m:mn></m:mrow></m:math> a ambos lados:</p>
-            <p><m:math><m:mrow><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>24</m:mn><m:mo>−</m:mo><m:mn>7</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>17</m:mn></m:mrow></m:math></p>
+            <p><strong>Paso 3: Despejar el valor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi></mrow></math></strong></p>
+            <p>Restamos <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7</mn></mrow></math> a ambos lados:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>=</mo><mn>24</mn><mo>−</mo><mn>7</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>=</mo><mn>17</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar</strong></p>
             <p>Comprobamos el resultado:</p>
-            <p><m:math><m:mrow><m:mn>17</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>24</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>17</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>24</mn></mrow></math></p>
             <p>La igualdad se cumple exactamente.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El número que debe ir en la casilla marcada con la letra <m:math><m:mrow><m:mi>a</m:mi></m:mrow></m:math> es <m:math><m:mrow><m:mn>17</m:mn></m:mrow></m:math>, es decir, la alternativa B.</p>
+            <p>El número que debe ir en la casilla marcada con la letra <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi></mrow></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>17</mn></mrow></math>, es decir, la alternativa B.</p>
           </li>
         </ol>
       </qti-content-body>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v3" title="Q35_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v3" title="Q35_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -8,67 +8,67 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En una cafetería se venden empanadas a $1200 cada una y jugos a $800 cada uno. Un cliente compra en total 10 productos entre empanadas y jugos y paga $9600 en total.</p>
-    <p>Si se decide que <m:math><m:mi>x</m:mi></m:math> representa la cantidad de empanadas compradas y <m:math><m:mi>y</m:mi></m:math> la cantidad de jugos comprados, ¿cuál de los siguientes sistemas de ecuaciones modela correctamente esta situación?</p>
+    <p>Si se decide que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> representa la cantidad de empanadas compradas y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> la cantidad de jugos comprados, ¿cuál de los siguientes sistemas de ecuaciones modela correctamente esta situación?</p>
     <div>Selecciona una alternativa.</div>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mrow>
-              <m:mn>1200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>800</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>9600</m:mn>
-            </m:mrow>
-            <m:mo>;</m:mo>
-            <m:mrow>
-              <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>10</m:mn>
-            </m:mrow>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Si <m:math><m:mi>x</m:mi></m:math> es la cantidad de empanadas y <m:math><m:mi>y</m:mi></m:math> la cantidad de jugos, entonces el costo total se expresa como <m:math><m:mrow><m:mn>1200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>800</m:mn><m:mi>y</m:mi></m:mrow></m:math>, y como pagó <m:math><m:mn>9600</m:mn></m:math>, se obtiene <m:math><m:mrow><m:mn>1200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>800</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>9600</m:mn></m:mrow></m:math>. Además, compró 10 productos en total, por lo que <m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mrow>
+              <mn>1200</mn><mi>x</mi><mo>+</mo><mn>800</mn><mi>y</mi><mo>=</mo><mn>9600</mn>
+            </mrow>
+            <mo>;</mo>
+            <mrow>
+              <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>10</mn>
+            </mrow>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> es la cantidad de empanadas y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> la cantidad de jugos, entonces el costo total se expresa como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1200</mn><mi>x</mi><mo>+</mo><mn>800</mn><mi>y</mi></mrow></math>, y como pagó <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9600</mn></math>, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1200</mn><mi>x</mi><mo>+</mo><mn>800</mn><mi>y</mi><mo>=</mo><mn>9600</mn></mrow></math>. Además, compró 10 productos en total, por lo que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>10</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mrow>
-              <m:mn>800</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>9600</m:mn>
-            </m:mrow>
-            <m:mo>;</m:mo>
-            <m:mrow>
-              <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>10</m:mn>
-            </m:mrow>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. En el enunciado, cada empanada cuesta <m:math><m:mn>1200</m:mn></m:math> y cada jugo cuesta <m:math><m:mn>800</m:mn></m:math>, por lo que el costo debe ser <m:math><m:mrow><m:mn>1200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>800</m:mn><m:mi>y</m:mi></m:mrow></m:math>. Por ejemplo, si se compran <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math> empanada y <m:math><m:mrow><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math> jugo, el costo real es <m:math><m:mrow><m:mn>1200</m:mn><m:mo>+</m:mo><m:mn>800</m:mn><m:mo>=</m:mo><m:mn>2000</m:mn></m:mrow></m:math>, pero esta opción da <m:math><m:mrow><m:mn>800</m:mn><m:mo>+</m:mo><m:mn>1200</m:mn><m:mo>=</m:mo><m:mn>2000</m:mn></m:mrow></m:math> solo porque <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mi>y</m:mi></m:mrow></m:math>. Si se toma <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>, el costo real es <m:math><m:mrow><m:mn>1200</m:mn><m:mo>+</m:mo><m:mn>1200</m:mn><m:mo>+</m:mo><m:mn>800</m:mn><m:mo>=</m:mo><m:mn>3200</m:mn></m:mrow></m:math>, mientras que esta opción da <m:math><m:mrow><m:mn>800</m:mn><m:mo>+</m:mo><m:mn>800</m:mn><m:mo>+</m:mo><m:mn>1200</m:mn><m:mo>=</m:mo><m:mn>2800</m:mn></m:mrow></m:math>. No modela correctamente la situación.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mrow>
+              <mn>800</mn><mi>x</mi><mo>+</mo><mn>1200</mn><mi>y</mi><mo>=</mo><mn>9600</mn>
+            </mrow>
+            <mo>;</mo>
+            <mrow>
+              <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>10</mn>
+            </mrow>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. En el enunciado, cada empanada cuesta <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1200</mn></math> y cada jugo cuesta <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>800</mn></math>, por lo que el costo debe ser <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1200</mn><mi>x</mi><mo>+</mo><mn>800</mn><mi>y</mi></mrow></math>. Por ejemplo, si se compran <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow></math> empanada y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi><mo>=</mo><mn>1</mn></mrow></math> jugo, el costo real es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1200</mn><mo>+</mo><mn>800</mn><mo>=</mo><mn>2000</mn></mrow></math>, pero esta opción da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>800</mn><mo>+</mo><mn>1200</mn><mo>=</mo><mn>2000</mn></mrow></math> solo porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mi>y</mi></mrow></math>. Si se toma <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi><mo>=</mo><mn>1</mn></mrow></math>, el costo real es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1200</mn><mo>+</mo><mn>1200</mn><mo>+</mo><mn>800</mn><mo>=</mo><mn>3200</mn></mrow></math>, mientras que esta opción da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>800</mn><mo>+</mo><mn>800</mn><mo>+</mo><mn>1200</mn><mo>=</mo><mn>2800</mn></mrow></math>. No modela correctamente la situación.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mrow>
-              <m:mn>1200</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>800</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>9600</m:mn>
-            </m:mrow>
-            <m:mo>;</m:mo>
-            <m:mrow>
-              <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>10</m:mn>
-            </m:mrow>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El dinero total pagado por empanadas y jugos debe sumarse, no restarse. Por ejemplo, si se compran <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math> empanada y <m:math><m:mrow><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math> jugo, el costo real es <m:math><m:mrow><m:mn>1200</m:mn><m:mo>+</m:mo><m:mn>800</m:mn><m:mo>=</m:mo><m:mn>2000</m:mn></m:mrow></m:math>. En cambio, esta opción calcula <m:math><m:mrow><m:mn>1200</m:mn><m:mo>-</m:mo><m:mn>800</m:mn><m:mo>=</m:mo><m:mn>400</m:mn></m:mrow></m:math>, que no representa el pago total.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mrow>
+              <mn>1200</mn><mi>x</mi><mo>-</mo><mn>800</mn><mi>y</mi><mo>=</mo><mn>9600</mn>
+            </mrow>
+            <mo>;</mo>
+            <mrow>
+              <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>10</mn>
+            </mrow>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El dinero total pagado por empanadas y jugos debe sumarse, no restarse. Por ejemplo, si se compran <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow></math> empanada y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi><mo>=</mo><mn>1</mn></mrow></math> jugo, el costo real es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1200</mn><mo>+</mo><mn>800</mn><mo>=</mo><mn>2000</mn></mrow></math>. En cambio, esta opción calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1200</mn><mo>-</mo><mn>800</mn><mo>=</mo><mn>400</mn></mrow></math>, que no representa el pago total.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mrow>
-              <m:mn>800</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>1200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>9600</m:mn>
-            </m:mrow>
-            <m:mo>;</m:mo>
-            <m:mrow>
-              <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>10</m:mn>
-            </m:mrow>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El costo total debe sumar <m:math><m:mrow><m:mn>1200</m:mn><m:mi>x</m:mi></m:mrow></m:math> por las empanadas y <m:math><m:mrow><m:mn>800</m:mn><m:mi>y</m:mi></m:mrow></m:math> por los jugos. Esta opción además cambia los precios y resta cantidades. Por ejemplo, si <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>, el costo real es <m:math><m:mrow><m:mn>1200</m:mn><m:mo>+</m:mo><m:mn>800</m:mn><m:mo>=</m:mo><m:mn>2000</m:mn></m:mrow></m:math>, pero esta opción da <m:math><m:mrow><m:mn>800</m:mn><m:mo>-</m:mo><m:mn>1200</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>400</m:mn></m:mrow></m:math>, que no puede representar un pago total de la compra.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mrow>
+              <mn>800</mn><mi>x</mi><mo>-</mo><mn>1200</mn><mi>y</mi><mo>=</mo><mn>9600</mn>
+            </mrow>
+            <mo>;</mo>
+            <mrow>
+              <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>10</mn>
+            </mrow>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El costo total debe sumar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1200</mn><mi>x</mi></mrow></math> por las empanadas y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>800</mn><mi>y</mi></mrow></math> por los jugos. Esta opción además cambia los precios y resta cantidades. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi><mo>=</mo><mn>1</mn></mrow></math>, el costo real es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1200</mn><mo>+</mo><mn>800</mn><mo>=</mo><mn>2000</mn></mrow></math>, pero esta opción da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>800</mn><mo>-</mo><mn>1200</mn><mo>=</mo><mo>-</mo><mn>400</mn></mrow></math>, que no puede representar un pago total de la compra.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -77,27 +77,27 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar las variables</strong></p>
-            <p>El enunciado define que <m:math><m:mi>x</m:mi></m:math> es la cantidad de empanadas y <m:math><m:mi>y</m:mi></m:math> es la cantidad de jugos.</p>
+            <p>El enunciado define que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> es la cantidad de empanadas y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> es la cantidad de jugos.</p>
           </li>
           <li>
             <p><strong>Paso 2: Modelar la cantidad total de productos</strong></p>
             <p>Como el cliente compra 10 productos en total entre empanadas y jugos, se cumple:</p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>10</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Modelar el costo total</strong></p>
-            <p>Cada empanada cuesta <m:math><m:mn>1200</m:mn></m:math>, así que <m:math><m:mi>x</m:mi></m:math> empanadas cuestan:</p>
-            <p><m:math><m:mrow><m:mn>1200</m:mn><m:mi>x</m:mi></m:mrow></m:math></p>
-            <p>Cada jugo cuesta <m:math><m:mn>800</m:mn></m:math>, así que <m:math><m:mi>y</m:mi></m:math> jugos cuestan:</p>
-            <p><m:math><m:mrow><m:mn>800</m:mn><m:mi>y</m:mi></m:mrow></m:math></p>
-            <p>Como el total pagado es <m:math><m:mn>9600</m:mn></m:math>, se obtiene:</p>
-            <p><m:math><m:mrow><m:mn>1200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>800</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>9600</m:mn></m:mrow></m:math></p>
+            <p>Cada empanada cuesta <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1200</mn></math>, así que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> empanadas cuestan:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1200</mn><mi>x</mi></mrow></math></p>
+            <p>Cada jugo cuesta <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>800</mn></math>, así que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> jugos cuestan:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>800</mn><mi>y</mi></mrow></math></p>
+            <p>Como el total pagado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9600</mn></math>, se obtiene:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1200</mn><mi>x</mi><mo>+</mo><mn>800</mn><mi>y</mi><mo>=</mo><mn>9600</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Formar el sistema</strong></p>
             <p>El sistema que modela la situación es:</p>
-            <p><m:math><m:mrow><m:mn>1200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>800</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>9600</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1200</mn><mi>x</mi><mo>+</mo><mn>800</mn><mi>y</mi><mo>=</mo><mn>9600</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>10</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

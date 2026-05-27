@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q30_v7" title="Q30_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q30_v7" title="Q30_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,25 +8,25 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En una clínica veterinaria, la cantidad diaria de alimento, en kilogramos, que debe comer un perro adulto se modela mediante la expresión
-      <m:math>
-        <m:mi>p</m:mi>
-        <m:mo>=</m:mo>
-        <m:mi>m</m:mi>
-        <m:mo>⋅</m:mo>
-        <m:mn>0,03</m:mn>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>p</mi>
+        <mo>=</mo>
+        <mi>m</mi>
+        <mo>⋅</mo>
+        <mn>0,03</mn>
+      </math>,
       donde
-      <m:math>
-        <m:mi>p</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>p</mi>
+      </math>
       es la cantidad de alimento y
-      <m:math>
-        <m:mi>m</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>m</mi>
+      </math>
       es la masa del perro, en kilogramos. Durante una clase, cuatro estudiantes discuten qué significa el número
-      <m:math>
-        <m:mn>0,03</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>0,03</mn>
+      </math>
       en este modelo.</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-prompt>¿Cuál de las siguientes explicaciones interpreta correctamente el significado de 0,03 en el modelo descrito?</qti-prompt>
@@ -46,32 +46,32 @@
             <p><strong>Paso 1: Leer qué expresa la fórmula</strong></p>
             <p>El modelo es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>p</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mi>m</m:mi>
-                  <m:mo>⋅</m:mo>
-                  <m:mn>0,03</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>p</mi>
+                  <mo>=</mo>
+                  <mi>m</mi>
+                  <mo>⋅</mo>
+                  <mn>0,03</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Esto indica que la cantidad de alimento <m:math><m:mi>p</m:mi></m:math> se obtiene multiplicando la masa del perro <m:math><m:mi>m</m:mi></m:math> por 0,03.</p>
+            <p>Esto indica que la cantidad de alimento <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> se obtiene multiplicando la masa del perro <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi></math> por 0,03.</p>
           </li>
           <li>
             <p><strong>Paso 2: Interpretar el número 0,03</strong></p>
             <p>El número 0,03 equivale a:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,03</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>3</m:mn>
-                    <m:mn>100</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,03</mn>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>3</mn>
+                    <mn>100</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, multiplicar por 0,03 significa tomar <strong>3 de cada 100</strong>, es decir, <strong>el 3%</strong>.</p>
           </li>
@@ -79,24 +79,24 @@
             <p><strong>Paso 3: Verificar con un ejemplo concreto</strong></p>
             <p>Si un perro adulto tiene masa 20 kg, entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>p</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>20</m:mn>
-                  <m:mo>⋅</m:mo>
-                  <m:mn>0,03</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>p</mi>
+                  <mo>=</mo>
+                  <mn>20</mn>
+                  <mo>⋅</mo>
+                  <mn>0,03</mn>
+                  <mo>=</mo>
+                  <mn>0,6</mn>
+                </mrow>
+              </math>
             </p>
             <p>Además, 0,6 kg es el 3% de 20 kg.</p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar con las alternativas</strong></p>
             <p>La alternativa A es falsa porque 0,03 corresponde a 3%, no a 0,3%.</p>
-            <p>La alternativa C es falsa porque el modelo dice <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>0,03</m:mn><m:mi>m</m:mi></m:mrow></m:math>, no que <m:math><m:mrow><m:mi>m</m:mi><m:mo>=</m:mo><m:mn>3</m:mn><m:mi>p</m:mi></m:mrow></m:math>.</p>
+            <p>La alternativa C es falsa porque el modelo dice <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>0,03</mn><mi>m</mi></mrow></math>, no que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>m</mi><mo>=</mo><mn>3</mn><mi>p</mi></mrow></math>.</p>
             <p>La alternativa D es falsa porque en la expresión aparece una multiplicación por 0,03, no una resta de 0,03 kg.</p>
           </li>
           <li>

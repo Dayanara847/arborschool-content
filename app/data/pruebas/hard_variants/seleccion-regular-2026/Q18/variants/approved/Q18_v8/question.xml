@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v8" title="Q18_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v8" title="Q18_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -16,61 +16,61 @@
     <qti-choice-interaction response-identifier="RESPONSE" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
         <p>Ana escribe 
-          <m:math>
-            <m:mrow>
-              <m:mi>k</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>0,2</m:mn>
-              <m:mo>·</m:mo>
-              <m:mi>p</m:mi>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>k</mi>
+              <mo>=</mo>
+              <mn>0,2</mn>
+              <mo>·</mo>
+              <mi>p</mi>
+            </mrow>
+          </math>
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Del enunciado se tiene <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>0,2</m:mn><m:mo>·</m:mo><m:mi>k</m:mi></m:mrow></m:math>, por lo tanto <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mfrac><m:mi>p</m:mi><m:mn>0,2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>. La fórmula de Ana da <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>0,2</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>, que no coincide con <m:math><m:mrow><m:mn>5</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>. Por ejemplo, si <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math>, entonces <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>50</m:mn></m:mrow></m:math>, porque <m:math><m:mrow><m:mn>10</m:mn></m:mrow></m:math> es el 20 % de <m:math><m:mrow><m:mn>50</m:mn></m:mrow></m:math>. Pero con la fórmula de Ana resulta <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>0,2</m:mn><m:mo>·</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Del enunciado se tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>0,2</mn><mo>·</mo><mi>k</mi></mrow></math>, por lo tanto <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mfrac><mi>p</mi><mn>0,2</mn></mfrac><mo>=</mo><mn>5</mn><mo>·</mo><mi>p</mi></mrow></math>. La fórmula de Ana da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mn>0,2</mn><mo>·</mo><mi>p</mi></mrow></math>, que no coincide con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>·</mo><mi>p</mi></mrow></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>10</mn></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mn>50</mn></mrow></math>, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn></mrow></math> es el 20 % de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>50</mn></mrow></math>. Pero con la fórmula de Ana resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mn>0,2</mn><mo>·</mo><mn>10</mn><mo>=</mo><mn>2</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         <p>Bruno escribe 
-          <m:math>
-            <m:mrow>
-              <m:mi>k</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>5</m:mn>
-              <m:mo>·</m:mo>
-              <m:mi>p</m:mi>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>k</mi>
+              <mo>=</mo>
+              <mn>5</mn>
+              <mo>·</mo>
+              <mi>p</mi>
+            </mrow>
+          </math>
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si <m:math><m:mrow><m:mi>p</m:mi></m:mrow></m:math> es el 20 % de <m:math><m:mrow><m:mi>k</m:mi></m:mrow></m:math>, entonces <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>0,2</m:mn><m:mo>·</m:mo><m:mi>k</m:mi></m:mrow></m:math>. Al despejar, <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mfrac><m:mi>p</m:mi><m:mn>0,2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>. Por eso la fórmula de Bruno es correcta. Por ejemplo, si <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math>, se obtiene <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>50</m:mn></m:mrow></m:math>, y <m:math><m:mrow><m:mn>10</m:mn></m:mrow></m:math> es efectivamente el 20 % de <m:math><m:mrow><m:mn>50</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi></mrow></math> es el 20 % de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>0,2</mn><mo>·</mo><mi>k</mi></mrow></math>. Al despejar, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mfrac><mi>p</mi><mn>0,2</mn></mfrac><mo>=</mo><mn>5</mn><mo>·</mo><mi>p</mi></mrow></math>. Por eso la fórmula de Bruno es correcta. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>10</mn></mrow></math>, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mn>5</mn><mo>·</mo><mn>10</mn><mo>=</mo><mn>50</mn></mrow></math>, y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn></mrow></math> es efectivamente el 20 % de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>50</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         <p>Carla escribe 
-          <m:math>
-            <m:mrow>
-              <m:mi>k</m:mi>
-              <m:mo>=</m:mo>
-              <m:mi>p</m:mi>
-              <m:mo>+</m:mo>
-              <m:mn>0,2</m:mn>
-              <m:mo>·</m:mo>
-              <m:mi>p</m:mi>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>k</mi>
+              <mo>=</mo>
+              <mi>p</mi>
+              <mo>+</mo>
+              <mn>0,2</mn>
+              <mo>·</mo>
+              <mi>p</mi>
+            </mrow>
+          </math>
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La expresión de Carla equivale a <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mi>p</m:mi><m:mo>+</m:mo><m:mn>0,2</m:mn><m:mo>·</m:mo><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>1,2</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>. Pero del enunciado se obtiene <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>0,2</m:mn><m:mo>·</m:mo><m:mi>k</m:mi></m:mrow></m:math> y, al despejar, <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mfrac><m:mi>p</m:mi><m:mn>0,2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>. Como <m:math><m:mrow><m:mn>1,2</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math> no es igual a <m:math><m:mrow><m:mn>5</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>, su fórmula no sirve. Por ejemplo, si <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math>, entonces <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>50</m:mn></m:mrow></m:math>, pero la fórmula de Carla entrega <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>1,2</m:mn><m:mo>·</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La expresión de Carla equivale a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mi>p</mi><mo>+</mo><mn>0,2</mn><mo>·</mo><mi>p</mi><mo>=</mo><mn>1,2</mn><mo>·</mo><mi>p</mi></mrow></math>. Pero del enunciado se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>0,2</mn><mo>·</mo><mi>k</mi></mrow></math> y, al despejar, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mfrac><mi>p</mi><mn>0,2</mn></mfrac><mo>=</mo><mn>5</mn><mo>·</mo><mi>p</mi></mrow></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,2</mn><mo>·</mo><mi>p</mi></mrow></math> no es igual a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>·</mo><mi>p</mi></mrow></math>, su fórmula no sirve. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>10</mn></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mn>50</mn></mrow></math>, pero la fórmula de Carla entrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mn>1,2</mn><mo>·</mo><mn>10</mn><mo>=</mo><mn>12</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
         <p>Diego escribe 
-          <m:math>
-            <m:mrow>
-              <m:mi>k</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>20</m:mn>
-              <m:mo>·</m:mo>
-              <m:mi>p</m:mi>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>k</mi>
+              <mo>=</mo>
+              <mn>20</mn>
+              <mo>·</mo>
+              <mi>p</mi>
+            </mrow>
+          </math>
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mrow><m:mi>p</m:mi></m:mrow></m:math> es el 20 % de <m:math><m:mrow><m:mi>k</m:mi></m:mrow></m:math>, entonces <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>0,2</m:mn><m:mo>·</m:mo><m:mi>k</m:mi></m:mrow></m:math> y al despejar resulta <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mfrac><m:mi>p</m:mi><m:mn>0,2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>, no <m:math><m:mrow><m:mn>20</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>. Por ejemplo, si <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math>, entonces <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>50</m:mn></m:mrow></m:math>. La fórmula de Diego da <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>20</m:mn><m:mo>·</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>200</m:mn></m:mrow></m:math>, y <m:math><m:mrow><m:mn>10</m:mn></m:mrow></m:math> no es el 20 % de <m:math><m:mrow><m:mn>200</m:mn></m:mrow></m:math>, porque <m:math><m:mrow><m:mn>0,2</m:mn><m:mo>·</m:mo><m:mn>200</m:mn><m:mo>=</m:mo><m:mn>40</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi></mrow></math> es el 20 % de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>0,2</mn><mo>·</mo><mi>k</mi></mrow></math> y al despejar resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mfrac><mi>p</mi><mn>0,2</mn></mfrac><mo>=</mo><mn>5</mn><mo>·</mo><mi>p</mi></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mo>·</mo><mi>p</mi></mrow></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>10</mn></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mn>50</mn></mrow></math>. La fórmula de Diego da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mn>20</mn><mo>·</mo><mn>10</mn><mo>=</mo><mn>200</mn></mrow></math>, y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn></mrow></math> no es el 20 % de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>200</mn></mrow></math>, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,2</mn><mo>·</mo><mn>200</mn><mo>=</mo><mn>40</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -82,85 +82,85 @@
             <p>“p es el 20 % de k” significa que p corresponde a 20 de cada 100 partes de k.</p>
             <p>Eso se escribe como:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>p</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>20</m:mn>
-                    <m:mn>100</m:mn>
-                  </m:mfrac>
-                  <m:mo>·</m:mo>
-                  <m:mi>k</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>p</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>20</mn>
+                    <mn>100</mn>
+                  </mfrac>
+                  <mo>·</mo>
+                  <mi>k</mi>
+                </mrow>
+              </math>
             </p>
             <p>y, en forma decimal:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>p</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,2</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mi>k</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>p</mi>
+                  <mo>=</mo>
+                  <mn>0,2</mn>
+                  <mo>·</mo>
+                  <mi>k</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Despejar k a partir de p</strong></p>
             <p>Desde</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>p</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,2</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mi>k</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>p</mi>
+                  <mo>=</mo>
+                  <mn>0,2</mn>
+                  <mo>·</mo>
+                  <mi>k</mi>
+                </mrow>
+              </math>
             </p>
             <p>dividimos ambos lados por</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,2</mn>
+                </mrow>
+              </math>
             </p>
             <p>y obtenemos:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>k</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mi>p</m:mi>
-                    <m:mn>0,2</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mi>p</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>k</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mi>p</mi>
+                    <mn>0,2</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>5</mn>
+                  <mo>·</mo>
+                  <mi>p</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Comparar con las fórmulas propuestas</strong></p>
             <p>La expresión correcta para obtener k a partir de p es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>k</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mi>p</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>k</mi>
+                  <mo>=</mo>
+                  <mn>5</mn>
+                  <mo>·</mo>
+                  <mi>p</mi>
+                </mrow>
+              </math>
             </p>
             <p>Esta coincide exactamente con la fórmula escrita por Bruno.</p>
           </li>
@@ -168,39 +168,39 @@
             <p><strong>Paso 4: Verificar con un ejemplo concreto</strong></p>
             <p>Tomemos</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>p</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>10</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>p</mi>
+                  <mo>=</mo>
+                  <mn>10</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>k</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>10</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>50</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>k</mi>
+                  <mo>=</mo>
+                  <mn>5</mn>
+                  <mo>·</mo>
+                  <mn>10</mn>
+                  <mo>=</mo>
+                  <mn>50</mn>
+                </mrow>
+              </math>
             </p>
             <p>Y se comprueba que 10 es el 20 % de 50, porque:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,2</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>50</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>10</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,2</mn>
+                  <mo>·</mo>
+                  <mn>50</mn>
+                  <mo>=</mo>
+                  <mn>10</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

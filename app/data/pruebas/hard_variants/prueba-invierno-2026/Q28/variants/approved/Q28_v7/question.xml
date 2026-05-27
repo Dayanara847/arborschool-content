@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q28_v7" title="Q28_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q28_v7" title="Q28_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -11,21 +11,21 @@
     <p>Las instrucciones de una sopa instantánea dicen:</p>
     <p>
       1) Poner 
-      <m:math>
-        <m:mn>300</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>300</mn>
+      </math>
       mL de agua caliente en una olla.<br />
       2) Agregar 
-      <m:math>
-        <m:mn>4</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>4</mn>
+      </math>
       cucharadas de sopa instantánea.
     </p>
     <p>
       Si se quiere preparar la sopa usando solo 
-      <m:math>
-        <m:mn>225</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>225</mn>
+      </math>
       mL de agua y se mantiene la misma proporción entre agua y cucharadas de sopa, ¿cuántas cucharadas se deben usar?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -45,29 +45,29 @@
             <p><strong>Paso 1: Identificar la proporción original</strong></p>
             <p>La receta original usa:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>300</m:mn>
-                  <m:mtext> mL de agua y </m:mtext>
-                  <m:mn>4</m:mn>
-                  <m:mtext> cucharadas</m:mtext>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>300</mn>
+                  <mtext> mL de agua y </mtext>
+                  <mn>4</mn>
+                  <mtext> cucharadas</mtext>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular cuántos mL corresponden a 1 cucharada</strong></p>
             <p>Dividimos la cantidad de agua por la cantidad de cucharadas:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>300</m:mn>
-                  <m:mo>÷</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>75</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>300</mn>
+                  <mo>÷</mo>
+                  <mn>4</mn>
+                  <mo>=</mo>
+                  <mn>75</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, cada cucharada corresponde a 75 mL de agua.</p>
           </li>
@@ -75,30 +75,30 @@
             <p><strong>Paso 3: Calcular cuántas cucharadas corresponden a 225 mL</strong></p>
             <p>Ahora dividimos 225 mL por 75 mL por cucharada:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>225</m:mn>
-                  <m:mo>÷</m:mo>
-                  <m:mn>75</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>225</mn>
+                  <mo>÷</mo>
+                  <mn>75</mn>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar la respuesta</strong></p>
             <p>Si se usan 3 cucharadas, entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>75</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>225</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn>
+                  <mo>×</mo>
+                  <mn>75</mn>
+                  <mo>=</mo>
+                  <mn>225</mn>
+                </mrow>
+              </math>
             </p>
             <p>La proporción se mantiene correctamente.</p>
           </li>

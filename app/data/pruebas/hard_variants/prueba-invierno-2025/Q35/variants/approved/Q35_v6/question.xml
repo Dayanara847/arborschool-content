@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v6" title="Q35_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v6" title="Q35_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,12 +14,12 @@
   <qti-item-body>
     <p>
       El rendimiento de un vehículo se calcula como la razón entre los kilómetros recorridos y la cantidad de litros de bencina consumidos para recorrerlos, y se expresa en kilómetros por litro (
-      <m:math>
-        <m:mfrac>
-          <m:mtext>km</m:mtext>
-          <m:mtext>L</m:mtext>
-        </m:mfrac>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mtext>km</mtext>
+          <mtext>L</mtext>
+        </mfrac>
+      </math>
       ).
     </p>
     <p>En el siguiente gráfico se representa la cantidad de kilómetros recorridos por cuatro vehículos V1, V2, V3 y V4 en función de la cantidad de litros de bencina que consumen para recorrerlos.</p>
@@ -48,12 +48,12 @@
             <p>El enunciado dice que el rendimiento se calcula como kilómetros recorridos dividido por litros consumidos.</p>
             <p>
               En símbolos:
-              <m:math>
-                <m:mfrac>
-                  <m:mtext>km recorridos</m:mtext>
-                  <m:mtext>L consumidos</m:mtext>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mtext>km recorridos</mtext>
+                  <mtext>L consumidos</mtext>
+                </mfrac>
+              </math>
             </p>
             <p>Entonces, en un gráfico donde el eje horizontal representa litros y el eje vertical representa kilómetros, el rendimiento corresponde a la pendiente de la recta.</p>
           </li>
@@ -68,17 +68,17 @@
             <p>La recta de V1 es la más inclinada, luego vienen V2, V3 y finalmente V4 como la menos inclinada.</p>
             <p>Por lo tanto, sus rendimientos se ordenan así:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mtext>rendimiento de V1</m:mtext>
-                  <m:mo>&gt;</m:mo>
-                  <m:mtext>rendimiento de V2</m:mtext>
-                  <m:mo>&gt;</m:mo>
-                  <m:mtext>rendimiento de V3</m:mtext>
-                  <m:mo>&gt;</m:mo>
-                  <m:mtext>rendimiento de V4</m:mtext>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mtext>rendimiento de V1</mtext>
+                  <mo>&gt;</mo>
+                  <mtext>rendimiento de V2</mtext>
+                  <mo>&gt;</mo>
+                  <mtext>rendimiento de V3</mtext>
+                  <mo>&gt;</mo>
+                  <mtext>rendimiento de V4</mtext>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

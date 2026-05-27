@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q25_v10" title="Q25_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q25_v10" title="Q25_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -15,20 +15,20 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>
         En una libreta de ahorros se utiliza la expresión 
-        <m:math>
-          <m:mi>S</m:mi>
-          <m:mo>-</m:mo>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mi>n</m:mi>
-            <m:mo>-</m:mo>
-            <m:mn>3</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>S</mi>
+          <mo>-</mo>
+          <mrow>
+            <mo>(</mo>
+            <mi>n</mi>
+            <mo>-</mo>
+            <mn>3</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
         para representar el monto de dinero que queda en la cuenta, donde 
-        <m:math><m:mi>S</m:mi></m:math> es el ahorro actual y 
-        <m:math><m:mi>n</m:mi></m:math> la cantidad de pesos que se había planeado retirar. ¿Cuál de las siguientes situaciones describe correctamente esta expresión?
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>S</mi></math> es el ahorro actual y 
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> la cantidad de pesos que se había planeado retirar. ¿Cuál de las siguientes situaciones describe correctamente esta expresión?
       </qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
@@ -58,53 +58,53 @@
             <p><strong>Leer la estructura de la expresión</strong></p>
             <p>La expresión dada es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>S</m:mi>
-                  <m:mo>-</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mi>n</m:mi>
-                    <m:mo>-</m:mo>
-                    <m:mn>3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>S</mi>
+                  <mo>-</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mi>n</mi>
+                    <mo>-</mo>
+                    <mn>3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                </mrow>
+              </math>
             </p>
-            <p>Los paréntesis indican que primero se calcula la cantidad <m:math><m:mrow><m:mi>n</m:mi><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow></m:math>.</p>
+            <p>Los paréntesis indican que primero se calcula la cantidad <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>-</mo><mn>3</mn></mrow></math>.</p>
           </li>
           <li>
-            <p><strong>Interpretar qué significa <m:math><m:mrow><m:mi>n</m:mi><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow></m:math></strong></p>
-            <p>Como <m:math><m:mi>n</m:mi></m:math> es la cantidad de pesos que se había planeado retirar, entonces <m:math><m:mrow><m:mi>n</m:mi><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow></m:math> significa retirar 3 pesos menos que lo planificado.</p>
-            <p>En el contexto de dinero, si se habla de retirar una cantidad, se asume que esa cantidad no es negativa; por eso, para esta interpretación concreta, se considera <m:math><m:mrow><m:mi>n</m:mi><m:mo>≥</m:mo><m:mn>3</m:mn></m:mrow></m:math>.</p>
+            <p><strong>Interpretar qué significa <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>-</mo><mn>3</mn></mrow></math></strong></p>
+            <p>Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> es la cantidad de pesos que se había planeado retirar, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>-</mo><mn>3</mn></mrow></math> significa retirar 3 pesos menos que lo planificado.</p>
+            <p>En el contexto de dinero, si se habla de retirar una cantidad, se asume que esa cantidad no es negativa; por eso, para esta interpretación concreta, se considera <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>≥</mo><mn>3</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Interpretar la resta completa</strong></p>
-            <p>Después de calcular la nueva retirada, esa cantidad se resta del ahorro actual <m:math><m:mi>S</m:mi></m:math>. Por eso, el monto final es:</p>
+            <p>Después de calcular la nueva retirada, esa cantidad se resta del ahorro actual <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>S</mi></math>. Por eso, el monto final es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>S</m:mi>
-                  <m:mo>-</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mi>n</m:mi>
-                    <m:mo>-</m:mo>
-                    <m:mn>3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>S</mi>
+                  <mo>-</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mi>n</mi>
+                    <mo>-</mo>
+                    <mn>3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                </mrow>
+              </math>
             </p>
             <p>Es decir: al ahorro actual se le descuenta una cantidad que es 3 pesos menor que la retirada planificada.</p>
           </li>
           <li>
             <p><strong>Comparar con las alternativas</strong></p>
-            <p><strong>Opción A:</strong> describe retirar <m:math><m:mrow><m:mi>n</m:mi><m:mo>+</m:mo><m:mn>3</m:mn></m:mrow></m:math>, lo que deja <m:math><m:mrow><m:mi>S</m:mi><m:mo>-</m:mo><m:mi>n</m:mi><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow></m:math>. No coincide.</p>
-            <p><strong>Opción B:</strong> describe retirar <m:math><m:mi>n</m:mi></m:math> y luego recibir un depósito de 3. Aunque el valor final puede coincidir, la situación no representa una sola retirada reducida, sino dos acciones distintas.</p>
-            <p><strong>Opción C:</strong> describe exactamente disminuir en 3 pesos la cantidad planeada para retirar y luego restarla a <m:math><m:mi>S</m:mi></m:math>.</p>
-            <p><strong>Opción D:</strong> describe sumar <m:math><m:mrow><m:mi>n</m:mi><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow></m:math> al ahorro, es decir, <m:math><m:mrow><m:mi>S</m:mi><m:mo>+</m:mo><m:mrow><m:mo>(</m:mo><m:mi>n</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow></m:mrow></m:math>. No coincide.</p>
+            <p><strong>Opción A:</strong> describe retirar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>+</mo><mn>3</mn></mrow></math>, lo que deja <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>S</mi><mo>-</mo><mi>n</mi><mo>-</mo><mn>3</mn></mrow></math>. No coincide.</p>
+            <p><strong>Opción B:</strong> describe retirar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> y luego recibir un depósito de 3. Aunque el valor final puede coincidir, la situación no representa una sola retirada reducida, sino dos acciones distintas.</p>
+            <p><strong>Opción C:</strong> describe exactamente disminuir en 3 pesos la cantidad planeada para retirar y luego restarla a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>S</mi></math>.</p>
+            <p><strong>Opción D:</strong> describe sumar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>n</mi><mo>-</mo><mn>3</mn></mrow></math> al ahorro, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>S</mi><mo>+</mo><mrow><mo>(</mo><mi>n</mi><mo>-</mo><mn>3</mn><mo>)</mo></mrow></mrow></math>. No coincide.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q59_v8" title="Q59_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q59_v8" title="Q59_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -17,58 +17,58 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
         Hay más de 
-        <m:math>
-          <m:mn>15</m:mn>
-          <m:mo> </m:mo>
-          <m:msup>
-            <m:mi>m</m:mi>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>15</mn>
+          <mo> </mo>
+          <msup>
+            <mi>m</mi>
+            <mn>3</mn>
+          </msup>
+        </math>
         de agua en la pileta.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La altura del agua es <m:math><m:mrow><m:mn>0,9</m:mn><m:mo>−</m:mo><m:mn>0,1</m:mn><m:mo>=</m:mo><m:mn>0,8</m:mn></m:mrow></m:math> m, porque 10 cm = 0,1 m. Entonces el volumen es <m:math><m:mrow><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>6</m:mn><m:mo>×</m:mo><m:mn>0,8</m:mn><m:mo>=</m:mo><m:mn>18</m:mn><m:mo>×</m:mo><m:mn>0,8</m:mn><m:mo>=</m:mo><m:mn>14,4</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>. Como <m:math><m:mrow><m:mn>14,4</m:mn><m:mo>&lt;</m:mo><m:mn>15</m:mn></m:mrow></m:math>, no hay más de 15 <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math> de agua.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La altura del agua es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,9</mn><mo>−</mo><mn>0,1</mn><mo>=</mo><mn>0,8</mn></mrow></math> m, porque 10 cm = 0,1 m. Entonces el volumen es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>×</mo><mn>6</mn><mo>×</mo><mn>0,8</mn><mo>=</mo><mn>18</mn><mo>×</mo><mn>0,8</mn><mo>=</mo><mn>14,4</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>14,4</mn><mo>&lt;</mo><mn>15</mn></mrow></math>, no hay más de 15 <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math> de agua.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
         Hay exactamente 
-        <m:math>
-          <m:mn>14,4</m:mn>
-          <m:mo> </m:mo>
-          <m:msup>
-            <m:mi>m</m:mi>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>14,4</mn>
+          <mo> </mo>
+          <msup>
+            <mi>m</mi>
+            <mn>3</mn>
+          </msup>
+        </math>
         de agua en la pileta.
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La altura del agua es <m:math><m:mrow><m:mn>0,9</m:mn><m:mo>−</m:mo><m:mn>0,1</m:mn><m:mo>=</m:mo><m:mn>0,8</m:mn></m:mrow></m:math> m, ya que 10 cm = 0,1 m. El área de la base es <m:math><m:mrow><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>18</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>. Entonces el volumen de agua es <m:math><m:mrow><m:mn>18</m:mn><m:mo>×</m:mo><m:mn>0,8</m:mn><m:mo>=</m:mo><m:mn>14,4</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La altura del agua es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,9</mn><mo>−</mo><mn>0,1</mn><mo>=</mo><mn>0,8</mn></mrow></math> m, ya que 10 cm = 0,1 m. El área de la base es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>18</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>. Entonces el volumen de agua es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>18</mn><mo>×</mo><mn>0,8</mn><mo>=</mo><mn>14,4</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         Hay menos de 
-        <m:math>
-          <m:mn>10</m:mn>
-          <m:mo> </m:mo>
-          <m:msup>
-            <m:mi>m</m:mi>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>10</mn>
+          <mo> </mo>
+          <msup>
+            <mi>m</mi>
+            <mn>3</mn>
+          </msup>
+        </math>
         de agua en la pileta.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El volumen de agua es <m:math><m:mrow><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>6</m:mn><m:mo>×</m:mo><m:mn>0,8</m:mn><m:mo>=</m:mo><m:mn>14,4</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>. Como <m:math><m:mrow><m:mn>14,4</m:mn><m:mo>&gt;</m:mo><m:mn>10</m:mn></m:mrow></m:math>, no hay menos de 10 <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math> de agua.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El volumen de agua es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>×</mo><mn>6</mn><mo>×</mo><mn>0,8</mn><mo>=</mo><mn>14,4</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>14,4</mn><mo>&gt;</mo><mn>10</mn></mrow></math>, no hay menos de 10 <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math> de agua.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         Hay aproximadamente 
-        <m:math>
-          <m:mn>18</m:mn>
-          <m:mo> </m:mo>
-          <m:msup>
-            <m:mi>m</m:mi>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>18</mn>
+          <mo> </mo>
+          <msup>
+            <mi>m</mi>
+            <mn>3</mn>
+          </msup>
+        </math>
         de agua en la pileta.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El valor <m:math><m:mn>18</m:mn></m:math> corresponde al área de la base, porque <m:math><m:mrow><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>18</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>. Para obtener volumen hay que multiplicar además por la altura del agua, que es <m:math><m:mn>0,8</m:mn></m:math> m. Así, <m:math><m:mrow><m:mn>18</m:mn><m:mo>×</m:mo><m:mn>0,8</m:mn><m:mo>=</m:mo><m:mn>14,4</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>, no aproximadamente 18 <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El valor <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn></math> corresponde al área de la base, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>18</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>. Para obtener volumen hay que multiplicar además por la altura del agua, que es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,8</mn></math> m. Así, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>18</mn><mo>×</mo><mn>0,8</mn><mo>=</mo><mn>14,4</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>, no aproximadamente 18 <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -80,15 +80,15 @@
             <p>La pileta tiene una profundidad total de 0,9 m y el agua está a 10 cm del borde superior.</p>
             <p>Como 10 cm = 0,1 m, la altura del agua es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,9</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>0,1</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,8</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,9</mn>
+                  <mo>−</mo>
+                  <mn>0,1</mn>
+                  <mo>=</mo>
+                  <mn>0,8</mn>
+                </mrow>
+              </math>
               m
             </p>
           </li>
@@ -96,54 +96,54 @@
             <p><strong>Paso 2: Calcular el área de la base</strong></p>
             <p>La base es un rectángulo de 3 m por 6 m, entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>18</m:mn>
-                </m:mrow>
-              </m:math>
-              <m:math>
-                <m:msup>
-                  <m:mi>m</m:mi>
-                  <m:mn>2</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn>
+                  <mo>×</mo>
+                  <mn>6</mn>
+                  <mo>=</mo>
+                  <mn>18</mn>
+                </mrow>
+              </math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mi>m</mi>
+                  <mn>2</mn>
+                </msup>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular el volumen de agua</strong></p>
             <p>El volumen de un paralelepípedo recto se calcula multiplicando área de la base por altura:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>18</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>0,8</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>14,4</m:mn>
-                </m:mrow>
-              </m:math>
-              <m:math>
-                <m:msup>
-                  <m:mi>m</m:mi>
-                  <m:mn>3</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>18</mn>
+                  <mo>×</mo>
+                  <mn>0,8</mn>
+                  <mo>=</mo>
+                  <mn>14,4</mn>
+                </mrow>
+              </math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mi>m</mi>
+                  <mn>3</mn>
+                </msup>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar con las afirmaciones</strong></p>
-            <p>Más de 15 <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>: falso, porque <m:math><m:mrow><m:mn>14,4</m:mn><m:mo>&lt;</m:mo><m:mn>15</m:mn></m:mrow></m:math>.</p>
-            <p>Exactamente 14,4 <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>: verdadero.</p>
-            <p>Menos de 10 <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>: falso, porque <m:math><m:mrow><m:mn>14,4</m:mn><m:mo>&gt;</m:mo><m:mn>10</m:mn></m:mrow></m:math>.</p>
-            <p>Aproximadamente 18 <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>: falso, porque el volumen calculado es 14,4 <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>.</p>
+            <p>Más de 15 <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>: falso, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>14,4</mn><mo>&lt;</mo><mn>15</mn></mrow></math>.</p>
+            <p>Exactamente 14,4 <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>: verdadero.</p>
+            <p>Menos de 10 <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>: falso, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>14,4</mn><mo>&gt;</mo><mn>10</mn></mrow></math>.</p>
+            <p>Aproximadamente 18 <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>: falso, porque el volumen calculado es 14,4 <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La afirmación correcta es la alternativa B: hay exactamente 14,4 <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math> de agua en la pileta.</p>
+            <p>La afirmación correcta es la alternativa B: hay exactamente 14,4 <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math> de agua en la pileta.</p>
           </li>
         </ol>
       </qti-content-body>

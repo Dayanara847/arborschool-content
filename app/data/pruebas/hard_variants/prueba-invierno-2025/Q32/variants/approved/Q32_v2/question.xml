@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q32_v2" title="Q32_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q32_v2" title="Q32_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -14,67 +14,67 @@
   <qti-item-body>
     <p>
       La siguiente es la resolución que hizo un estudiante para la ecuación
-      <m:math>
-        <m:mrow>
-          <m:mn>2</m:mn><m:mi>x</m:mi>
-          <m:mo>+</m:mo><m:mn>7</m:mn>
-          <m:mo>=</m:mo>
-          <m:mn>3</m:mn>
-          <m:mo>-</m:mo><m:mi>x</m:mi>
-        </m:mrow>
-      </m:math>:
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>2</mn><mi>x</mi>
+          <mo>+</mo><mn>7</mn>
+          <mo>=</mo>
+          <mn>3</mn>
+          <mo>-</mo><mi>x</mi>
+        </mrow>
+      </math>:
       <br />
       Paso 1:
-      <m:math>
-        <m:mrow>
-          <m:mn>2</m:mn><m:mi>x</m:mi>
-          <m:mo>+</m:mo><m:mn>7</m:mn>
-          <m:mo>+</m:mo><m:mi>x</m:mi>
-          <m:mo>=</m:mo>
-          <m:mn>3</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>2</mn><mi>x</mi>
+          <mo>+</mo><mn>7</mn>
+          <mo>+</mo><mi>x</mi>
+          <mo>=</mo>
+          <mn>3</mn>
+        </mrow>
+      </math>
       <br />
       Paso 2:
-      <m:math>
-        <m:mrow>
-          <m:mn>3</m:mn><m:mi>x</m:mi>
-          <m:mo>+</m:mo><m:mn>7</m:mn>
-          <m:mo>=</m:mo>
-          <m:mn>3</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>3</mn><mi>x</mi>
+          <mo>+</mo><mn>7</mn>
+          <mo>=</mo>
+          <mn>3</mn>
+        </mrow>
+      </math>
       <br />
       Paso 3:
-      <m:math>
-        <m:mrow>
-          <m:mn>3</m:mn><m:mi>x</m:mi>
-          <m:mo>=</m:mo>
-          <m:mn>3</m:mn>
-          <m:mo>+</m:mo>
-          <m:mn>7</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>3</mn><mi>x</mi>
+          <mo>=</mo>
+          <mn>3</mn>
+          <mo>+</mo>
+          <mn>7</mn>
+        </mrow>
+      </math>
       <br />
       Paso 4:
-      <m:math>
-        <m:mrow>
-          <m:mi>x</m:mi>
-          <m:mo>=</m:mo>
-          <m:mfrac>
-            <m:mn>10</m:mn>
-            <m:mn>3</m:mn>
-          </m:mfrac>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mi>x</mi>
+          <mo>=</mo>
+          <mfrac>
+            <mn>10</mn>
+            <mn>3</mn>
+          </mfrac>
+        </mrow>
+      </math>
       <br />
       ¿En qué paso se cometió el primer error?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
-      <qti-simple-choice identifier="ChoiceA">En el paso 1.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En el paso 1 se suma <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math> en ambos lados de <m:math><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>3</m:mn><m:mo>-</m:mo><m:mi>x</m:mi></m:mrow></m:math>, por lo que resulta <m:math><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>+</m:mo><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math>. Esa transformación sí es válida.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">En el paso 2.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. En el paso 2 solo se reducen términos semejantes: <m:math><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>3</m:mn><m:mi>x</m:mi></m:mrow></m:math>. Entonces <m:math><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>+</m:mo><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math> pasa correctamente a <m:math><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">En el paso 3.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Desde <m:math><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math>, para aislar <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math> se debe restar <m:math><m:mrow><m:mn>7</m:mn></m:mrow></m:math> en ambos lados, obteniendo <m:math><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>3</m:mn><m:mo>-</m:mo><m:mn>7</m:mn></m:mrow></m:math>. El estudiante escribió <m:math><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>7</m:mn></m:mrow></m:math>, y ese es el primer error.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">En el paso 4.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El primer error aparece antes. Si desde <m:math><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math> se divide por <m:math><m:mrow><m:mn>3</m:mn></m:mrow></m:math>, entonces sí se obtiene <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>10</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow></m:math>. Por eso el paso 4 es coherente con el paso anterior; el problema está en el paso 3, donde debía quedar <m:math><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>3</m:mn><m:mo>-</m:mo><m:mn>7</m:mn></m:mrow></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">En el paso 1.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En el paso 1 se suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math> en ambos lados de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>7</mn><mo>=</mo><mn>3</mn><mo>-</mo><mi>x</mi></mrow></math>, por lo que resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>7</mn><mo>+</mo><mi>x</mi><mo>=</mo><mn>3</mn></mrow></math>. Esa transformación sí es válida.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">En el paso 2.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. En el paso 2 solo se reducen términos semejantes: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mi>x</mi><mo>=</mo><mn>3</mn><mi>x</mi></mrow></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>7</mn><mo>+</mo><mi>x</mi><mo>=</mo><mn>3</mn></mrow></math> pasa correctamente a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>7</mn><mo>=</mo><mn>3</mn></mrow></math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">En el paso 3.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Desde <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>7</mn><mo>=</mo><mn>3</mn></mrow></math>, para aislar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math> se debe restar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7</mn></mrow></math> en ambos lados, obteniendo <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mi>x</mi><mo>=</mo><mn>3</mn><mo>-</mo><mn>7</mn></mrow></math>. El estudiante escribió <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mi>x</mi><mo>=</mo><mn>3</mn><mo>+</mo><mn>7</mn></mrow></math>, y ese es el primer error.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">En el paso 4.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El primer error aparece antes. Si desde <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mi>x</mi><mo>=</mo><mn>10</mn></mrow></math> se divide por <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn></mrow></math>, entonces sí se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mfrac><mn>10</mn><mn>3</mn></mfrac></mrow></math>. Por eso el paso 4 es coherente con el paso anterior; el problema está en el paso 3, donde debía quedar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mi>x</mi><mo>=</mo><mn>3</mn><mo>-</mo><mn>7</mn></mrow></math>.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -83,174 +83,174 @@
           <li>
             <p><strong>Ecuación original</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo><m:mn>7</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>-</m:mo><m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mi>x</mi>
+                  <mo>+</mo><mn>7</mn>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                  <mo>-</mo><mi>x</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Revisar el paso 1</strong></p>
             <p>El estudiante pasa a:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo><m:mn>7</m:mn>
-                  <m:mo>+</m:mo><m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mi>x</mi>
+                  <mo>+</mo><mn>7</mn>
+                  <mo>+</mo><mi>x</mi>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Eso es correcto, porque equivale a sumar <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math> en ambos lados:</p>
+            <p>Eso es correcto, porque equivale a sumar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math> en ambos lados:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo><m:mn>7</m:mn>
-                  <m:mo>+</m:mo><m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>-</m:mo><m:mi>x</m:mi>
-                  <m:mo>+</m:mo><m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mi>x</mi>
+                  <mo>+</mo><mn>7</mn>
+                  <mo>+</mo><mi>x</mi>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                  <mo>-</mo><mi>x</mi>
+                  <mo>+</mo><mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p>Y en el lado derecho:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn>
+                  <mo>-</mo>
+                  <mi>x</mi>
+                  <mo>+</mo>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Revisar el paso 2</strong></p>
             <p>El estudiante pasa a:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo><m:mn>7</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mi>x</mi>
+                  <mo>+</mo><mn>7</mn>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                </mrow>
+              </math>
             </p>
             <p>También es correcto, porque:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn><m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mi>x</mi>
+                  <mo>+</mo>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mn>3</mn><mi>x</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Revisar el paso 3</strong></p>
             <p>Desde</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo><m:mn>7</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mi>x</mi>
+                  <mo>+</mo><mn>7</mn>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                </mrow>
+              </math>
             </p>
-            <p>para despejar, se debe restar <m:math><m:mrow><m:mn>7</m:mn></m:mrow></m:math> en ambos lados:</p>
+            <p>para despejar, se debe restar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7</mn></mrow></math> en ambos lados:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo><m:mn>7</m:mn>
-                  <m:mo>-</m:mo><m:mn>7</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>-</m:mo><m:mn>7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mi>x</mi>
+                  <mo>+</mo><mn>7</mn>
+                  <mo>-</mo><mn>7</mn>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                  <mo>-</mo><mn>7</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces queda:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mn>7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mi>x</mi>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                  <mo>-</mo>
+                  <mn>7</mn>
+                </mrow>
+              </math>
             </p>
             <p>y no</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mi>x</mi>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                  <mo>+</mo>
+                  <mn>7</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, el primer error está en el paso 3.</p>
           </li>
           <li>
             <p><strong>Resolver correctamente la ecuación</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mn>7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mi>x</mi>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                  <mo>-</mo>
+                  <mn>7</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mo>-</m:mo><m:mn>4</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mi>x</mi>
+                  <mo>=</mo>
+                  <mo>-</mo><mn>4</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Ahora dividimos ambos lados por <m:math><m:mrow><m:mn>3</m:mn></m:mrow></m:math>:</p>
+            <p>Ahora dividimos ambos lados por <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn></mrow></math>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mo>-</m:mo><m:mn>4</m:mn>
-                    </m:mrow>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mo>-</mo><mn>4</mn>
+                    </mrow>
+                    <mn>3</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

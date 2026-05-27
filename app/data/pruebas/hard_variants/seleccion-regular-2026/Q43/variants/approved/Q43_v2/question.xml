@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q43_v2" title="Q43_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q43_v2" title="Q43_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -7,17 +7,17 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       La distancia d, en metros, que recorre un automóvil que parte del reposo está dada por la función
-      <m:math>
-        <m:mi>d</m:mi>
-        <m:mo>(</m:mo><m:mi>t</m:mi><m:mo>)</m:mo>
-        <m:mo>=</m:mo>
-        <m:mi>a</m:mi>
-        <m:mo>·</m:mo>
-        <m:mfrac>
-          <m:msup><m:mi>t</m:mi><m:mn>2</m:mn></m:msup>
-          <m:mn>2</m:mn>
-        </m:mfrac>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>d</mi>
+        <mo>(</mo><mi>t</mi><mo>)</mo>
+        <mo>=</mo>
+        <mi>a</mi>
+        <mo>·</mo>
+        <mfrac>
+          <msup><mi>t</mi><mn>2</mn></msup>
+          <mn>2</mn>
+        </mfrac>
+      </math>,
       donde t es el tiempo transcurrido, en segundos, y a es la aceleración del automóvil, en m/s².
     </p>
     <p>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q33_v5" title="Q33_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q33_v5" title="Q33_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -12,65 +12,65 @@
     </qti-default-value>
   </qti-outcome-declaration>
   <qti-item-body>
-    <p>En un proyecto escolar se planifica un presupuesto total de dinero, representado por <m:math><m:mi>x</m:mi></m:math>, para financiar una feria científica. Del total del presupuesto, la tercera parte se destina a materiales, la sexta parte a transporte y la duodécima parte a difusión. Además, la escuela recibe un aporte externo fijo de $200 000 para completar el financiamiento total representado por <m:math><m:mi>x</m:mi></m:math>.</p>
+    <p>En un proyecto escolar se planifica un presupuesto total de dinero, representado por <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, para financiar una feria científica. Del total del presupuesto, la tercera parte se destina a materiales, la sexta parte a transporte y la duodécima parte a difusión. Además, la escuela recibe un aporte externo fijo de $200 000 para completar el financiamiento total representado por <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>.</p>
     <p><img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2025/Q33-Q33_v5-img0.png" alt="Gráfico circular que muestra la distribución de aportes: Andrea 50%, Benjamín 25%, Carla 15%, Diego 10%." /></p>
-    <p>¿Cuál de las siguientes ecuaciones modela correctamente el total financiado, representado por <m:math><m:mi>x</m:mi></m:math>?</p>
+    <p>¿Cuál de las siguientes ecuaciones modela correctamente el total financiado, representado por <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mi>x</m:mi>
-          <m:mo>+</m:mo>
-          <m:mfrac><m:mn>1</m:mn><m:mn>6</m:mn></m:mfrac><m:mi>x</m:mi>
-          <m:mo>+</m:mo>
-          <m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac><m:mi>x</m:mi>
-          <m:mo>=</m:mo>
-          <m:mn>200&#160;000</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Del enunciado se obtiene que los gastos representados como fracción del total son <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mi>x</m:mi><m:mo>,</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>6</m:mn></m:mfrac><m:mi>x</m:mi><m:mo>,</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac><m:mi>x</m:mi></m:mrow></m:math> y además se suma un aporte fijo de <m:math><m:mn>200&#160;000</m:mn></m:math> para completar <m:math><m:mi>x</m:mi></m:math>. Si se suman solo las fracciones, resulta <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mi>x</m:mi><m:mo>+</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>6</m:mn></m:mfrac><m:mi>x</m:mi><m:mo>+</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac><m:mi>x</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>7</m:mn><m:mn>12</m:mn></m:mfrac><m:mi>x</m:mi></m:mrow></m:math>. Por lo tanto, esta alternativa afirma que <m:math><m:mrow><m:mfrac><m:mn>7</m:mn><m:mn>12</m:mn></m:mfrac><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>200&#160;000</m:mn></m:mrow></m:math>, pero eso deja fuera el aporte externo, así que no modela el problema completo.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>1</mn><mn>3</mn></mfrac><mi>x</mi>
+          <mo>+</mo>
+          <mfrac><mn>1</mn><mn>6</mn></mfrac><mi>x</mi>
+          <mo>+</mo>
+          <mfrac><mn>1</mn><mn>12</mn></mfrac><mi>x</mi>
+          <mo>=</mo>
+          <mn>200&#160;000</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Del enunciado se obtiene que los gastos representados como fracción del total son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mi>x</mi><mo>,</mo><mfrac><mn>1</mn><mn>6</mn></mfrac><mi>x</mi><mo>,</mo><mfrac><mn>1</mn><mn>12</mn></mfrac><mi>x</mi></mrow></math> y además se suma un aporte fijo de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>200&#160;000</mn></math> para completar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>. Si se suman solo las fracciones, resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mi>x</mi><mo>+</mo><mfrac><mn>1</mn><mn>6</mn></mfrac><mi>x</mi><mo>+</mo><mfrac><mn>1</mn><mn>12</mn></mfrac><mi>x</mi><mo>=</mo><mfrac><mn>7</mn><mn>12</mn></mfrac><mi>x</mi></mrow></math>. Por lo tanto, esta alternativa afirma que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>7</mn><mn>12</mn></mfrac><mi>x</mi><mo>=</mo><mn>200&#160;000</mn></mrow></math>, pero eso deja fuera el aporte externo, así que no modela el problema completo.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac>
-          <m:mo>+</m:mo>
-          <m:mfrac><m:mn>1</m:mn><m:mn>6</m:mn></m:mfrac>
-          <m:mo>+</m:mo>
-          <m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac>
-          <m:mo>+</m:mo>
-          <m:mn>200&#160;000</m:mn>
-          <m:mo>·</m:mo>
-          <m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac>
-          <m:mo>=</m:mo>
-          <m:mi>x</m:mi>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Las fracciones <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>,</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>6</m:mn></m:mfrac><m:mo>,</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac></m:mrow></m:math> deben multiplicar a <m:math><m:mi>x</m:mi></m:math> porque representan partes del presupuesto total. Además, en esta opción el aporte fijo de <m:math><m:mn>200&#160;000</m:mn></m:math> aparece multiplicado por <m:math><m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac></m:math>, lo que da <m:math><m:mrow><m:mn>200&#160;000</m:mn><m:mo>·</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>200&#160;000</m:mn><m:mn>12</m:mn></m:mfrac></m:mrow></m:math>, es decir, solo una duodécima parte del aporte, no el aporte completo. Por eso la ecuación no representa la situación descrita.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>1</mn><mn>3</mn></mfrac>
+          <mo>+</mo>
+          <mfrac><mn>1</mn><mn>6</mn></mfrac>
+          <mo>+</mo>
+          <mfrac><mn>1</mn><mn>12</mn></mfrac>
+          <mo>+</mo>
+          <mn>200&#160;000</mn>
+          <mo>·</mo>
+          <mfrac><mn>1</mn><mn>12</mn></mfrac>
+          <mo>=</mo>
+          <mi>x</mi>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Las fracciones <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>,</mo><mfrac><mn>1</mn><mn>6</mn></mfrac><mo>,</mo><mfrac><mn>1</mn><mn>12</mn></mfrac></mrow></math> deben multiplicar a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> porque representan partes del presupuesto total. Además, en esta opción el aporte fijo de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>200&#160;000</mn></math> aparece multiplicado por <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>12</mn></mfrac></math>, lo que da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>200&#160;000</mn><mo>·</mo><mfrac><mn>1</mn><mn>12</mn></mfrac><mo>=</mo><mfrac><mn>200&#160;000</mn><mn>12</mn></mfrac></mrow></math>, es decir, solo una duodécima parte del aporte, no el aporte completo. Por eso la ecuación no representa la situación descrita.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mi>x</m:mi>
-          <m:mo>+</m:mo>
-          <m:mfrac><m:mn>1</m:mn><m:mn>6</m:mn></m:mfrac><m:mi>x</m:mi>
-          <m:mo>+</m:mo>
-          <m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac><m:mi>x</m:mi>
-          <m:mo>+</m:mo>
-          <m:mn>200&#160;000</m:mn>
-          <m:mo>=</m:mo>
-          <m:mi>x</m:mi>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Las cantidades destinadas a materiales, transporte y difusión son <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mi>x</m:mi><m:mo>,</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>6</m:mn></m:mfrac><m:mi>x</m:mi><m:mo>,</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac><m:mi>x</m:mi></m:mrow></m:math>. Al sumar esas partes del presupuesto se obtiene <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>+</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>6</m:mn></m:mfrac><m:mo>+</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>4</m:mn><m:mn>12</m:mn></m:mfrac><m:mo>+</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>12</m:mn></m:mfrac><m:mo>+</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>7</m:mn><m:mn>12</m:mn></m:mfrac></m:mrow></m:math>, así que esas tres partidas suman <m:math><m:mrow><m:mfrac><m:mn>7</m:mn><m:mn>12</m:mn></m:mfrac><m:mi>x</m:mi></m:mrow></m:math>. Luego, al agregar el aporte fijo de <m:math><m:mn>200&#160;000</m:mn></m:math>, se completa el total <m:math><m:mi>x</m:mi></m:math>. Por eso la ecuación correcta es <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mi>x</m:mi><m:mo>+</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>6</m:mn></m:mfrac><m:mi>x</m:mi><m:mo>+</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>200&#160;000</m:mn><m:mo>=</m:mo><m:mi>x</m:mi></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>1</mn><mn>3</mn></mfrac><mi>x</mi>
+          <mo>+</mo>
+          <mfrac><mn>1</mn><mn>6</mn></mfrac><mi>x</mi>
+          <mo>+</mo>
+          <mfrac><mn>1</mn><mn>12</mn></mfrac><mi>x</mi>
+          <mo>+</mo>
+          <mn>200&#160;000</mn>
+          <mo>=</mo>
+          <mi>x</mi>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Las cantidades destinadas a materiales, transporte y difusión son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mi>x</mi><mo>,</mo><mfrac><mn>1</mn><mn>6</mn></mfrac><mi>x</mi><mo>,</mo><mfrac><mn>1</mn><mn>12</mn></mfrac><mi>x</mi></mrow></math>. Al sumar esas partes del presupuesto se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>6</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>12</mn></mfrac><mo>=</mo><mfrac><mn>4</mn><mn>12</mn></mfrac><mo>+</mo><mfrac><mn>2</mn><mn>12</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>12</mn></mfrac><mo>=</mo><mfrac><mn>7</mn><mn>12</mn></mfrac></mrow></math>, así que esas tres partidas suman <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>7</mn><mn>12</mn></mfrac><mi>x</mi></mrow></math>. Luego, al agregar el aporte fijo de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>200&#160;000</mn></math>, se completa el total <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>. Por eso la ecuación correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mi>x</mi><mo>+</mo><mfrac><mn>1</mn><mn>6</mn></mfrac><mi>x</mi><mo>+</mo><mfrac><mn>1</mn><mn>12</mn></mfrac><mi>x</mi><mo>+</mo><mn>200&#160;000</mn><mo>=</mo><mi>x</mi></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac>
-          <m:mo>+</m:mo>
-          <m:mfrac><m:mn>1</m:mn><m:mn>6</m:mn></m:mfrac>
-          <m:mo>+</m:mo>
-          <m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac>
-          <m:mo>+</m:mo>
-          <m:mn>200&#160;000</m:mn>
-          <m:mo>=</m:mo>
-          <m:mi>x</m:mi>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al escribir solo <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>+</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>6</m:mn></m:mfrac><m:mo>+</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac></m:mrow></m:math>, se están sumando números puros, no montos del presupuesto. Esa suma vale <m:math><m:mrow><m:mfrac><m:mn>7</m:mn><m:mn>12</m:mn></m:mfrac></m:mrow></m:math>, de modo que la ecuación queda como <m:math><m:mrow><m:mfrac><m:mn>7</m:mn><m:mn>12</m:mn></m:mfrac><m:mo>+</m:mo><m:mn>200&#160;000</m:mn><m:mo>=</m:mo><m:mi>x</m:mi></m:mrow></m:math>. Esto mezcla una fracción sin unidad de dinero con un monto en pesos, por lo que no modela correctamente el total del presupuesto. Cada fracción debía multiplicar a <m:math><m:mi>x</m:mi></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>1</mn><mn>3</mn></mfrac>
+          <mo>+</mo>
+          <mfrac><mn>1</mn><mn>6</mn></mfrac>
+          <mo>+</mo>
+          <mfrac><mn>1</mn><mn>12</mn></mfrac>
+          <mo>+</mo>
+          <mn>200&#160;000</mn>
+          <mo>=</mo>
+          <mi>x</mi>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al escribir solo <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>6</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>12</mn></mfrac></mrow></math>, se están sumando números puros, no montos del presupuesto. Esa suma vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>7</mn><mn>12</mn></mfrac></mrow></math>, de modo que la ecuación queda como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>7</mn><mn>12</mn></mfrac><mo>+</mo><mn>200&#160;000</mn><mo>=</mo><mi>x</mi></mrow></math>. Esto mezcla una fracción sin unidad de dinero con un monto en pesos, por lo que no modela correctamente el total del presupuesto. Cada fracción debía multiplicar a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -79,121 +79,121 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar la información útil del enunciado</strong></p>
-            <p>El presupuesto total está representado por <m:math><m:mi>x</m:mi></m:math>.</p>
+            <p>El presupuesto total está representado por <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>.</p>
             <p>Entonces:</p>
             <p>Materiales:
-              <m:math>
-                <m:mrow>
-                  <m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac><mn>1</mn><mn>3</mn></mfrac>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p>Transporte:
-              <m:math>
-                <m:mrow>
-                  <m:mfrac><m:mn>1</m:mn><m:mn>6</m:mn></m:mfrac>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac><mn>1</mn><mn>6</mn></mfrac>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p>Difusión:
-              <m:math>
-                <m:mrow>
-                  <m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac><mn>1</mn><mn>12</mn></mfrac>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
-            <p>Además, hay un aporte externo fijo de <m:math><m:mn>200&#160;000</m:mn></m:math>.</p>
+            <p>Además, hay un aporte externo fijo de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>200&#160;000</mn></math>.</p>
             <p>El gráfico circular mostrado no entrega información necesaria para modelar esta situación, por lo que la ecuación se construye solo con los datos del texto.</p>
           </li>
           <li>
             <p><strong>Paso 2: Traducir el enunciado a una ecuación</strong></p>
-            <p>La frase “para completar el financiamiento total representado por <m:math><m:mi>x</m:mi></m:math>” indica que la suma de las tres partes del presupuesto más el aporte externo es igual al total.</p>
+            <p>La frase “para completar el financiamiento total representado por <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>” indica que la suma de las tres partes del presupuesto más el aporte externo es igual al total.</p>
             <p>Por lo tanto:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mfrac><m:mn>1</m:mn><m:mn>6</m:mn></m:mfrac><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>200&#160;000</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac><mn>1</mn><mn>3</mn></mfrac><mi>x</mi>
+                  <mo>+</mo>
+                  <mfrac><mn>1</mn><mn>6</mn></mfrac><mi>x</mi>
+                  <mo>+</mo>
+                  <mfrac><mn>1</mn><mn>12</mn></mfrac><mi>x</mi>
+                  <mo>+</mo>
+                  <mn>200&#160;000</mn>
+                  <mo>=</mo>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Verificar matemáticamente la suma de las fracciones</strong></p>
             <p>Calculamos:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac>
-                  <m:mo>+</m:mo>
-                  <m:mfrac><m:mn>1</m:mn><m:mn>6</m:mn></m:mfrac>
-                  <m:mo>+</m:mo>
-                  <m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac><m:mn>4</m:mn><m:mn>12</m:mn></m:mfrac>
-                  <m:mo>+</m:mo>
-                  <m:mfrac><m:mn>2</m:mn><m:mn>12</m:mn></m:mfrac>
-                  <m:mo>+</m:mo>
-                  <m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac><m:mn>7</m:mn><m:mn>12</m:mn></m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac><mn>1</mn><mn>3</mn></mfrac>
+                  <mo>+</mo>
+                  <mfrac><mn>1</mn><mn>6</mn></mfrac>
+                  <mo>+</mo>
+                  <mfrac><mn>1</mn><mn>12</mn></mfrac>
+                  <mo>=</mo>
+                  <mfrac><mn>4</mn><mn>12</mn></mfrac>
+                  <mo>+</mo>
+                  <mfrac><mn>2</mn><mn>12</mn></mfrac>
+                  <mo>+</mo>
+                  <mfrac><mn>1</mn><mn>12</mn></mfrac>
+                  <mo>=</mo>
+                  <mfrac><mn>7</mn><mn>12</mn></mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Entonces las tres partes del presupuesto corresponden a:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac><m:mn>7</m:mn><m:mn>12</m:mn></m:mfrac>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac><mn>7</mn><mn>12</mn></mfrac>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Comprobar que el aporte externo completa el total</strong></p>
             <p>Al agregar el aporte fijo, la ecuación queda:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac><m:mn>7</m:mn><m:mn>12</m:mn></m:mfrac>
-                  <m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>200&#160;000</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac><mn>7</mn><mn>12</mn></mfrac>
+                  <mi>x</mi>
+                  <mo>+</mo>
+                  <mn>200&#160;000</mn>
+                  <mo>=</mo>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
-            <p>Esto muestra explícitamente que al monto equivalente a <m:math><m:mrow><m:mfrac><m:mn>7</m:mn><m:mn>12</m:mn></m:mfrac><m:mi>x</m:mi></m:mrow></m:math> se le suman <m:math><m:mn>200&#160;000</m:mn></m:math> para llegar al total <m:math><m:mi>x</m:mi></m:math>.</p>
+            <p>Esto muestra explícitamente que al monto equivalente a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>7</mn><mn>12</mn></mfrac><mi>x</mi></mrow></math> se le suman <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>200&#160;000</mn></math> para llegar al total <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>.</p>
           </li>
           <li>
             <p><strong>Paso 5: Comparar con las alternativas</strong></p>
             <p>La alternativa C escribe exactamente:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mfrac><m:mn>1</m:mn><m:mn>6</m:mn></m:mfrac><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mfrac><m:mn>1</m:mn><m:mn>12</m:mn></m:mfrac><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>200&#160;000</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac><mn>1</mn><mn>3</mn></mfrac><mi>x</mi>
+                  <mo>+</mo>
+                  <mfrac><mn>1</mn><mn>6</mn></mfrac><mi>x</mi>
+                  <mo>+</mo>
+                  <mfrac><mn>1</mn><mn>12</mn></mfrac><mi>x</mi>
+                  <mo>+</mo>
+                  <mn>200&#160;000</mn>
+                  <mo>=</mo>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

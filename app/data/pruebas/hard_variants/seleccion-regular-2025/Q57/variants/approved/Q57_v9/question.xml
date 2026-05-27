@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q57_v9" title="Q57_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q57_v9" title="Q57_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,75 +8,75 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>Una pastelería diseña soportes para tortas de boda con bandejas desmontables de forma circular que se apilan una sobre otra, disminuyendo de tamaño hacia arriba.</p>
-    <p>Para determinar el diámetro <m:math><m:msub><m:mi>D</m:mi><m:mi>k</m:mi></m:msub></m:math> de la bandeja que va ubicada en el piso <m:math><m:mi>k</m:mi></m:math>, la empresa usa la expresión
-      <m:math>
-        <m:msub>
-          <m:mi>D</m:mi>
-          <m:mi>k</m:mi>
-        </m:msub>
-        <m:mo>=</m:mo>
-        <m:mo>(</m:mo>
-        <m:mn>1</m:mn>
-        <m:mo>-</m:mo>
-        <m:mfrac>
-          <m:mrow>
-            <m:mi>k</m:mi>
-            <m:mo>-</m:mo>
-            <m:mn>1</m:mn>
-          </m:mrow>
-          <m:mrow>
-            <m:mn>2</m:mn>
-            <m:mo>(</m:mo>
-            <m:mi>n</m:mi>
-            <m:mo>-</m:mo>
-            <m:mn>1</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:mfrac>
-        <m:mo>)</m:mo>
-        <m:mo>·</m:mo>
-        <m:mi>p</m:mi>
-      </m:math>, donde <m:math><m:mi>n</m:mi></m:math> representa la cantidad de bandejas desmontables que se usarán y <m:math><m:mi>p</m:mi></m:math> es el diámetro de la bandeja del primer piso, en centímetros.</p>
-    <p>Para un montaje de cuatro pisos se tiene <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:math>, y se usará una bandeja de diámetro <m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>36</m:mn></m:math> cm en el primer piso. En este diseño, la bandeja más pequeña se ubica en el piso superior.</p>
+    <p>Para determinar el diámetro <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>D</mi><mi>k</mi></msub></math> de la bandeja que va ubicada en el piso <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math>, la empresa usa la expresión
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msub>
+          <mi>D</mi>
+          <mi>k</mi>
+        </msub>
+        <mo>=</mo>
+        <mo>(</mo>
+        <mn>1</mn>
+        <mo>-</mo>
+        <mfrac>
+          <mrow>
+            <mi>k</mi>
+            <mo>-</mo>
+            <mn>1</mn>
+          </mrow>
+          <mrow>
+            <mn>2</mn>
+            <mo>(</mo>
+            <mi>n</mi>
+            <mo>-</mo>
+            <mn>1</mn>
+            <mo>)</mo>
+          </mrow>
+        </mfrac>
+        <mo>)</mo>
+        <mo>·</mo>
+        <mi>p</mi>
+      </math>, donde <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> representa la cantidad de bandejas desmontables que se usarán y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> es el diámetro de la bandeja del primer piso, en centímetros.</p>
+    <p>Para un montaje de cuatro pisos se tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>4</mn></math>, y se usará una bandeja de diámetro <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mn>36</mn></math> cm en el primer piso. En este diseño, la bandeja más pequeña se ubica en el piso superior.</p>
     <p>¿Cuál será el área de la bandeja más pequeña donde se ubicará la parte superior de la torta?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mn>144</m:mn>
-          <m:mi>π</m:mi>
-          <m:mi>cm</m:mi>
-          <m:mo>²</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>144</mn>
+          <mi>π</mi>
+          <mi>cm</mi>
+          <mo>²</mo>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La bandeja más pequeña está en el piso superior, por lo tanto corresponde usar k = 4. Entonces D4 = (1 − 3/6) · 36 = (1 − 1/2) · 36 = 18 cm. Su radio es 9 cm y su área es π · 9² = 81π cm². Por eso 144π cm² no satisface el problema.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mn>81</m:mn>
-          <m:mi>π</m:mi>
-          <m:mi>cm</m:mi>
-          <m:mo>²</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>81</mn>
+          <mi>π</mi>
+          <mi>cm</mi>
+          <mo>²</mo>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Como hay 4 pisos, la bandeja superior corresponde a k = 4. Entonces D4 = (1 − 3/6) · 36 = (1 − 1/2) · 36 = 18 cm. El radio es 18/2 = 9 cm y el área es π · 9² = 81π cm².</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mn>324</m:mn>
-          <m:mi>π</m:mi>
-          <m:mi>cm</m:mi>
-          <m:mo>²</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>324</mn>
+          <mi>π</mi>
+          <mi>cm</mi>
+          <mo>²</mo>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La bandeja más pequeña está en el piso superior, así que se calcula con k = 4. Se obtiene D4 = (1 − 3/6) · 36 = 18 cm, radio 9 cm y área 81π cm². El valor 324π cm² corresponde a usar radio 18 cm, es decir, al primer piso, no a la bandeja más pequeña.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mn>225</m:mn>
-          <m:mi>π</m:mi>
-          <m:mi>cm</m:mi>
-          <m:mo>²</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>225</mn>
+          <mi>π</mi>
+          <mi>cm</mi>
+          <mo>²</mo>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La bandeja más pequeña se obtiene con k = 4. Entonces D4 = (1 − 3/6) · 36 = 18 cm, de modo que el radio es 9 cm y el área es 81π cm². Como 225π cm² es distinto de 81π cm², esta alternativa no corresponde a la bandeja superior.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -86,130 +86,130 @@
         <ol>
           <li>
             <p><strong>Identificar qué piso corresponde a la bandeja más pequeña</strong></p>
-            <p>El enunciado indica que la bandeja más pequeña se ubica en el piso superior. Como el montaje es de 4 pisos, esa bandeja corresponde a <m:math><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:math>.</p>
+            <p>El enunciado indica que la bandeja más pequeña se ubica en el piso superior. Como el montaje es de 4 pisos, esa bandeja corresponde a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><mn>4</mn></math>.</p>
           </li>
           <li>
             <p><strong>Reemplazar los datos en la fórmula del diámetro</strong></p>
             <p>La expresión dada es:</p>
             <p>
-              <m:math>
-                <m:msub><m:mi>D</m:mi><m:mi>k</m:mi></m:msub>
-                <m:mo>=</m:mo>
-                <m:mo>(</m:mo>
-                <m:mn>1</m:mn>
-                <m:mo>-</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mi>k</m:mi>
-                    <m:mo>-</m:mo>
-                    <m:mn>1</m:mn>
-                  </m:mrow>
-                  <m:mrow>
-                    <m:mn>2</m:mn>
-                    <m:mo>(</m:mo>
-                    <m:mi>n</m:mi>
-                    <m:mo>-</m:mo>
-                    <m:mn>1</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                </m:mfrac>
-                <m:mo>)</m:mo>
-                <m:mo>·</m:mo>
-                <m:mi>p</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msub><mi>D</mi><mi>k</mi></msub>
+                <mo>=</mo>
+                <mo>(</mo>
+                <mn>1</mn>
+                <mo>-</mo>
+                <mfrac>
+                  <mrow>
+                    <mi>k</mi>
+                    <mo>-</mo>
+                    <mn>1</mn>
+                  </mrow>
+                  <mrow>
+                    <mn>2</mn>
+                    <mo>(</mo>
+                    <mi>n</mi>
+                    <mo>-</mo>
+                    <mn>1</mn>
+                    <mo>)</mo>
+                  </mrow>
+                </mfrac>
+                <mo>)</mo>
+                <mo>·</mo>
+                <mi>p</mi>
+              </math>
             </p>
-            <p>Con <m:math><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:math>, <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:math> y <m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>36</m:mn></m:math>:</p>
+            <p>Con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><mn>4</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>4</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mn>36</mn></math>:</p>
             <p>
-              <m:math>
-                <m:msub><m:mi>D</m:mi><m:mn>4</m:mn></m:msub>
-                <m:mo>=</m:mo>
-                <m:mo>(</m:mo>
-                <m:mn>1</m:mn>
-                <m:mo>-</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mn>4</m:mn>
-                    <m:mo>-</m:mo>
-                    <m:mn>1</m:mn>
-                  </m:mrow>
-                  <m:mrow>
-                    <m:mn>2</m:mn>
-                    <m:mo>(</m:mo>
-                    <m:mn>4</m:mn>
-                    <m:mo>-</m:mo>
-                    <m:mn>1</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                </m:mfrac>
-                <m:mo>)</m:mo>
-                <m:mo>·</m:mo>
-                <m:mn>36</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msub><mi>D</mi><mn>4</mn></msub>
+                <mo>=</mo>
+                <mo>(</mo>
+                <mn>1</mn>
+                <mo>-</mo>
+                <mfrac>
+                  <mrow>
+                    <mn>4</mn>
+                    <mo>-</mo>
+                    <mn>1</mn>
+                  </mrow>
+                  <mrow>
+                    <mn>2</mn>
+                    <mo>(</mo>
+                    <mn>4</mn>
+                    <mo>-</mo>
+                    <mn>1</mn>
+                    <mo>)</mo>
+                  </mrow>
+                </mfrac>
+                <mo>)</mo>
+                <mo>·</mo>
+                <mn>36</mn>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Calcular el diámetro de la bandeja superior</strong></p>
             <p>
-              <m:math>
-                <m:msub><m:mi>D</m:mi><m:mn>4</m:mn></m:msub>
-                <m:mo>=</m:mo>
-                <m:mo>(</m:mo>
-                <m:mn>1</m:mn>
-                <m:mo>-</m:mo>
-                <m:mfrac>
-                  <m:mn>3</m:mn>
-                  <m:mrow>
-                    <m:mn>2</m:mn>
-                    <m:mo>(</m:mo>
-                    <m:mn>3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                </m:mfrac>
-                <m:mo>)</m:mo>
-                <m:mo>·</m:mo>
-                <m:mn>36</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msub><mi>D</mi><mn>4</mn></msub>
+                <mo>=</mo>
+                <mo>(</mo>
+                <mn>1</mn>
+                <mo>-</mo>
+                <mfrac>
+                  <mn>3</mn>
+                  <mrow>
+                    <mn>2</mn>
+                    <mo>(</mo>
+                    <mn>3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                </mfrac>
+                <mo>)</mo>
+                <mo>·</mo>
+                <mn>36</mn>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:msub><m:mi>D</m:mi><m:mn>4</m:mn></m:msub>
-                <m:mo>=</m:mo>
-                <m:mo>(</m:mo>
-                <m:mn>1</m:mn>
-                <m:mo>-</m:mo>
-                <m:mfrac>
-                  <m:mn>3</m:mn>
-                  <m:mn>6</m:mn>
-                </m:mfrac>
-                <m:mo>)</m:mo>
-                <m:mo>·</m:mo>
-                <m:mn>36</m:mn>
-                <m:mo>=</m:mo>
-                <m:mo>(</m:mo>
-                <m:mn>1</m:mn>
-                <m:mo>-</m:mo>
-                <m:mfrac>
-                  <m:mn>1</m:mn>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>)</m:mo>
-                <m:mo>·</m:mo>
-                <m:mn>36</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msub><mi>D</mi><mn>4</mn></msub>
+                <mo>=</mo>
+                <mo>(</mo>
+                <mn>1</mn>
+                <mo>-</mo>
+                <mfrac>
+                  <mn>3</mn>
+                  <mn>6</mn>
+                </mfrac>
+                <mo>)</mo>
+                <mo>·</mo>
+                <mn>36</mn>
+                <mo>=</mo>
+                <mo>(</mo>
+                <mn>1</mn>
+                <mo>-</mo>
+                <mfrac>
+                  <mn>1</mn>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>)</mo>
+                <mo>·</mo>
+                <mn>36</mn>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:msub><m:mi>D</m:mi><m:mn>4</m:mn></m:msub>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mn>1</m:mn>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>·</m:mo>
-                <m:mn>36</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>18</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msub><mi>D</mi><mn>4</mn></msub>
+                <mo>=</mo>
+                <mfrac>
+                  <mn>1</mn>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>·</mo>
+                <mn>36</mn>
+                <mo>=</mo>
+                <mn>18</mn>
+              </math>
             </p>
             <p>El diámetro de la bandeja más pequeña es 18 cm.</p>
           </li>
@@ -217,45 +217,45 @@
             <p><strong>Calcular el radio</strong></p>
             <p>El radio es la mitad del diámetro:</p>
             <p>
-              <m:math>
-                <m:mi>r</m:mi>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mn>18</m:mn>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mn>9</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>r</mi>
+                <mo>=</mo>
+                <mfrac>
+                  <mn>18</mn>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mn>9</mn>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Calcular el área de la bandeja circular</strong></p>
-            <p>El área de un círculo es <m:math><m:mi>A</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mi>r</m:mi><m:mn>2</m:mn></m:msup></m:math>.</p>
+            <p>El área de un círculo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>A</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></math>.</p>
             <p>
-              <m:math>
-                <m:mi>A</m:mi>
-                <m:mo>=</m:mo>
-                <m:mi>π</m:mi>
-                <m:msup>
-                  <m:mn>9</m:mn>
-                  <m:mn>2</m:mn>
-                </m:msup>
-                <m:mo>=</m:mo>
-                <m:mi>π</m:mi>
-                <m:mo>·</m:mo>
-                <m:mn>81</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>81</m:mn>
-                <m:mi>π</m:mi>
-                <m:mi>cm</m:mi>
-                <m:mo>²</m:mo>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>A</mi>
+                <mo>=</mo>
+                <mi>π</mi>
+                <msup>
+                  <mn>9</mn>
+                  <mn>2</mn>
+                </msup>
+                <mo>=</mo>
+                <mi>π</mi>
+                <mo>·</mo>
+                <mn>81</mn>
+                <mo>=</mo>
+                <mn>81</mn>
+                <mi>π</mi>
+                <mi>cm</mi>
+                <mo>²</mo>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El área de la bandeja más pequeña es <m:math><m:mn>81</m:mn><m:mi>π</m:mi><m:mi>cm</m:mi><m:mo>²</m:mo></m:math>, que corresponde a la alternativa <strong>B</strong>.</p>
+            <p>El área de la bandeja más pequeña es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>81</mn><mi>π</mi><mi>cm</mi><mo>²</mo></math>, que corresponde a la alternativa <strong>B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

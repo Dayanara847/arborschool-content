@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q44_v2" title="Q44_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q44_v2" title="Q44_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -12,7 +12,7 @@
     </qti-default-value>
   </qti-outcome-declaration>
   <qti-item-body>
-    <p>Un panel de corcho rectangular está formado por <m:math><m:mn>12</m:mn></m:math> filas y <m:math><m:mn>8</m:mn></m:math> columnas de cuadrados idénticos de <m:math><m:mn>5</m:mn><m:mo> </m:mo><m:mi>cm</m:mi></m:math> de lado. Se desea rodear completamente el borde del panel con una cinta decorativa.</p>
+    <p>Un panel de corcho rectangular está formado por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math> filas y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> columnas de cuadrados idénticos de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo> </mo><mi>cm</mi></math> de lado. Se desea rodear completamente el borde del panel con una cinta decorativa.</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-prompt>¿Cuál de las siguientes afirmaciones sobre la cantidad de cinta necesaria para rodear el panel es correcta?</qti-prompt>
       <qti-simple-choice identifier="ChoiceA">Para rodear el panel se necesitan 2,4 m de cinta.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El panel mide 12 × 5 = 60 cm de largo y 8 × 5 = 40 cm de ancho. Su perímetro es 2 × (60 + 40) = 2 × 100 = 200 cm, que equivale a 2,0 m. Por lo tanto, no se necesitan 2,4 m.</qti-feedback-inline></qti-simple-choice>
@@ -26,72 +26,72 @@
         <ol>
           <li>
             <p><strong>Determinar las dimensiones del panel</strong></p>
-            <p>El panel tiene <m:math><m:mn>12</m:mn></m:math> filas y <m:math><m:mn>8</m:mn></m:math> columnas de cuadrados de lado <m:math><m:mn>5</m:mn><m:mo> </m:mo><m:mi>cm</m:mi></m:math>.</p>
+            <p>El panel tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math> filas y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> columnas de cuadrados de lado <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo> </mo><mi>cm</mi></math>.</p>
             <p>Largo del panel:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12</m:mn><m:mo>×</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>60</m:mn>
-                </m:mrow>
-              </m:math>
-              <m:math>
-                <m:mrow>
-                  <m:mi>cm</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>60</mn>
+                </mrow>
+              </math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>cm</mi>
+                </mrow>
+              </math>
             </p>
             <p>Ancho del panel:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>8</m:mn><m:mo>×</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>40</m:mn>
-                </m:mrow>
-              </m:math>
-              <m:math>
-                <m:mrow>
-                  <m:mi>cm</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>8</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>40</mn>
+                </mrow>
+              </math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>cm</mi>
+                </mrow>
+              </math>
             </p>
-            <p>Entonces, el panel mide <m:math><m:mn>60</m:mn><m:mo> </m:mo><m:mi>cm</m:mi></m:math> por <m:math><m:mn>40</m:mn><m:mo> </m:mo><m:mi>cm</m:mi></m:math>.</p>
+            <p>Entonces, el panel mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn><mo> </mo><mi>cm</mi></math> por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn><mo> </mo><mi>cm</mi></math>.</p>
           </li>
           <li>
             <p><strong>Calcular el perímetro del rectángulo</strong></p>
             <p>Para rodear completamente el borde se necesita el perímetro:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>P</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mn>60</m:mn><m:mo>+</m:mo><m:mn>40</m:mn><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>P</mi><mo>=</mo><mn>2</mn><mo>×</mo><mo>(</mo><mn>60</mn><mo>+</mo><mn>40</mn><mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>P</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>100</m:mn><m:mo>=</m:mo><m:mn>200</m:mn>
-                </m:mrow>
-              </m:math>
-              <m:math>
-                <m:mrow>
-                  <m:mi>cm</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>P</mi><mo>=</mo><mn>2</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>200</mn>
+                </mrow>
+              </math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>cm</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Convertir a metros</strong></p>
-            <p>Como <m:math><m:mrow><m:mn>100</m:mn><m:mo> </m:mo><m:mi>cm</m:mi><m:mo>=</m:mo><m:mn>1</m:mn><m:mo> </m:mo><m:mi>m</m:mi></m:mrow></m:math>, se tiene:</p>
+            <p>Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mo> </mo><mi>cm</mi><mo>=</mo><mn>1</mn><mo> </mo><mi>m</mi></mrow></math>, se tiene:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>200</m:mn><m:mo> </m:mo><m:mi>cm</m:mi><m:mo>=</m:mo><m:mn>2,0</m:mn><m:mo> </m:mo><m:mi>m</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>200</mn><mo> </mo><mi>cm</mi><mo>=</mo><mn>2,0</mn><mo> </mo><mi>m</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La cantidad de cinta necesaria para rodear el panel es <m:math><m:mrow><m:mn>2,0</m:mn><m:mo> </m:mo><m:mi>m</m:mi></m:mrow></m:math>.</p>
+            <p>La cantidad de cinta necesaria para rodear el panel es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2,0</mn><mo> </mo><mi>m</mi></mrow></math>.</p>
             <p>La alternativa correcta es <strong>B</strong>.</p>
           </li>
         </ol>

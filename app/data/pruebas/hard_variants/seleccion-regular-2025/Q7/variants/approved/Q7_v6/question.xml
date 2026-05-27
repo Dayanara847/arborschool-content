@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v6" title="Racionales - Ahorro en tres depósitos" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v6" title="Racionales - Ahorro en tres depósitos" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -13,19 +13,19 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>Una persona quiere ahorrar una cierta cantidad de dinero en 3 depósitos. El primer depósito es igual a 
-      <m:math>
-        <m:mfrac>
-          <m:mn>1</m:mn>
-          <m:mn>3</m:mn>
-        </m:mfrac>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mn>1</mn>
+          <mn>3</mn>
+        </mfrac>
+      </math>
       del monto total que quiere ahorrar, el segundo depósito es 
-      <m:math>
-        <m:mfrac>
-          <m:mn>3</m:mn>
-          <m:mn>5</m:mn>
-        </m:mfrac>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mn>3</mn>
+          <mn>5</mn>
+        </mfrac>
+      </math>
       de lo que aún faltaba después del primer depósito y el tercer depósito corresponde a lo que todavía faltaba por ahorrar. Se sabe que la suma del segundo y el tercer depósito fue de 24 000 pesos.</p>
     <p>¿Cuál era el monto total que quería ahorrar?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
@@ -40,201 +40,201 @@
         <ol>
           <li>
             <p><strong>Paso 1: Llamar al monto total</strong></p>
-            <p>Sea <m:math><m:mi>T</m:mi></m:math> el monto total que la persona quería ahorrar.</p>
+            <p>Sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi></math> el monto total que la persona quería ahorrar.</p>
           </li>
           <li>
             <p><strong>Paso 2: Expresar el primer depósito</strong></p>
-            <p>El primer depósito es <m:math><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac></m:math> del total:</p>
+            <p>El primer depósito es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>3</mn></mfrac></math> del total:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mi>T</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mi>T</mi>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, después del primer depósito todavía faltaba:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>T</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mi>T</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mi>T</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>T</mi>
+                  <mo>−</mo>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mi>T</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mi>T</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Expresar el segundo depósito</strong></p>
-            <p>El segundo depósito es <m:math><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac></m:math> de lo que faltaba después del primero, es decir:</p>
+            <p>El segundo depósito es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>5</mn></mfrac></math> de lo que faltaba después del primero, es decir:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>3</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                  <m:mo>×</m:mo>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mi>T</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                  <m:mi>T</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>3</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                  <mo>×</mo>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mi>T</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                  <mi>T</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Expresar el tercer depósito</strong></p>
             <p>El tercer depósito corresponde a lo que aún faltaba por ahorrar después del segundo depósito:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mi>T</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                  <m:mi>T</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>10</m:mn>
-                    <m:mn>15</m:mn>
-                  </m:mfrac>
-                  <m:mi>T</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mfrac>
-                    <m:mn>6</m:mn>
-                    <m:mn>15</m:mn>
-                  </m:mfrac>
-                  <m:mi>T</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>4</m:mn>
-                    <m:mn>15</m:mn>
-                  </m:mfrac>
-                  <m:mi>T</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mi>T</mi>
+                  <mo>−</mo>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                  <mi>T</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>10</mn>
+                    <mn>15</mn>
+                  </mfrac>
+                  <mi>T</mi>
+                  <mo>−</mo>
+                  <mfrac>
+                    <mn>6</mn>
+                    <mn>15</mn>
+                  </mfrac>
+                  <mi>T</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>4</mn>
+                    <mn>15</mn>
+                  </mfrac>
+                  <mi>T</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 5: Usar el dato del problema</strong></p>
             <p>Se sabe que la suma del segundo y del tercer depósito fue 24 000 pesos. Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>5</m:mn>
-                  </m:mfrac>
-                  <m:mi>T</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mfrac>
-                    <m:mn>4</m:mn>
-                    <m:mn>15</m:mn>
-                  </m:mfrac>
-                  <m:mi>T</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>24&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>5</mn>
+                  </mfrac>
+                  <mi>T</mi>
+                  <mo>+</mo>
+                  <mfrac>
+                    <mn>4</mn>
+                    <mn>15</mn>
+                  </mfrac>
+                  <mi>T</mi>
+                  <mo>=</mo>
+                  <mn>24&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Llevando a denominador común:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>6</m:mn>
-                    <m:mn>15</m:mn>
-                  </m:mfrac>
-                  <m:mi>T</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mfrac>
-                    <m:mn>4</m:mn>
-                    <m:mn>15</m:mn>
-                  </m:mfrac>
-                  <m:mi>T</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>24&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>6</mn>
+                    <mn>15</mn>
+                  </mfrac>
+                  <mi>T</mi>
+                  <mo>+</mo>
+                  <mfrac>
+                    <mn>4</mn>
+                    <mn>15</mn>
+                  </mfrac>
+                  <mi>T</mi>
+                  <mo>=</mo>
+                  <mn>24&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>10</m:mn>
-                    <m:mn>15</m:mn>
-                  </m:mfrac>
-                  <m:mi>T</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>24&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>10</mn>
+                    <mn>15</mn>
+                  </mfrac>
+                  <mi>T</mi>
+                  <mo>=</mo>
+                  <mn>24&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>2</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mi>T</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>24&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>2</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mi>T</mi>
+                  <mo>=</mo>
+                  <mn>24&#160;000</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 6: Despejar el total</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>T</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>24&#160;000</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mfrac>
-                    <m:mn>3</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>T</mi>
+                  <mo>=</mo>
+                  <mn>24&#160;000</mn>
+                  <mo>×</mo>
+                  <mfrac>
+                    <mn>3</mn>
+                    <mn>2</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>T</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>36&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>T</mi>
+                  <mo>=</mo>
+                  <mn>36&#160;000</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

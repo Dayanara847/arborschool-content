@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q32_v1" title="Q32_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q32_v1" title="Q32_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -22,29 +22,29 @@
       <qti-prompt>Seleccione una alternativa:</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mo>(</m:mo><m:mn>-4</m:mn><m:mo>,</m:mo><m:mn>-2</m:mn><m:mo>)</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mn>-4</mn><mo>,</mo><mn>-2</mn><mo>)</mo>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El gráfico incluye los extremos <strong>-4</strong> y <strong>-2</strong> porque aparecen con puntos sólidos. El intervalo <strong>(-4, -2)</strong> excluye ambos extremos, por lo que no representa la recta dada.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mo>[</m:mo><m:mn>-4</m:mn><m:mo>,</m:mo><m:mn>-2</m:mn><m:mo>]</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>[</mo><mn>-4</mn><mo>,</mo><mn>-2</mn><mo>]</mo>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El tramo sombreado va desde <strong>-4</strong> hasta <strong>-2</strong> y ambos extremos están incluidos porque hay puntos sólidos. Eso corresponde exactamente al intervalo <strong>[-4, -2]</strong>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mo>[</m:mo><m:mn>-4</m:mn><m:mo>,</m:mo><m:mn>-2</m:mn><m:mo>)</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>[</mo><mn>-4</mn><mo>,</mo><mn>-2</mn><mo>)</mo>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. En el gráfico, <strong>-4</strong> está incluido y <strong>-2</strong> también está incluido, porque en ambos extremos hay puntos sólidos. El intervalo <strong>[-4, -2)</strong> deja fuera a <strong>-2</strong>, así que no coincide con la representación.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mo>[</m:mo><m:mn>-2</m:mn><m:mo>,</m:mo><m:mn>-4</m:mn><m:mo>]</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>[</mo><mn>-2</mn><mo>,</mo><mn>-4</mn><mo>]</mo>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El gráfico muestra todos los números entre <strong>-4</strong> y <strong>-2</strong>, con <strong>-4 &lt; -2</strong>. Un intervalo se escribe desde el menor valor hasta el mayor, por eso <strong>[-2, -4]</strong> no representa correctamente ese tramo.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>

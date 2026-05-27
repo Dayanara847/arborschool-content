@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q64_v4" title="Q64_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q64_v4" title="Q64_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,21 +14,21 @@
   <qti-item-body>
     <p>
       En la figura se representa un trapecio isósceles de área 
-      <m:math>
-        <m:mn>1</m:mn><m:mo>,</m:mo><m:mn>26</m:mn>
-        <m:mo> </m:mo>
-        <m:msup>
-          <m:mi>m</m:mi>
-          <m:mn>2</m:mn>
-        </m:msup>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>1</mn><mo>,</mo><mn>26</mn>
+        <mo> </mo>
+        <msup>
+          <mi>m</mi>
+          <mn>2</mn>
+        </msup>
+      </math>.
       Las longitudes de sus bases son 
-      <m:math>
-        <m:mn>0</m:mn><m:mo>,</m:mo><m:mn>9</m:mn>
-      </m:math> m y 
-      <m:math>
-        <m:mn>1</m:mn><m:mo>,</m:mo><m:mn>5</m:mn>
-      </m:math> m, como se indica en el dibujo.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>0</mn><mo>,</mo><mn>9</mn>
+      </math> m y 
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>1</mn><mo>,</mo><mn>5</mn>
+      </math> m, como se indica en el dibujo.
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/seleccion-regular-2026/Q64-Q64_v4-img0.png" alt="[DIBUJAR UN TRAPECIO ISÓSCELES CON LAS BASES HORIZONTALES, LA BASE SUPERIOR MÁS CORTA QUE LA INFERIOR. LOS LADOS NO PARALELOS DEBEN SER IGUALES Y ESTAR INCLINADOS HACIA ADENTRO. EN EL INTERIOR DEL TRAPECIO, DIBUJAR UN SEGMENTO PERPENDICULAR A AMBAS BASES, DESDE LA BASE SUPERIOR A LA BASE INFERIOR, MARCANDO UN ÁNGULO RECTO CON CADA BASE; ESE SEGMENTO REPRESENTA LA ALTURA. ETIQUETAR LA BASE SUPERIOR COMO «0,9 m» Y LA BASE INFERIOR COMO «1,5 m». EN EL INTERIOR DE LA FIGURA, ESCRIBIR «Área = 1,26 m²». NO ESCRIBIR NINGÚN VALOR PARA LA ALTURA EN LA FIGURA.]" />
     </p>
     <p>
@@ -43,21 +43,21 @@
       
       <qti-simple-choice identifier="ChoiceA">
         La altura del trapecio mide 0,53 m.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En un trapecio, <m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mo>(</m:mo><m:mi>B</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo><m:mi>h</m:mi></m:mrow><m:mn>2</m:mn></m:mfrac></m:mrow></m:math>. Si <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>0,53</m:mn></m:mrow></m:math>, entonces <m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mo>(</m:mo><m:mn>0,9</m:mn><m:mo>+</m:mo><m:mn>1,5</m:mn><m:mo>)</m:mo><m:mo>×</m:mo><m:mn>0,53</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>2,4</m:mn><m:mo>×</m:mo><m:mn>0,53</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1,272</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>0,636</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>, y ese valor es distinto de <m:math><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>26</m:mn></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En un trapecio, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mo>(</mo><mi>B</mi><mo>+</mo><mi>b</mi><mo>)</mo><mi>h</mi></mrow><mn>2</mn></mfrac></mrow></math>. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>h</mi><mo>=</mo><mn>0,53</mn></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mo>(</mo><mn>0,9</mn><mo>+</mo><mn>1,5</mn><mo>)</mo><mo>×</mo><mn>0,53</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mrow><mn>2,4</mn><mo>×</mo><mn>0,53</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mn>1,272</mn><mn>2</mn></mfrac><mo>=</mo><mn>0,636</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>, y ese valor es distinto de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>,</mo><mn>26</mn></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         La altura del trapecio mide 1,05 m.
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Usando <m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mo>(</m:mo><m:mi>B</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo><m:mi>h</m:mi></m:mrow><m:mn>2</m:mn></m:mfrac></m:mrow></m:math>, se obtiene <m:math><m:mrow><m:mn>1,26</m:mn><m:mo>=</m:mo><m:mfrac><m:mrow><m:mo>(</m:mo><m:mn>0,9</m:mn><m:mo>+</m:mo><m:mn>1,5</m:mn><m:mo>)</m:mo><m:mi>h</m:mi></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>2,4</m:mn><m:mi>h</m:mi></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>1,2</m:mn><m:mi>h</m:mi></m:mrow></m:math>. Entonces <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>1,26</m:mn><m:mn>1,2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>1,05</m:mn></m:mrow></m:math> m.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Usando <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mo>(</mo><mi>B</mi><mo>+</mo><mi>b</mi><mo>)</mo><mi>h</mi></mrow><mn>2</mn></mfrac></mrow></math>, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,26</mn><mo>=</mo><mfrac><mrow><mo>(</mo><mn>0,9</mn><mo>+</mo><mn>1,5</mn><mo>)</mo><mi>h</mi></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mrow><mn>2,4</mn><mi>h</mi></mrow><mn>2</mn></mfrac><mo>=</mo><mn>1,2</mn><mi>h</mi></mrow></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>h</mi><mo>=</mo><mfrac><mn>1,26</mn><mn>1,2</mn></mfrac><mo>=</mo><mn>1,05</mn></mrow></math> m.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         La altura del trapecio mide 0,84 m.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>0,84</m:mn></m:mrow></m:math>, el área sería <m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mo>(</m:mo><m:mn>0,9</m:mn><m:mo>+</m:mo><m:mn>1,5</m:mn><m:mo>)</m:mo><m:mo>×</m:mo><m:mn>0,84</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>2,4</m:mn><m:mo>×</m:mo><m:mn>0,84</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>2,016</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>1,008</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>. Como <m:math><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>008</m:mn></m:math> es distinto de <m:math><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>26</m:mn></m:math>, esa afirmación no es verdadera.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>h</mi><mo>=</mo><mn>0,84</mn></mrow></math>, el área sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mo>(</mo><mn>0,9</mn><mo>+</mo><mn>1,5</mn><mo>)</mo><mo>×</mo><mn>0,84</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mrow><mn>2,4</mn><mo>×</mo><mn>0,84</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mn>2,016</mn><mn>2</mn></mfrac><mo>=</mo><mn>1,008</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>,</mo><mn>008</mn></math> es distinto de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>,</mo><mn>26</mn></math>, esa afirmación no es verdadera.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         La altura del trapecio mide 1,40 m.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>1,40</m:mn></m:mrow></m:math>, entonces <m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mo>(</m:mo><m:mn>0,9</m:mn><m:mo>+</m:mo><m:mn>1,5</m:mn><m:mo>)</m:mo><m:mo>×</m:mo><m:mn>1,40</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>2,4</m:mn><m:mo>×</m:mo><m:mn>1,40</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>3,36</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>1,68</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>, que no coincide con el área dada de <m:math><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>26</m:mn></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>h</mi><mo>=</mo><mn>1,40</mn></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mo>(</mo><mn>0,9</mn><mo>+</mo><mn>1,5</mn><mo>)</mo><mo>×</mo><mn>1,40</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mrow><mn>2,4</mn><mo>×</mo><mn>1,40</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mn>3,36</mn><mn>2</mn></mfrac><mo>=</mo><mn>1,68</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>, que no coincide con el área dada de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>,</mo><mn>26</mn></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -67,33 +67,33 @@
           <li>
             <p><strong>Paso 1: Usar la fórmula del área del trapecio</strong></p>
             <p>El área de un trapecio se calcula con:</p>
-            <p><m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mo>(</m:mo><m:mi>B</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo><m:mi>h</m:mi></m:mrow><m:mn>2</m:mn></m:mfrac></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mo>(</mo><mi>B</mi><mo>+</mo><mi>b</mi><mo>)</mo><mi>h</mi></mrow><mn>2</mn></mfrac></mrow></math></p>
             <p>En este problema:</p>
-            <p><m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mn>1,26</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>, <m:math><m:mrow><m:mi>B</m:mi><m:mo>=</m:mo><m:mn>1,5</m:mn></m:mrow></m:math> m y <m:math><m:mrow><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>0,9</m:mn></m:mrow></m:math> m.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mn>1,26</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>B</mi><mo>=</mo><mn>1,5</mn></mrow></math> m y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>b</mi><mo>=</mo><mn>0,9</mn></mrow></math> m.</p>
           </li>
           <li>
             <p><strong>Paso 2: Reemplazar los valores conocidos</strong></p>
-            <p><m:math><m:mrow><m:mn>1,26</m:mn><m:mo>=</m:mo><m:mfrac><m:mrow><m:mo>(</m:mo><m:mn>1,5</m:mn><m:mo>+</m:mo><m:mn>0,9</m:mn><m:mo>)</m:mo><m:mi>h</m:mi></m:mrow><m:mn>2</m:mn></m:mfrac></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,26</mn><mo>=</mo><mfrac><mrow><mo>(</mo><mn>1,5</mn><mo>+</mo><mn>0,9</mn><mo>)</mo><mi>h</mi></mrow><mn>2</mn></mfrac></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Sumar las bases</strong></p>
-            <p><m:math><m:mrow><m:mn>1,5</m:mn><m:mo>+</m:mo><m:mn>0,9</m:mn><m:mo>=</m:mo><m:mn>2,4</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,5</mn><mo>+</mo><mn>0,9</mn><mo>=</mo><mn>2,4</mn></mrow></math></p>
             <p>Entonces:</p>
-            <p><m:math><m:mrow><m:mn>1,26</m:mn><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>2,4</m:mn><m:mi>h</m:mi></m:mrow><m:mn>2</m:mn></m:mfrac></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,26</mn><mo>=</mo><mfrac><mrow><mn>2,4</mn><mi>h</mi></mrow><mn>2</mn></mfrac></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Simplificar la expresión</strong></p>
-            <p><m:math><m:mrow><m:mfrac><m:mn>2,4</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>1,2</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>2,4</mn><mn>2</mn></mfrac><mo>=</mo><mn>1,2</mn></mrow></math></p>
             <p>Por lo tanto:</p>
-            <p><m:math><m:mrow><m:mn>1,26</m:mn><m:mo>=</m:mo><m:mn>1,2</m:mn><m:mi>h</m:mi></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,26</mn><mo>=</mo><mn>1,2</mn><mi>h</mi></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 5: Despejar la altura</strong></p>
-            <p><m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>1,26</m:mn><m:mn>1,2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>1,05</m:mn></m:mrow></m:math> m</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>h</mi><mo>=</mo><mfrac><mn>1,26</mn><mn>1,2</mn></mfrac><mo>=</mo><mn>1,05</mn></mrow></math> m</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La altura del trapecio mide <m:math><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>05</m:mn></m:math> m, por lo tanto la afirmación verdadera es la alternativa B.</p>
+            <p>La altura del trapecio mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>,</mo><mn>05</mn></math> m, por lo tanto la afirmación verdadera es la alternativa B.</p>
           </li>
         </ol>
       </qti-content-body>

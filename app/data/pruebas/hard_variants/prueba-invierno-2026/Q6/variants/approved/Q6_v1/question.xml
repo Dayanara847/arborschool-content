@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q6_v1" title="Q6_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q6_v1" title="Q6_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -23,109 +23,109 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
         <p>
-          <m:math>
-            <m:mrow>
-              <m:mo>(</m:mo>
-              <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>2</m:mn>
-              <m:mo>+</m:mo>
-              <m:mn>5</m:mn><m:mo>·</m:mo><m:mn>1</m:mn>
-              <m:mo>)</m:mo>
-              <m:mo>+</m:mo>
-              <m:mo>(</m:mo>
-              <m:mn>4</m:mn><m:mo>·</m:mo><m:mn>2</m:mn>
-              <m:mo>+</m:mo>
-              <m:mn>2</m:mn><m:mo>·</m:mo><m:mn>1</m:mn>
-              <m:mo>)</m:mo>
-              <m:mo>+</m:mo>
-              <m:mo>(</m:mo>
-              <m:mn>5</m:mn><m:mo>·</m:mo><m:mn>2</m:mn>
-              <m:mo>+</m:mo>
-              <m:mn>4</m:mn><m:mo>·</m:mo><m:mn>1</m:mn>
-              <m:mo>)</m:mo>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mo>(</mo>
+              <mn>3</mn><mo>·</mo><mn>2</mn>
+              <mo>+</mo>
+              <mn>5</mn><mo>·</mo><mn>1</mn>
+              <mo>)</mo>
+              <mo>+</mo>
+              <mo>(</mo>
+              <mn>4</mn><mo>·</mo><mn>2</mn>
+              <mo>+</mo>
+              <mn>2</mn><mo>·</mo><mn>1</mn>
+              <mo>)</mo>
+              <mo>+</mo>
+              <mo>(</mo>
+              <mn>5</mn><mo>·</mo><mn>2</mn>
+              <mo>+</mo>
+              <mn>4</mn><mo>·</mo><mn>1</mn>
+              <mo>)</mo>
+            </mrow>
+          </math>
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La ficha roja vale <m:math><m:mrow><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow></m:math>, no <m:math><m:mn>1</m:mn></m:math>. Esta expresión suma puntos por las fichas rojas. Por ejemplo, en la ronda 1 calcula <m:math><m:mrow><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>×</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>6</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>11</m:mn></m:mrow></m:math>, pero el puntaje correcto de esa ronda es <m:math><m:mrow><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La ficha roja vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><mn>1</mn></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>. Esta expresión suma puntos por las fichas rojas. Por ejemplo, en la ronda 1 calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>5</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>6</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>11</mn></mrow></math>, pero el puntaje correcto de esa ronda es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>5</mn><mo>×</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>6</mn><mo>−</mo><mn>5</mn><mo>=</mo><mn>1</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         <p>
-          <m:math>
-            <m:mrow>
-              <m:mo>(</m:mo>
-              <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>2</m:mn>
-              <m:mo>+</m:mo>
-              <m:mn>5</m:mn><m:mo>·</m:mo><m:mo>-</m:mo><m:mn>1</m:mn>
-              <m:mo>)</m:mo>
-              <m:mo>+</m:mo>
-              <m:mo>(</m:mo>
-              <m:mn>4</m:mn><m:mo>·</m:mo><m:mn>2</m:mn>
-              <m:mo>+</m:mo>
-              <m:mn>2</m:mn><m:mo>·</m:mo><m:mo>-</m:mo><m:mn>1</m:mn>
-              <m:mo>)</m:mo>
-              <m:mo>+</m:mo>
-              <m:mo>(</m:mo>
-              <m:mn>5</m:mn><m:mo>·</m:mo><m:mn>2</m:mn>
-              <m:mo>+</m:mo>
-              <m:mn>4</m:mn><m:mo>·</m:mo><m:mo>-</m:mo><m:mn>1</m:mn>
-              <m:mo>)</m:mo>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mo>(</mo>
+              <mn>3</mn><mo>·</mo><mn>2</mn>
+              <mo>+</mo>
+              <mn>5</mn><mo>·</mo><mo>-</mo><mn>1</mn>
+              <mo>)</mo>
+              <mo>+</mo>
+              <mo>(</mo>
+              <mn>4</mn><mo>·</mo><mn>2</mn>
+              <mo>+</mo>
+              <mn>2</mn><mo>·</mo><mo>-</mo><mn>1</mn>
+              <mo>)</mo>
+              <mo>+</mo>
+              <mo>(</mo>
+              <mn>5</mn><mo>·</mo><mn>2</mn>
+              <mo>+</mo>
+              <mn>4</mn><mo>·</mo><mo>-</mo><mn>1</mn>
+              <mo>)</mo>
+            </mrow>
+          </math>
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta expresión asigna <m:math><m:mn>2</m:mn></m:math> puntos a cada ficha verde y <m:math><m:mrow><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow></m:math> punto a cada ficha roja en cada ronda. Ronda 1: <m:math><m:mrow><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>. Ronda 2: <m:math><m:mrow><m:mn>4</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>8</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>. Ronda 3: <m:math><m:mrow><m:mn>5</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>. Total: <m:math><m:mrow><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>13</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta expresión asigna <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> puntos a cada ficha verde y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><mn>1</mn></mrow></math> punto a cada ficha roja en cada ronda. Ronda 1: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>5</mn><mo>×</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>6</mn><mo>−</mo><mn>5</mn><mo>=</mo><mn>1</mn></mrow></math>. Ronda 2: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>×</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>8</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>6</mn></mrow></math>. Ronda 3: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>4</mn><mo>×</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>10</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>6</mn></mrow></math>. Total: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>+</mo><mn>6</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>13</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         <p>
-          <m:math>
-            <m:mrow>
-              <m:mo>(</m:mo>
-              <m:mn>3</m:mn><m:mo>·</m:mo><m:mn>1</m:mn>
-              <m:mo>+</m:mo>
-              <m:mn>5</m:mn><m:mo>·</m:mo><m:mo>-</m:mo><m:mn>2</m:mn>
-              <m:mo>)</m:mo>
-              <m:mo>+</m:mo>
-              <m:mo>(</m:mo>
-              <m:mn>4</m:mn><m:mo>·</m:mo><m:mn>1</m:mn>
-              <m:mo>+</m:mo>
-              <m:mn>2</m:mn><m:mo>·</m:mo><m:mo>-</m:mo><m:mn>2</m:mn>
-              <m:mo>)</m:mo>
-              <m:mo>+</m:mo>
-              <m:mo>(</m:mo>
-              <m:mn>5</m:mn><m:mo>·</m:mo><m:mn>1</m:mn>
-              <m:mo>+</m:mo>
-              <m:mn>4</m:mn><m:mo>·</m:mo><m:mo>-</m:mo><m:mn>2</m:mn>
-              <m:mo>)</m:mo>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mo>(</mo>
+              <mn>3</mn><mo>·</mo><mn>1</mn>
+              <mo>+</mo>
+              <mn>5</mn><mo>·</mo><mo>-</mo><mn>2</mn>
+              <mo>)</mo>
+              <mo>+</mo>
+              <mo>(</mo>
+              <mn>4</mn><mo>·</mo><mn>1</mn>
+              <mo>+</mo>
+              <mn>2</mn><mo>·</mo><mo>-</mo><mn>2</mn>
+              <mo>)</mo>
+              <mo>+</mo>
+              <mo>(</mo>
+              <mn>5</mn><mo>·</mo><mn>1</mn>
+              <mo>+</mo>
+              <mn>4</mn><mo>·</mo><mo>-</mo><mn>2</mn>
+              <mo>)</mo>
+            </mrow>
+          </math>
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión usa valores que no corresponden al enunciado: asigna <m:math><m:mn>1</m:mn></m:math> punto a la ficha verde y <m:math><m:mrow><m:mo>−</m:mo><m:mn>2</m:mn></m:mrow></m:math> puntos a la ficha roja. Por ejemplo, en la ronda 2 calcula <m:math><m:mrow><m:mn>4</m:mn><m:mo>×</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>4</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>0</m:mn></m:mrow></m:math>, pero el puntaje correcto de esa ronda es <m:math><m:mrow><m:mn>4</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>8</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión usa valores que no corresponden al enunciado: asigna <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> punto a la ficha verde y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><mn>2</mn></mrow></math> puntos a la ficha roja. Por ejemplo, en la ronda 2 calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>×</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>×</mo><mo>(</mo><mo>−</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>4</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>0</mn></mrow></math>, pero el puntaje correcto de esa ronda es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>×</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>8</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>6</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
         <p>
-          <m:math>
-            <m:mrow>
-              <m:mo>(</m:mo>
-              <m:mo>(</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-              <m:mo>·</m:mo><m:mn>2</m:mn>
-              <m:mo>)</m:mo>
-              <m:mo>+</m:mo>
-              <m:mo>(</m:mo>
-              <m:mo>(</m:mo><m:mn>4</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-              <m:mo>·</m:mo><m:mn>2</m:mn>
-              <m:mo>)</m:mo>
-              <m:mo>+</m:mo>
-              <m:mo>(</m:mo>
-              <m:mo>(</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>)</m:mo>
-              <m:mo>·</m:mo><m:mn>2</m:mn>
-              <m:mo>)</m:mo>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mo>(</mo>
+              <mo>(</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo>)</mo>
+              <mo>·</mo><mn>2</mn>
+              <mo>)</mo>
+              <mo>+</mo>
+              <mo>(</mo>
+              <mo>(</mo><mn>4</mn><mo>+</mo><mn>2</mn><mo>)</mo>
+              <mo>·</mo><mn>2</mn>
+              <mo>)</mo>
+              <mo>+</mo>
+              <mo>(</mo>
+              <mo>(</mo><mn>5</mn><mo>+</mo><mn>4</mn><mo>)</mo>
+              <mo>·</mo><mn>2</mn>
+              <mo>)</mo>
+            </mrow>
+          </math>
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión trata todas las fichas como si valieran <m:math><m:mn>2</m:mn></m:math> puntos. Por ejemplo, en la ronda 3 calcula <m:math><m:mrow><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>9</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>18</m:mn></m:mrow></m:math>, pero las <m:math><m:mn>4</m:mn></m:math> fichas rojas no suman <m:math><m:mn>8</m:mn></m:math> puntos: restan <m:math><m:mn>4</m:mn></m:math> puntos. El puntaje correcto de esa ronda es <m:math><m:mrow><m:mn>5</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión trata todas las fichas como si valieran <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> puntos. Por ejemplo, en la ronda 3 calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>5</mn><mo>+</mo><mn>4</mn><mo>)</mo><mo>×</mo><mn>2</mn><mo>=</mo><mn>9</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>18</mn></mrow></math>, pero las <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> fichas rojas no suman <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> puntos: restan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> puntos. El puntaje correcto de esa ronda es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>4</mn><mo>×</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>10</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>6</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="FB_NoResponse" outcome-identifier="FEEDBACK" show-hide="show">
       <qti-content-body>
-        <p>No se registró una respuesta. Recuerda que cada ficha verde aporta <m:math><m:mn>2</m:mn></m:math> puntos y cada ficha roja aporta <m:math><m:mrow><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow></m:math> punto. Revisa la resolución paso a paso para construir la expresión total.</p>
+        <p>No se registró una respuesta. Recuerda que cada ficha verde aporta <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> puntos y cada ficha roja aporta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><mn>1</mn></mrow></math> punto. Revisa la resolución paso a paso para construir la expresión total.</p>
       </qti-content-body>
     </qti-feedback-block>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -134,29 +134,29 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar el valor de cada ficha</strong></p>
-            <p>Cada ficha verde vale <m:math><m:mn>2</m:mn></m:math> puntos y cada ficha roja vale <m:math><m:mrow><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow></m:math> punto.</p>
+            <p>Cada ficha verde vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> puntos y cada ficha roja vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><mn>1</mn></mrow></math> punto.</p>
           </li>
           <li>
             <p><strong>Paso 2: Escribir el puntaje de cada ronda</strong></p>
-            <p>Ronda 1: 3 fichas verdes y 5 fichas rojas, por lo tanto su puntaje es <m:math><m:mrow><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</p>
-            <p>Ronda 2: 4 fichas verdes y 2 fichas rojas, por lo tanto su puntaje es <m:math><m:mrow><m:mn>4</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</p>
-            <p>Ronda 3: 5 fichas verdes y 4 fichas rojas, por lo tanto su puntaje es <m:math><m:mrow><m:mn>5</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</p>
+            <p>Ronda 1: 3 fichas verdes y 5 fichas rojas, por lo tanto su puntaje es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>5</mn><mo>×</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo></mrow></math>.</p>
+            <p>Ronda 2: 4 fichas verdes y 2 fichas rojas, por lo tanto su puntaje es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>×</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo></mrow></math>.</p>
+            <p>Ronda 3: 5 fichas verdes y 4 fichas rojas, por lo tanto su puntaje es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>4</mn><mo>×</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Formar la expresión del total</strong></p>
             <p>El puntaje total luego de las tres rondas se representa sumando los tres puntajes:</p>
-            <p><m:math><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>)</m:mo><m:mo>+</m:mo><m:mo>(</m:mo><m:mn>4</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>)</m:mo><m:mo>+</m:mo><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>)</m:mo></m:mrow></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>5</mn><mo>×</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo><mo>)</mo><mo>+</mo><mo>(</mo><mn>4</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>×</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo><mo>)</mo><mo>+</mo><mo>(</mo><mn>5</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>4</mn><mo>×</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo><mo>)</mo></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar con el cálculo</strong></p>
-            <p>Ronda 1: <m:math><m:mrow><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>.</p>
-            <p>Ronda 2: <m:math><m:mrow><m:mn>4</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>8</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>.</p>
-            <p>Ronda 3: <m:math><m:mrow><m:mn>5</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>×</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>.</p>
-            <p>Total: <m:math><m:mrow><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>13</m:mn></m:mrow></m:math>.</p>
+            <p>Ronda 1: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>5</mn><mo>×</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>6</mn><mo>−</mo><mn>5</mn><mo>=</mo><mn>1</mn></mrow></math>.</p>
+            <p>Ronda 2: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>×</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>8</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>6</mn></mrow></math>.</p>
+            <p>Ronda 3: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>4</mn><mo>×</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>10</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>6</mn></mrow></math>.</p>
+            <p>Total: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>+</mo><mn>6</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>13</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La expresión correcta es la alternativa B, porque es la única que representa correctamente que las fichas verdes suman <m:math><m:mn>2</m:mn></m:math> puntos y las fichas rojas restan <m:math><m:mn>1</m:mn></m:math> punto.</p>
+            <p>La expresión correcta es la alternativa B, porque es la única que representa correctamente que las fichas verdes suman <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> puntos y las fichas rojas restan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> punto.</p>
           </li>
         </ol>
       </qti-content-body>

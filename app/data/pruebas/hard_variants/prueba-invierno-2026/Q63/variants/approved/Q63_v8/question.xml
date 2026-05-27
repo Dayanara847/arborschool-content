@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q63_v8" title="Probabilidades con dos dados" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q63_v8" title="Probabilidades con dos dados" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -14,11 +14,11 @@
   <qti-item-body>
     <p>Un grupo de personas está jugando a un juego que consiste en:</p>
     <ul>
-      <li>escoger un número entre <m:math><m:mn>2</m:mn></m:math> y <m:math><m:mn>12</m:mn></m:math>, ambos valores incluidos;</li>
+      <li>escoger un número entre <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math>, ambos valores incluidos;</li>
       <li>lanzar dos dados comunes y calcular la suma de los puntos obtenidos en los dados;</li>
       <li>si la suma obtenida coincide con el número escogido, entonces la persona obtiene un punto.</li>
     </ul>
-    <p>Un jugador duda entre escoger <m:math><m:mn>6</m:mn></m:math>, <m:math><m:mn>7</m:mn></m:math>, <m:math><m:mn>8</m:mn></m:math> o <m:math><m:mn>9</m:mn></m:math>. Antes de jugar, analiza las siguientes afirmaciones sobre las probabilidades de obtener estas sumas al lanzar dos dados. ¿Cuál de ellas es correcta?</p>
+    <p>Un jugador duda entre escoger <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> o <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math>. Antes de jugar, analiza las siguientes afirmaciones sobre las probabilidades de obtener estas sumas al lanzar dos dados. ¿Cuál de ellas es correcta?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">La probabilidad de obtener 6 es igual a la de obtener 8, y ambas son mayores que la de obtener 9.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Al lanzar dos dados hay 36 resultados equiprobables. La suma 6 se obtiene en 5 casos: (1,5), (2,4), (3,3), (4,2) y (5,1). La suma 8 también se obtiene en 5 casos: (2,6), (3,5), (4,4), (5,3) y (6,2). La suma 9 se obtiene en 4 casos: (3,6), (4,5), (5,4) y (6,3). Por eso, 6 y 8 tienen probabilidad 5/36, y ambas son mayores que 9, que tiene probabilidad 4/36.</qti-feedback-inline></qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">La probabilidad de obtener 7 es la misma que la de obtener 6, 8 y 9, porque todas las sumas entre 6 y 9 son igual de probables.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Al lanzar dos dados, la suma 7 se obtiene en 6 casos: (1,6), (2,5), (3,4), (4,3), (5,2) y (6,1), así que su probabilidad es 6/36. En cambio, la suma 6 se obtiene en 5 casos, la suma 8 en 5 casos y la suma 9 en 4 casos. Entonces 7 no tiene la misma probabilidad que 6, 8 y 9.</qti-feedback-inline></qti-simple-choice>
@@ -32,25 +32,25 @@
           <li>
             <p><strong>Paso 1: Recordar cuántos resultados posibles hay</strong></p>
             <p>Al lanzar dos dados comunes, el primer dado tiene 6 posibles resultados y el segundo dado también tiene 6 posibles resultados.</p>
-            <p>Entonces hay <m:math><m:mrow><m:mn>6</m:mn><m:mo>×</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>36</m:mn></m:mrow></m:math> resultados equiprobables.</p>
+            <p>Entonces hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>36</mn></mrow></math> resultados equiprobables.</p>
           </li>
           <li>
             <p><strong>Paso 2: Contar los casos favorables para cada suma</strong></p>
-            <p>Para obtener <m:math><m:mn>6</m:mn></m:math>, los pares posibles son: (1,5), (2,4), (3,3), (4,2) y (5,1). Hay 5 casos.</p>
-            <p>Para obtener <m:math><m:mn>7</m:mn></m:math>, los pares posibles son: (1,6), (2,5), (3,4), (4,3), (5,2) y (6,1). Hay 6 casos.</p>
-            <p>Para obtener <m:math><m:mn>8</m:mn></m:math>, los pares posibles son: (2,6), (3,5), (4,4), (5,3) y (6,2). Hay 5 casos.</p>
-            <p>Para obtener <m:math><m:mn>9</m:mn></m:math>, los pares posibles son: (3,6), (4,5), (5,4) y (6,3). Hay 4 casos.</p>
+            <p>Para obtener <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>, los pares posibles son: (1,5), (2,4), (3,3), (4,2) y (5,1). Hay 5 casos.</p>
+            <p>Para obtener <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math>, los pares posibles son: (1,6), (2,5), (3,4), (4,3), (5,2) y (6,1). Hay 6 casos.</p>
+            <p>Para obtener <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>, los pares posibles son: (2,6), (3,5), (4,4), (5,3) y (6,2). Hay 5 casos.</p>
+            <p>Para obtener <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math>, los pares posibles son: (3,6), (4,5), (5,4) y (6,3). Hay 4 casos.</p>
           </li>
           <li>
             <p><strong>Paso 3: Escribir las probabilidades</strong></p>
-            <p><m:math><m:mrow><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>6</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mfrac><m:mn>5</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>7</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mfrac><m:mn>6</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>8</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mfrac><m:mn>5</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>9</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mfrac><m:mn>4</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi><mo>(</mo><mn>6</mn><mo>)</mo><mo>=</mo><mfrac><mn>5</mn><mn>36</mn></mfrac></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi><mo>(</mo><mn>7</mn><mo>)</mo><mo>=</mo><mfrac><mn>6</mn><mn>36</mn></mfrac></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi><mo>(</mo><mn>8</mn><mo>)</mo><mo>=</mo><mfrac><mn>5</mn><mn>36</mn></mfrac></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi><mo>(</mo><mn>9</mn><mo>)</mo><mo>=</mo><mfrac><mn>4</mn><mn>36</mn></mfrac></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar las probabilidades</strong></p>
-            <p>Se cumple que <m:math><m:mrow><m:mfrac><m:mn>5</m:mn><m:mn>36</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>5</m:mn><m:mn>36</m:mn></m:mfrac><m:mo>&gt;</m:mo><m:mfrac><m:mn>4</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math>, es decir, la probabilidad de obtener 6 es igual a la de obtener 8, y ambas son mayores que la de obtener 9.</p>
+            <p>Se cumple que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>5</mn><mn>36</mn></mfrac><mo>=</mo><mfrac><mn>5</mn><mn>36</mn></mfrac><mo>&gt;</mo><mfrac><mn>4</mn><mn>36</mn></mfrac></mrow></math>, es decir, la probabilidad de obtener 6 es igual a la de obtener 8, y ambas son mayores que la de obtener 9.</p>
             <p>Además, la probabilidad de 7 es la mayor entre estas cuatro sumas, porque 6/36 es mayor que 5/36 y que 4/36.</p>
           </li>
           <li>

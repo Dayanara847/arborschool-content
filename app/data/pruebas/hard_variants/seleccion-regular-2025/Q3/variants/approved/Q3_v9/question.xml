@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q3_v9" title="Q3_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q3_v9" title="Q3_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -6,122 +6,122 @@
   </qti-response-declaration>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>Para encontrar el resultado de 
-      <m:math>
-        <m:mrow>
-          <m:mo>(</m:mo>
-          <m:mrow>
-            <m:mfrac>
-              <m:mrow>
-                <m:mo>-</m:mo>
-                <m:mn>3</m:mn>
-              </m:mrow>
-              <m:mn>4</m:mn>
-            </m:mfrac>
-            <m:mo>&amp;#xB7;</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>5</m:mn>
-            <m:mo>&amp;#xB7;</m:mo>
-            <m:mn>2</m:mn>
-            <m:mo>-</m:mo>
-            <m:mn>7</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-          <m:mo>)</m:mo>
-          <m:mo>:</m:mo>
-          <m:mo>(</m:mo>
-          <m:mrow>
-            <m:mfrac>
-              <m:mn>2</m:mn>
-              <m:mn>5</m:mn>
-            </m:mfrac>
-            <m:mo>&amp;#xB7;</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>9</m:mn>
-            <m:mo>-</m:mo>
-            <m:mn>3</m:mn>
-            <m:mo>&amp;#xB7;</m:mo>
-            <m:mn>2</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-          <m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>, una estudiante realiza el siguiente procedimiento. La profesora, al resolver la misma expresión por otro método, obtuvo como resultado -15/8.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo>
+          <mrow>
+            <mfrac>
+              <mrow>
+                <mo>-</mo>
+                <mn>3</mn>
+              </mrow>
+              <mn>4</mn>
+            </mfrac>
+            <mo>&amp;#xB7;</mo>
+            <mo>(</mo>
+            <mn>5</mn>
+            <mo>&amp;#xB7;</mo>
+            <mn>2</mn>
+            <mo>-</mo>
+            <mn>7</mn>
+            <mo>)</mo>
+          </mrow>
+          <mo>)</mo>
+          <mo>:</mo>
+          <mo>(</mo>
+          <mrow>
+            <mfrac>
+              <mn>2</mn>
+              <mn>5</mn>
+            </mfrac>
+            <mo>&amp;#xB7;</mo>
+            <mo>(</mo>
+            <mn>9</mn>
+            <mo>-</mo>
+            <mn>3</mn>
+            <mo>&amp;#xB7;</mo>
+            <mn>2</mn>
+            <mo>)</mo>
+          </mrow>
+          <mo>)</mo>
+        </mrow>
+      </math>, una estudiante realiza el siguiente procedimiento. La profesora, al resolver la misma expresión por otro método, obtuvo como resultado -15/8.</p>
     <p>Paso 1: se resuelven las operaciones de los paréntesis internos, obteniéndose 
-      <m:math>
-        <m:mrow>
-          <m:mo>(</m:mo>
-          <m:mrow>
-            <m:mfrac>
-              <m:mrow>
-                <m:mo>-</m:mo>
-                <m:mn>3</m:mn>
-              </m:mrow>
-              <m:mn>4</m:mn>
-            </m:mfrac>
-            <m:mo>&amp;#xB7;</m:mo>
-            <m:mn>3</m:mn>
-          </m:mrow>
-          <m:mo>)</m:mo>
-          <m:mo>:</m:mo>
-          <m:mo>(</m:mo>
-          <m:mrow>
-            <m:mfrac>
-              <m:mn>2</m:mn>
-              <m:mn>5</m:mn>
-            </m:mfrac>
-            <m:mo>&amp;#xB7;</m:mo>
-            <m:mn>3</m:mn>
-          </m:mrow>
-          <m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo>
+          <mrow>
+            <mfrac>
+              <mrow>
+                <mo>-</mo>
+                <mn>3</mn>
+              </mrow>
+              <mn>4</mn>
+            </mfrac>
+            <mo>&amp;#xB7;</mo>
+            <mn>3</mn>
+          </mrow>
+          <mo>)</mo>
+          <mo>:</mo>
+          <mo>(</mo>
+          <mrow>
+            <mfrac>
+              <mn>2</mn>
+              <mn>5</mn>
+            </mfrac>
+            <mo>&amp;#xB7;</mo>
+            <mn>3</mn>
+          </mrow>
+          <mo>)</mo>
+        </mrow>
+      </math>.
     </p>
     <p>Paso 2: se resuelven las multiplicaciones, obteniéndose 
-      <m:math>
-        <m:mrow>
-          <m:mfrac>
-            <m:mrow>
-              <m:mo>-</m:mo>
-              <m:mn>9</m:mn>
-            </m:mrow>
-            <m:mn>4</m:mn>
-          </m:mfrac>
-          <m:mo>:</m:mo>
-          <m:mfrac>
-            <m:mn>6</m:mn>
-            <m:mn>5</m:mn>
-          </m:mfrac>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mfrac>
+            <mrow>
+              <mo>-</mo>
+              <mn>9</mn>
+            </mrow>
+            <mn>4</mn>
+          </mfrac>
+          <mo>:</mo>
+          <mfrac>
+            <mn>6</mn>
+            <mn>5</mn>
+          </mfrac>
+        </mrow>
+      </math>.
     </p>
     <p>Paso 3: se resuelve la división como 
-      <m:math>
-        <m:mrow>
-          <m:mfrac>
-            <m:mrow>
-              <m:mo>-</m:mo>
-              <m:mn>9</m:mn>
-            </m:mrow>
-            <m:mn>4</m:mn>
-          </m:mfrac>
-          <m:mo>&amp;#xB7;</m:mo>
-          <m:mfrac>
-            <m:mn>6</m:mn>
-            <m:mn>5</m:mn>
-          </m:mfrac>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mfrac>
+            <mrow>
+              <mo>-</mo>
+              <mn>9</mn>
+            </mrow>
+            <mn>4</mn>
+          </mfrac>
+          <mo>&amp;#xB7;</mo>
+          <mfrac>
+            <mn>6</mn>
+            <mn>5</mn>
+          </mfrac>
+        </mrow>
+      </math>.
     </p>
     <p>Paso 4: se realiza la multiplicación final, obteniéndose 
-      <m:math>
-        <m:mfrac>
-          <m:mrow>
-            <m:mo>-</m:mo>
-            <m:mn>27</m:mn>
-          </m:mrow>
-          <m:mn>10</m:mn>
-        </m:mfrac>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mrow>
+            <mo>-</mo>
+            <mn>27</mn>
+          </mrow>
+          <mn>10</mn>
+        </mfrac>
+      </math>.
       Se sabe que en uno de estos pasos hay un único error, que explica la diferencia entre el resultado de la estudiante (-27/10) y el de la profesora (-15/8). ¿Cuál de las siguientes afirmaciones explica correctamente el origen de esa diferencia?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       

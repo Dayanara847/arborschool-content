@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q36_v9" title="Q36_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q36_v9" title="Q36_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -17,36 +17,36 @@
     <p>¿Cuál de las siguientes inecuaciones permite calcular la cantidad x de juegos que todavía puede comprar a $12 500 cada uno sin superar el presupuesto de $220 000?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mn>8</m:mn><m:mo>·</m:mo><m:mn>9000</m:mn><m:mo>+</m:mo><m:mn>12&#160;500</m:mn><m:mi>x</m:mi><m:mo>≥</m:mo><m:mn>220&#160;000</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El gasto inicial es <m:math><m:mrow><m:mn>8</m:mn><m:mo>·</m:mo><m:mn>9000</m:mn><m:mo>=</m:mo><m:mn>72&#160;000</m:mn></m:mrow></m:math>. Si luego compra <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math> juegos a <m:math><m:mrow><m:mn>12&#160;500</m:mn></m:mrow></m:math> cada uno, el gasto total es <m:math><m:mrow><m:mn>72&#160;000</m:mn><m:mo>+</m:mo><m:mn>12&#160;500</m:mn><m:mi>x</m:mi></m:mrow></m:math>. Como no debe superar <m:math><m:mrow><m:mn>220&#160;000</m:mn></m:mrow></m:math>, ese total debe cumplir <m:math><m:mrow><m:mn>72&#160;000</m:mn><m:mo>+</m:mo><m:mn>12&#160;500</m:mn><m:mi>x</m:mi><m:mo>≤</m:mo><m:mn>220&#160;000</m:mn></m:mrow></m:math>, no <m:math><m:mrow><m:mn>72&#160;000</m:mn><m:mo>+</m:mo><m:mn>12&#160;500</m:mn><m:mi>x</m:mi><m:mo>≥</m:mo><m:mn>220&#160;000</m:mn></m:mrow></m:math>. Por ejemplo, si <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math>, se obtiene <m:math><m:mrow><m:mn>72&#160;000</m:mn><m:mo>+</m:mo><m:mn>125&#160;000</m:mn><m:mo>=</m:mo><m:mn>197&#160;000</m:mn></m:mrow></m:math>, que sí respeta el presupuesto, pero <m:math><m:mrow><m:mn>197&#160;000</m:mn></m:mrow></m:math> no es mayor ni igual que <m:math><m:mrow><m:mn>220&#160;000</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>8</mn><mo>·</mo><mn>9000</mn><mo>+</mo><mn>12&#160;500</mn><mi>x</mi><mo>≥</mo><mn>220&#160;000</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El gasto inicial es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mo>·</mo><mn>9000</mn><mo>=</mo><mn>72&#160;000</mn></mrow></math>. Si luego compra <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math> juegos a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12&#160;500</mn></mrow></math> cada uno, el gasto total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>72&#160;000</mn><mo>+</mo><mn>12&#160;500</mn><mi>x</mi></mrow></math>. Como no debe superar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>220&#160;000</mn></mrow></math>, ese total debe cumplir <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>72&#160;000</mn><mo>+</mo><mn>12&#160;500</mn><mi>x</mi><mo>≤</mo><mn>220&#160;000</mn></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>72&#160;000</mn><mo>+</mo><mn>12&#160;500</mn><mi>x</mi><mo>≥</mo><mn>220&#160;000</mn></mrow></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>10</mn></mrow></math>, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>72&#160;000</mn><mo>+</mo><mn>125&#160;000</mn><mo>=</mo><mn>197&#160;000</mn></mrow></math>, que sí respeta el presupuesto, pero <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>197&#160;000</mn></mrow></math> no es mayor ni igual que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>220&#160;000</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mn>8</m:mn><m:mo>·</m:mo><m:mn>9000</m:mn><m:mo>+</m:mo><m:mn>9000</m:mn><m:mi>x</m:mi><m:mo>≤</m:mo><m:mn>220&#160;000</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. El gasto inicial correcto es <m:math><m:mrow><m:mn>8</m:mn><m:mo>·</m:mo><m:mn>9000</m:mn><m:mo>=</m:mo><m:mn>72&#160;000</m:mn></m:mrow></m:math>, pero cada juego adicional cuesta <m:math><m:mrow><m:mn>12&#160;500</m:mn></m:mrow></m:math>, no <m:math><m:mrow><m:mn>9000</m:mn></m:mrow></m:math>. Por eso el término variable debe ser <m:math><m:mrow><m:mn>12&#160;500</m:mn><m:mi>x</m:mi></m:mrow></m:math>. Por ejemplo, si <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math>, el costo adicional real es <m:math><m:mrow><m:mn>4</m:mn><m:mo>·</m:mo><m:mn>12&#160;500</m:mn><m:mo>=</m:mo><m:mn>50&#160;000</m:mn></m:mrow></m:math> y el total real es <m:math><m:mrow><m:mn>72&#160;000</m:mn><m:mo>+</m:mo><m:mn>50&#160;000</m:mn><m:mo>=</m:mo><m:mn>122&#160;000</m:mn></m:mrow></m:math>. En esta opción, en cambio, se calcula <m:math><m:mrow><m:mn>72&#160;000</m:mn><m:mo>+</m:mo><m:mn>36&#160;000</m:mn><m:mo>=</m:mo><m:mn>108&#160;000</m:mn></m:mrow></m:math>, que no representa el costo descrito en el problema.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>8</mn><mo>·</mo><mn>9000</mn><mo>+</mo><mn>9000</mn><mi>x</mi><mo>≤</mo><mn>220&#160;000</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. El gasto inicial correcto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mo>·</mo><mn>9000</mn><mo>=</mo><mn>72&#160;000</mn></mrow></math>, pero cada juego adicional cuesta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12&#160;500</mn></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9000</mn></mrow></math>. Por eso el término variable debe ser <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12&#160;500</mn><mi>x</mi></mrow></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow></math>, el costo adicional real es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>·</mo><mn>12&#160;500</mn><mo>=</mo><mn>50&#160;000</mn></mrow></math> y el total real es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>72&#160;000</mn><mo>+</mo><mn>50&#160;000</mn><mo>=</mo><mn>122&#160;000</mn></mrow></math>. En esta opción, en cambio, se calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>72&#160;000</mn><mo>+</mo><mn>36&#160;000</mn><mo>=</mo><mn>108&#160;000</mn></mrow></math>, que no representa el costo descrito en el problema.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>8</m:mn><m:mo>·</m:mo><m:mn>9000</m:mn><m:mo>+</m:mo><m:mn>12&#160;500</m:mn><m:mi>x</m:mi><m:mo>≤</m:mo><m:mn>220&#160;000</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! El gasto inicial es <m:math><m:mrow><m:mn>8</m:mn><m:mo>·</m:mo><m:mn>9000</m:mn><m:mo>=</m:mo><m:mn>72&#160;000</m:mn></m:mrow></m:math>. Si después compra <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math> juegos a <m:math><m:mrow><m:mn>12&#160;500</m:mn></m:mrow></m:math> cada uno, el costo adicional es <m:math><m:mrow><m:mn>12&#160;500</m:mn><m:mi>x</m:mi></m:mrow></m:math>. Entonces el gasto total queda <m:math><m:mrow><m:mn>72&#160;000</m:mn><m:mo>+</m:mo><m:mn>12&#160;500</m:mn><m:mi>x</m:mi></m:mrow></m:math>. Como no debe superar <m:math><m:mrow><m:mn>220&#160;000</m:mn></m:mrow></m:math>, la inecuación correcta es <m:math><m:mrow><m:mn>72&#160;000</m:mn><m:mo>+</m:mo><m:mn>12&#160;500</m:mn><m:mi>x</m:mi><m:mo>≤</m:mo><m:mn>220&#160;000</m:mn></m:mrow></m:math>, que corresponde a esta alternativa.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>8</mn><mo>·</mo><mn>9000</mn><mo>+</mo><mn>12&#160;500</mn><mi>x</mi><mo>≤</mo><mn>220&#160;000</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! El gasto inicial es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mo>·</mo><mn>9000</mn><mo>=</mo><mn>72&#160;000</mn></mrow></math>. Si después compra <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math> juegos a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12&#160;500</mn></mrow></math> cada uno, el costo adicional es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12&#160;500</mn><mi>x</mi></mrow></math>. Entonces el gasto total queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>72&#160;000</mn><mo>+</mo><mn>12&#160;500</mn><mi>x</mi></mrow></math>. Como no debe superar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>220&#160;000</mn></mrow></math>, la inecuación correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>72&#160;000</mn><mo>+</mo><mn>12&#160;500</mn><mi>x</mi><mo>≤</mo><mn>220&#160;000</mn></mrow></math>, que corresponde a esta alternativa.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>9000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>·</m:mo><m:mn>12&#160;500</m:mn><m:mo>≤</m:mo><m:mn>220&#160;000</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta opción intercambia los precios. Según el enunciado, los 8 juegos comprados al comienzo cuestan <m:math><m:mrow><m:mn>9000</m:mn></m:mrow></m:math> cada uno, así que ese gasto es <m:math><m:mrow><m:mn>8</m:mn><m:mo>·</m:mo><m:mn>9000</m:mn><m:mo>=</m:mo><m:mn>72&#160;000</m:mn></m:mrow></m:math>, no <m:math><m:mrow><m:mn>8</m:mn><m:mo>·</m:mo><m:mn>12&#160;500</m:mn><m:mo>=</m:mo><m:mn>100&#160;000</m:mn></m:mrow></m:math>. Además, los juegos que faltan cuestan <m:math><m:mrow><m:mn>12&#160;500</m:mn></m:mrow></m:math> cada uno, de modo que el término variable debe ser <m:math><m:mrow><m:mn>12&#160;500</m:mn><m:mi>x</m:mi></m:mrow></m:math>, no <m:math><m:mrow><m:mn>9000</m:mn><m:mi>x</m:mi></m:mrow></m:math>. Por ejemplo, si <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math>, el total correcto es <m:math><m:mrow><m:mn>72&#160;000</m:mn><m:mo>+</m:mo><m:mn>37&#160;500</m:mn><m:mo>=</m:mo><m:mn>109&#160;500</m:mn></m:mrow></m:math>, mientras que esta opción calcula <m:math><m:mrow><m:mn>27&#160;000</m:mn><m:mo>+</m:mo><m:mn>100&#160;000</m:mn><m:mo>=</m:mo><m:mn>127&#160;000</m:mn></m:mrow></m:math>, que no corresponde a la situación.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>9000</mn><mi>x</mi><mo>+</mo><mn>8</mn><mo>·</mo><mn>12&#160;500</mn><mo>≤</mo><mn>220&#160;000</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta opción intercambia los precios. Según el enunciado, los 8 juegos comprados al comienzo cuestan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9000</mn></mrow></math> cada uno, así que ese gasto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mo>·</mo><mn>9000</mn><mo>=</mo><mn>72&#160;000</mn></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mo>·</mo><mn>12&#160;500</mn><mo>=</mo><mn>100&#160;000</mn></mrow></math>. Además, los juegos que faltan cuestan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12&#160;500</mn></mrow></math> cada uno, de modo que el término variable debe ser <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12&#160;500</mn><mi>x</mi></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9000</mn><mi>x</mi></mrow></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow></math>, el total correcto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>72&#160;000</mn><mo>+</mo><mn>37&#160;500</mn><mo>=</mo><mn>109&#160;500</mn></mrow></math>, mientras que esta opción calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>27&#160;000</mn><mo>+</mo><mn>100&#160;000</mn><mo>=</mo><mn>127&#160;000</mn></mrow></math>, que no corresponde a la situación.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -57,56 +57,56 @@
             <p><strong>Calcular el gasto inicial</strong></p>
             <p>La persona compra 8 juegos a $9000 cada uno.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>8</m:mn><m:mo>·</m:mo><m:mn>9000</m:mn><m:mo>=</m:mo><m:mn>72&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>8</mn><mo>·</mo><mn>9000</mn><mo>=</mo><mn>72&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, al comienzo gasta $72 000.</p>
           </li>
           <li>
             <p><strong>Expresar el gasto de los juegos que todavía puede comprar</strong></p>
-            <p>Si compra <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math> juegos más, y cada uno cuesta $12 500, el gasto adicional es:</p>
+            <p>Si compra <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math> juegos más, y cada uno cuesta $12 500, el gasto adicional es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12&#160;500</m:mn><m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12&#160;500</mn><mi>x</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Formar el gasto total</strong></p>
             <p>El gasto total corresponde a lo ya gastado más lo que gastará después:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>72&#160;000</m:mn><m:mo>+</m:mo><m:mn>12&#160;500</m:mn><m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>72&#160;000</mn><mo>+</mo><mn>12&#160;500</mn><mi>x</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Usar la condición “sin superar el presupuesto”</strong></p>
             <p>“Sin superar $220 000” significa que el gasto total debe ser menor o igual que $220 000.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>72&#160;000</m:mn><m:mo>+</m:mo><m:mn>12&#160;500</m:mn><m:mi>x</m:mi><m:mo>≤</m:mo><m:mn>220&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>72&#160;000</mn><mo>+</mo><mn>12&#160;500</mn><mi>x</mi><mo>≤</mo><mn>220&#160;000</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Comparar con las alternativas</strong></p>
             <p>La inecuación obtenida coincide con:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>8</m:mn><m:mo>·</m:mo><m:mn>9000</m:mn><m:mo>+</m:mo><m:mn>12&#160;500</m:mn><m:mi>x</m:mi><m:mo>≤</m:mo><m:mn>220&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>8</mn><mo>·</mo><mn>9000</mn><mo>+</mo><mn>12&#160;500</mn><mi>x</mi><mo>≤</mo><mn>220&#160;000</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

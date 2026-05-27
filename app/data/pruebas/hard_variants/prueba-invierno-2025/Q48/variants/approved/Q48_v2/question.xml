@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q48_v2" title="Q48 Variante 2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q48_v2" title="Q48 Variante 2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -17,36 +17,36 @@
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2025/Q48-Q48_v2-img0.png" alt="Dibujo de un cuadrado con la etiqueta 'Área = 225 cm²' en su interior. En los puntos medios de cada lado del cuadrado se marcan pequeños puntos. Se dibuja un círculo que pasa exactamente por esos cuatro puntos medios."/>
     </p>
     <p>En la figura se muestra un cuadrado de área 
-      <m:math><m:mn>225</m:mn></m:math> cm², con los puntos medios de cada lado marcados, y un círculo que pasa exactamente por esos cuatro puntos medios.
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>225</mn></math> cm², con los puntos medios de cada lado marcados, y un círculo que pasa exactamente por esos cuatro puntos medios.
       
       ¿Cuál es el perímetro de ese círculo?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mn>15</m:mn><m:mi>π</m:mi><m:mtext> cm</m:mtext>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Si el área del cuadrado es <m:math><m:mrow><m:mn>225</m:mn><m:mtext> cm²</m:mtext></m:mrow></m:math>, entonces su lado mide <m:math><m:mrow><m:mn>15</m:mn><m:mtext> cm</m:mtext></m:mrow></m:math>, porque <m:math><m:mrow><m:mn>15</m:mn><m:mo>×</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:mn>225</m:mn></m:mrow></m:math>. El círculo pasa por los puntos medios de los lados, así que su radio es la mitad del lado: <m:math><m:mrow><m:mn>7,5</m:mn><m:mtext> cm</m:mtext></m:mrow></m:math>. Por tanto, su perímetro es <m:math><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi><m:mo>×</m:mo><m:mn>7,5</m:mn><m:mo>=</m:mo><m:mn>15</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:mtext>cm</m:mtext></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>15</mn><mi>π</mi><mtext> cm</mtext>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Si el área del cuadrado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>225</mn><mtext> cm²</mtext></mrow></math>, entonces su lado mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>15</mn><mtext> cm</mtext></mrow></math>, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>15</mn><mo>×</mo><mn>15</mn><mo>=</mo><mn>225</mn></mrow></math>. El círculo pasa por los puntos medios de los lados, así que su radio es la mitad del lado: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7,5</mn><mtext> cm</mtext></mrow></math>. Por tanto, su perímetro es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>π</mi><mo>×</mo><mn>7,5</mn><mo>=</mo><mn>15</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mtext>cm</mtext></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mn>30</m:mn><m:mi>π</m:mi><m:mtext> cm</m:mtext>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Si el área del cuadrado es <m:math><m:mrow><m:mn>225</m:mn><m:mtext> cm²</m:mtext></m:mrow></m:math>, entonces el lado mide <m:math><m:mrow><m:mn>15</m:mn><m:mtext> cm</m:mtext></m:mrow></m:math>. El círculo pasa por los puntos medios de los lados, por lo que su radio no es <m:math><m:mrow><m:mn>15</m:mn><m:mtext> cm</m:mtext></m:mrow></m:math>, sino <m:math><m:mrow><m:mn>7,5</m:mn><m:mtext> cm</m:mtext></m:mrow></m:math>. Entonces su perímetro es <m:math><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi><m:mo>×</m:mo><m:mn>7,5</m:mn><m:mo>=</m:mo><m:mn>15</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:mtext>cm</m:mtext></m:math>, no <m:math><m:mrow><m:mn>30</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:mtext>cm</m:mtext></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>30</mn><mi>π</mi><mtext> cm</mtext>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Si el área del cuadrado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>225</mn><mtext> cm²</mtext></mrow></math>, entonces el lado mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>15</mn><mtext> cm</mtext></mrow></math>. El círculo pasa por los puntos medios de los lados, por lo que su radio no es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>15</mn><mtext> cm</mtext></mrow></math>, sino <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7,5</mn><mtext> cm</mtext></mrow></math>. Entonces su perímetro es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>π</mi><mo>×</mo><mn>7,5</mn><mo>=</mo><mn>15</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mtext>cm</mtext></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>30</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mtext>cm</mtext></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mn>225</m:mn><m:mi>π</m:mi><m:mtext> cm</m:mtext>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El número <m:math><m:mn>225</m:mn></m:math> corresponde al área del cuadrado, no al perímetro del círculo. De <m:math><m:mrow><m:mn>225</m:mn><m:mtext> cm²</m:mtext></m:mrow></m:math> se obtiene que el lado del cuadrado es <m:math><m:mrow><m:mn>15</m:mn><m:mtext> cm</m:mtext></m:mrow></m:math>. Como el círculo pasa por los puntos medios, su radio es <m:math><m:mrow><m:mn>7,5</m:mn><m:mtext> cm</m:mtext></m:mrow></m:math> y su perímetro es <m:math><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi><m:mo>×</m:mo><m:mn>7,5</m:mn><m:mo>=</m:mo><m:mn>15</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:mtext>cm</m:mtext></m:math>, no <m:math><m:mrow><m:mn>225</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:mtext>cm</m:mtext></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>225</mn><mi>π</mi><mtext> cm</mtext>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El número <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>225</mn></math> corresponde al área del cuadrado, no al perímetro del círculo. De <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>225</mn><mtext> cm²</mtext></mrow></math> se obtiene que el lado del cuadrado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>15</mn><mtext> cm</mtext></mrow></math>. Como el círculo pasa por los puntos medios, su radio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7,5</mn><mtext> cm</mtext></mrow></math> y su perímetro es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>π</mi><mo>×</mo><mn>7,5</mn><mo>=</mo><mn>15</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mtext>cm</mtext></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>225</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mtext>cm</mtext></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mn>7,5</m:mn><m:mi>π</m:mi><m:mtext> cm</m:mtext>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si el área del cuadrado es <m:math><m:mrow><m:mn>225</m:mn><m:mtext> cm²</m:mtext></m:mrow></m:math>, entonces el lado mide <m:math><m:mrow><m:mn>15</m:mn><m:mtext> cm</m:mtext></m:mrow></m:math> y el radio del círculo es <m:math><m:mrow><m:mn>7,5</m:mn><m:mtext> cm</m:mtext></m:mrow></m:math>. Pero el perímetro de un círculo se calcula con <m:math><m:mrow><m:mi>P</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mi>π</m:mi><m:mi>r</m:mi></m:mrow></m:math>, no con <m:math><m:mrow><m:mi>π</m:mi><m:mi>r</m:mi></m:mrow></m:math>. Entonces <m:math><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi><m:mo>×</m:mo><m:mn>7,5</m:mn><m:mo>=</m:mo><m:mn>15</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:mtext>cm</m:mtext></m:math>, no <m:math><m:mrow><m:mn>7,5</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:mtext>cm</m:mtext></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>7,5</mn><mi>π</mi><mtext> cm</mtext>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si el área del cuadrado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>225</mn><mtext> cm²</mtext></mrow></math>, entonces el lado mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>15</mn><mtext> cm</mtext></mrow></math> y el radio del círculo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7,5</mn><mtext> cm</mtext></mrow></math>. Pero el perímetro de un círculo se calcula con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi></mrow></math>, no con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>π</mi><mi>r</mi></mrow></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>π</mi><mo>×</mo><mn>7,5</mn><mo>=</mo><mn>15</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mtext>cm</mtext></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7,5</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mtext>cm</mtext></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -57,25 +57,25 @@
             <p><strong>Paso 1: Obtener la medida del lado del cuadrado</strong></p>
             <p>El área de un cuadrado se calcula como lado × lado.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup><m:mi>l</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>225</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup><mi>l</mi><mn>2</mn></msup>
+                  <mo>=</mo>
+                  <mn>225</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>l</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:msqrt><m:mn>225</m:mn></m:msqrt>
-                  <m:mo>=</m:mo>
-                  <m:mn>15</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>l</mi>
+                  <mo>=</mo>
+                  <msqrt><mn>225</mn></msqrt>
+                  <mo>=</mo>
+                  <mn>15</mn>
+                </mrow>
+              </math>
             </p>
             <p>El lado del cuadrado mide 15 cm.</p>
           </li>
@@ -83,18 +83,18 @@
             <p><strong>Paso 2: Identificar el radio del círculo</strong></p>
             <p>El círculo pasa por los puntos medios de los lados del cuadrado. La distancia desde el centro del cuadrado hasta el punto medio de un lado es la mitad del lado.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>r</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>15</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>7,5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>r</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>15</mn>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>7,5</mn>
+                </mrow>
+              </math>
             </p>
             <p>El radio del círculo mide 7,5 cm.</p>
           </li>
@@ -102,36 +102,36 @@
             <p><strong>Paso 3: Calcular el perímetro del círculo</strong></p>
             <p>El perímetro de un círculo es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>P</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mi>π</m:mi>
-                  <m:mi>r</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>P</mi>
+                  <mo>=</mo>
+                  <mn>2</mn>
+                  <mi>π</mi>
+                  <mi>r</mi>
+                </mrow>
+              </math>
             </p>
-            <p>Sustituyendo <m:math><m:mn>7,5</m:mn></m:math> por el radio:</p>
+            <p>Sustituyendo <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7,5</mn></math> por el radio:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>P</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mi>π</m:mi>
-                  <m:mo>×</m:mo>
-                  <m:mn>7,5</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>15</m:mn>
-                  <m:mi>π</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>P</mi>
+                  <mo>=</mo>
+                  <mn>2</mn>
+                  <mi>π</mi>
+                  <mo>×</mo>
+                  <mn>7,5</mn>
+                  <mo>=</mo>
+                  <mn>15</mn>
+                  <mi>π</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El perímetro del círculo es <m:math><m:mrow><m:mn>15</m:mn><m:mi>π</m:mi></m:mrow></m:math> cm.</p>
+            <p>El perímetro del círculo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>15</mn><mi>π</mi></mrow></math> cm.</p>
             <p>La alternativa correcta es la <strong>A</strong>.</p>
           </li>
         </ol>

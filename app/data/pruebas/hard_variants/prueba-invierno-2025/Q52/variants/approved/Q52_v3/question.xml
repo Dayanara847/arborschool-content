@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q52_v3" title="Q52_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q52_v3" title="Q52_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -14,79 +14,79 @@
   <qti-item-body>
     <p>
       Sea la transformación del plano
-      <m:math>
-        <m:mi>T</m:mi>
-        <m:mo>(</m:mo>
-        <m:mi>x</m:mi>
-        <m:mo>,</m:mo>
-        <m:mi>y</m:mi>
-        <m:mo>)</m:mo>
-        <m:mo>=</m:mo>
-        <m:mo>(</m:mo>
-        <m:mi>x</m:mi>
-        <m:mo>−</m:mo>
-        <m:mn>4</m:mn>
-        <m:mo>,</m:mo>
-        <m:mi>y</m:mi>
-        <m:mo>+</m:mo>
-        <m:mn>2</m:mn>
-        <m:mo>)</m:mo>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>T</mi>
+        <mo>(</mo>
+        <mi>x</mi>
+        <mo>,</mo>
+        <mi>y</mi>
+        <mo>)</mo>
+        <mo>=</mo>
+        <mo>(</mo>
+        <mi>x</mi>
+        <mo>−</mo>
+        <mn>4</mn>
+        <mo>,</mo>
+        <mi>y</mi>
+        <mo>+</mo>
+        <mn>2</mn>
+        <mo>)</mo>
+      </math>.
       Un vértice de un cuadrilátero es el punto
-      <m:math>
-        <m:mi>B</m:mi>
-        <m:mo>(</m:mo>
-        <m:mn>3</m:mn>
-        <m:mo>,</m:mo>
-        <m:mo>−</m:mo>
-        <m:mn>1</m:mn>
-        <m:mo>)</m:mo>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>B</mi>
+        <mo>(</mo>
+        <mn>3</mn>
+        <mo>,</mo>
+        <mo>−</mo>
+        <mn>1</mn>
+        <mo>)</mo>
+      </math>,
       al que se aplica T.
       ¿Cuáles son las coordenadas de la imagen del punto
-      <m:math>
-        <m:msup>
-          <m:mi>B</m:mi>
-          <m:mo>&#8242;</m:mo>
-        </m:msup>
-      </m:math>?
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mi>B</mi>
+          <mo>&#8242;</mo>
+        </msup>
+      </math>?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mfenced open="(" close=")">
-            <m:mn>7</m:mn>
-            <m:mn>1</m:mn>
-          </m:mfenced>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al aplicar <m:math><m:mrow><m:mi>T</m:mi><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Por lo tanto, la imagen no es <m:math><m:mrow><m:mo>(</m:mo><m:mn>7</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfenced open="(" close=")">
+            <mn>7</mn>
+            <mn>1</mn>
+          </mfenced>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al aplicar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>T</mi><mo>(</mo><mn>3</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>3</mn><mo>−</mo><mn>4</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>)</mo><mo>=</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>. Por lo tanto, la imagen no es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>7</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mfenced open="(" close=")">
-            <m:mn>−1</m:mn>
-            <m:mn>−3</m:mn>
-          </m:mfenced>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Al aplicar <m:math><m:mrow><m:mi>T</m:mi><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math>, se obtiene <m:math><m:mrow><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Como <m:math><m:mrow><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math> y no <m:math><m:mrow><m:mo>−</m:mo><m:mn>3</m:mn></m:mrow></m:math>, esta opción no satisface el problema.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfenced open="(" close=")">
+            <mn>−1</mn>
+            <mn>−3</mn>
+          </mfenced>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Al aplicar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>T</mi><mo>(</mo><mn>3</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>3</mn><mo>−</mo><mn>4</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>)</mo></mrow></math>, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mo>−</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>1</mn></mrow></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><mn>3</mn></mrow></math>, esta opción no satisface el problema.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mfenced open="(" close=")">
-            <m:mn>−1</m:mn>
-            <m:mn>1</m:mn>
-          </m:mfenced>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Al aplicar la transformación <m:math><m:mrow><m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math> al punto <m:math><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>, resulta <m:math><m:mrow><m:mi>T</m:mi><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfenced open="(" close=")">
+            <mn>−1</mn>
+            <mn>1</mn>
+          </mfenced>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Al aplicar la transformación <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>T</mi><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo><mo>=</mo><mo>(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo>,</mo><mi>y</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow></math> al punto <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo>)</mo></mrow></math>, resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>T</mi><mo>(</mo><mn>3</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>3</mn><mo>−</mo><mn>4</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>)</mo><mo>=</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mfenced open="(" close=")">
-            <m:mn>−1</m:mn>
-            <m:mn>5</m:mn>
-          </m:mfenced>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El primer valor sí coincide, porque <m:math><m:mrow><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow></m:math>, pero el segundo debe ser <m:math><m:mrow><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math> y no <m:math><m:mrow><m:mn>5</m:mn></m:mrow></m:math>. Por eso la imagen no es <m:math><m:mrow><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfenced open="(" close=")">
+            <mn>−1</mn>
+            <mn>5</mn>
+          </mfenced>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El primer valor sí coincide, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>−</mo><mn>4</mn><mo>=</mo><mo>−</mo><mn>1</mn></mrow></math>, pero el segundo debe ser <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>1</mn></mrow></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn></mrow></math>. Por eso la imagen no es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mo>−</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -95,25 +95,25 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar la transformación</strong></p>
-            <p>La transformación es <m:math><m:mrow><m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Esto significa que a la coordenada <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math> se le resta <m:math><m:mrow><m:mn>4</m:mn></m:mrow></m:math> y a la coordenada <m:math><m:mrow><m:mi>y</m:mi></m:mrow></m:math> se le suma <m:math><m:mrow><m:mn>2</m:mn></m:mrow></m:math>.</p>
+            <p>La transformación es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>T</mi><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo><mo>=</mo><mo>(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo>,</mo><mi>y</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow></math>. Esto significa que a la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math> se le resta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn></mrow></math> y a la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi></mrow></math> se le suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Reemplazar las coordenadas del punto</strong></p>
-            <p>El punto dado es <m:math><m:mrow><m:mi>B</m:mi><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</p>
-            <p>Entonces, <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow></m:math>.</p>
+            <p>El punto dado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>B</mi><mo>(</mo><mn>3</mn><mo>,</mo><mo>−</mo><mn>1</mn><mo>)</mo></mrow></math>.</p>
+            <p>Entonces, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi><mo>=</mo><mo>−</mo><mn>1</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular cada coordenada de la imagen</strong></p>
-            <p>Primera coordenada: <m:math><m:mrow><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow></m:math>.</p>
-            <p>Segunda coordenada: <m:math><m:mrow><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>.</p>
+            <p>Primera coordenada: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>−</mo><mn>4</mn><mo>=</mo><mo>−</mo><mn>1</mn></mrow></math>.</p>
+            <p>Segunda coordenada: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>1</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Escribir la imagen del punto</strong></p>
-            <p>La imagen es <m:math><m:mrow><m:msup><m:mi>B</m:mi><m:mo>&#8242;</m:mo></m:msup><m:mo>=</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</p>
+            <p>La imagen es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>B</mi><mo>&#8242;</mo></msup><mo>=</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La alternativa correcta es la <strong>C</strong>: <m:math><m:mrow><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</p>
+            <p>La alternativa correcta es la <strong>C</strong>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mo>−</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>.</p>
           </li>
         </ol>
       </qti-content-body>

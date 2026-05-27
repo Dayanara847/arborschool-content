@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v2" title="Q27_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v2" title="Q27_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -9,54 +9,54 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>El área A(x) de un rectángulo, en metros cuadrados, está dada por la siguiente expresión:</p>
     <p>
-      <m:math>
-        <m:mi>A</m:mi>
-        <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-        <m:mo>=</m:mo>
-        <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-        <m:mo>+</m:mo>
-        <m:mn>7</m:mn><m:mi>x</m:mi>
-        <m:mo>+</m:mo>
-        <m:mn>10</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>A</mi>
+        <mo>(</mo><mi>x</mi><mo>)</mo>
+        <mo>=</mo>
+        <msup><mi>x</mi><mn>2</mn></msup>
+        <mo>+</mo>
+        <mn>7</mn><mi>x</mi>
+        <mo>+</mo>
+        <mn>10</mn>
+      </math>
     </p>
     <p>Sabiendo que el área de un rectángulo se obtiene multiplicando su largo por su ancho, ¿cuál de las siguientes parejas de expresiones puede representar el largo y el ancho de este rectángulo?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-prompt>Elige una alternativa.</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>)</m:mo>
-          <m:mtext> y </m:mtext>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al multiplicar <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>7</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>12</m:mn></m:mrow></m:math>. El término independiente es <m:math><m:mn>12</m:mn></m:math>, no <m:math><m:mn>10</m:mn></m:math>, por lo que no representa el área dada.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo>
+          <mtext> y </mtext>
+          <mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al multiplicar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>12</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>12</mn></mrow></math>. El término independiente es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math>, por lo que no representa el área dada.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-          <m:mtext> y </m:mtext>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al multiplicar <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>7</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>10</m:mn></m:mrow></m:math>, que coincide exactamente con <m:math><m:mrow><m:mi>A</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>7</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>10</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+          <mtext> y </mtext>
+          <mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al multiplicar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>10</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>10</mn></mrow></math>, que coincide exactamente con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>10</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-          <m:mtext> y </m:mtext>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Al multiplicar <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>10</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>11</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>10</m:mn></m:mrow></m:math>. El coeficiente de <m:math><m:mi>x</m:mi></m:math> es <m:math><m:mn>11</m:mn></m:math>, no <m:math><m:mn>7</m:mn></m:math>, por lo que no corresponde al área dada.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo>
+          <mtext> y </mtext>
+          <mo>(</mo><mi>x</mi><mo>+</mo><mn>10</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Al multiplicar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>10</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><mi>x</mi><mo>+</mo><mi>x</mi><mo>+</mo><mn>10</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>11</mn><mi>x</mi><mo>+</mo><mn>10</mn></mrow></math>. El coeficiente de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math>, por lo que no corresponde al área dada.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-          <m:mtext> y </m:mtext>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al multiplicar <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:mn>7</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>10</m:mn></m:mrow></m:math>. El término con <m:math><m:mi>x</m:mi></m:math> queda negativo, y la expresión buscada es <m:math><m:mrow><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>7</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>10</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mi>x</mi><mo>-</mo><mn>5</mn><mo>)</mo>
+          <mtext> y </mtext>
+          <mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al multiplicar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>-</mo><mn>5</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>10</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>10</mn></mrow></math>. El término con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> queda negativo, y la expresión buscada es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>10</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -67,90 +67,90 @@
             <p><strong>Paso 1: Relacionar el área con el producto de dos expresiones</strong></p>
             <p>Como el área de un rectángulo se obtiene multiplicando largo por ancho, necesitamos escribir la expresión del área como producto de dos factores.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>A</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo>
-                  <m:mn>7</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>10</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+                  <mo>=</mo>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                  <mo>+</mo>
+                  <mn>7</mn><mi>x</mi>
+                  <mo>+</mo>
+                  <mn>10</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Buscar dos números cuyo producto sea 10 y cuya suma sea 7</strong></p>
             <p>Los pares de números que multiplican 10 son:</p>
             <p>
-              <m:math>
-                <m:mrow><m:mn>1</m:mn><m:mo>·</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow><mn>1</mn><mo>·</mo><mn>10</mn><mo>=</mo><mn>10</mn></mrow>
+              </math>
               y
-              <m:math>
-                <m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow><mn>2</mn><mo>·</mo><mn>5</mn><mo>=</mo><mn>10</mn></mrow>
+              </math>
             </p>
             <p>Ahora revisamos sus sumas:</p>
             <p>
-              <m:math>
-                <m:mrow><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>11</m:mn></m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow><mn>1</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>11</mn></mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>7</m:mn></m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow><mn>2</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>7</mn></mrow>
+              </math>
             </p>
             <p>Por lo tanto, los números que sirven son 5 y 2.</p>
           </li>
           <li>
             <p><strong>Paso 3: Factorizar el trinomio</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo>
-                  <m:mn>7</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>10</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                  <mo>+</mo>
+                  <mn>7</mn><mi>x</mi>
+                  <mo>+</mo>
+                  <mn>10</mn>
+                  <mo>=</mo>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar multiplicando</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo>
-                  <m:mn>2</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>5</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>10</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo>
-                  <m:mn>7</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>10</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo>
+                  <mo>=</mo>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                  <mo>+</mo>
+                  <mn>2</mn><mi>x</mi>
+                  <mo>+</mo>
+                  <mn>5</mn><mi>x</mi>
+                  <mo>+</mo>
+                  <mn>10</mn>
+                  <mo>=</mo>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                  <mo>+</mo>
+                  <mn>7</mn><mi>x</mi>
+                  <mo>+</mo>
+                  <mn>10</mn>
+                </mrow>
+              </math>
             </p>
             <p>La factorización coincide exactamente con el área entregada.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>Las expresiones que pueden representar el largo y el ancho del rectángulo son <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math> y <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</p>
+            <p>Las expresiones que pueden representar el largo y el ancho del rectángulo son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow></math>.</p>
             <p>La alternativa correcta es la <strong>B</strong>.</p>
           </li>
         </ol>

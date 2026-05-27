@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q3_v4" title="Q3_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q3_v4" title="Q3_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,111 +8,111 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>Para encontrar el resultado de 
-      <m:math>
-        <m:mrow>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mfrac>
-              <m:mn>5</m:mn>
-              <m:mn>6</m:mn>
-            </m:mfrac>
-            <m:mo>·</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>3</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>4</m:mn>
-            <m:mo>-</m:mo>
-            <m:mn>10</m:mn>
-            <m:mo>)</m:mo>
-            <m:mo>)</m:mo>
-          </m:mrow>
-          <m:mo>:</m:mo>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mfrac>
-              <m:mn>4</m:mn>
-              <m:mn>3</m:mn>
-            </m:mfrac>
-            <m:mo>·</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>15</m:mn>
-            <m:mo>-</m:mo>
-            <m:mn>2</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>5</m:mn>
-            <m:mo>)</m:mo>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:mrow>
-      </m:math>, se realiza el siguiente procedimiento, cometiéndose un error en el orden de las operaciones. A partir de este procedimiento, se proponen afirmaciones sobre cómo se aplicó el orden de operaciones.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mrow>
+            <mo>(</mo>
+            <mfrac>
+              <mn>5</mn>
+              <mn>6</mn>
+            </mfrac>
+            <mo>·</mo>
+            <mo>(</mo>
+            <mn>3</mn>
+            <mo>·</mo>
+            <mn>4</mn>
+            <mo>-</mo>
+            <mn>10</mn>
+            <mo>)</mo>
+            <mo>)</mo>
+          </mrow>
+          <mo>:</mo>
+          <mrow>
+            <mo>(</mo>
+            <mfrac>
+              <mn>4</mn>
+              <mn>3</mn>
+            </mfrac>
+            <mo>·</mo>
+            <mo>(</mo>
+            <mn>15</mn>
+            <mo>-</mo>
+            <mn>2</mn>
+            <mo>·</mo>
+            <mn>5</mn>
+            <mo>)</mo>
+            <mo>)</mo>
+          </mrow>
+        </mrow>
+      </math>, se realiza el siguiente procedimiento, cometiéndose un error en el orden de las operaciones. A partir de este procedimiento, se proponen afirmaciones sobre cómo se aplicó el orden de operaciones.</p>
     <p>Paso 1: se resuelven las operaciones de los paréntesis internos, obteniéndose
-      <m:math>
-        <m:mrow>
-          <m:mo>(</m:mo>
-          <m:mfrac>
-            <m:mn>5</m:mn>
-            <m:mn>6</m:mn>
-          </m:mfrac>
-          <m:mo>·</m:mo>
-          <m:mn>2</m:mn>
-          <m:mo>)</m:mo>
-          <m:mo>:</m:mo>
-          <m:mo>(</m:mo>
-          <m:mfrac>
-            <m:mn>4</m:mn>
-            <m:mn>3</m:mn>
-          </m:mfrac>
-          <m:mo>·</m:mo>
-          <m:mn>65</m:mn>
-          <m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo>
+          <mfrac>
+            <mn>5</mn>
+            <mn>6</mn>
+          </mfrac>
+          <mo>·</mo>
+          <mn>2</mn>
+          <mo>)</mo>
+          <mo>:</mo>
+          <mo>(</mo>
+          <mfrac>
+            <mn>4</mn>
+            <mn>3</mn>
+          </mfrac>
+          <mo>·</mo>
+          <mn>65</mn>
+          <mo>)</mo>
+        </mrow>
+      </math>.
     </p>
     <p>Paso 2: se resuelven las multiplicaciones, obteniéndose
-      <m:math>
-        <m:mrow>
-          <m:mo>(</m:mo>
-          <m:mfrac>
-            <m:mn>5</m:mn>
-            <m:mn>3</m:mn>
-          </m:mfrac>
-          <m:mo>)</m:mo>
-          <m:mo>:</m:mo>
-          <m:mo>(</m:mo>
-          <m:mfrac>
-            <m:mn>260</m:mn>
-            <m:mn>3</m:mn>
-          </m:mfrac>
-          <m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo>
+          <mfrac>
+            <mn>5</mn>
+            <mn>3</mn>
+          </mfrac>
+          <mo>)</mo>
+          <mo>:</mo>
+          <mo>(</mo>
+          <mfrac>
+            <mn>260</mn>
+            <mn>3</mn>
+          </mfrac>
+          <mo>)</mo>
+        </mrow>
+      </math>.
     </p>
     <p>Paso 3: se resuelve la división como una multiplicación por el inverso de la segunda fracción, quedando
-      <m:math>
-        <m:mrow>
-          <m:mo>(</m:mo>
-          <m:mfrac>
-            <m:mn>5</m:mn>
-            <m:mn>3</m:mn>
-          </m:mfrac>
-          <m:mo>)</m:mo>
-          <m:mo>·</m:mo>
-          <m:mo>(</m:mo>
-          <m:mfrac>
-            <m:mn>3</m:mn>
-            <m:mn>260</m:mn>
-          </m:mfrac>
-          <m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo>
+          <mfrac>
+            <mn>5</mn>
+            <mn>3</mn>
+          </mfrac>
+          <mo>)</mo>
+          <mo>·</mo>
+          <mo>(</mo>
+          <mfrac>
+            <mn>3</mn>
+            <mn>260</mn>
+          </mfrac>
+          <mo>)</mo>
+        </mrow>
+      </math>.
     </p>
     <p>Paso 4: se resuelve la multiplicación de fracciones, obteniéndose
-      <m:math>
-        <m:mfrac>
-          <m:mn>1</m:mn>
-          <m:mn>52</m:mn>
-        </m:mfrac>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mn>1</mn>
+          <mn>52</mn>
+        </mfrac>
+      </math>.
     </p>
     <p>¿Cuál afirmación es falsa respecto del orden de operaciones aplicado en este procedimiento?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -132,209 +132,209 @@
             <p><strong>Paso 1: Revisar el orden de operaciones en cada paréntesis interno</strong></p>
             <p>En el primer paréntesis interno:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mn>10</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>12</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mn>10</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn>
+                  <mo>·</mo>
+                  <mn>4</mn>
+                  <mo>-</mo>
+                  <mn>10</mn>
+                  <mo>=</mo>
+                  <mn>12</mn>
+                  <mo>-</mo>
+                  <mn>10</mn>
+                  <mo>=</mo>
+                  <mn>2</mn>
+                </mrow>
+              </math>
             </p>
             <p>Aquí sí se respeta el orden de operaciones, porque primero se multiplica y después se resta.</p>
             <p>En el segundo paréntesis interno:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>15</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>15</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mn>10</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>15</mn>
+                  <mo>-</mo>
+                  <mn>2</mn>
+                  <mo>·</mo>
+                  <mn>5</mn>
+                  <mo>=</mo>
+                  <mn>15</mn>
+                  <mo>-</mo>
+                  <mn>10</mn>
+                  <mo>=</mo>
+                  <mn>5</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, el valor correcto no es 65, sino 5. El error del procedimiento ocurre en este paréntesis.</p>
           </li>
           <li>
             <p><strong>Paso 2: Reescribir correctamente la expresión</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mfrac>
-                    <m:mn>5</m:mn>
-                    <m:mn>6</m:mn>
-                  </m:mfrac>
-                  <m:mo>·</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>)</m:mo>
-                  <m:mo>:</m:mo>
-                  <m:mo>(</m:mo>
-                  <m:mfrac>
-                    <m:mn>4</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mo>·</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo>
+                  <mfrac>
+                    <mn>5</mn>
+                    <mn>6</mn>
+                  </mfrac>
+                  <mo>·</mo>
+                  <mn>2</mn>
+                  <mo>)</mo>
+                  <mo>:</mo>
+                  <mo>(</mo>
+                  <mfrac>
+                    <mn>4</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mo>·</mo>
+                  <mn>5</mn>
+                  <mo>)</mo>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Resolver las multiplicaciones</strong></p>
             <p>En el numerador:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>5</m:mn>
-                    <m:mn>6</m:mn>
-                  </m:mfrac>
-                  <m:mo>·</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>10</m:mn>
-                    <m:mn>6</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>5</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>5</mn>
+                    <mn>6</mn>
+                  </mfrac>
+                  <mo>·</mo>
+                  <mn>2</mn>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>10</mn>
+                    <mn>6</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>5</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>En el denominador:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>4</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mo>·</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>20</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>4</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mo>·</mo>
+                  <mn>5</mn>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>20</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Entonces la expresión queda:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>5</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mo>:</m:mo>
-                  <m:mfrac>
-                    <m:mn>20</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>5</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mo>:</mo>
+                  <mfrac>
+                    <mn>20</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Dividir fracciones</strong></p>
             <p>Dividir por una fracción equivale a multiplicar por su inversa:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>5</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mo>:</m:mo>
-                  <m:mfrac>
-                    <m:mn>20</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>5</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mo>·</m:mo>
-                  <m:mfrac>
-                    <m:mn>3</m:mn>
-                    <m:mn>20</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>5</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mo>:</mo>
+                  <mfrac>
+                    <mn>20</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>5</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mo>·</mo>
+                  <mfrac>
+                    <mn>3</mn>
+                    <mn>20</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 5: Multiplicar y simplificar</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>5</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mo>·</m:mo>
-                  <m:mfrac>
-                    <m:mn>3</m:mn>
-                    <m:mn>20</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>15</m:mn>
-                    <m:mn>60</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>5</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mo>·</mo>
+                  <mfrac>
+                    <mn>3</mn>
+                    <mn>20</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>15</mn>
+                    <mn>60</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>4</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
             <p>La afirmación falsa es la alternativa B, porque en el Paso 1 no se respetó el orden de operaciones en ambos paréntesis. En particular,</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>15</m:mn>
-                  <m:mo>-</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>15</mn>
+                  <mo>-</mo>
+                  <mn>2</mn>
+                  <mo>·</mo>
+                  <mn>5</mn>
+                  <mo>=</mo>
+                  <mn>5</mn>
+                </mrow>
+              </math>
             </p>
             <p>y no</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>65</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>65</mn>
+                </mrow>
+              </math>
             </p>
           </li>
         </ol>

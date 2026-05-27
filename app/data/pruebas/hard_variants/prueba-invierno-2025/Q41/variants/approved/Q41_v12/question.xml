@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q41_v12" title="Q41_v12" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q41_v12" title="Q41_v12" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -15,111 +15,111 @@
     <p>Una persona dispone de $14&#160;000 en monedas de $200 y $500, y en total tiene 40 monedas.</p>
     <p>Ana y Bruno quieren saber cuántas monedas tiene de cada tipo y resuelven el problema usando el método de reducción.</p>
     <p><strong>Procedimiento de Ana</strong></p>
-    <p>Paso 1: considera que <m:math><m:mi>x</m:mi></m:math> es la cantidad de monedas de $200 e <m:math><m:mi>y</m:mi></m:math> es la cantidad de monedas de $500, y plantea el siguiente sistema de ecuaciones:</p>
+    <p>Paso 1: considera que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> es la cantidad de monedas de $200 e <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> es la cantidad de monedas de $500, y plantea el siguiente sistema de ecuaciones:</p>
     <p>
-      <m:math display="block">
-        <m:mtable>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mn>200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>500</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>14&#160;000</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>40</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-        </m:mtable>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+        <mtable>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mn>200</mn><mi>x</mi><mo>+</mo><mn>500</mn><mi>y</mi><mo>=</mo><mn>14&#160;000</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>40</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+        </mtable>
+      </math>
     </p>
     <p>Paso 2: multiplica la segunda ecuación por −200, obteniendo:</p>
     <p>
-      <m:math display="block">
-        <m:mtable>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mn>200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>500</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>14&#160;000</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mo>−</m:mo><m:mn>200</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>8&#160;000</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-        </m:mtable>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+        <mtable>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mn>200</mn><mi>x</mi><mo>+</mo><mn>500</mn><mi>y</mi><mo>=</mo><mn>14&#160;000</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mo>−</mo><mn>200</mn><mi>x</mi><mo>−</mo><mn>200</mn><mi>y</mi><mo>=</mo><mo>−</mo><mn>8&#160;000</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+        </mtable>
+      </math>
     </p>
     <p>Paso 3: suma hacia abajo las ecuaciones anteriores y obtiene:</p>
     <p>
-      <m:math display="block">
-        <m:mrow>
-          <m:mn>300</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6&#160;000</m:mn>
-        </m:mrow>
-      </m:math>
-      de donde concluye que <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+        <mrow>
+          <mn>300</mn><mi>y</mi><mo>=</mo><mn>6&#160;000</mn>
+        </mrow>
+      </math>
+      de donde concluye que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>20</mn></math>.
     </p>
-    <p>Paso 4: reemplaza el valor anterior en la ecuación <m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>40</m:mn></m:math> y obtiene <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:math>. Finalmente, concluye que tiene 20 monedas de $200 y 20 monedas de $500.</p>
+    <p>Paso 4: reemplaza el valor anterior en la ecuación <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>40</mn></math> y obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>20</mn></math>. Finalmente, concluye que tiene 20 monedas de $200 y 20 monedas de $500.</p>
     <p><strong>Procedimiento de Bruno</strong></p>
     <p>Paso 1: plantea el mismo sistema que Ana:</p>
     <p>
-      <m:math display="block">
-        <m:mtable>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mn>200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>500</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>14&#160;000</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>40</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-        </m:mtable>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+        <mtable>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mn>200</mn><mi>x</mi><mo>+</mo><mn>500</mn><mi>y</mi><mo>=</mo><mn>14&#160;000</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>40</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+        </mtable>
+      </math>
     </p>
     <p>Paso 2: multiplica la segunda ecuación por −200 y obtiene:</p>
     <p>
-      <m:math display="block">
-        <m:mtable>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mn>200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>500</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>14&#160;000</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mo>−</m:mo><m:mn>200</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>8&#160;000</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-        </m:mtable>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+        <mtable>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mn>200</mn><mi>x</mi><mo>+</mo><mn>500</mn><mi>y</mi><mo>=</mo><mn>14&#160;000</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mo>−</mo><mn>200</mn><mi>x</mi><mo>−</mo><mn>200</mn><mi>y</mi><mo>=</mo><mo>−</mo><mn>8&#160;000</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+        </mtable>
+      </math>
     </p>
     <p>Paso 3: suma hacia abajo las ecuaciones y escribe:</p>
     <p>
-      <m:math display="block">
-        <m:mrow>
-          <m:mn>500</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6&#160;000</m:mn>
-        </m:mrow>
-      </m:math>
-      por lo que concluye que <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>12</m:mn></m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+        <mrow>
+          <mn>500</mn><mi>y</mi><mo>=</mo><mn>6&#160;000</mn>
+        </mrow>
+      </math>
+      por lo que concluye que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>12</mn></math>.
     </p>
-    <p>Paso 4: reemplaza en la ecuación <m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>40</m:mn></m:math>, obtiene <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>28</m:mn></m:math> y concluye que tiene 28 monedas de $200 y 12 monedas de $500.</p>
+    <p>Paso 4: reemplaza en la ecuación <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>40</mn></math>, obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>28</mn></math> y concluye que tiene 28 monedas de $200 y 12 monedas de $500.</p>
     <p>Considerando ambos procedimientos, ¿cuál de las siguientes afirmaciones es verdadera?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">Solo Ana comete un error, al plantear el sistema de ecuaciones que representa el problema.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El sistema planteado por Ana sí representa el problema: x + y = 40 expresa el total de monedas y 200x + 500y = 14&#160;000 expresa el total de dinero. Además, la solución de Ana verifica ambas ecuaciones, porque 20 + 20 = 40 y 200 · 20 + 500 · 20 = 4&#160;000 + 10&#160;000 = 14&#160;000. Por lo tanto, Ana no comete un error al plantear el sistema.</qti-feedback-inline></qti-simple-choice>
@@ -133,171 +133,171 @@
         <ol>
           <li>
             <p><strong>Paso 1: Plantear el sistema</strong></p>
-            <p>Sea <m:math><m:mi>x</m:mi></m:math> la cantidad de monedas de $200 y sea <m:math><m:mi>y</m:mi></m:math> la cantidad de monedas de $500.</p>
+            <p>Sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> la cantidad de monedas de $200 y sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> la cantidad de monedas de $500.</p>
             <p>Como en total hay 40 monedas, se cumple:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>40</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>40</mn>
+                </mrow>
+              </math>
             </p>
             <p>Como el total de dinero es $14&#160;000, se cumple:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mn>200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>500</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>14&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mn>200</mn><mi>x</mi><mo>+</mo><mn>500</mn><mi>y</mi><mo>=</mo><mn>14&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, el sistema correctamente planteado es:</p>
             <p>
-              <m:math display="block">
-                <m:mtable>
-                  <m:mtr>
-                    <m:mtd>
-                      <m:mrow>
-                        <m:mn>200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>500</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>14&#160;000</m:mn>
-                      </m:mrow>
-                    </m:mtd>
-                  </m:mtr>
-                  <m:mtr>
-                    <m:mtd>
-                      <m:mrow>
-                        <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>40</m:mn>
-                      </m:mrow>
-                    </m:mtd>
-                  </m:mtr>
-                </m:mtable>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mtable>
+                  <mtr>
+                    <mtd>
+                      <mrow>
+                        <mn>200</mn><mi>x</mi><mo>+</mo><mn>500</mn><mi>y</mi><mo>=</mo><mn>14&#160;000</mn>
+                      </mrow>
+                    </mtd>
+                  </mtr>
+                  <mtr>
+                    <mtd>
+                      <mrow>
+                        <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>40</mn>
+                      </mrow>
+                    </mtd>
+                  </mtr>
+                </mtable>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Aplicar reducción</strong></p>
-            <p>Multiplicamos la segunda ecuación por <m:math><m:mn>−200</m:mn></m:math>:</p>
+            <p>Multiplicamos la segunda ecuación por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>−200</mn></math>:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mn>−200</m:mn><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>40</m:mn><m:mo>)</m:mo></m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mn>−200</mn><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>40</mn><mo>)</mo></mrow>
+                </mrow>
+              </math>
             </p>
             <p>Se obtiene:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mo>−</m:mo><m:mn>200</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>8&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mo>−</mo><mn>200</mn><mi>x</mi><mo>−</mo><mn>200</mn><mi>y</mi><mo>=</mo><mo>−</mo><mn>8&#160;000</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Sumar las ecuaciones</strong></p>
             <p>Ahora sumamos miembro a miembro:</p>
             <p>
-              <m:math display="block">
-                <m:mtable>
-                  <m:mtr>
-                    <m:mtd>
-                      <m:mrow>
-                        <m:mn>200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>500</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>14&#160;000</m:mn>
-                      </m:mrow>
-                    </m:mtd>
-                  </m:mtr>
-                  <m:mtr>
-                    <m:mtd>
-                      <m:mrow>
-                        <m:mo>−</m:mo><m:mn>200</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>8&#160;000</m:mn>
-                      </m:mrow>
-                    </m:mtd>
-                  </m:mtr>
-                </m:mtable>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mtable>
+                  <mtr>
+                    <mtd>
+                      <mrow>
+                        <mn>200</mn><mi>x</mi><mo>+</mo><mn>500</mn><mi>y</mi><mo>=</mo><mn>14&#160;000</mn>
+                      </mrow>
+                    </mtd>
+                  </mtr>
+                  <mtr>
+                    <mtd>
+                      <mrow>
+                        <mo>−</mo><mn>200</mn><mi>x</mi><mo>−</mo><mn>200</mn><mi>y</mi><mo>=</mo><mo>−</mo><mn>8&#160;000</mn>
+                      </mrow>
+                    </mtd>
+                  </mtr>
+                </mtable>
+              </math>
             </p>
-            <p>Al sumar, los términos con <m:math><m:mi>x</m:mi></m:math> se anulan:</p>
+            <p>Al sumar, los términos con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> se anulan:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mn>200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mrow><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>200</m:mn><m:mi>x</m:mi><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>0</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mn>200</mn><mi>x</mi><mo>+</mo><mrow><mo>(</mo><mo>−</mo><mn>200</mn><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>0</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Y con <m:math><m:mi>y</m:mi></m:math> queda:</p>
+            <p>Y con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> queda:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mn>500</m:mn><m:mi>y</m:mi><m:mo>+</m:mo><m:mrow><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>300</m:mn><m:mi>y</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mn>500</mn><mi>y</mi><mo>+</mo><mrow><mo>(</mo><mo>−</mo><mn>200</mn><mi>y</mi><mo>)</mo></mrow><mo>=</mo><mn>300</mn><mi>y</mi>
+                </mrow>
+              </math>
             </p>
             <p>En el segundo miembro:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mn>14&#160;000</m:mn><m:mo>+</m:mo><m:mrow><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>8&#160;000</m:mn><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>6&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mn>14&#160;000</mn><mo>+</mo><mrow><mo>(</mo><mo>−</mo><mn>8&#160;000</mn><mo>)</mo></mrow><mo>=</mo><mn>6&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces resulta:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mn>300</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mn>300</mn><mi>y</mi><mo>=</mo><mn>6&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>De aquí:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mi>y</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>6&#160;000</m:mn><m:mn>300</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>20</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mi>y</mi><mo>=</mo><mfrac><mn>6&#160;000</mn><mn>300</mn></mfrac><mo>=</mo><mn>20</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
-            <p><strong>Paso 4: Hallar el valor de </strong><m:math><m:mi>x</m:mi></m:math></p>
-            <p>Reemplazamos <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:math> en <m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>40</m:mn></m:math>:</p>
+            <p><strong>Paso 4: Hallar el valor de </strong><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math></p>
+            <p>Reemplazamos <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>20</mn></math> en <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>40</mn></math>:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mi>x</m:mi><m:mo>+</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>40</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mi>x</mi><mo>+</mo><mn>20</mn><mo>=</mo><mn>40</mn>
+                </mrow>
+              </math>
             </p>
             <p>Luego:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mi>x</m:mi><m:mo>=</m:mo><m:mn>40</m:mn><m:mo>−</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>20</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mi>x</mi><mo>=</mo><mn>40</mn><mo>−</mo><mn>20</mn><mo>=</mo><mn>20</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 5: Verificar la solución</strong></p>
             <p>Total de monedas:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mn>20</m:mn><m:mo>+</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>40</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mn>20</mn><mo>+</mo><mn>20</mn><mo>=</mo><mn>40</mn>
+                </mrow>
+              </math>
             </p>
             <p>Total de dinero:</p>
             <p>
-              <m:math display="block">
-                <m:mrow>
-                  <m:mn>200</m:mn><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>+</m:mo><m:mn>500</m:mn><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>4&#160;000</m:mn><m:mo>+</m:mo><m:mn>10&#160;000</m:mn><m:mo>=</m:mo><m:mn>14&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                <mrow>
+                  <mn>200</mn><mo>×</mo><mn>20</mn><mo>+</mo><mn>500</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>4&#160;000</mn><mo>+</mo><mn>10&#160;000</mn><mo>=</mo><mn>14&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>La solución cumple ambas condiciones del problema.</p>
           </li>
           <li>
             <p><strong>Conclusión sobre Ana y Bruno</strong></p>
             <p>Ana realiza correctamente la reducción y obtiene la solución correcta.</p>
-            <p>Bruno comete un error al sumar los términos con <m:math><m:mi>y</m:mi></m:math>, porque <m:math><m:mn>500</m:mn><m:mi>y</m:mi><m:mo>+</m:mo><m:mrow><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>300</m:mn><m:mi>y</m:mi></m:math> y no <m:math><m:mn>500</m:mn><m:mi>y</m:mi></m:math>.</p>
+            <p>Bruno comete un error al sumar los términos con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math>, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>500</mn><mi>y</mi><mo>+</mo><mrow><mo>(</mo><mo>−</mo><mn>200</mn><mi>y</mi><mo>)</mo></mrow><mo>=</mo><mn>300</mn><mi>y</mi></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>500</mn><mi>y</mi></math>.</p>
             <p>Por lo tanto, la afirmación verdadera es la alternativa B: <strong>Solo Bruno comete un error, al sumar las ecuaciones después de multiplicar la segunda por −200.</strong></p>
           </li>
         </ol>

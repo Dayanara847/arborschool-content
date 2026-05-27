@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q11_v17" title="Q11_v17" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q11_v17" title="Q11_v17" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,19 +14,19 @@
   <qti-item-body>
     <p>Para calcular el volumen total de agua envasada en litros, se utiliza la siguiente regla:</p>
     <div>
-      <m:math>
-        <m:mi>V</m:mi><m:mo>=</m:mo><m:mn>1,5</m:mn><m:mo>·</m:mo><m:mi>b</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>V</mi><mo>=</mo><mn>1,5</mn><mo>·</mo><mi>b</mi>
+      </math>
     </div>
     <p>tal que b es el número de botellas llenas y V es el volumen total, medido en litros.</p>
     <p>Si 
-      <m:math>
-        <m:mn>1</m:mn><m:mtext> m³</m:mtext><m:mo>=</m:mo><m:mn>1000</m:mn><m:mtext> litros</m:mtext>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>1</mn><mtext> m³</mtext><mo>=</mo><mn>1000</mn><mtext> litros</mtext>
+      </math>
       , ¿cuántos metros cúbicos de agua se envasan al llenar 
-      <m:math>
-        <m:mn>2800</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>2800</mn>
+      </math>
       botellas?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -46,29 +46,29 @@
             <p><strong>Paso 1: Usar la regla del volumen en litros</strong></p>
             <p>La relación dada es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi><m:mo>=</m:mo><m:mn>1,5</m:mn><m:mo>·</m:mo><m:mi>b</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi><mo>=</mo><mn>1,5</mn><mo>·</mo><mi>b</mi>
+                </mrow>
+              </math>
             </p>
             <p>Como se llenan 2800 botellas, se reemplaza <strong>b</strong> por 2800:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi><m:mo>=</m:mo><m:mn>1,5</m:mn><m:mo>·</m:mo><m:mn>2800</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi><mo>=</mo><mn>1,5</mn><mo>·</mo><mn>2800</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular el volumen total en litros</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1,5</m:mn><m:mo>·</m:mo><m:mn>2800</m:mn><m:mo>=</m:mo><m:mn>4200</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1,5</mn><mo>·</mo><mn>2800</mn><mo>=</mo><mn>4200</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, el volumen total es <strong>4200 litros</strong>.</p>
           </li>
@@ -76,19 +76,19 @@
             <p><strong>Paso 3: Convertir litros a metros cúbicos</strong></p>
             <p>El enunciado indica que:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1</m:mn><m:mtext> m³</m:mtext><m:mo>=</m:mo><m:mn>1000</m:mn><m:mtext> litros</m:mtext>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1</mn><mtext> m³</mtext><mo>=</mo><mn>1000</mn><mtext> litros</mtext>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, para convertir 4200 litros a metros cúbicos, se divide por 1000:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>4200</m:mn><m:mo>÷</m:mo><m:mn>1000</m:mn><m:mo>=</m:mo><m:mn>4,2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4200</mn><mo>÷</mo><mn>1000</mn><mo>=</mo><mn>4,2</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

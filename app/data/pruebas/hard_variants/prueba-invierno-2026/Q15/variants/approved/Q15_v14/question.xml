@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v14" title="Q15_v14" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v14" title="Q15_v14" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceD</qti-value>
@@ -10,19 +10,19 @@
   <qti-item-body>
     <p>En la ficha de un evento solidario se registró lo siguiente:</p>
     <p>
-      - Asistentes al evento: <m:math><m:mn>100</m:mn><m:mo>%</m:mo></m:math><br />
-      - Asistentes que no donaron dinero: <m:math><m:mn>15</m:mn><m:mo>%</m:mo></m:math><br />
-      - Entre quienes donaron, el <m:math><m:mn>60</m:mn><m:mo>%</m:mo></m:math> se comprometió con una donación mensual.
+      - Asistentes al evento: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn><mo>%</mo></math><br />
+      - Asistentes que no donaron dinero: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15</mn><mo>%</mo></math><br />
+      - Entre quienes donaron, el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn><mo>%</mo></math> se comprometió con una donación mensual.
     </p>
     <p>Según estos datos, ¿qué porcentaje de todos los asistentes se comprometió con una donación mensual?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
-      <qti-simple-choice identifier="ChoiceA">0,9%<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si se considera un total de <m:math><m:mn>100</m:mn></m:math> asistentes, <m:math><m:mn>15</m:mn><m:mo>%</m:mo></m:math> no donó, así que sí donó <m:math><m:mn>100</m:mn><m:mo>%</m:mo><m:mo>−</m:mo><m:mn>15</m:mn><m:mo>%</m:mo><m:mo>=</m:mo><m:mn>85</m:mn><m:mo>%</m:mo></m:math>. De ese grupo, el <m:math><m:mn>60</m:mn><m:mo>%</m:mo></m:math> se comprometió mensualmente, entonces <m:math><m:mn>85</m:mn><m:mo>%</m:mo><m:mo>×</m:mo><m:mn>60</m:mn><m:mo>%</m:mo><m:mo>=</m:mo><m:mn>51</m:mn><m:mo>%</m:mo></m:math> del total. Por lo tanto, <m:math><m:mn>0,9</m:mn><m:mo>%</m:mo></m:math> no satisface el problema.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">0,9%<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si se considera un total de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn></math> asistentes, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15</mn><mo>%</mo></math> no donó, así que sí donó <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn><mo>%</mo><mo>−</mo><mn>15</mn><mo>%</mo><mo>=</mo><mn>85</mn><mo>%</mo></math>. De ese grupo, el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn><mo>%</mo></math> se comprometió mensualmente, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>85</mn><mo>%</mo><mo>×</mo><mn>60</mn><mo>%</mo><mo>=</mo><mn>51</mn><mo>%</mo></math> del total. Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,9</mn><mo>%</mo></math> no satisface el problema.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceB">5,1%<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Tomando <m:math><m:mn>100</m:mn></m:math> asistentes, los que donaron son <m:math><m:mn>100</m:mn><m:mo>−</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:mn>85</m:mn></m:math>. Luego, quienes se comprometieron con donación mensual son <m:math><m:mn>60</m:mn><m:mo>%</m:mo></m:math> de <m:math><m:mn>85</m:mn></m:math>, es decir <m:math><m:mn>0,60</m:mn><m:mo>×</m:mo><m:mn>85</m:mn><m:mo>=</m:mo><m:mn>51</m:mn></m:math>. Eso corresponde a <m:math><m:mn>51</m:mn><m:mo>%</m:mo></m:math> del total, no a <m:math><m:mn>5,1</m:mn><m:mo>%</m:mo></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">5,1%<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Tomando <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn></math> asistentes, los que donaron son <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn><mo>−</mo><mn>15</mn><mo>=</mo><mn>85</mn></math>. Luego, quienes se comprometieron con donación mensual son <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn><mo>%</mo></math> de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>85</mn></math>, es decir <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,60</mn><mo>×</mo><mn>85</mn><mo>=</mo><mn>51</mn></math>. Eso corresponde a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>51</mn><mo>%</mo></math> del total, no a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5,1</mn><mo>%</mo></math>.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceC">9%<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. De todos los asistentes, primero hay que calcular cuántos donaron: <m:math><m:mn>100</m:mn><m:mo>%</m:mo><m:mo>−</m:mo><m:mn>15</m:mn><m:mo>%</m:mo><m:mo>=</m:mo><m:mn>85</m:mn><m:mo>%</m:mo></m:math>. Después, el porcentaje que se comprometió mensualmente es <m:math><m:mn>60</m:mn><m:mo>%</m:mo></m:math> de ese <m:math><m:mn>85</m:mn><m:mo>%</m:mo></m:math>: <m:math><m:mn>0,60</m:mn><m:mo>×</m:mo><m:mn>85</m:mn><m:mo>=</m:mo><m:mn>51</m:mn></m:math>. Por eso, el porcentaje buscado es <m:math><m:mn>51</m:mn><m:mo>%</m:mo></m:math> y no <m:math><m:mn>9</m:mn><m:mo>%</m:mo></m:math>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">51%<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">¡Correcto! Si el total de asistentes es <m:math><m:mn>100</m:mn><m:mo>%</m:mo></m:math> y <m:math><m:mn>15</m:mn><m:mo>%</m:mo></m:math> no donó, entonces donó <m:math><m:mn>100</m:mn><m:mo>%</m:mo><m:mo>−</m:mo><m:mn>15</m:mn><m:mo>%</m:mo><m:mo>=</m:mo><m:mn>85</m:mn><m:mo>%</m:mo></m:math>. Entre ellos, el <m:math><m:mn>60</m:mn><m:mo>%</m:mo></m:math> se comprometió con una donación mensual, por lo que el porcentaje de todos los asistentes es <m:math><m:mn>0,60</m:mn><m:mo>×</m:mo><m:mn>85</m:mn><m:mo>=</m:mo><m:mn>51</m:mn></m:math>, es decir, <m:math><m:mn>51</m:mn><m:mo>%</m:mo></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">9%<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. De todos los asistentes, primero hay que calcular cuántos donaron: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn><mo>%</mo><mo>−</mo><mn>15</mn><mo>%</mo><mo>=</mo><mn>85</mn><mo>%</mo></math>. Después, el porcentaje que se comprometió mensualmente es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn><mo>%</mo></math> de ese <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>85</mn><mo>%</mo></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,60</mn><mo>×</mo><mn>85</mn><mo>=</mo><mn>51</mn></math>. Por eso, el porcentaje buscado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>51</mn><mo>%</mo></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn><mo>%</mo></math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">51%<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">¡Correcto! Si el total de asistentes es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn><mo>%</mo></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15</mn><mo>%</mo></math> no donó, entonces donó <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn><mo>%</mo><mo>−</mo><mn>15</mn><mo>%</mo><mo>=</mo><mn>85</mn><mo>%</mo></math>. Entre ellos, el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn><mo>%</mo></math> se comprometió con una donación mensual, por lo que el porcentaje de todos los asistentes es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,60</mn><mo>×</mo><mn>85</mn><mo>=</mo><mn>51</mn></math>, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>51</mn><mo>%</mo></math>.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -30,25 +30,25 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar el total</strong></p>
-            <p>El total de asistentes representa <m:math><m:mn>100</m:mn><m:mo>%</m:mo></m:math>.</p>
+            <p>El total de asistentes representa <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn><mo>%</mo></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular el porcentaje que sí donó</strong></p>
-            <p>Como el <m:math><m:mn>15</m:mn><m:mo>%</m:mo></m:math> no donó, el porcentaje que sí donó es:</p>
-            <p><m:math><m:mn>100</m:mn><m:mo>%</m:mo><m:mo>−</m:mo><m:mn>15</m:mn><m:mo>%</m:mo><m:mo>=</m:mo><m:mn>85</m:mn><m:mo>%</m:mo></m:math></p>
+            <p>Como el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15</mn><mo>%</mo></math> no donó, el porcentaje que sí donó es:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn><mo>%</mo><mo>−</mo><mn>15</mn><mo>%</mo><mo>=</mo><mn>85</mn><mo>%</mo></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular quiénes se comprometieron con donación mensual</strong></p>
-            <p>Entre quienes donaron, el <m:math><m:mn>60</m:mn><m:mo>%</m:mo></m:math> se comprometió mensualmente. Entonces se calcula el <m:math><m:mn>60</m:mn><m:mo>%</m:mo></m:math> de <m:math><m:mn>85</m:mn><m:mo>%</m:mo></m:math>:</p>
-            <p><m:math><m:mn>0,60</m:mn><m:mo>×</m:mo><m:mn>85</m:mn><m:mo>=</m:mo><m:mn>51</m:mn></m:math></p>
-            <p>Por lo tanto, el porcentaje buscado es <m:math><m:mn>51</m:mn><m:mo>%</m:mo></m:math>.</p>
+            <p>Entre quienes donaron, el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn><mo>%</mo></math> se comprometió mensualmente. Entonces se calcula el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn><mo>%</mo></math> de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>85</mn><mo>%</mo></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,60</mn><mo>×</mo><mn>85</mn><mo>=</mo><mn>51</mn></math></p>
+            <p>Por lo tanto, el porcentaje buscado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>51</mn><mo>%</mo></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar con una interpretación sobre 100 asistentes</strong></p>
-            <p>Si hubiera <m:math><m:mn>100</m:mn></m:math> asistentes, <m:math><m:mn>15</m:mn></m:math> no donarían y <m:math><m:mn>85</m:mn></m:math> sí donarían.</p>
-            <p>De esos <m:math><m:mn>85</m:mn></m:math>, el <m:math><m:mn>60</m:mn><m:mo>%</m:mo></m:math> es:</p>
-            <p><m:math><m:mn>0,60</m:mn><m:mo>×</m:mo><m:mn>85</m:mn><m:mo>=</m:mo><m:mn>51</m:mn></m:math></p>
-            <p>Así, <m:math><m:mn>51</m:mn></m:math> de cada <m:math><m:mn>100</m:mn></m:math> asistentes se comprometieron con una donación mensual.</p>
+            <p>Si hubiera <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn></math> asistentes, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15</mn></math> no donarían y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>85</mn></math> sí donarían.</p>
+            <p>De esos <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>85</mn></math>, el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn><mo>%</mo></math> es:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,60</mn><mo>×</mo><mn>85</mn><mo>=</mo><mn>51</mn></math></p>
+            <p>Así, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>51</mn></math> de cada <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn></math> asistentes se comprometieron con una donación mensual.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

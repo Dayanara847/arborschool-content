@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v12" title="Q35_v12" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v12" title="Q35_v12" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -10,20 +10,20 @@
   <qti-item-body>
     <p>
       La temperatura ambiental T (en °C) y la cantidad n de chirridos por minuto que emite un grillo se relacionan mediante la ecuación
-      <m:math>
-        <m:mi>T</m:mi>
-        <m:mo>=</m:mo>
-        <m:mn>10</m:mn>
-        <m:mo>+</m:mo>
-        <m:mfrac>
-          <m:mrow>
-            <m:mi>n</m:mi>
-            <m:mo>−</m:mo>
-            <m:mi>b</m:mi>
-          </m:mrow>
-          <m:mn>7</m:mn>
-        </m:mfrac>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>T</mi>
+        <mo>=</mo>
+        <mn>10</mn>
+        <mo>+</mo>
+        <mfrac>
+          <mrow>
+            <mi>n</mi>
+            <mo>−</mo>
+            <mi>b</mi>
+          </mrow>
+          <mn>7</mn>
+        </mfrac>
+      </math>.
       En esta fórmula, b representa el número de chirridos por minuto a partir del cual se empieza a ajustar la temperatura.
       
       Para un grillo que emite 110 chirridos por minuto, la temperatura medida fue de 20 °C.
@@ -32,12 +32,12 @@
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
-      <qti-simple-choice identifier="ChoiceA">30<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>30</m:mn></m:math>, entonces <m:math><m:mi>T</m:mi><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mfrac><m:mrow><m:mn>110</m:mn><m:mo>−</m:mo><m:mn>30</m:mn></m:mrow><m:mn>7</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mfrac><m:mn>80</m:mn><m:mn>7</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>150</m:mn><m:mn>7</m:mn></m:mfrac></m:math>, que es aproximadamente 21,43 °C. Ese valor es distinto de 20 °C, por lo tanto <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>30</m:mn></m:math> no satisface el problema.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">40<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al reemplazar <m:math><m:mi>T</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:math> y <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>110</m:mn></m:math> en la fórmula se obtiene <m:math><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mfrac><m:mrow><m:mn>110</m:mn><m:mo>−</m:mo><m:mi>b</m:mi></m:mrow><m:mn>7</m:mn></m:mfrac></m:math>. Entonces <m:math><m:mn>10</m:mn><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>110</m:mn><m:mo>−</m:mo><m:mi>b</m:mi></m:mrow><m:mn>7</m:mn></m:mfrac></m:math>, y al multiplicar por 7 resulta <m:math><m:mn>70</m:mn><m:mo>=</m:mo><m:mn>110</m:mn><m:mo>−</m:mo><m:mi>b</m:mi></m:math>. De ahí, <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>40</m:mn></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">30<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>30</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>=</mo><mn>10</mn><mo>+</mo><mfrac><mrow><mn>110</mn><mo>−</mo><mn>30</mn></mrow><mn>7</mn></mfrac><mo>=</mo><mn>10</mn><mo>+</mo><mfrac><mn>80</mn><mn>7</mn></mfrac><mo>=</mo><mfrac><mn>150</mn><mn>7</mn></mfrac></math>, que es aproximadamente 21,43 °C. Ese valor es distinto de 20 °C, por lo tanto <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>30</mn></math> no satisface el problema.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">40<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al reemplazar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>=</mo><mn>20</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>110</mn></math> en la fórmula se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mo>=</mo><mn>10</mn><mo>+</mo><mfrac><mrow><mn>110</mn><mo>−</mo><mi>b</mi></mrow><mn>7</mn></mfrac></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn><mo>=</mo><mfrac><mrow><mn>110</mn><mo>−</mo><mi>b</mi></mrow><mn>7</mn></mfrac></math>, y al multiplicar por 7 resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>70</mn><mo>=</mo><mn>110</mn><mo>−</mo><mi>b</mi></math>. De ahí, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>40</mn></math>.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceC">50<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>50</m:mn></m:math>, entonces <m:math><m:mi>T</m:mi><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mfrac><m:mrow><m:mn>110</m:mn><m:mo>−</m:mo><m:mn>50</m:mn></m:mrow><m:mn>7</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mfrac><m:mn>60</m:mn><m:mn>7</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>130</m:mn><m:mn>7</m:mn></m:mfrac></m:math>, que es aproximadamente 18,57 °C. Ese valor es distinto de 20 °C, por lo tanto <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>50</m:mn></m:math> no satisface el problema.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">50<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>50</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>=</mo><mn>10</mn><mo>+</mo><mfrac><mrow><mn>110</mn><mo>−</mo><mn>50</mn></mrow><mn>7</mn></mfrac><mo>=</mo><mn>10</mn><mo>+</mo><mfrac><mn>60</mn><mn>7</mn></mfrac><mo>=</mo><mfrac><mn>130</mn><mn>7</mn></mfrac></math>, que es aproximadamente 18,57 °C. Ese valor es distinto de 20 °C, por lo tanto <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>50</mn></math> no satisface el problema.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">110<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>110</m:mn></m:math>, entonces <m:math><m:mi>T</m:mi><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mfrac><m:mrow><m:mn>110</m:mn><m:mo>−</m:mo><m:mn>110</m:mn></m:mrow><m:mn>7</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mfrac><m:mn>0</m:mn><m:mn>7</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>10</m:mn></m:math>. Ese valor es distinto de 20 °C, por lo tanto <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>110</m:mn></m:math> no satisface el problema.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">110<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>110</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>=</mo><mn>10</mn><mo>+</mo><mfrac><mrow><mn>110</mn><mo>−</mo><mn>110</mn></mrow><mn>7</mn></mfrac><mo>=</mo><mn>10</mn><mo>+</mo><mfrac><mn>0</mn><mn>7</mn></mfrac><mo>=</mo><mn>10</mn></math>. Ese valor es distinto de 20 °C, por lo tanto <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>110</mn></math> no satisface el problema.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -47,131 +47,131 @@
             <p><strong>Paso 1: Sustituir los datos del problema en la ecuación</strong></p>
             <p>La relación dada es:</p>
             <p>
-              <m:math>
-                <m:mi>T</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>10</m:mn>
-                <m:mo>+</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mi>n</m:mi>
-                    <m:mo>−</m:mo>
-                    <m:mi>b</m:mi>
-                  </m:mrow>
-                  <m:mn>7</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>T</mi>
+                <mo>=</mo>
+                <mn>10</mn>
+                <mo>+</mo>
+                <mfrac>
+                  <mrow>
+                    <mi>n</mi>
+                    <mo>−</mo>
+                    <mi>b</mi>
+                  </mrow>
+                  <mn>7</mn>
+                </mfrac>
+              </math>
             </p>
-            <p>Como el grillo emite 110 chirridos por minuto y la temperatura medida es 20 °C, se reemplaza <m:math><m:mi>T</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:math> y <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>110</m:mn></m:math>:</p>
+            <p>Como el grillo emite 110 chirridos por minuto y la temperatura medida es 20 °C, se reemplaza <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>=</mo><mn>20</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>110</mn></math>:</p>
             <p>
-              <m:math>
-                <m:mn>20</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>10</m:mn>
-                <m:mo>+</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mn>110</m:mn>
-                    <m:mo>−</m:mo>
-                    <m:mi>b</m:mi>
-                  </m:mrow>
-                  <m:mn>7</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>20</mn>
+                <mo>=</mo>
+                <mn>10</mn>
+                <mo>+</mo>
+                <mfrac>
+                  <mrow>
+                    <mn>110</mn>
+                    <mo>−</mo>
+                    <mi>b</mi>
+                  </mrow>
+                  <mn>7</mn>
+                </mfrac>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Aislar la fracción</strong></p>
             <p>Restamos 10 en ambos lados:</p>
             <p>
-              <m:math>
-                <m:mn>20</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>10</m:mn>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mn>110</m:mn>
-                    <m:mo>−</m:mo>
-                    <m:mi>b</m:mi>
-                  </m:mrow>
-                  <m:mn>7</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>20</mn>
+                <mo>−</mo>
+                <mn>10</mn>
+                <mo>=</mo>
+                <mfrac>
+                  <mrow>
+                    <mn>110</mn>
+                    <mo>−</mo>
+                    <mi>b</mi>
+                  </mrow>
+                  <mn>7</mn>
+                </mfrac>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mn>10</m:mn>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mn>110</m:mn>
-                    <m:mo>−</m:mo>
-                    <m:mi>b</m:mi>
-                  </m:mrow>
-                  <m:mn>7</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>10</mn>
+                <mo>=</mo>
+                <mfrac>
+                  <mrow>
+                    <mn>110</mn>
+                    <mo>−</mo>
+                    <mi>b</mi>
+                  </mrow>
+                  <mn>7</mn>
+                </mfrac>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Eliminar el denominador</strong></p>
             <p>Multiplicamos ambos lados por 7:</p>
             <p>
-              <m:math>
-                <m:mn>10</m:mn>
-                <m:mo>×</m:mo>
-                <m:mn>7</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>110</m:mn>
-                <m:mo>−</m:mo>
-                <m:mi>b</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>10</mn>
+                <mo>×</mo>
+                <mn>7</mn>
+                <mo>=</mo>
+                <mn>110</mn>
+                <mo>−</mo>
+                <mi>b</mi>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mn>70</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>110</m:mn>
-                <m:mo>−</m:mo>
-                <m:mi>b</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>70</mn>
+                <mo>=</mo>
+                <mn>110</mn>
+                <mo>−</mo>
+                <mi>b</mi>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Despejar b</strong></p>
             <p>Restamos 110 en ambos lados:</p>
             <p>
-              <m:math>
-                <m:mn>70</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>110</m:mn>
-                <m:mo>=</m:mo>
-                <m:mo>−</m:mo>
-                <m:mi>b</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>70</mn>
+                <mo>−</mo>
+                <mn>110</mn>
+                <mo>=</mo>
+                <mo>−</mo>
+                <mi>b</mi>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mo>−</m:mo>
-                <m:mn>40</m:mn>
-                <m:mo>=</m:mo>
-                <m:mo>−</m:mo>
-                <m:mi>b</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mo>−</mo>
+                <mn>40</mn>
+                <mo>=</mo>
+                <mo>−</mo>
+                <mi>b</mi>
+              </math>
             </p>
-            <p>Multiplicamos ambos lados por <m:math><m:mo>−</m:mo><m:mn>1</m:mn></m:math>:</p>
+            <p>Multiplicamos ambos lados por <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>−</mo><mn>1</mn></math>:</p>
             <p>
-              <m:math>
-                <m:mi>b</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>40</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>b</mi>
+                <mo>=</mo>
+                <mn>40</mn>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El valor de <m:math><m:mi>b</m:mi></m:math> es 40, por lo tanto la alternativa correcta es <strong>B</strong>.</p>
+            <p>El valor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi></math> es 40, por lo tanto la alternativa correcta es <strong>B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

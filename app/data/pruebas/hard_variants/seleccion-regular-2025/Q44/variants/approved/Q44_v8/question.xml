@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q44_v8" title="Q44_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q44_v8" title="Q44_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -9,80 +9,80 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       Se sabe que el promedio de cuatro pruebas que rinde un estudiante, de las cuales una nota aún es desconocida y se representa por x, puede escribirse mediante la siguiente expresión:
-      <m:math>
-        <m:mrow>
-          <m:mfrac>
-            <m:mrow>
-              <m:mn>18</m:mn>
-              <m:mo>+</m:mo>
-              <m:mi>x</m:mi>
-            </m:mrow>
-            <m:mn>4</m:mn>
-          </m:mfrac>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mfrac>
+            <mrow>
+              <mn>18</mn>
+              <mo>+</mo>
+              <mi>x</mi>
+            </mrow>
+            <mn>4</mn>
+          </mfrac>
+        </mrow>
+      </math>.
       Las otras tres notas ya rendidas corresponden exactamente a uno de los siguientes conjuntos de notas.
       
       ¿A cuál de ellos podrían corresponder esas tres notas ya rendidas?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mo>{</m:mo>
-            <m:mn>5</m:mn>
-            <m:mo>,</m:mo>
-            <m:mn>6</m:mn>
-            <m:mo>,</m:mo>
-            <m:mn>7</m:mn>
-            <m:mo>}</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>{</mo>
+            <mn>5</mn>
+            <mo>,</mo>
+            <mn>6</mn>
+            <mo>,</mo>
+            <mn>7</mn>
+            <mo>}</mo>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Las tres notas conocidas deben sumar 18, porque el promedio está escrito como (18 + x) / 4. En esta opción, 5 + 6 + 7 = 18, por lo tanto este conjunto sí puede corresponder a las tres notas ya rendidas.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mo>{</m:mo>
-            <m:mn>5</m:mn>
-            <m:mo>,</m:mo>
-            <m:mn>6</m:mn>
-            <m:mo>,</m:mo>
-            <m:mn>4</m:mn>
-            <m:mo>}</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>{</mo>
+            <mn>5</mn>
+            <mo>,</mo>
+            <mn>6</mn>
+            <mo>,</mo>
+            <mn>4</mn>
+            <mo>}</mo>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Las tres notas conocidas deben sumar 18. En esta opción, 5 + 6 + 4 = 15, y 15 ≠ 18. Por eso este conjunto no puede corresponder a las tres notas ya rendidas.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mo>{</m:mo>
-            <m:mn>4</m:mn>
-            <m:mo>,</m:mo>
-            <m:mn>4</m:mn>
-            <m:mo>,</m:mo>
-            <m:mn>4</m:mn>
-            <m:mo>}</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>{</mo>
+            <mn>4</mn>
+            <mo>,</mo>
+            <mn>4</mn>
+            <mo>,</mo>
+            <mn>4</mn>
+            <mo>}</mo>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Las tres notas conocidas deben sumar 18. En esta opción, 4 + 4 + 4 = 12, y 12 ≠ 18. Por eso este conjunto no puede corresponder a las tres notas ya rendidas.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mo>{</m:mo>
-            <m:mn>6</m:mn>
-            <m:mo>,</m:mo>
-            <m:mn>6</m:mn>
-            <m:mo>,</m:mo>
-            <m:mn>4</m:mn>
-            <m:mo>}</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>{</mo>
+            <mn>6</mn>
+            <mo>,</mo>
+            <mn>6</mn>
+            <mo>,</mo>
+            <mn>4</mn>
+            <mo>}</mo>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Las tres notas conocidas deben sumar 18. En esta opción, 6 + 6 + 4 = 16, y 16 ≠ 18. Por eso este conjunto no puede corresponder a las tres notas ya rendidas.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -94,18 +94,18 @@
             <p><strong>Paso 1: Interpretar la expresión del promedio</strong></p>
             <p>El promedio de cuatro pruebas está escrito como:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>18</m:mn>
-                      <m:mo>+</m:mo>
-                      <m:mi>x</m:mi>
-                    </m:mrow>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mrow>
+                      <mn>18</mn>
+                      <mo>+</mo>
+                      <mi>x</mi>
+                    </mrow>
+                    <mn>4</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>En un promedio, el numerador representa la suma de las cuatro notas. Entonces, la suma total es 18 + x.</p>
           </li>
@@ -118,62 +118,62 @@
             <p><strong>Paso 3: Revisar cada alternativa</strong></p>
             <p><em>Opción A:</em></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>7</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>18</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn>
+                  <mo>+</mo>
+                  <mn>6</mn>
+                  <mo>+</mo>
+                  <mn>7</mn>
+                  <mo>=</mo>
+                  <mn>18</mn>
+                </mrow>
+              </math>
             </p>
             <p>Esta opción sí cumple.</p>
             <p><em>Opción B:</em></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>15</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn>
+                  <mo>+</mo>
+                  <mn>6</mn>
+                  <mo>+</mo>
+                  <mn>4</mn>
+                  <mo>=</mo>
+                  <mn>15</mn>
+                </mrow>
+              </math>
             </p>
             <p>No cumple, porque 15 es distinto de 18.</p>
             <p><em>Opción C:</em></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>4</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>12</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4</mn>
+                  <mo>+</mo>
+                  <mn>4</mn>
+                  <mo>+</mo>
+                  <mn>4</mn>
+                  <mo>=</mo>
+                  <mn>12</mn>
+                </mrow>
+              </math>
             </p>
             <p>No cumple, porque 12 es distinto de 18.</p>
             <p><em>Opción D:</em></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>6</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>16</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>6</mn>
+                  <mo>+</mo>
+                  <mn>6</mn>
+                  <mo>+</mo>
+                  <mn>4</mn>
+                  <mo>=</mo>
+                  <mn>16</mn>
+                </mrow>
+              </math>
             </p>
             <p>No cumple, porque 16 es distinto de 18.</p>
           </li>
@@ -181,17 +181,17 @@
             <p><strong>Paso 4: Concluir</strong></p>
             <p>El único conjunto de tres notas que suma 18 es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>{</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mo>,</m:mo>
-                  <m:mn>7</m:mn>
-                  <m:mo>}</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>{</mo>
+                  <mn>5</mn>
+                  <mo>,</mo>
+                  <mn>6</mn>
+                  <mo>,</mo>
+                  <mn>7</mn>
+                  <mo>}</mo>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, la alternativa correcta es <strong>A</strong>.</p>
           </li>

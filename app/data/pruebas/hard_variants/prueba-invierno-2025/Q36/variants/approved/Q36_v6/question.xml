@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q36_v6" title="Q36_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q36_v6" title="Q36_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -10,24 +10,24 @@
   <qti-item-body>
     <p>En una función de cine se vendieron entradas de adulto (a) y de niño (n). Se sabe que el número de entradas de cada tipo cumple el siguiente sistema de ecuaciones:</p>
     <div>
-      <m:math>
-        <m:mtable>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mn>2</m:mn><m:mi>a</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>8</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mn>4</m:mn><m:mi>a</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>22</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-        </m:mtable>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mtable>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mn>2</mn><mi>a</mi><mo>+</mo><mi>n</mi><mo>=</mo><mn>8</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mn>4</mn><mi>a</mi><mo>+</mo><mn>3</mn><mi>n</mi><mo>=</mo><mn>22</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+        </mtable>
+      </math>
     </div>
     <p>¿Cuántas entradas de adulto y cuántas de niño se vendieron en esa función? Elige la alternativa que indica correctamente el par (a, n).</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -46,133 +46,133 @@
           <li>
             <p><strong>Paso 1: Escribir el sistema</strong></p>
             <p>El problema entrega el siguiente sistema:</p>
-            <m:math>
-              <m:mtable>
-                <m:mtr>
-                  <m:mtd>
-                    <m:mrow>
-                      <m:mn>2</m:mn><m:mi>a</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>8</m:mn>
-                    </m:mrow>
-                  </m:mtd>
-                </m:mtr>
-                <m:mtr>
-                  <m:mtd>
-                    <m:mrow>
-                      <m:mn>4</m:mn><m:mi>a</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>22</m:mn>
-                    </m:mrow>
-                  </m:mtd>
-                </m:mtr>
-              </m:mtable>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mtable>
+                <mtr>
+                  <mtd>
+                    <mrow>
+                      <mn>2</mn><mi>a</mi><mo>+</mo><mi>n</mi><mo>=</mo><mn>8</mn>
+                    </mrow>
+                  </mtd>
+                </mtr>
+                <mtr>
+                  <mtd>
+                    <mrow>
+                      <mn>4</mn><mi>a</mi><mo>+</mo><mn>3</mn><mi>n</mi><mo>=</mo><mn>22</mn>
+                    </mrow>
+                  </mtd>
+                </mtr>
+              </mtable>
+            </math>
           </li>
           <li>
             <p><strong>Paso 2: Despejar una variable de la primera ecuación</strong></p>
             <p>De</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>2</m:mn><m:mi>a</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>8</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>2</mn><mi>a</mi><mo>+</mo><mi>n</mi><mo>=</mo><mn>8</mn>
+              </mrow>
+            </math>
             <p>despejamos <strong>n</strong>:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>n</m:mi><m:mo>=</m:mo><m:mn>8</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mi>a</m:mi>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>n</mi><mo>=</mo><mn>8</mn><mo>−</mo><mn>2</mn><mi>a</mi>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 3: Sustituir en la segunda ecuación</strong></p>
             <p>Reemplazamos</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>n</m:mi><m:mo>=</m:mo><m:mn>8</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mi>a</m:mi>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>n</mi><mo>=</mo><mn>8</mn><mo>−</mo><mn>2</mn><mi>a</mi>
+              </mrow>
+            </math>
             <p>en</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>4</m:mn><m:mi>a</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>22</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>4</mn><mi>a</mi><mo>+</mo><mn>3</mn><mi>n</mi><mo>=</mo><mn>22</mn>
+              </mrow>
+            </math>
             <p>y queda:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>4</m:mn><m:mi>a</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mrow><m:mo>(</m:mo><m:mn>8</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mi>a</m:mi><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>22</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>4</mn><mi>a</mi><mo>+</mo><mn>3</mn><mrow><mo>(</mo><mn>8</mn><mo>−</mo><mn>2</mn><mi>a</mi><mo>)</mo></mrow><mo>=</mo><mn>22</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 4: Resolver la ecuación resultante</strong></p>
             <p>Distribuimos el 3:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>4</m:mn><m:mi>a</m:mi><m:mo>+</m:mo><m:mn>24</m:mn><m:mo>−</m:mo><m:mn>6</m:mn><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>22</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>4</mn><mi>a</mi><mo>+</mo><mn>24</mn><mo>−</mo><mn>6</mn><mi>a</mi><mo>=</mo><mn>22</mn>
+              </mrow>
+            </math>
             <p>Reducimos términos semejantes:</p>
-            <m:math>
-              <m:mrow>
-                <m:mo>−</m:mo><m:mn>2</m:mn><m:mi>a</m:mi><m:mo>+</m:mo><m:mn>24</m:mn><m:mo>=</m:mo><m:mn>22</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mo>−</mo><mn>2</mn><mi>a</mi><mo>+</mo><mn>24</mn><mo>=</mo><mn>22</mn>
+              </mrow>
+            </math>
             <p>Restamos 24 en ambos lados:</p>
-            <m:math>
-              <m:mrow>
-                <m:mo>−</m:mo><m:mn>2</m:mn><m:mi>a</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>2</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mo>−</mo><mn>2</mn><mi>a</mi><mo>=</mo><mo>−</mo><mn>2</mn>
+              </mrow>
+            </math>
             <p>Dividimos por −2:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>a</m:mi><m:mo>=</m:mo><m:mn>1</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>a</mi><mo>=</mo><mn>1</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 5: Encontrar el valor de n</strong></p>
             <p>Sustituimos</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>a</m:mi><m:mo>=</m:mo><m:mn>1</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>a</mi><mo>=</mo><mn>1</mn>
+              </mrow>
+            </math>
             <p>en</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>n</m:mi><m:mo>=</m:mo><m:mn>8</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mi>a</m:mi>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>n</mi><mo>=</mo><mn>8</mn><mo>−</mo><mn>2</mn><mi>a</mi>
+              </mrow>
+            </math>
             <p>y obtenemos:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>n</m:mi><m:mo>=</m:mo><m:mn>8</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>8</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>6</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>n</mi><mo>=</mo><mn>8</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>1</mn><mo>=</mo><mn>8</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>6</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 6: Verificar la solución</strong></p>
             <p>Primera ecuación:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>2</m:mn><m:mo>·</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>8</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>2</mn><mo>·</mo><mn>1</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>2</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>8</mn>
+              </mrow>
+            </math>
             <p>Segunda ecuación:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>4</m:mn><m:mo>·</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>4</m:mn><m:mo>+</m:mo><m:mn>18</m:mn><m:mo>=</m:mo><m:mn>22</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>4</mn><mo>·</mo><mn>1</mn><mo>+</mo><mn>3</mn><mo>·</mo><mn>6</mn><mo>=</mo><mn>4</mn><mo>+</mo><mn>18</mn><mo>=</mo><mn>22</mn>
+              </mrow>
+            </math>
             <p>Se cumplen las dos ecuaciones.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
             <p>La solución del sistema es</p>
-            <m:math>
-              <m:mrow>
-                <m:mo>(</m:mo><m:mi>a</m:mi><m:mo>,</m:mo><m:mi>n</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>6</m:mn><m:mo>)</m:mo>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mo>(</mo><mi>a</mi><mo>,</mo><mi>n</mi><mo>)</mo><mo>=</mo><mo>(</mo><mn>1</mn><mo>,</mo><mn>6</mn><mo>)</mo>
+              </mrow>
+            </math>
             <p>Por lo tanto, la alternativa correcta es <strong>ChoiceB</strong>.</p>
           </li>
         </ol>

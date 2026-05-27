@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q2_v4" title="Q2_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q2_v4" title="Q2_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -15,52 +15,52 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mn>-3</m:mn>
-            <m:mo>+</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>-6</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta suma da el mismo resultado final, pero no representa el procedimiento mostrado. En la recta se parte en <m:math><m:mrow><m:mn>-6</m:mn></m:mrow></m:math> y luego se avanza <m:math><m:mrow><m:mn>3</m:mn></m:mrow></m:math> unidades hacia la izquierda, es decir, se suma <m:math><m:mrow><m:mn>-3</m:mn></m:mrow></m:math>. Por eso la expresión que modela el procedimiento es comenzar con <m:math><m:mrow><m:mn>-6</m:mn></m:mrow></m:math> y después sumar <m:math><m:mrow><m:mo>(</m:mo><m:mn>-3</m:mn><m:mo>)</m:mo></m:mrow></m:math>, no al revés.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>-3</mn>
+            <mo>+</mo>
+            <mo>(</mo>
+            <mn>-6</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta suma da el mismo resultado final, pero no representa el procedimiento mostrado. En la recta se parte en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-6</mn></mrow></math> y luego se avanza <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn></mrow></math> unidades hacia la izquierda, es decir, se suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-3</mn></mrow></math>. Por eso la expresión que modela el procedimiento es comenzar con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-6</mn></mrow></math> y después sumar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>-3</mn><mo>)</mo></mrow></math>, no al revés.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mn>-6</m:mn>
-            <m:mo>+</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>-3</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La recta muestra que se comienza en <m:math><m:mrow><m:mn>-6</m:mn></m:mrow></m:math> y luego se avanza <m:math><m:mrow><m:mn>3</m:mn></m:mrow></m:math> unidades hacia la izquierda, lo que corresponde a sumar <m:math><m:mrow><m:mn>-3</m:mn></m:mrow></m:math>. Así, la expresión es <m:math><m:mrow><m:mn>-6</m:mn><m:mo>+</m:mo><m:mo>(</m:mo><m:mn>-3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>-9</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>-6</mn>
+            <mo>+</mo>
+            <mo>(</mo>
+            <mn>-3</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La recta muestra que se comienza en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-6</mn></mrow></math> y luego se avanza <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn></mrow></math> unidades hacia la izquierda, lo que corresponde a sumar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-3</mn></mrow></math>. Así, la expresión es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-6</mn><mo>+</mo><mo>(</mo><mn>-3</mn><mo>)</mo><mo>=</mo><mn>-9</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>-6</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>3</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Sumar <m:math><m:mrow><m:mn>3</m:mn></m:mrow></m:math> significa desplazarse <m:math><m:mrow><m:mn>3</m:mn></m:mrow></m:math> unidades hacia la derecha. Entonces <m:math><m:mrow><m:mn>-6</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>-3</m:mn></m:mrow></m:math>, pero la recta muestra un desplazamiento hacia la izquierda desde <m:math><m:mrow><m:mn>-6</m:mn></m:mrow></m:math> hasta <m:math><m:mrow><m:mn>-9</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>-6</mn>
+            <mo>+</mo>
+            <mn>3</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Sumar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn></mrow></math> significa desplazarse <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn></mrow></math> unidades hacia la derecha. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-6</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>-3</mn></mrow></math>, pero la recta muestra un desplazamiento hacia la izquierda desde <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-6</mn></mrow></math> hasta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-9</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>3</m:mn>
-            <m:mo>+</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>-6</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión equivale a <m:math><m:mrow><m:mn>3</m:mn><m:mo>+</m:mo><m:mo>(</m:mo><m:mn>-6</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>-3</m:mn></m:mrow></m:math>, no a <m:math><m:mrow><m:mn>-9</m:mn></m:mrow></m:math>. Además, el procedimiento mostrado comienza en <m:math><m:mrow><m:mn>-6</m:mn></m:mrow></m:math>, no en <m:math><m:mrow><m:mn>3</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>3</mn>
+            <mo>+</mo>
+            <mo>(</mo>
+            <mn>-6</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión equivale a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>+</mo><mo>(</mo><mn>-6</mn><mo>)</mo><mo>=</mo><mn>-3</mn></mrow></math>, no a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-9</mn></mrow></math>. Además, el procedimiento mostrado comienza en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-6</mn></mrow></math>, no en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -69,26 +69,26 @@
         <ol>
           <li>
             <p><strong>Identificar el número inicial</strong></p>
-            <p>En la recta numérica, el punto de partida es <m:math><m:mrow><m:mn>-6</m:mn></m:mrow></m:math>.</p>
+            <p>En la recta numérica, el punto de partida es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-6</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Identificar el desplazamiento</strong></p>
-            <p>La flecha va <m:math><m:mrow><m:mn>3</m:mn></m:mrow></m:math> unidades hacia la izquierda. En una recta numérica, desplazarse hacia la izquierda corresponde a sumar un número negativo.</p>
-            <p>Entonces el desplazamiento se representa con <m:math><m:mrow><m:mn>-3</m:mn></m:mrow></m:math>.</p>
+            <p>La flecha va <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn></mrow></math> unidades hacia la izquierda. En una recta numérica, desplazarse hacia la izquierda corresponde a sumar un número negativo.</p>
+            <p>Entonces el desplazamiento se representa con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-3</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Escribir la suma que representa el procedimiento</strong></p>
-            <p>Como se parte en <m:math><m:mrow><m:mn>-6</m:mn></m:mrow></m:math> y luego se suma <m:math><m:mrow><m:mn>-3</m:mn></m:mrow></m:math>, la expresión es:</p>
-            <p><m:math><m:mrow><m:mn>-6</m:mn><m:mo>+</m:mo><m:mo>(</m:mo><m:mn>-3</m:mn><m:mo>)</m:mo></m:mrow></m:math></p>
+            <p>Como se parte en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-6</mn></mrow></math> y luego se suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-3</mn></mrow></math>, la expresión es:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-6</mn><mo>+</mo><mo>(</mo><mn>-3</mn><mo>)</mo></mrow></math></p>
           </li>
           <li>
             <p><strong>Verificar el resultado</strong></p>
-            <p><m:math><m:mrow><m:mn>-6</m:mn><m:mo>+</m:mo><m:mo>(</m:mo><m:mn>-3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>-9</m:mn></m:mrow></m:math></p>
-            <p>Eso coincide con avanzar <m:math><m:mrow><m:mn>3</m:mn></m:mrow></m:math> unidades hacia la izquierda desde <m:math><m:mrow><m:mn>-6</m:mn></m:mrow></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-6</mn><mo>+</mo><mo>(</mo><mn>-3</mn><mo>)</mo><mo>=</mo><mn>-9</mn></mrow></math></p>
+            <p>Eso coincide con avanzar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn></mrow></math> unidades hacia la izquierda desde <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-6</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La expresión correcta es <m:math><m:mrow><m:mn>-6</m:mn><m:mo>+</m:mo><m:mo>(</m:mo><m:mn>-3</m:mn><m:mo>)</m:mo></m:mrow></m:math>, que corresponde a la alternativa B.</p>
+            <p>La expresión correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-6</mn><mo>+</mo><mo>(</mo><mn>-3</mn><mo>)</mo></mrow></math>, que corresponde a la alternativa B.</p>
           </li>
         </ol>
       </qti-content-body>

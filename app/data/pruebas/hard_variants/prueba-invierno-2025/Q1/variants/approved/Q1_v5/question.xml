@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q1_v5" title="Q1_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q1_v5" title="Q1_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -11,37 +11,37 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mn>39</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>39</mn>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al seguir la secuencia se obtiene: −3 − 5 = −8, luego ANS × −6 = (−8) × (−6) = 48, y finalmente 9 − ANS = 9 − 48 = −39. Por eso 39 no corresponde al último resultado.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mo>-</m:mo><m:mn>39</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>-</mo><mn>39</mn>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La secuencia da: −3 − 5 = −8, después (−8) × (−6) = 48, y por último 9 − 48 = −39. Entonces el último resultado es −39.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>17</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>17</mn>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El historial se calcula así: −3 − 5 = −8, luego (−8) × (−6) = 48, y después 9 − 48 = −39. Como el último resultado es −39, 17 no satisface el problema.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>57</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>57</mn>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si se respeta la secuencia de la calculadora, primero −3 − 5 = −8, luego (−8) × (−6) = 48, y finalmente 9 − 48 = −39. Por lo tanto, 57 no es el último resultado.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -52,47 +52,47 @@
           <li>
             <p><strong>Primer cálculo del historial</strong></p>
             <p>La operación mostrada es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mo>-</m:mo><m:mn>3</m:mn>
-                <m:mo>-</m:mo>
-                <m:mn>5</m:mn>
-                <m:mo>=</m:mo>
-                <m:mo>-</m:mo><m:mn>8</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mo>-</mo><mn>3</mn>
+                <mo>-</mo>
+                <mn>5</mn>
+                <mo>=</mo>
+                <mo>-</mo><mn>8</mn>
+              </mrow>
+            </math>
             <p>Entonces, después de esta igualdad, ANS vale −8.</p>
           </li>
           <li>
             <p><strong>Segundo cálculo usando ANS</strong></p>
             <p>La calculadora muestra ANS × −6, así que se reemplaza ANS por −8:</p>
-            <m:math>
-              <m:mrow>
-                <m:mo>(</m:mo>
-                <m:mo>-</m:mo><m:mn>8</m:mn>
-                <m:mo>)</m:mo>
-                <m:mo>×</m:mo>
-                <m:mo>(</m:mo>
-                <m:mo>-</m:mo><m:mn>6</m:mn>
-                <m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mn>48</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mo>(</mo>
+                <mo>-</mo><mn>8</mn>
+                <mo>)</mo>
+                <mo>×</mo>
+                <mo>(</mo>
+                <mo>-</mo><mn>6</mn>
+                <mo>)</mo>
+                <mo>=</mo>
+                <mn>48</mn>
+              </mrow>
+            </math>
             <p>Ahora ANS vale 48.</p>
           </li>
           <li>
             <p><strong>Tercer cálculo usando el nuevo ANS</strong></p>
             <p>La última operación es 9 − ANS, por lo tanto:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>9</m:mn>
-                <m:mo>-</m:mo>
-                <m:mn>48</m:mn>
-                <m:mo>=</m:mo>
-                <m:mo>-</m:mo><m:mn>39</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>9</mn>
+                <mo>-</mo>
+                <mn>48</mn>
+                <mo>=</mo>
+                <mo>-</mo><mn>39</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

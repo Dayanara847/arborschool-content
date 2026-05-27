@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q6_v10" title="Q6 Variante 10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q6_v10" title="Q6 Variante 10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -12,27 +12,27 @@
     <p>Por cada grado que la temperatura diaria está por debajo de la referencia, se resta 1 punto al marcador del día (se agrega −1 punto por cada uno de esos grados).</p>
     <p>El puntaje total obtenido en los tres días se representa con la siguiente expresión:</p>
     <p>
-      <m:math>
-        <m:mrow>
-          <m:mo>(</m:mo>
-          <m:mn>2</m:mn><m:mo>⋅</m:mo><m:mn>1</m:mn>
-          <m:mo>+</m:mo>
-          <m:mn>4</m:mn><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-          <m:mo>)</m:mo>
-          <m:mo>+</m:mo>
-          <m:mo>(</m:mo>
-          <m:mn>3</m:mn><m:mo>⋅</m:mo><m:mn>1</m:mn>
-          <m:mo>+</m:mo>
-          <m:mn>3</m:mn><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-          <m:mo>)</m:mo>
-          <m:mo>+</m:mo>
-          <m:mo>(</m:mo>
-          <m:mn>5</m:mn><m:mo>⋅</m:mo><m:mn>1</m:mn>
-          <m:mo>+</m:mo>
-          <m:mn>1</m:mn><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-          <m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo>
+          <mn>2</mn><mo>⋅</mo><mn>1</mn>
+          <mo>+</mo>
+          <mn>4</mn><mo>⋅</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo>
+          <mo>)</mo>
+          <mo>+</mo>
+          <mo>(</mo>
+          <mn>3</mn><mo>⋅</mo><mn>1</mn>
+          <mo>+</mo>
+          <mn>3</mn><mo>⋅</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo>
+          <mo>)</mo>
+          <mo>+</mo>
+          <mo>(</mo>
+          <mn>5</mn><mo>⋅</mo><mn>1</mn>
+          <mo>+</mo>
+          <mn>1</mn><mo>⋅</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo>
+          <mo>)</mo>
+        </mrow>
+      </math>
     </p>
     <p>¿Cuál de las siguientes descripciones del comportamiento de la temperatura en los tres días es coherente con esta expresión?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -64,107 +64,107 @@
             <p><strong>Paso 1: Reconocer qué significa cada término</strong></p>
             <p>Cada término del tipo</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>a</m:mn><m:mo>⋅</m:mo><m:mn>1</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>b</m:mn><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>a</mn><mo>⋅</mo><mn>1</mn>
+                  <mo>+</mo>
+                  <mn>b</mn><mo>⋅</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>representa un día con <strong>a grados sobre</strong> la referencia y <strong>b grados bajo</strong> la referencia.</p>
           </li>
           <li>
             <p><strong>Paso 2: Leer el primer paréntesis</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mn>2</m:mn><m:mo>⋅</m:mo><m:mn>1</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>4</m:mn><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo>
+                  <mn>2</mn><mo>⋅</mo><mn>1</mn>
+                  <mo>+</mo>
+                  <mn>4</mn><mo>⋅</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo>
+                  <mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>Esto corresponde al <strong>día 1</strong>: 2 grados sobre la referencia y 4 grados bajo la referencia.</p>
             <p>Su puntaje es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mo>⋅</m:mo><m:mn>1</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>4</m:mn><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mo>(</m:mo><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mo>−</m:mo><m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mo>⋅</mo><mn>1</mn>
+                  <mo>+</mo>
+                  <mn>4</mn><mo>⋅</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo>
+                  <mo>=</mo>
+                  <mn>2</mn>
+                  <mo>+</mo>
+                  <mo>(</mo><mo>−</mo><mn>4</mn><mo>)</mo>
+                  <mo>=</mo>
+                  <mo>−</mo><mn>2</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Leer el segundo paréntesis</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mn>3</m:mn><m:mo>⋅</m:mo><m:mn>1</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>3</m:mn><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo>
+                  <mn>3</mn><mo>⋅</mo><mn>1</mn>
+                  <mo>+</mo>
+                  <mn>3</mn><mo>⋅</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo>
+                  <mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>Esto corresponde al <strong>día 2</strong>: 3 grados sobre la referencia y 3 grados bajo la referencia.</p>
             <p>Su puntaje es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mo>⋅</m:mo><m:mn>1</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>3</m:mn><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mo>(</m:mo><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>0</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mo>⋅</mo><mn>1</mn>
+                  <mo>+</mo>
+                  <mn>3</mn><mo>⋅</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                  <mo>+</mo>
+                  <mo>(</mo><mo>−</mo><mn>3</mn><mo>)</mo>
+                  <mo>=</mo>
+                  <mn>0</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Leer el tercer paréntesis</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mn>5</m:mn><m:mo>⋅</m:mo><m:mn>1</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>1</m:mn><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo>
+                  <mn>5</mn><mo>⋅</mo><mn>1</mn>
+                  <mo>+</mo>
+                  <mn>1</mn><mo>⋅</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo>
+                  <mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>Esto corresponde al <strong>día 3</strong>: 5 grados sobre la referencia y 1 grado bajo la referencia.</p>
             <p>Su puntaje es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn><m:mo>⋅</m:mo><m:mn>1</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>1</m:mn><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mo>(</m:mo><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>4</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn><mo>⋅</mo><mn>1</mn>
+                  <mo>+</mo>
+                  <mn>1</mn><mo>⋅</mo><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo>
+                  <mo>=</mo>
+                  <mn>5</mn>
+                  <mo>+</mo>
+                  <mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo>
+                  <mo>=</mo>
+                  <mn>4</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q50_v15" title="Q50_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q50_v15" title="Q50_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -10,23 +10,23 @@
     <p>En el plano cartesiano de la figura adjunta se muestran tres flechas que parten del origen O(0,0):</p>
     <p>
       La flecha A termina en el punto 
-      <m:math>
-        <m:mfenced>
-          <m:mn>2</m:mn><m:mo>,</m:mo><m:mn>2</m:mn>
-        </m:mfenced>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfenced>
+          <mn>2</mn><mo>,</mo><mn>2</mn>
+        </mfenced>
+      </math>,
       la flecha B termina en el punto 
-      <m:math>
-        <m:mfenced>
-          <m:mo>-</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>2</m:mn>
-        </m:mfenced>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfenced>
+          <mo>-</mo><mn>2</mn><mo>,</mo><mn>2</mn>
+        </mfenced>
+      </math>
       y la flecha C termina en el punto 
-      <m:math>
-        <m:mfenced>
-          <m:mo>-</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn>
-        </m:mfenced>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfenced>
+          <mo>-</mo><mn>2</mn><mo>,</mo><mo>-</mo><mn>2</mn>
+        </mfenced>
+      </math>.
       Se sabe que una misma reflexión respecto de una recta del plano transforma la flecha A en la flecha B, y que al aplicar de nuevo esa misma reflexión a la flecha B se obtiene la flecha C.
     </p>
     <p>
@@ -62,7 +62,7 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar los puntos de las flechas</strong></p>
-            <p>La flecha A termina en <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math>, la flecha B en <m:math><m:mrow><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math> y la flecha C en <m:math><m:mrow><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</p>
+            <p>La flecha A termina en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math>, la flecha B en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math> y la flecha C en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Recordar una propiedad clave de las reflexiones</strong></p>
@@ -71,15 +71,15 @@
           <li>
             <p><strong>Paso 3: Aplicar esa propiedad al enunciado</strong></p>
             <p>El problema dice que una misma reflexión transforma A en B. Entonces, al aplicar de nuevo esa misma reflexión a B, necesariamente se debe volver a A.</p>
-            <p>En símbolos: si <m:math><m:mrow><m:mi>R</m:mi><m:mo>(</m:mo><m:mi>A</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>B</m:mi></m:mrow></m:math>, entonces <m:math><m:mrow><m:mi>R</m:mi><m:mo>(</m:mo><m:mi>B</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>A</m:mi></m:mrow></m:math>.</p>
+            <p>En símbolos: si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>R</mi><mo>(</mo><mi>A</mi><mo>)</mo><mo>=</mo><mi>B</mi></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>R</mi><mo>(</mo><mi>B</mi><mo>)</mo><mo>=</mo><mi>A</mi></mrow></math>.</p>
             <p>Pero el enunciado afirma que al reflejar nuevamente B se obtiene C. Como A y C son distintos, aparece una contradicción.</p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar con las rectas propuestas</strong></p>
-            <p><em>Eje X:</em> <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>→</m:mo><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math>. No da B.</p>
-            <p><em>Eje Y:</em> <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>→</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Sí da B, pero luego <m:math><m:mrow><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>→</m:mo><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math>, que es A y no C.</p>
-            <p><em>Recta y = x:</em> <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>→</m:mo><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math>. No da B.</p>
-            <p><em>Recta y = −x:</em> <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>→</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Da C, no B.</p>
+            <p><em>Eje X:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo>)</mo><mo>→</mo><mo>(</mo><mn>2</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>. No da B.</p>
+            <p><em>Eje Y:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo>)</mo><mo>→</mo><mo>(</mo><mo>-</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math>. Sí da B, pero luego <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo>)</mo><mo>→</mo><mo>(</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math>, que es A y no C.</p>
+            <p><em>Recta y = x:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo>)</mo><mo>→</mo><mo>(</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math>. No da B.</p>
+            <p><em>Recta y = −x:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo>)</mo><mo>→</mo><mo>(</mo><mo>-</mo><mn>2</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>)</mo></mrow></math>. Da C, no B.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

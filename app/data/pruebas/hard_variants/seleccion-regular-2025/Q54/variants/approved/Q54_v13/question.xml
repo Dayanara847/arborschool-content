@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q54_v13" title="Q54_v13" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q54_v13" title="Q54_v13" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -17,40 +17,40 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>Si se elige a uno de estos estudiantes al azar, ¿cuál es la probabilidad de que NO prefiera ni Matemática ni Lenguaje?</qti-prompt>
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mfrac>
-            <m:mrow><m:mn>21</m:mn></m:mrow>
-            <m:mrow><m:mn>40</m:mn></m:mrow>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Los estudiantes que no prefieren ni Matemática ni Lenguaje son los que prefieren Historia, Ciencias o Educación Física: <m:math><m:mrow><m:mn>7</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>19</m:mn></m:mrow></m:math>. Por lo tanto, la probabilidad es <m:math><m:mfrac><m:mrow><m:mn>19</m:mn></m:mrow><m:mrow><m:mn>40</m:mn></m:mrow></m:mfrac></m:math>, no <m:math><m:mfrac><m:mrow><m:mn>21</m:mn></m:mrow><m:mrow><m:mn>40</m:mn></m:mrow></m:mfrac></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mrow><mn>21</mn></mrow>
+            <mrow><mn>40</mn></mrow>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Los estudiantes que no prefieren ni Matemática ni Lenguaje son los que prefieren Historia, Ciencias o Educación Física: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>19</mn></mrow></math>. Por lo tanto, la probabilidad es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>19</mn></mrow><mrow><mn>40</mn></mrow></mfrac></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>21</mn></mrow><mrow><mn>40</mn></mrow></mfrac></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mfrac>
-            <m:mrow><m:mn>19</m:mn></m:mrow>
-            <m:mrow><m:mn>40</m:mn></m:mrow>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Los estudiantes que no prefieren ni Matemática ni Lenguaje son los que prefieren Historia, Ciencias y Educación Física: <m:math><m:mrow><m:mn>7</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>19</m:mn></m:mrow></m:math>. Como el total es 40, la probabilidad pedida es <m:math><m:mfrac><m:mrow><m:mn>19</m:mn></m:mrow><m:mrow><m:mn>40</m:mn></m:mrow></m:mfrac></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mrow><mn>19</mn></mrow>
+            <mrow><mn>40</mn></mrow>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Los estudiantes que no prefieren ni Matemática ni Lenguaje son los que prefieren Historia, Ciencias y Educación Física: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>19</mn></mrow></math>. Como el total es 40, la probabilidad pedida es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>19</mn></mrow><mrow><mn>40</mn></mrow></mfrac></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mfrac>
-            <m:mrow><m:mn>7</m:mn></m:mrow>
-            <m:mrow><m:mn>10</m:mn></m:mrow>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La cantidad favorable es <m:math><m:mrow><m:mn>7</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>19</m:mn></m:mrow></m:math> y el total es 40, así que la probabilidad es <m:math><m:mfrac><m:mrow><m:mn>19</m:mn></m:mrow><m:mrow><m:mn>40</m:mn></m:mrow></m:mfrac></m:math>. Además, <m:math><m:mfrac><m:mrow><m:mn>7</m:mn></m:mrow><m:mrow><m:mn>10</m:mn></m:mrow></m:mfrac></m:math> es equivalente a <m:math><m:mfrac><m:mrow><m:mn>28</m:mn></m:mrow><m:mrow><m:mn>40</m:mn></m:mrow></m:mfrac></m:math>, y <m:math><m:mrow><m:mn>28</m:mn><m:mo>≠</m:mo><m:mn>19</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mrow><mn>7</mn></mrow>
+            <mrow><mn>10</mn></mrow>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La cantidad favorable es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>19</mn></mrow></math> y el total es 40, así que la probabilidad es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>19</mn></mrow><mrow><mn>40</mn></mrow></mfrac></math>. Además, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>7</mn></mrow><mrow><mn>10</mn></mrow></mfrac></math> es equivalente a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>28</mn></mrow><mrow><mn>40</mn></mrow></mfrac></math>, y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>28</mn><mo>≠</mo><mn>19</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mfrac>
-            <m:mrow><m:mn>3</m:mn></m:mrow>
-            <m:mrow><m:mn>10</m:mn></m:mrow>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Los casos favorables son 19, porque <m:math><m:mrow><m:mn>7</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>19</m:mn></m:mrow></m:math>. Entonces la probabilidad es <m:math><m:mfrac><m:mrow><m:mn>19</m:mn></m:mrow><m:mrow><m:mn>40</m:mn></m:mrow></m:mfrac></m:math>. En cambio, <m:math><m:mfrac><m:mrow><m:mn>3</m:mn></m:mrow><m:mrow><m:mn>10</m:mn></m:mrow></m:mfrac></m:math> es equivalente a <m:math><m:mfrac><m:mrow><m:mn>12</m:mn></m:mrow><m:mrow><m:mn>40</m:mn></m:mrow></m:mfrac></m:math>, y <m:math><m:mrow><m:mn>12</m:mn><m:mo>≠</m:mo><m:mn>19</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mrow><mn>3</mn></mrow>
+            <mrow><mn>10</mn></mrow>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Los casos favorables son 19, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>19</mn></mrow></math>. Entonces la probabilidad es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>19</mn></mrow><mrow><mn>40</mn></mrow></mfrac></math>. En cambio, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>10</mn></mrow></mfrac></math> es equivalente a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>12</mn></mrow><mrow><mn>40</mn></mrow></mfrac></math>, y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>≠</mo><mn>19</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -73,17 +73,17 @@
             <p>Educación Física: 7 estudiantes.</p>
             <p>La suma es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>7</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>7</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>19</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>7</mn>
+                  <mo>+</mo>
+                  <mn>5</mn>
+                  <mo>+</mo>
+                  <mn>7</mn>
+                  <mo>=</mo>
+                  <mn>19</mn>
+                </mrow>
+              </math>
             </p>
             <p>Hay 19 estudiantes que no prefieren ni Matemática ni Lenguaje.</p>
           </li>
@@ -91,17 +91,17 @@
             <p><strong>Paso 4: Calcular la probabilidad</strong></p>
             <p>La probabilidad es número de casos favorables dividido por el total de casos posibles:</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mrow><m:mn>19</m:mn></m:mrow>
-                  <m:mrow><m:mn>40</m:mn></m:mrow>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mrow><mn>19</mn></mrow>
+                  <mrow><mn>40</mn></mrow>
+                </mfrac>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La probabilidad de elegir al azar a un estudiante que no prefiera ni Matemática ni Lenguaje es <m:math><m:mfrac><m:mrow><m:mn>19</m:mn></m:mrow><m:mrow><m:mn>40</m:mn></m:mrow></m:mfrac></m:math>.</p>
+            <p>La probabilidad de elegir al azar a un estudiante que no prefiera ni Matemática ni Lenguaje es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>19</mn></mrow><mrow><mn>40</mn></mrow></mfrac></math>.</p>
             <p>La alternativa correcta es la <strong>B</strong>.</p>
           </li>
         </ol>

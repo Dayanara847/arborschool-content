@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q23_v9" title="Q23_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q23_v9" title="Q23_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -13,21 +13,21 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>En un estudio sobre cierto insecticida, se determinó que, después de cada semana de uso, la cantidad de insectos disminuye a 
-      <m:math>
-        <m:mfrac>
-          <m:mn>2</m:mn>
-          <m:mn>5</m:mn>
-        </m:mfrac>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mn>2</mn>
+          <mn>5</mn>
+        </mfrac>
+      </math>
       de la cantidad de insectos que había al comienzo de dicha semana.
     </p>
     <p>Un estudiante afirma: «Si cada semana la población de insectos se multiplica por 
-      <m:math>
-        <m:mfrac>
-          <m:mn>2</m:mn>
-          <m:mn>5</m:mn>
-        </m:mfrac>
-      </m:math>, entonces, al aplicar el insecticida durante más semanas, siempre habrá menos insectos que antes».
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mn>2</mn>
+          <mn>5</mn>
+        </mfrac>
+      </math>, entonces, al aplicar el insecticida durante más semanas, siempre habrá menos insectos que antes».
       
       A continuación, se presentan cuatro explicaciones posibles para justificar esa afirmación. ¿Cuál de ellas NO es válida?
     </p>
@@ -35,118 +35,118 @@
       
       <qti-simple-choice identifier="ChoiceA">
         Porque la fracción 
-        <m:math>
-          <m:mfrac>
-            <m:mn>2</m:mn>
-            <m:mn>5</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>2</mn>
+            <mn>5</mn>
+          </mfrac>
+        </math>
         cumple
-        <m:math>
-          <m:mrow>
-            <m:mn>0</m:mn>
-            <m:mo>&lt;</m:mo>
-            <m:mfrac>
-              <m:mn>2</m:mn>
-              <m:mn>5</m:mn>
-            </m:mfrac>
-            <m:mo>&lt;</m:mo>
-            <m:mn>1</m:mn>
-          </m:mrow>
-        </m:math>, y al multiplicar muchas veces por un número mayor que 0 y menor que 1, los resultados se hacen cada vez más pequeños; por eso, con más semanas la población de insectos disminuye.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí es válida. Se tiene <m:math><m:mrow><m:mn>0</m:mn><m:mo>&lt;</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>&lt;</m:mo><m:mn>1</m:mn></m:mrow></m:math>. Si una semana hay <m:math><m:mi>N</m:mi></m:math> insectos, a la semana siguiente hay <m:math><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mi>N</m:mi></m:mrow></m:math>, y como <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math> es menor que <m:math><m:mn>1</m:mn></m:math>, resulta <m:math><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mi>N</m:mi><m:mo>&lt;</m:mo><m:mi>N</m:mi></m:mrow></m:math> para <m:math><m:mrow><m:mi>N</m:mi><m:mo>&gt;</m:mo><m:mn>0</m:mn></m:mrow></m:math>. Por lo tanto, con más semanas la población disminuye.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>0</mn>
+            <mo>&lt;</mo>
+            <mfrac>
+              <mn>2</mn>
+              <mn>5</mn>
+            </mfrac>
+            <mo>&lt;</mo>
+            <mn>1</mn>
+          </mrow>
+        </math>, y al multiplicar muchas veces por un número mayor que 0 y menor que 1, los resultados se hacen cada vez más pequeños; por eso, con más semanas la población de insectos disminuye.
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí es válida. Se tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0</mn><mo>&lt;</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>&lt;</mo><mn>1</mn></mrow></math>. Si una semana hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>N</mi></math> insectos, a la semana siguiente hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac><mi>N</mi></mrow></math>, y como <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math> es menor que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>, resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac><mi>N</mi><mo>&lt;</mo><mi>N</mi></mrow></math> para <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>N</mi><mo>&gt;</mo><mn>0</mn></mrow></math>. Por lo tanto, con más semanas la población disminuye.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
         Después de una semana queda
-        <m:math>
-          <m:mfrac>
-            <m:mn>2</m:mn>
-            <m:mn>5</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>2</mn>
+            <mn>5</mn>
+          </mfrac>
+        </math>
         de la población inicial; después de dos semanas queda
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac>
-                <m:mn>2</m:mn>
-                <m:mn>5</m:mn>
-              </m:mfrac>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>;
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mfrac>
+                <mn>2</mn>
+                <mn>5</mn>
+              </mfrac>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+        </math>;
         después de tres semanas,
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac>
-                <m:mn>2</m:mn>
-                <m:mn>5</m:mn>
-              </m:mfrac>
-            </m:mrow>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>, y así sucesivamente. Como estas potencias son cada vez menores, en cada semana hay menos insectos que en la anterior.
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí es válida. Las cantidades sucesivas son <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math>, <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>2</m:mn></m:msup></m:math> y <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>3</m:mn></m:msup></m:math>. Al calcular, <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>2</m:mn></m:msup></m:math> = <m:math><m:mfrac><m:mn>4</m:mn><m:mn>25</m:mn></m:mfrac></m:math> y <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>3</m:mn></m:msup></m:math> = <m:math><m:mfrac><m:mn>8</m:mn><m:mn>125</m:mn></m:mfrac></m:math>. Como <m:math><m:mfrac><m:mn>4</m:mn><m:mn>25</m:mn></m:mfrac></m:math> = <m:math><m:mfrac><m:mn>20</m:mn><m:mn>125</m:mn></m:mfrac></m:math> y <m:math><m:mfrac><m:mn>20</m:mn><m:mn>125</m:mn></m:mfrac><m:mo>&gt;</m:mo><m:mfrac><m:mn>8</m:mn><m:mn>125</m:mn></m:mfrac></m:math>, las potencias van disminuyendo.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mfrac>
+                <mn>2</mn>
+                <mn>5</mn>
+              </mfrac>
+            </mrow>
+            <mn>3</mn>
+          </msup>
+        </math>, y así sucesivamente. Como estas potencias son cada vez menores, en cada semana hay menos insectos que en la anterior.
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí es válida. Las cantidades sucesivas son <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>2</mn></msup></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>3</mn></msup></math>. Al calcular, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>2</mn></msup></math> = <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>4</mn><mn>25</mn></mfrac></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>3</mn></msup></math> = <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>8</mn><mn>125</mn></mfrac></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>4</mn><mn>25</mn></mfrac></math> = <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>20</mn><mn>125</mn></mfrac></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>20</mn><mn>125</mn></mfrac><mo>&gt;</mo><mfrac><mn>8</mn><mn>125</mn></mfrac></math>, las potencias van disminuyendo.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         Porque al aumentar el exponente las potencias se vuelven cada vez más grandes: por ejemplo,
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac>
-                <m:mn>2</m:mn>
-                <m:mn>5</m:mn>
-              </m:mfrac>
-            </m:mrow>
-            <m:mn>4</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mfrac>
+                <mn>2</mn>
+                <mn>5</mn>
+              </mfrac>
+            </mrow>
+            <mn>4</mn>
+          </msup>
+        </math>
         es mayor que
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac>
-                <m:mn>2</m:mn>
-                <m:mn>5</m:mn>
-              </m:mfrac>
-            </m:mrow>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>, y este es mayor que
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac>
-                <m:mn>2</m:mn>
-                <m:mn>5</m:mn>
-              </m:mfrac>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mfrac>
+                <mn>2</mn>
+                <mn>5</mn>
+              </mfrac>
+            </mrow>
+            <mn>3</mn>
+          </msup>
+        </math>, y este es mayor que
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mfrac>
+                <mn>2</mn>
+                <mn>5</mn>
+              </mfrac>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+        </math>.
         Como las potencias de
-        <m:math>
-          <m:mfrac>
-            <m:mn>2</m:mn>
-            <m:mn>5</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>2</mn>
+            <mn>5</mn>
+          </mfrac>
+        </math>
         crecen al aumentar el exponente, la población de insectos va disminuyendo.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Esta explicación NO es válida. Basta un contraejemplo concreto: <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>2</m:mn></m:msup></m:math> = <m:math><m:mfrac><m:mn>4</m:mn><m:mn>25</m:mn></m:mfrac></m:math> y <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>3</m:mn></m:msup></m:math> = <m:math><m:mfrac><m:mn>8</m:mn><m:mn>125</m:mn></m:mfrac></m:math>. Como <m:math><m:mfrac><m:mn>4</m:mn><m:mn>25</m:mn></m:mfrac></m:math> = <m:math><m:mfrac><m:mn>20</m:mn><m:mn>125</m:mn></m:mfrac></m:math> y <m:math><m:mfrac><m:mn>20</m:mn><m:mn>125</m:mn></m:mfrac><m:mo>&gt;</m:mo><m:mfrac><m:mn>8</m:mn><m:mn>125</m:mn></m:mfrac></m:math>, se cumple <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>2</m:mn></m:msup><m:mo>&gt;</m:mo><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>3</m:mn></m:msup></m:math>. Por lo tanto, para una base entre <m:math><m:mn>0</m:mn></m:math> y <m:math><m:mn>1</m:mn></m:math>, las potencias no crecen al aumentar el exponente; disminuyen.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Esta explicación NO es válida. Basta un contraejemplo concreto: <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>2</mn></msup></math> = <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>4</mn><mn>25</mn></mfrac></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>3</mn></msup></math> = <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>8</mn><mn>125</mn></mfrac></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>4</mn><mn>25</mn></mfrac></math> = <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>20</mn><mn>125</mn></mfrac></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>20</mn><mn>125</mn></mfrac><mo>&gt;</mo><mfrac><mn>8</mn><mn>125</mn></mfrac></math>, se cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>2</mn></msup><mo>&gt;</mo><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>3</mn></msup></math>. Por lo tanto, para una base entre <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>, las potencias no crecen al aumentar el exponente; disminuyen.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         Si en algún momento, al seguir multiplicando por
-        <m:math>
-          <m:mfrac>
-            <m:mn>2</m:mn>
-            <m:mn>5</m:mn>
-          </m:mfrac>
-        </m:math>, la población volviera a aumentar, eso significaría que se está multiplicando por un número mayor que 1. Como siempre se multiplica por una fracción menor que 1, no es posible que haya más insectos aplicando el insecticida durante más semanas.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí es válida. Si una semana hay <m:math><m:mi>N</m:mi></m:math> insectos con <m:math><m:mrow><m:mi>N</m:mi><m:mo>&gt;</m:mo><m:mn>0</m:mn></m:mrow></m:math>, la semana siguiente hay <m:math><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mi>N</m:mi></m:mrow></m:math>. Para que aumentara tendría que cumplirse <m:math><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mi>N</m:mi><m:mo>&gt;</m:mo><m:mi>N</m:mi></m:mrow></m:math>. Al dividir por <m:math><m:mi>N</m:mi></m:math>, que es positivo, quedaría <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>&gt;</m:mo><m:mn>1</m:mn></m:math>, lo cual es falso. Por eso no puede haber más insectos al aplicar el insecticida durante más semanas.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>2</mn>
+            <mn>5</mn>
+          </mfrac>
+        </math>, la población volviera a aumentar, eso significaría que se está multiplicando por un número mayor que 1. Como siempre se multiplica por una fracción menor que 1, no es posible que haya más insectos aplicando el insecticida durante más semanas.
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí es válida. Si una semana hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>N</mi></math> insectos con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>N</mi><mo>&gt;</mo><mn>0</mn></mrow></math>, la semana siguiente hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac><mi>N</mi></mrow></math>. Para que aumentara tendría que cumplirse <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac><mi>N</mi><mo>&gt;</mo><mi>N</mi></mrow></math>. Al dividir por <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>N</mi></math>, que es positivo, quedaría <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>&gt;</mo><mn>1</mn></math>, lo cual es falso. Por eso no puede haber más insectos al aplicar el insecticida durante más semanas.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -155,34 +155,34 @@
         <ol>
           <li>
             <p><strong>Paso 1: Interpretar la situación</strong></p>
-            <p>Cada semana queda <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math> de la cantidad que había al comienzo de esa semana. Como <m:math><m:mrow><m:mn>0</m:mn><m:mo>&lt;</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>&lt;</m:mo><m:mn>1</m:mn></m:mrow></m:math>, en cada semana la cantidad se multiplica por un número positivo menor que <m:math><m:mn>1</m:mn></m:math>, así que disminuye.</p>
+            <p>Cada semana queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math> de la cantidad que había al comienzo de esa semana. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0</mn><mo>&lt;</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>&lt;</mo><mn>1</mn></mrow></math>, en cada semana la cantidad se multiplica por un número positivo menor que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>, así que disminuye.</p>
           </li>
           <li>
             <p><strong>Paso 2: Escribir las primeras cantidades relativas a la inicial</strong></p>
-            <p>Si la población inicial es <m:math><m:mi>N</m:mi></m:math>, después de:</p>
-            <p>1 semana: <m:math><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mi>N</m:mi></m:mrow></m:math></p>
-            <p>2 semanas: <m:math><m:mrow><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>2</m:mn></m:msup><m:mi>N</m:mi></m:mrow></m:math></p>
-            <p>3 semanas: <m:math><m:mrow><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>3</m:mn></m:msup><m:mi>N</m:mi></m:mrow></m:math></p>
-            <p>Como la base <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math> está entre <m:math><m:mn>0</m:mn></m:math> y <m:math><m:mn>1</m:mn></m:math>, estas potencias van disminuyendo cuando el exponente aumenta.</p>
+            <p>Si la población inicial es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>N</mi></math>, después de:</p>
+            <p>1 semana: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac><mi>N</mi></mrow></math></p>
+            <p>2 semanas: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>2</mn></msup><mi>N</mi></mrow></math></p>
+            <p>3 semanas: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>3</mn></msup><mi>N</mi></mrow></math></p>
+            <p>Como la base <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math> está entre <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>, estas potencias van disminuyendo cuando el exponente aumenta.</p>
           </li>
           <li>
             <p><strong>Paso 3: Verificar cuáles explicaciones sí son válidas</strong></p>
-            <p>La opción A es válida porque usa correctamente que multiplicar por un número entre <m:math><m:mn>0</m:mn></m:math> y <m:math><m:mn>1</m:mn></m:math> hace disminuir una cantidad positiva.</p>
-            <p>La opción B es válida porque describe la sucesión <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math>, <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>2</m:mn></m:msup></m:math>, <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>3</m:mn></m:msup></m:math>, que efectivamente va bajando.</p>
-            <p>La opción D también es válida porque, si una cantidad positiva aumentara al multiplicarla por un mismo factor, ese factor tendría que ser mayor que <m:math><m:mn>1</m:mn></m:math>; aquí el factor es <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math>, que es menor que <m:math><m:mn>1</m:mn></m:math>.</p>
+            <p>La opción A es válida porque usa correctamente que multiplicar por un número entre <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> hace disminuir una cantidad positiva.</p>
+            <p>La opción B es válida porque describe la sucesión <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>2</mn></msup></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>3</mn></msup></math>, que efectivamente va bajando.</p>
+            <p>La opción D también es válida porque, si una cantidad positiva aumentara al multiplicarla por un mismo factor, ese factor tendría que ser mayor que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>; aquí el factor es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math>, que es menor que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Revisar la opción C con un contraejemplo concreto</strong></p>
-            <p>La opción C afirma que al aumentar el exponente, las potencias de <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math> se vuelven más grandes. Verifiquemos:</p>
-            <p><m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>2</m:mn></m:msup></m:math> = <m:math><m:mfrac><m:mn>4</m:mn><m:mn>25</m:mn></m:mfrac></m:math></p>
-            <p><m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>3</m:mn></m:msup></m:math> = <m:math><m:mfrac><m:mn>8</m:mn><m:mn>125</m:mn></m:mfrac></m:math></p>
-            <p><m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>4</m:mn></m:msup></m:math> = <m:math><m:mfrac><m:mn>16</m:mn><m:mn>625</m:mn></m:mfrac></m:math></p>
-            <p>Ahora comparamos: <m:math><m:mfrac><m:mn>4</m:mn><m:mn>25</m:mn></m:mfrac></m:math> = <m:math><m:mfrac><m:mn>20</m:mn><m:mn>125</m:mn></m:mfrac></m:math>, por lo tanto <m:math><m:mfrac><m:mn>4</m:mn><m:mn>25</m:mn></m:mfrac><m:mo>&gt;</m:mo><m:mfrac><m:mn>8</m:mn><m:mn>125</m:mn></m:mfrac></m:math>. Además, <m:math><m:mfrac><m:mn>8</m:mn><m:mn>125</m:mn></m:mfrac></m:math> = <m:math><m:mfrac><m:mn>40</m:mn><m:mn>625</m:mn></m:mfrac></m:math>, así que <m:math><m:mfrac><m:mn>8</m:mn><m:mn>125</m:mn></m:mfrac><m:mo>&gt;</m:mo><m:mfrac><m:mn>16</m:mn><m:mn>625</m:mn></m:mfrac></m:math>.</p>
-            <p>Entonces se cumple <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>2</m:mn></m:msup><m:mo>&gt;</m:mo><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>3</m:mn></m:msup><m:mo>&gt;</m:mo><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>4</m:mn></m:msup></m:math>, exactamente al revés de lo que afirma la opción C.</p>
+            <p>La opción C afirma que al aumentar el exponente, las potencias de <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math> se vuelven más grandes. Verifiquemos:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>2</mn></msup></math> = <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>4</mn><mn>25</mn></mfrac></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>3</mn></msup></math> = <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>8</mn><mn>125</mn></mfrac></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>4</mn></msup></math> = <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>16</mn><mn>625</mn></mfrac></math></p>
+            <p>Ahora comparamos: <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>4</mn><mn>25</mn></mfrac></math> = <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>20</mn><mn>125</mn></mfrac></math>, por lo tanto <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>4</mn><mn>25</mn></mfrac><mo>&gt;</mo><mfrac><mn>8</mn><mn>125</mn></mfrac></math>. Además, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>8</mn><mn>125</mn></mfrac></math> = <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>40</mn><mn>625</mn></mfrac></math>, así que <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>8</mn><mn>125</mn></mfrac><mo>&gt;</mo><mfrac><mn>16</mn><mn>625</mn></mfrac></math>.</p>
+            <p>Entonces se cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>2</mn></msup><mo>&gt;</mo><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>3</mn></msup><mo>&gt;</mo><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>4</mn></msup></math>, exactamente al revés de lo que afirma la opción C.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La explicación que <strong>NO</strong> es válida es la <strong>opción C</strong>, porque afirma incorrectamente que las potencias de <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math> aumentan al aumentar el exponente, cuando en realidad disminuyen.</p>
+            <p>La explicación que <strong>NO</strong> es válida es la <strong>opción C</strong>, porque afirma incorrectamente que las potencias de <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math> aumentan al aumentar el exponente, cuando en realidad disminuyen.</p>
           </li>
         </ol>
       </qti-content-body>

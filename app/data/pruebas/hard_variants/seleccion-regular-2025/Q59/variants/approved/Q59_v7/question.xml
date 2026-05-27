@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q59_v7" title="Q59_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q59_v7" title="Q59_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,30 +13,30 @@
       <qti-prompt>¿Cuál es el volumen de agua contenido en el estanque?</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mtext>88 m³</m:mtext>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El volumen del agua se calcula con ancho × largo × altura del agua: <m:math><m:mrow><m:mn>4</m:mn><m:mo>×</m:mo><m:mn>11</m:mn><m:mo>×</m:mo><m:mn>1,6</m:mn><m:mo>=</m:mo><m:mn>44</m:mn><m:mo>×</m:mo><m:mn>1,6</m:mn><m:mo>=</m:mo><m:mn>70,4</m:mn></m:mrow></m:math> m³. En cambio, <m:math><m:mrow><m:mn>88</m:mn><m:mo>=</m:mo><m:mn>4</m:mn><m:mo>×</m:mo><m:mn>11</m:mn><m:mo>×</m:mo><m:mn>2</m:mn></m:mrow></m:math> m³ corresponde al estanque lleno hasta 2 m, no al nivel de agua indicado de 1,6 m.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mtext>88 m³</mtext>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El volumen del agua se calcula con ancho × largo × altura del agua: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>×</mo><mn>11</mn><mo>×</mo><mn>1,6</mn><mo>=</mo><mn>44</mn><mo>×</mo><mn>1,6</mn><mo>=</mo><mn>70,4</mn></mrow></math> m³. En cambio, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>88</mn><mo>=</mo><mn>4</mn><mo>×</mo><mn>11</mn><mo>×</mo><mn>2</mn></mrow></math> m³ corresponde al estanque lleno hasta 2 m, no al nivel de agua indicado de 1,6 m.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mtext>70,4 m³</m:mtext>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El estanque tiene base rectangular de <m:math><m:mrow><m:mn>4</m:mn><m:mo>×</m:mo><m:mn>11</m:mn><m:mo>=</m:mo><m:mn>44</m:mn></m:mrow></m:math> m² y la altura del agua es <m:math><m:mn>1,6</m:mn></m:math> m. Entonces, el volumen es <m:math><m:mrow><m:mn>44</m:mn><m:mo>×</m:mo><m:mn>1,6</m:mn><m:mo>=</m:mo><m:mn>70,4</m:mn></m:mrow></m:math> m³.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mtext>70,4 m³</mtext>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El estanque tiene base rectangular de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>×</mo><mn>11</mn><mo>=</mo><mn>44</mn></mrow></math> m² y la altura del agua es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,6</mn></math> m. Entonces, el volumen es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>44</mn><mo>×</mo><mn>1,6</mn><mo>=</mo><mn>70,4</mn></mrow></math> m³.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mtext>17,6 m³</m:mtext>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El volumen del agua debe considerar las tres dimensiones del estanque: ancho, largo y altura del agua. El cálculo completo es <m:math><m:mrow><m:mn>4</m:mn><m:mo>×</m:mo><m:mn>11</m:mn><m:mo>×</m:mo><m:mn>1,6</m:mn><m:mo>=</m:mo><m:mn>70,4</m:mn></m:mrow></m:math> m³. Como <m:math><m:mn>17,6</m:mn></m:math> m³ es distinto de <m:math><m:mn>70,4</m:mn></m:math> m³, esa opción no satisface el problema.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mtext>17,6 m³</mtext>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El volumen del agua debe considerar las tres dimensiones del estanque: ancho, largo y altura del agua. El cálculo completo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>×</mo><mn>11</mn><mo>×</mo><mn>1,6</mn><mo>=</mo><mn>70,4</mn></mrow></math> m³. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>17,6</mn></math> m³ es distinto de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>70,4</mn></math> m³, esa opción no satisface el problema.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mtext>7,04 m³</m:mtext>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El volumen del agua es <m:math><m:mrow><m:mn>4</m:mn><m:mo>×</m:mo><m:mn>11</m:mn><m:mo>×</m:mo><m:mn>1,6</m:mn><m:mo>=</m:mo><m:mn>44</m:mn><m:mo>×</m:mo><m:mn>1,6</m:mn><m:mo>=</m:mo><m:mn>70,4</m:mn></m:mrow></m:math> m³. Por lo tanto, <m:math><m:mn>7,04</m:mn></m:math> m³ no es correcto, porque es 10 veces menor que el volumen obtenido al multiplicar las dimensiones dadas.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mtext>7,04 m³</mtext>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El volumen del agua es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>×</mo><mn>11</mn><mo>×</mo><mn>1,6</mn><mo>=</mo><mn>44</mn><mo>×</mo><mn>1,6</mn><mo>=</mo><mn>70,4</mn></mrow></math> m³. Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7,04</mn></math> m³ no es correcto, porque es 10 veces menor que el volumen obtenido al multiplicar las dimensiones dadas.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -54,30 +54,30 @@
             <p><strong>Calcular el área de la base</strong></p>
             <p>La base es un rectángulo de 4 m por 11 m.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>4</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>11</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>44</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4</mn>
+                  <mo>×</mo>
+                  <mn>11</mn>
+                  <mo>=</mo>
+                  <mn>44</mn>
+                </mrow>
+              </math>
               m²
             </p>
           </li>
           <li>
             <p><strong>Multiplicar por la altura del agua</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>44</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>1,6</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>70,4</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>44</mn>
+                  <mo>×</mo>
+                  <mn>1,6</mn>
+                  <mo>=</mo>
+                  <mn>70,4</mn>
+                </mrow>
+              </math>
               m³
             </p>
           </li>

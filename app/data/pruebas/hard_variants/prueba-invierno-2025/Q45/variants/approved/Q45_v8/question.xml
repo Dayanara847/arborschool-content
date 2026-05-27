@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q45_v8" title="Q45_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q45_v8" title="Q45_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,96 +14,96 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mn>3</m:mn><m:mi>x</m:mi>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn><m:mi>x</m:mi>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn><m:mi>x</m:mi>
-          </m:mrow>
-        </m:math> cm³
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esa expresión calcula el volumen de un solo prisma de dimensiones <m:math><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>,</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>,</m:mo><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow></m:math>, es decir <m:math><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>12</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup></m:mrow></m:math>. Pero el podio no ocupa completo ese prisma, porque la parte de arriba solo tiene ancho <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math>. El volumen total correcto es <m:math><m:mrow><m:mo>(</m:mo><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mi>x</m:mi></m:mrow><m:mo>)</m:mo><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>x</m:mi><m:mo>·</m:mo><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>10</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>3</mn><mi>x</mi>
+            <mo>·</mo>
+            <mn>2</mn><mi>x</mi>
+            <mo>·</mo>
+            <mn>2</mn><mi>x</mi>
+          </mrow>
+        </math> cm³
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esa expresión calcula el volumen de un solo prisma de dimensiones <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mi>x</mi><mo>,</mo><mn>2</mn><mi>x</mi><mo>,</mo><mn>2</mn><mi>x</mi></mrow></math>, es decir <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>12</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math>. Pero el podio no ocupa completo ese prisma, porque la parte de arriba solo tiene ancho <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math>. El volumen total correcto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mrow><mn>3</mn><mi>x</mi><mo>−</mo><mi>x</mi></mrow><mo>)</mo><mo>·</mo><mn>2</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>+</mo><mi>x</mi><mo>·</mo><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>10</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mrow>
-              <m:mo>(</m:mo>
-              <m:mrow>
-                <m:mn>3</m:mn><m:mi>x</m:mi>
-                <m:mo>−</m:mo>
-                <m:mi>x</m:mi>
-              </m:mrow>
-              <m:mo>)</m:mo>
-              <m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi>
-              <m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi>
-              <m:mo>+</m:mo>
-              <m:mi>x</m:mi>
-              <m:mo>·</m:mo>
-              <m:mi>x</m:mi>
-              <m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi>
-            </m:mrow>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math> cm³
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta expresión suma los volúmenes de los dos bloques. La base tiene altura <m:math><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow></m:math>, ancho <m:math><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow></m:math> y profundidad <m:math><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow></m:math>, por lo que su volumen es <m:math><m:mrow><m:mo>(</m:mo><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mi>x</m:mi></m:mrow><m:mo>)</m:mo><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>8</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup></m:mrow></m:math>. El bloque superior tiene altura <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math>, ancho <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math> y profundidad <m:math><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow></m:math>, así que su volumen es <m:math><m:mrow><m:mi>x</m:mi><m:mo>·</m:mo><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup></m:mrow></m:math>. En total, <m:math><m:mrow><m:mn>8</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup><m:mo>+</m:mo><m:mn>2</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:mn>10</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mrow>
+              <mo>(</mo>
+              <mrow>
+                <mn>3</mn><mi>x</mi>
+                <mo>−</mo>
+                <mi>x</mi>
+              </mrow>
+              <mo>)</mo>
+              <mo>·</mo>
+              <mn>2</mn><mi>x</mi>
+              <mo>·</mo>
+              <mn>2</mn><mi>x</mi>
+              <mo>+</mo>
+              <mi>x</mi>
+              <mo>·</mo>
+              <mi>x</mi>
+              <mo>·</mo>
+              <mn>2</mn><mi>x</mi>
+            </mrow>
+            <mo>)</mo>
+          </mrow>
+        </math> cm³
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta expresión suma los volúmenes de los dos bloques. La base tiene altura <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mi>x</mi><mo>−</mo><mi>x</mi><mo>=</mo><mn>2</mn><mi>x</mi></mrow></math>, ancho <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>x</mi></mrow></math> y profundidad <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>x</mi></mrow></math>, por lo que su volumen es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mrow><mn>3</mn><mi>x</mi><mo>−</mo><mi>x</mi></mrow><mo>)</mo><mo>·</mo><mn>2</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math>. El bloque superior tiene altura <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math>, ancho <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math> y profundidad <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>x</mi></mrow></math>, así que su volumen es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>·</mo><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math>. En total, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>2</mn><msup><mi>x</mi><mn>3</mn></msup><mo>=</mo><mn>10</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mrow>
-              <m:mn>3</m:mn><m:mi>x</m:mi>
-              <m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi>
-              <m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi>
-              <m:mo>+</m:mo>
-              <m:mi>x</m:mi>
-              <m:mo>·</m:mo>
-              <m:mi>x</m:mi>
-              <m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi>
-            </m:mrow>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math> cm³
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Aquí se suma <m:math><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>12</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup></m:mrow></m:math> como si el bloque inferior tuviera altura <m:math><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi></m:mrow></m:math>. Pero esa altura ya incluye la parte que sobresale, de medida <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math>, y luego se vuelve a sumar el bloque superior <m:math><m:mrow><m:mi>x</m:mi><m:mo>·</m:mo><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup></m:mrow></m:math>. Por eso obtiene <m:math><m:mrow><m:mn>12</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup><m:mo>+</m:mo><m:mn>2</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:mn>14</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup></m:mrow></m:math>, que es mayor que el volumen real <m:math><m:mrow><m:mn>10</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mrow>
+              <mn>3</mn><mi>x</mi>
+              <mo>·</mo>
+              <mn>2</mn><mi>x</mi>
+              <mo>·</mo>
+              <mn>2</mn><mi>x</mi>
+              <mo>+</mo>
+              <mi>x</mi>
+              <mo>·</mo>
+              <mi>x</mi>
+              <mo>·</mo>
+              <mn>2</mn><mi>x</mi>
+            </mrow>
+            <mo>)</mo>
+          </mrow>
+        </math> cm³
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Aquí se suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>12</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math> como si el bloque inferior tuviera altura <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mi>x</mi></mrow></math>. Pero esa altura ya incluye la parte que sobresale, de medida <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math>, y luego se vuelve a sumar el bloque superior <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>·</mo><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math>. Por eso obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>2</mn><msup><mi>x</mi><mn>3</mn></msup><mo>=</mo><mn>14</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math>, que es mayor que el volumen real <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mrow>
-              <m:mo>(</m:mo>
-              <m:mrow>
-                <m:mn>3</m:mn><m:mi>x</m:mi>
-                <m:mo>−</m:mo>
-                <m:mi>x</m:mi>
-              </m:mrow>
-              <m:mo>)</m:mo>
-              <m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi>
-              <m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi>
-              <m:mo>+</m:mo>
-              <m:mi>x</m:mi>
-              <m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi>
-              <m:mo>·</m:mo>
-              <m:mn>2</m:mn><m:mi>x</m:mi>
-            </m:mrow>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math> cm³
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La base está bien calculada: <m:math><m:mrow><m:mo>(</m:mo><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mi>x</m:mi></m:mrow><m:mo>)</m:mo><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>8</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup></m:mrow></m:math>. El problema está en el bloque superior, porque usa ancho <m:math><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow></m:math> en vez de ancho <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math>. Así calcula <m:math><m:mrow><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>4</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup></m:mrow></m:math>, pero el volumen correcto del bloque superior es <m:math><m:mrow><m:mi>x</m:mi><m:mo>·</m:mo><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup></m:mrow></m:math>. Por eso esta opción da <m:math><m:mrow><m:mn>8</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup><m:mo>+</m:mo><m:mn>4</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:mn>12</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup></m:mrow></m:math> y no el volumen total real.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mrow>
+              <mo>(</mo>
+              <mrow>
+                <mn>3</mn><mi>x</mi>
+                <mo>−</mo>
+                <mi>x</mi>
+              </mrow>
+              <mo>)</mo>
+              <mo>·</mo>
+              <mn>2</mn><mi>x</mi>
+              <mo>·</mo>
+              <mn>2</mn><mi>x</mi>
+              <mo>+</mo>
+              <mi>x</mi>
+              <mo>·</mo>
+              <mn>2</mn><mi>x</mi>
+              <mo>·</mo>
+              <mn>2</mn><mi>x</mi>
+            </mrow>
+            <mo>)</mo>
+          </mrow>
+        </math> cm³
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La base está bien calculada: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mrow><mn>3</mn><mi>x</mi><mo>−</mo><mi>x</mi></mrow><mo>)</mo><mo>·</mo><mn>2</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math>. El problema está en el bloque superior, porque usa ancho <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>x</mi></mrow></math> en vez de ancho <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math>. Así calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>4</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math>, pero el volumen correcto del bloque superior es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>·</mo><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math>. Por eso esta opción da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>4</mn><msup><mi>x</mi><mn>3</mn></msup><mo>=</mo><mn>12</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math> y no el volumen total real.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -112,33 +112,33 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar las dimensiones del bloque inferior</strong></p>
-            <p>Según el enunciado, la altura total del podio es <m:math><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi></m:mrow></m:math> cm y la parte superior sobresale <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math> cm por encima del resto. Entonces, la altura del bloque inferior es:</p>
-            <p><m:math><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow></m:math></p>
-            <p>Además, el bloque inferior tiene ancho <m:math><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow></m:math> cm y profundidad <m:math><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow></m:math> cm.</p>
+            <p>Según el enunciado, la altura total del podio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mi>x</mi></mrow></math> cm y la parte superior sobresale <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math> cm por encima del resto. Entonces, la altura del bloque inferior es:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mi>x</mi><mo>−</mo><mi>x</mi><mo>=</mo><mn>2</mn><mi>x</mi></mrow></math></p>
+            <p>Además, el bloque inferior tiene ancho <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>x</mi></mrow></math> cm y profundidad <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>x</mi></mrow></math> cm.</p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular el volumen del bloque inferior</strong></p>
             <p>Volumen del bloque inferior:</p>
-            <p><m:math><m:mrow><m:mo>(</m:mo><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mi>x</m:mi></m:mrow><m:mo>)</m:mo><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>8</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mrow><mn>3</mn><mi>x</mi><mo>−</mo><mi>x</mi></mrow><mo>)</mo><mo>·</mo><mn>2</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Identificar las dimensiones del bloque superior</strong></p>
-            <p>El bloque superior corresponde solo a la parte que sobresale. Por eso su altura es <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math> cm. Según el enunciado, su ancho es <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math> cm y su profundidad es <m:math><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow></m:math> cm.</p>
+            <p>El bloque superior corresponde solo a la parte que sobresale. Por eso su altura es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math> cm. Según el enunciado, su ancho es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math> cm y su profundidad es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>x</mi></mrow></math> cm.</p>
           </li>
           <li>
             <p><strong>Paso 4: Calcular el volumen del bloque superior</strong></p>
             <p>Volumen del bloque superior:</p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>·</m:mo><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>·</mo><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 5: Sumar ambos volúmenes</strong></p>
             <p>Volumen total del podio:</p>
-            <p><m:math><m:mrow><m:mn>8</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup><m:mo>+</m:mo><m:mn>2</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:mn>10</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>2</mn><msup><mi>x</mi><mn>3</mn></msup><mo>=</mo><mn>10</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
             <p>La expresión que determina el volumen total es:</p>
-            <p><m:math><m:mrow><m:mo>(</m:mo><m:mrow><m:mo>(</m:mo><m:mrow><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mi>x</m:mi></m:mrow><m:mo>)</m:mo><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>x</m:mi><m:mo>·</m:mo><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow><m:mo>)</m:mo></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mrow><mo>(</mo><mrow><mn>3</mn><mi>x</mi><mo>−</mo><mi>x</mi></mrow><mo>)</mo><mo>·</mo><mn>2</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi><mo>+</mo><mi>x</mi><mo>·</mo><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi></mrow><mo>)</mo></mrow></math></p>
             <p>Por lo tanto, la alternativa correcta es <strong>B</strong>.</p>
           </li>
         </ol>

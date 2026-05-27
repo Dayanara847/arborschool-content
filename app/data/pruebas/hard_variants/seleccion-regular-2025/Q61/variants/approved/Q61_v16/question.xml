@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q61_v16" title="Perfil_rectangular_hueco_hormigon" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q61_v16" title="Perfil_rectangular_hueco_hormigon" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceD</qti-value>
@@ -18,52 +18,52 @@
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mn>140</m:mn><m:mo>·</m:mo><m:mn>90</m:mn>
-            <m:mo>−</m:mo>
-            <m:mo>(</m:mo><m:mn>140</m:mn><m:mo>−</m:mo><m:mn>8</m:mn><m:mo>)</m:mo>
-            <m:mo>·</m:mo>
-            <m:mo>(</m:mo><m:mn>90</m:mn><m:mo>−</m:mo><m:mn>8</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión calcula <m:math><m:mrow><m:mn>140</m:mn><m:mo>·</m:mo><m:mn>90</m:mn><m:mo>−</m:mo><m:mn>132</m:mn><m:mo>·</m:mo><m:mn>82</m:mn></m:mrow></m:math>. Pero el hueco interior no mide <m:math><m:mrow><m:mn>132</m:mn><m:mo>×</m:mo><m:mn>82</m:mn></m:mrow></m:math>, porque al restar el espesor en ambos lados se debe descontar <m:math><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>16</m:mn></m:mrow></m:math> en cada dimensión. El área interior correcta es <m:math><m:mrow><m:mo>(</m:mo><m:mn>140</m:mn><m:mo>−</m:mo><m:mn>16</m:mn><m:mo>)</m:mo><m:mo>·</m:mo><m:mo>(</m:mo><m:mn>90</m:mn><m:mo>−</m:mo><m:mn>16</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>124</m:mn><m:mo>·</m:mo><m:mn>74</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>140</mn><mo>·</mo><mn>90</mn>
+            <mo>−</mo>
+            <mo>(</mo><mn>140</mn><mo>−</mo><mn>8</mn><mo>)</mo>
+            <mo>·</mo>
+            <mo>(</mo><mn>90</mn><mo>−</mo><mn>8</mn><mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>140</mn><mo>·</mo><mn>90</mn><mo>−</mo><mn>132</mn><mo>·</mo><mn>82</mn></mrow></math>. Pero el hueco interior no mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>132</mn><mo>×</mo><mn>82</mn></mrow></math>, porque al restar el espesor en ambos lados se debe descontar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>·</mo><mn>8</mn><mo>=</mo><mn>16</mn></mrow></math> en cada dimensión. El área interior correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>140</mn><mo>−</mo><mn>16</mn><mo>)</mo><mo>·</mo><mo>(</mo><mn>90</mn><mo>−</mo><mn>16</mn><mo>)</mo><mo>=</mo><mn>124</mn><mo>·</mo><mn>74</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mn>140</m:mn><m:mo>·</m:mo><m:mn>90</m:mn>
-            <m:mo>−</m:mo>
-            <m:mo>(</m:mo><m:mn>140</m:mn><m:mo>−</m:mo><m:mn>8</m:mn><m:mo>)</m:mo>
-            <m:mo>·</m:mo>
-            <m:mo>(</m:mo><m:mn>90</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión calcula <m:math><m:mrow><m:mn>140</m:mn><m:mo>·</m:mo><m:mn>90</m:mn><m:mo>−</m:mo><m:mn>132</m:mn><m:mo>·</m:mo><m:mn>74</m:mn></m:mrow></m:math>. Solo descuenta <m:math><m:mrow><m:mn>8</m:mn></m:mrow></m:math> una vez en la base interior, pero el espesor está en los dos costados. Por eso la base interior correcta es <m:math><m:mrow><m:mn>140</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>124</m:mn></m:mrow></m:math>, no <m:math><m:mrow><m:mn>132</m:mn></m:mrow></m:math>. La altura interior sí es <m:math><m:mrow><m:mn>90</m:mn><m:mo>−</m:mo><m:mn>16</m:mn><m:mo>=</m:mo><m:mn>74</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>140</mn><mo>·</mo><mn>90</mn>
+            <mo>−</mo>
+            <mo>(</mo><mn>140</mn><mo>−</mo><mn>8</mn><mo>)</mo>
+            <mo>·</mo>
+            <mo>(</mo><mn>90</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>8</mn><mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>140</mn><mo>·</mo><mn>90</mn><mo>−</mo><mn>132</mn><mo>·</mo><mn>74</mn></mrow></math>. Solo descuenta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn></mrow></math> una vez en la base interior, pero el espesor está en los dos costados. Por eso la base interior correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>140</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>8</mn><mo>=</mo><mn>124</mn></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>132</mn></mrow></math>. La altura interior sí es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>90</mn><mo>−</mo><mn>16</mn><mo>=</mo><mn>74</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>140</m:mn><m:mo>·</m:mo><m:mn>90</m:mn>
-            <m:mo>−</m:mo>
-            <m:mo>(</m:mo><m:mn>140</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>)</m:mo>
-            <m:mo>·</m:mo>
-            <m:mo>(</m:mo><m:mn>90</m:mn><m:mo>−</m:mo><m:mn>8</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión calcula <m:math><m:mrow><m:mn>140</m:mn><m:mo>·</m:mo><m:mn>90</m:mn><m:mo>−</m:mo><m:mn>124</m:mn><m:mo>·</m:mo><m:mn>82</m:mn></m:mrow></m:math>. Solo descuenta <m:math><m:mrow><m:mn>8</m:mn></m:mrow></m:math> una vez en la altura interior, pero el espesor está arriba y abajo. Por eso la altura interior correcta es <m:math><m:mrow><m:mn>90</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>74</m:mn></m:mrow></m:math>, no <m:math><m:mrow><m:mn>82</m:mn></m:mrow></m:math>. La base interior sí es <m:math><m:mrow><m:mn>140</m:mn><m:mo>−</m:mo><m:mn>16</m:mn><m:mo>=</m:mo><m:mn>124</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>140</mn><mo>·</mo><mn>90</mn>
+            <mo>−</mo>
+            <mo>(</mo><mn>140</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>8</mn><mo>)</mo>
+            <mo>·</mo>
+            <mo>(</mo><mn>90</mn><mo>−</mo><mn>8</mn><mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>140</mn><mo>·</mo><mn>90</mn><mo>−</mo><mn>124</mn><mo>·</mo><mn>82</mn></mrow></math>. Solo descuenta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn></mrow></math> una vez en la altura interior, pero el espesor está arriba y abajo. Por eso la altura interior correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>90</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>8</mn><mo>=</mo><mn>74</mn></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>82</mn></mrow></math>. La base interior sí es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>140</mn><mo>−</mo><mn>16</mn><mo>=</mo><mn>124</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>140</m:mn><m:mo>·</m:mo><m:mn>90</m:mn>
-            <m:mo>−</m:mo>
-            <m:mo>(</m:mo><m:mn>140</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>)</m:mo>
-            <m:mo>·</m:mo>
-            <m:mo>(</m:mo><m:mn>90</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">¡Correcto! El número pedido es el área de la sección de hormigón. El rectángulo exterior tiene área <m:math><m:mrow><m:mn>140</m:mn><m:mo>·</m:mo><m:mn>90</m:mn><m:mo>=</m:mo><m:mn>12&#160;600</m:mn></m:mrow></m:math>. Como el espesor es <m:math><m:mrow><m:mn>8</m:mn></m:mrow></m:math> en todo el contorno, el hueco interior mide <m:math><m:mrow><m:mn>140</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>124</m:mn></m:mrow></m:math> por <m:math><m:mrow><m:mn>90</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>74</m:mn></m:mrow></m:math>, y su área es <m:math><m:mrow><m:mn>124</m:mn><m:mo>·</m:mo><m:mn>74</m:mn><m:mo>=</m:mo><m:mn>9&#160;176</m:mn></m:mrow></m:math>. Entonces el área de hormigón es <m:math><m:mrow><m:mn>12&#160;600</m:mn><m:mo>−</m:mo><m:mn>9&#160;176</m:mn><m:mo>=</m:mo><m:mn>3&#160;424</m:mn></m:mrow></m:math> mm², que es el número por el cual se multiplica <m:math><m:mrow><m:mn>5&#160;000</m:mn></m:mrow></m:math> mm para obtener el volumen en mm³.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>140</mn><mo>·</mo><mn>90</mn>
+            <mo>−</mo>
+            <mo>(</mo><mn>140</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>8</mn><mo>)</mo>
+            <mo>·</mo>
+            <mo>(</mo><mn>90</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>8</mn><mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">¡Correcto! El número pedido es el área de la sección de hormigón. El rectángulo exterior tiene área <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>140</mn><mo>·</mo><mn>90</mn><mo>=</mo><mn>12&#160;600</mn></mrow></math>. Como el espesor es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn></mrow></math> en todo el contorno, el hueco interior mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>140</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>8</mn><mo>=</mo><mn>124</mn></mrow></math> por <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>90</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>8</mn><mo>=</mo><mn>74</mn></mrow></math>, y su área es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>124</mn><mo>·</mo><mn>74</mn><mo>=</mo><mn>9&#160;176</mn></mrow></math>. Entonces el área de hormigón es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12&#160;600</mn><mo>−</mo><mn>9&#160;176</mn><mo>=</mo><mn>3&#160;424</mn></mrow></math> mm², que es el número por el cual se multiplica <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5&#160;000</mn></mrow></math> mm para obtener el volumen en mm³.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="FB_NoResponse" outcome-identifier="FEEDBACK" show-hide="show">
@@ -84,11 +84,11 @@
             <p><strong>Calcular el área del rectángulo exterior</strong></p>
             <p>La base exterior es 140 mm y la altura exterior es 90 mm.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>140</m:mn><m:mo>·</m:mo><m:mn>90</m:mn><m:mo>=</m:mo><m:mn>12&#160;600</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>140</mn><mo>·</mo><mn>90</mn><mo>=</mo><mn>12&#160;600</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, el área exterior es 12 600 mm².</p>
           </li>
@@ -97,40 +97,40 @@
             <p>El espesor es 8 mm en todo el contorno, así que se descuenta dos veces en cada dimensión: una por cada lado.</p>
             <p>Base interior:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>140</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>140</m:mn><m:mo>−</m:mo><m:mn>16</m:mn><m:mo>=</m:mo><m:mn>124</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>140</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>8</mn><mo>=</mo><mn>140</mn><mo>−</mo><mn>16</mn><mo>=</mo><mn>124</mn>
+                </mrow>
+              </math>
             </p>
             <p>Altura interior:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>90</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>90</m:mn><m:mo>−</m:mo><m:mn>16</m:mn><m:mo>=</m:mo><m:mn>74</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>90</mn><mo>−</mo><mn>2</mn><mo>·</mo><mn>8</mn><mo>=</mo><mn>90</mn><mo>−</mo><mn>16</mn><mo>=</mo><mn>74</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Calcular el área del hueco interior</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>124</m:mn><m:mo>·</m:mo><m:mn>74</m:mn><m:mo>=</m:mo><m:mn>9&#160;176</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>124</mn><mo>·</mo><mn>74</mn><mo>=</mo><mn>9&#160;176</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, el área del hueco es 9 176 mm².</p>
           </li>
           <li>
             <p><strong>Restar para obtener el área de hormigón</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12&#160;600</m:mn><m:mo>−</m:mo><m:mn>9&#160;176</m:mn><m:mo>=</m:mo><m:mn>3&#160;424</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12&#160;600</mn><mo>−</mo><mn>9&#160;176</mn><mo>=</mo><mn>3&#160;424</mn>
+                </mrow>
+              </math>
             </p>
             <p>El área de hormigón de la sección transversal es 3 424 mm².</p>
           </li>
@@ -138,19 +138,19 @@
             <p><strong>Relacionar con el volumen</strong></p>
             <p>La viga mide 5 m de largo, es decir:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn><m:mo>·</m:mo><m:mn>1000</m:mn><m:mo>=</m:mo><m:mn>5&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn><mo>·</mo><mn>1000</mn><mo>=</mo><mn>5&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Como el volumen es área por largo:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3&#160;424</m:mn><m:mo>·</m:mo><m:mn>5&#160;000</m:mn><m:mo>=</m:mo><m:mn>17&#160;120&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3&#160;424</mn><mo>·</mo><mn>5&#160;000</mn><mo>=</mo><mn>17&#160;120&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>en mm³.</p>
           </li>

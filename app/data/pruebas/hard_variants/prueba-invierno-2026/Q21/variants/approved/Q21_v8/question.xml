@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q21_v8" title="Q21_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q21_v8" title="Q21_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -10,54 +10,54 @@
     </p>
     <p>
       «Para cualquier número entero negativo 
-      <m:math>
-        <m:mi>a</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>a</mi>
+      </math>
       y cualquier exponente entero positivo par 
-      <m:math>
-        <m:mi>n</m:mi>
-      </m:math>, la potencia 
-      <m:math>
-        <m:msup>
-          <m:mi>a</m:mi>
-          <m:mi>n</m:mi>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>n</mi>
+      </math>, la potencia 
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mi>a</mi>
+          <mi>n</mi>
+        </msup>
+      </math>
       es positiva».
     </p>
     <p>
       Por ejemplo:
     </p>
     <p>
-      <m:math>
-        <m:msup>
-          <m:mrow>
-            <m:mo>-</m:mo>
-            <m:mn>2</m:mn>
-          </m:mrow>
-          <m:mn>4</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mrow>
+            <mo>-</mo>
+            <mn>2</mn>
+          </mrow>
+          <mn>4</mn>
+        </msup>
+      </math>
       es positivo,
-      <m:math>
-        <m:msup>
-          <m:mrow>
-            <m:mo>-</m:mo>
-            <m:mn>3</m:mn>
-          </m:mrow>
-          <m:mn>2</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mrow>
+            <mo>-</mo>
+            <mn>3</mn>
+          </mrow>
+          <mn>2</mn>
+        </msup>
+      </math>
       es positivo y
-      <m:math>
-        <m:msup>
-          <m:mrow>
-            <m:mo>-</m:mo>
-            <m:mn>5</m:mn>
-          </m:mrow>
-          <m:mn>6</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mrow>
+            <mo>-</mo>
+            <mn>5</mn>
+          </mrow>
+          <mn>6</mn>
+        </msup>
+      </math>
       es positivo.
     </p>
     <p>
@@ -67,52 +67,52 @@
       
       <qti-simple-choice identifier="ChoiceA">
         En una potencia con exponente par, el número de factores 
-        <m:math>
-          <m:mi>a</m:mi>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>a</mi>
+        </math>
         que se multiplican es par. Como 
-        <m:math>
-          <m:mi>a</m:mi>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>a</mi>
+        </math>
         es negativo, cada pareja de factores 
-        <m:math>
-          <m:mrow>
-            <m:mi>a</m:mi>
-            <m:mo>⋅</m:mo>
-            <m:mi>a</m:mi>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>a</mi>
+            <mo>⋅</mo>
+            <mi>a</mi>
+          </mrow>
+        </math>
         es el producto de dos números negativos y, por lo tanto, es positiva; y el producto de solo números positivos es positivo.
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
         Si 
-        <m:math>
-          <m:mi>a</m:mi>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>a</mi>
+        </math>
         es negativo, se puede escribir 
-        <m:math>
-          <m:mi>a</m:mi>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>a</mi>
+        </math>
         como 
-        <m:math>
-          <m:mo>-</m:mo>
-          <m:mi>b</m:mi>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>-</mo>
+          <mi>b</mi>
+        </math>
         con 
-        <m:math>
-          <m:mi>b</m:mi>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>b</mi>
+        </math>
         positivo. Entonces en una potencia con exponente par aparecen únicamente parejas de factores 
-        <m:math>
-          <m:mrow>
-            <m:mo>-</m:mo>
-            <m:mi>b</m:mi>
-            <m:mo>⋅</m:mo>
-            <m:mo>-</m:mo>
-            <m:mi>b</m:mi>
-          </m:mrow>
-        </m:math>, cada una positiva; al multiplicarlas entre sí, el resultado sigue siendo positivo.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>-</mo>
+            <mi>b</mi>
+            <mo>⋅</mo>
+            <mo>-</mo>
+            <mi>b</mi>
+          </mrow>
+        </math>, cada una positiva; al multiplicarlas entre sí, el resultado sigue siendo positivo.
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         En los ejemplos mostrados, las potencias de base negativa y exponente par dan siempre un número positivo; por lo tanto, ocurrirá lo mismo en todos los casos, aun cuando no se explique qué pasa con los factores ni por qué se forman parejas de negativos.
@@ -120,16 +120,16 @@
       
       <qti-simple-choice identifier="ChoiceD">
         Al escribir la potencia 
-        <m:math>
-          <m:msup>
-            <m:mi>a</m:mi>
-            <m:mi>n</m:mi>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mi>a</mi>
+            <mi>n</mi>
+          </msup>
+        </math>
         como producto de 
-        <m:math>
-          <m:mi>n</m:mi>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>n</mi>
+        </math>
         factores negativos iguales y agruparlos dos a dos, se obtiene un producto de varias parejas de números negativos; como cada pareja tiene producto positivo, el resultado final es positivo.
       </qti-simple-choice>
     </qti-choice-interaction>

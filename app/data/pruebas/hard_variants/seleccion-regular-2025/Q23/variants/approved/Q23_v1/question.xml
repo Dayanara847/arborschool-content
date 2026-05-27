@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q23_v1" title="Q23_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q23_v1" title="Q23_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -14,99 +14,99 @@
   <qti-item-body>
     <p>
       En un estudio sobre cierto insecticida, se determinó que, después de cada semana de uso, la cantidad de insectos se reduce a 
-      <m:math>
-        <m:mfrac>
-          <m:mn>2</m:mn>
-          <m:mn>5</m:mn>
-        </m:mfrac>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mn>2</mn>
+          <mn>5</mn>
+        </mfrac>
+      </math>
       de la cantidad que había al comienzo de esa semana. Para modelar la cantidad de insectos después de 
-      <m:math>
-        <m:mi>k</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>k</mi>
+      </math>
       semanas, se usa la siguiente expresión:
-      <m:math>
-        <m:mn>1000</m:mn>
-        <m:mo>⋅</m:mo>
-        <m:msup>
-          <m:mrow>
-            <m:mfrac>
-              <m:mn>2</m:mn>
-              <m:mn>5</m:mn>
-            </m:mfrac>
-          </m:mrow>
-          <m:mi>k</m:mi>
-        </m:msup>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>1000</mn>
+        <mo>⋅</mo>
+        <msup>
+          <mrow>
+            <mfrac>
+              <mn>2</mn>
+              <mn>5</mn>
+            </mfrac>
+          </mrow>
+          <mi>k</mi>
+        </msup>
+      </math>.
     </p>
     <p>
       Se quiere justificar por qué, después de 3 semanas, la cantidad de insectos se expresa como
-      <m:math>
-        <m:mn>1000</m:mn>
-        <m:mo>⋅</m:mo>
-        <m:msup>
-          <m:mrow>
-            <m:mfrac>
-              <m:mn>2</m:mn>
-              <m:mn>5</m:mn>
-            </m:mfrac>
-          </m:mrow>
-          <m:mn>3</m:mn>
-        </m:msup>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>1000</mn>
+        <mo>⋅</mo>
+        <msup>
+          <mrow>
+            <mfrac>
+              <mn>2</mn>
+              <mn>5</mn>
+            </mfrac>
+          </mrow>
+          <mn>3</mn>
+        </msup>
+      </math>.
       ¿Cuál de las siguientes explicaciones justifica correctamente el uso de esta potencia?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        Como cada semana se pierde <m:math><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac></m:math> de los 1000 insectos, después de 3 semanas se puede calcular la cantidad restante restando tres veces esa fracción de 1000, es decir, <m:math><m:mn>1000</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>⋅</m:mo><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>⋅</m:mo><m:mn>1000</m:mn></m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esa expresión da <m:math><m:mrow><m:mn>1000</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>⋅</m:mo><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>⋅</m:mo><m:mn>1000</m:mn><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>−</m:mo><m:mn>1800</m:mn><m:mo>=</m:mo><m:mn>−800</m:mn></m:mrow></m:math>, lo que no puede representar una cantidad de insectos. Además, la reducción semanal actúa sobre la cantidad que va quedando: semana 1 queda <m:math><m:mrow><m:mn>1000</m:mn><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>400</m:mn></m:mrow></m:math>, semana 2 queda <m:math><m:mrow><m:mn>400</m:mn><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>160</m:mn></m:mrow></m:math> y semana 3 queda <m:math><m:mrow><m:mn>160</m:mn><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>64</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        Como cada semana se pierde <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>5</mn></mfrac></math> de los 1000 insectos, después de 3 semanas se puede calcular la cantidad restante restando tres veces esa fracción de 1000, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1000</mn><mo>−</mo><mn>3</mn><mo>⋅</mo><mfrac><mn>3</mn><mn>5</mn></mfrac><mo>⋅</mo><mn>1000</mn></math>.
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esa expresión da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mo>−</mo><mn>3</mn><mo>⋅</mo><mfrac><mn>3</mn><mn>5</mn></mfrac><mo>⋅</mo><mn>1000</mn><mo>=</mo><mn>1000</mn><mo>−</mo><mn>1800</mn><mo>=</mo><mn>−800</mn></mrow></math>, lo que no puede representar una cantidad de insectos. Además, la reducción semanal actúa sobre la cantidad que va quedando: semana 1 queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mn>400</mn></mrow></math>, semana 2 queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>400</mn><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mn>160</mn></mrow></math> y semana 3 queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>160</mn><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mn>64</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        Como la reducción es a <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math> durante 3 semanas, se multiplica 1000 por el producto del exponente con la fracción, quedando <m:math><m:mn>1000</m:mn><m:mo>⋅</m:mo><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>)</m:mo></m:mrow></m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esa expresión da <m:math><m:mrow><m:mn>1000</m:mn><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>⋅</m:mo><m:mfrac><m:mn>6</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>1200</m:mn></m:mrow></m:math>, que incluso es mayor que la cantidad inicial. Pero una reducción semanal debe disminuir la cantidad. El cálculo correcto repite el factor <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math> tres veces: <m:math><m:mrow><m:mn>1000</m:mn><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>64</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        Como la reducción es a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math> durante 3 semanas, se multiplica 1000 por el producto del exponente con la fracción, quedando <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1000</mn><mo>⋅</mo><mrow><mo>(</mo><mn>3</mn><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>)</mo></mrow></math>.
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esa expresión da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mo>⋅</mo><mo>(</mo><mn>3</mn><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>)</mo><mo>=</mo><mn>1000</mn><mo>⋅</mo><mfrac><mn>6</mn><mn>5</mn></mfrac><mo>=</mo><mn>1200</mn></mrow></math>, que incluso es mayor que la cantidad inicial. Pero una reducción semanal debe disminuir la cantidad. El cálculo correcto repite el factor <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math> tres veces: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mn>64</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        Como al final de cada semana queda <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math> de la cantidad que había al inicio de esa semana, después de 3 semanas se ha multiplicado la cantidad inicial por la misma fracción tres veces seguidas, es decir, por
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac>
-                <m:mn>2</m:mn>
-                <m:mn>5</m:mn>
-              </m:mfrac>
-            </m:mrow>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>, lo que se escribe como
-        <m:math>
-          <m:mn>1000</m:mn>
-          <m:mo>⋅</m:mo>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac>
-                <m:mn>2</m:mn>
-                <m:mn>5</m:mn>
-              </m:mfrac>
-            </m:mrow>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Cada semana la cantidad se multiplica por <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math>. Entonces, en 3 semanas se multiplica tres veces por ese mismo factor: <m:math><m:mrow><m:mn>1000</m:mn><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>⋅</m:mo><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>3</m:mn></m:msup></m:mrow></m:math>. Verificando: semana 1 quedan <m:math><m:mrow><m:mn>1000</m:mn><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>400</m:mn></m:mrow></m:math>, semana 2 quedan <m:math><m:mrow><m:mn>400</m:mn><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>160</m:mn></m:mrow></m:math> y semana 3 quedan <m:math><m:mrow><m:mn>160</m:mn><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>64</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        Como al final de cada semana queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math> de la cantidad que había al inicio de esa semana, después de 3 semanas se ha multiplicado la cantidad inicial por la misma fracción tres veces seguidas, es decir, por
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mfrac>
+                <mn>2</mn>
+                <mn>5</mn>
+              </mfrac>
+            </mrow>
+            <mn>3</mn>
+          </msup>
+        </math>, lo que se escribe como
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>1000</mn>
+          <mo>⋅</mo>
+          <msup>
+            <mrow>
+              <mfrac>
+                <mn>2</mn>
+                <mn>5</mn>
+              </mfrac>
+            </mrow>
+            <mn>3</mn>
+          </msup>
+        </math>.
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Cada semana la cantidad se multiplica por <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math>. Entonces, en 3 semanas se multiplica tres veces por ese mismo factor: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mn>1000</mn><mo>⋅</mo><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>3</mn></msup></mrow></math>. Verificando: semana 1 quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mn>400</mn></mrow></math>, semana 2 quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>400</mn><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mn>160</mn></mrow></math> y semana 3 quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>160</mn><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mn>64</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        Como en cada semana se elimina <m:math><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac></m:math> de los insectos, después de 3 semanas la cantidad se obtiene multiplicando 1000 por
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac>
-                <m:mn>3</m:mn>
-                <m:mn>5</m:mn>
-              </m:mfrac>
-            </m:mrow>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>, es decir, por la fracción eliminada elevada a 3.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. <m:math><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac></m:math> es la fracción que se elimina, no la fracción que queda. Si se multiplica por <m:math><m:msup><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>3</m:mn></m:msup></m:math>, se obtiene <m:math><m:mrow><m:mn>1000</m:mn><m:mo>⋅</m:mo><m:msup><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>⋅</m:mo><m:mfrac><m:mn>27</m:mn><m:mn>125</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>216</m:mn></m:mrow></m:math>. Pero el modelo del enunciado indica que al final de cada semana queda <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math>, por lo que después de 3 semanas corresponde <m:math><m:mrow><m:mn>1000</m:mn><m:mo>⋅</m:mo><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:mn>64</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        Como en cada semana se elimina <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>5</mn></mfrac></math> de los insectos, después de 3 semanas la cantidad se obtiene multiplicando 1000 por
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mfrac>
+                <mn>3</mn>
+                <mn>5</mn>
+              </mfrac>
+            </mrow>
+            <mn>3</mn>
+          </msup>
+        </math>, es decir, por la fracción eliminada elevada a 3.
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>5</mn></mfrac></math> es la fracción que se elimina, no la fracción que queda. Si se multiplica por <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>3</mn><mn>5</mn></mfrac></mrow><mn>3</mn></msup></math>, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mo>⋅</mo><msup><mrow><mfrac><mn>3</mn><mn>5</mn></mfrac></mrow><mn>3</mn></msup><mo>=</mo><mn>1000</mn><mo>⋅</mo><mfrac><mn>27</mn><mn>125</mn></mfrac><mo>=</mo><mn>216</mn></mrow></math>. Pero el modelo del enunciado indica que al final de cada semana queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math>, por lo que después de 3 semanas corresponde <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mo>⋅</mo><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>3</mn></msup><mo>=</mo><mn>64</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -115,31 +115,31 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar el factor de cambio semanal</strong></p>
-            <p>El enunciado dice que, después de cada semana, la cantidad de insectos se reduce a <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math> de la que había al inicio de esa semana.</p>
-            <p>Eso significa que cada semana la nueva cantidad se obtiene multiplicando por <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math>.</p>
+            <p>El enunciado dice que, después de cada semana, la cantidad de insectos se reduce a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math> de la que había al inicio de esa semana.</p>
+            <p>Eso significa que cada semana la nueva cantidad se obtiene multiplicando por <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Aplicar el factor durante 3 semanas</strong></p>
-            <p>Si al inicio hay <m:math><m:mn>1000</m:mn></m:math> insectos, después de 1 semana queda:</p>
-            <p><m:math><m:mrow><m:mn>1000</m:mn><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>400</m:mn></m:mrow></m:math></p>
+            <p>Si al inicio hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1000</mn></math> insectos, después de 1 semana queda:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mn>400</mn></mrow></math></p>
             <p>Después de 2 semanas queda:</p>
-            <p><m:math><m:mrow><m:mn>400</m:mn><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>160</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>400</mn><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mn>160</mn></mrow></math></p>
             <p>Después de 3 semanas queda:</p>
-            <p><m:math><m:mrow><m:mn>160</m:mn><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>64</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>160</mn><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mn>64</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Escribir la multiplicación repetida como potencia</strong></p>
             <p>Multiplicar tres veces por la misma fracción se escribe con potencia:</p>
-            <p><m:math><m:mrow><m:mn>1000</m:mn><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>⋅</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>1000</m:mn><m:mo>⋅</m:mo><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>3</m:mn></m:msup></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>⋅</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mn>1000</mn><mo>⋅</mo><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>3</mn></msup></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar con las alternativas</strong></p>
-            <p>La explicación correcta debe decir que la cantidad inicial se multiplica por <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math> tres veces seguidas, porque cada semana queda esa fracción de la semana anterior.</p>
+            <p>La explicación correcta debe decir que la cantidad inicial se multiplica por <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math> tres veces seguidas, porque cada semana queda esa fracción de la semana anterior.</p>
             <p>Eso corresponde exactamente a la alternativa C.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>Después de 3 semanas, la cantidad de insectos se expresa como <m:math><m:mrow><m:mn>1000</m:mn><m:mo>⋅</m:mo><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow><m:mn>3</m:mn></m:msup></m:mrow></m:math>, por lo tanto la respuesta correcta es la alternativa <strong>C</strong>.</p>
+            <p>Después de 3 semanas, la cantidad de insectos se expresa como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mo>⋅</mo><msup><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><mn>3</mn></msup></mrow></math>, por lo tanto la respuesta correcta es la alternativa <strong>C</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

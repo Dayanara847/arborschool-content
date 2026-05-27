@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v15" title="Q35_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v15" title="Q35_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -13,90 +13,90 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>En un plan de internet, el pago mensual P (en miles de pesos) se relaciona con la cantidad de gigabytes consumidos g mediante la ecuación
-      <m:math>
-        <m:mi>P</m:mi>
-        <m:mo>=</m:mo>
-        <m:mn>10</m:mn>
-        <m:mo>+</m:mo>
-        <m:mfrac>
-          <m:mrow>
-            <m:mi>g</m:mi>
-            <m:mo>−</m:mo>
-            <m:mn>40</m:mn>
-          </m:mrow>
-          <m:mn>7</m:mn>
-        </m:mfrac>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>P</mi>
+        <mo>=</mo>
+        <mn>10</mn>
+        <mo>+</mo>
+        <mfrac>
+          <mrow>
+            <mi>g</mi>
+            <mo>−</mo>
+            <mn>40</mn>
+          </mrow>
+          <mn>7</mn>
+        </mfrac>
+      </math>.
       
       Un mes, una persona recibe una boleta de 20 miles de pesos (P = 20) y un estudiante intenta calcular cuántos gigabytes consumió, siguiendo estos pasos:
       <br />Paso 1:
-      <m:math>
-        <m:mn>20</m:mn>
-        <m:mo>=</m:mo>
-        <m:mn>10</m:mn>
-        <m:mo>+</m:mo>
-        <m:mfrac>
-          <m:mrow>
-            <m:mi>g</m:mi>
-            <m:mo>−</m:mo>
-            <m:mn>40</m:mn>
-          </m:mrow>
-          <m:mn>7</m:mn>
-        </m:mfrac>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>20</mn>
+        <mo>=</mo>
+        <mn>10</mn>
+        <mo>+</mo>
+        <mfrac>
+          <mrow>
+            <mi>g</mi>
+            <mo>−</mo>
+            <mn>40</mn>
+          </mrow>
+          <mn>7</mn>
+        </mfrac>
+      </math>
       <br />Paso 2:
-      <m:math>
-        <m:mn>20</m:mn>
-        <m:mo>−</m:mo>
-        <m:mn>10</m:mn>
-        <m:mo>=</m:mo>
-        <m:mfrac>
-          <m:mrow>
-            <m:mi>g</m:mi>
-            <m:mo>−</m:mo>
-            <m:mn>40</m:mn>
-          </m:mrow>
-          <m:mn>7</m:mn>
-        </m:mfrac>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>20</mn>
+        <mo>−</mo>
+        <mn>10</mn>
+        <mo>=</mo>
+        <mfrac>
+          <mrow>
+            <mi>g</mi>
+            <mo>−</mo>
+            <mn>40</mn>
+          </mrow>
+          <mn>7</mn>
+        </mfrac>
+      </math>
       <br />Paso 3:
-      <m:math>
-        <m:mn>20</m:mn>
-        <m:mo>−</m:mo>
-        <m:mn>10</m:mn>
-        <m:mo>·</m:mo>
-        <m:mn>7</m:mn>
-        <m:mo>=</m:mo>
-        <m:mi>g</m:mi>
-        <m:mo>−</m:mo>
-        <m:mn>40</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>20</mn>
+        <mo>−</mo>
+        <mn>10</mn>
+        <mo>·</mo>
+        <mn>7</mn>
+        <mo>=</mo>
+        <mi>g</mi>
+        <mo>−</mo>
+        <mn>40</mn>
+      </math>
       <br />Paso 4:
-      <m:math>
-        <m:mn>20</m:mn>
-        <m:mo>−</m:mo>
-        <m:mn>70</m:mn>
-        <m:mo>=</m:mo>
-        <m:mi>g</m:mi>
-        <m:mo>−</m:mo>
-        <m:mn>40</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>20</mn>
+        <mo>−</mo>
+        <mn>70</mn>
+        <mo>=</mo>
+        <mi>g</mi>
+        <mo>−</mo>
+        <mn>40</mn>
+      </math>
       <br />Paso 5:
-      <m:math>
-        <m:mo>−</m:mo>
-        <m:mn>50</m:mn>
-        <m:mo>=</m:mo>
-        <m:mi>g</m:mi>
-        <m:mo>−</m:mo>
-        <m:mn>40</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mo>−</mo>
+        <mn>50</mn>
+        <mo>=</mo>
+        <mi>g</mi>
+        <mo>−</mo>
+        <mn>40</mn>
+      </math>
       <br />Paso 6:
-      <m:math>
-        <m:mi>g</m:mi>
-        <m:mo>=</m:mo>
-        <m:mo>−</m:mo>
-        <m:mn>10</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>g</mi>
+        <mo>=</mo>
+        <mo>−</mo>
+        <mn>10</mn>
+      </math>
       <br />¿En cuál paso aparece por primera vez un error en la resolución?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
@@ -113,122 +113,122 @@
         <ol>
           <li>
             <p><strong>Paso 1: Sustituir el valor de P</strong></p>
-            <p>Como la boleta es de 20 miles de pesos, se reemplaza <m:math><m:mi>P</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:math> en la ecuación dada:</p>
+            <p>Como la boleta es de 20 miles de pesos, se reemplaza <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>=</mo><mn>20</mn></math> en la ecuación dada:</p>
             <p>
-              <m:math>
-                <m:mn>20</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>10</m:mn>
-                <m:mo>+</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mi>g</m:mi>
-                    <m:mo>−</m:mo>
-                    <m:mn>40</m:mn>
-                  </m:mrow>
-                  <m:mn>7</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>20</mn>
+                <mo>=</mo>
+                <mn>10</mn>
+                <mo>+</mo>
+                <mfrac>
+                  <mrow>
+                    <mi>g</mi>
+                    <mo>−</mo>
+                    <mn>40</mn>
+                  </mrow>
+                  <mn>7</mn>
+                </mfrac>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Restar 10 en ambos lados</strong></p>
             <p>
-              <m:math>
-                <m:mn>20</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>10</m:mn>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mi>g</m:mi>
-                    <m:mo>−</m:mo>
-                    <m:mn>40</m:mn>
-                  </m:mrow>
-                  <m:mn>7</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>20</mn>
+                <mo>−</mo>
+                <mn>10</mn>
+                <mo>=</mo>
+                <mfrac>
+                  <mrow>
+                    <mi>g</mi>
+                    <mo>−</mo>
+                    <mn>40</mn>
+                  </mrow>
+                  <mn>7</mn>
+                </mfrac>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mn>10</m:mn>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mi>g</m:mi>
-                    <m:mo>−</m:mo>
-                    <m:mn>40</m:mn>
-                  </m:mrow>
-                  <m:mn>7</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>10</mn>
+                <mo>=</mo>
+                <mfrac>
+                  <mrow>
+                    <mi>g</mi>
+                    <mo>−</mo>
+                    <mn>40</mn>
+                  </mrow>
+                  <mn>7</mn>
+                </mfrac>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Multiplicar ambos lados por 7</strong></p>
             <p>Para eliminar el denominador, se multiplica completo el lado izquierdo por 7:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mn>20</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>10</m:mn>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-                <m:mo>·</m:mo>
-                <m:mn>7</m:mn>
-                <m:mo>=</m:mo>
-                <m:mi>g</m:mi>
-                <m:mo>−</m:mo>
-                <m:mn>40</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo>
+                  <mn>20</mn>
+                  <mo>−</mo>
+                  <mn>10</mn>
+                  <mo>)</mo>
+                </mrow>
+                <mo>·</mo>
+                <mn>7</mn>
+                <mo>=</mo>
+                <mi>g</mi>
+                <mo>−</mo>
+                <mn>40</mn>
+              </math>
             </p>
             <p>Primero se calcula la resta:</p>
             <p>
-              <m:math>
-                <m:mn>10</m:mn>
-                <m:mo>·</m:mo>
-                <m:mn>7</m:mn>
-                <m:mo>=</m:mo>
-                <m:mi>g</m:mi>
-                <m:mo>−</m:mo>
-                <m:mn>40</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>10</mn>
+                <mo>·</mo>
+                <mn>7</mn>
+                <mo>=</mo>
+                <mi>g</mi>
+                <mo>−</mo>
+                <mn>40</mn>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mn>70</m:mn>
-                <m:mo>=</m:mo>
-                <m:mi>g</m:mi>
-                <m:mo>−</m:mo>
-                <m:mn>40</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>70</mn>
+                <mo>=</mo>
+                <mi>g</mi>
+                <mo>−</mo>
+                <mn>40</mn>
+              </math>
             </p>
-            <p>Aquí se ve el error del estudiante: escribió <m:math><m:mn>20</m:mn><m:mo>−</m:mo><m:mn>10</m:mn><m:mo>·</m:mo><m:mn>7</m:mn></m:math> en vez de <m:math><m:mrow><m:mo>(</m:mo><m:mn>20</m:mn><m:mo>−</m:mo><m:mn>10</m:mn><m:mo>)</m:mo></m:mrow><m:mo>·</m:mo><m:mn>7</m:mn></m:math>.</p>
+            <p>Aquí se ve el error del estudiante: escribió <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mo>−</mo><mn>10</mn><mo>·</mo><mn>7</mn></math> en vez de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>20</mn><mo>−</mo><mn>10</mn><mo>)</mo></mrow><mo>·</mo><mn>7</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Sumar 40 en ambos lados</strong></p>
             <p>
-              <m:math>
-                <m:mn>70</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>40</m:mn>
-                <m:mo>=</m:mo>
-                <m:mi>g</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>70</mn>
+                <mo>+</mo>
+                <mn>40</mn>
+                <mo>=</mo>
+                <mi>g</mi>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mn>110</m:mn>
-                <m:mo>=</m:mo>
-                <m:mi>g</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>110</mn>
+                <mo>=</mo>
+                <mi>g</mi>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La resolución correcta entrega <m:math><m:mi>g</m:mi><m:mo>=</m:mo><m:mn>110</m:mn></m:math>. Por lo tanto, el procedimiento del estudiante no puede ser correcto y el primer error aparece en el <strong>paso 3</strong>.</p>
+            <p>La resolución correcta entrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>g</mi><mo>=</mo><mn>110</mn></math>. Por lo tanto, el procedimiento del estudiante no puede ser correcto y el primer error aparece en el <strong>paso 3</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

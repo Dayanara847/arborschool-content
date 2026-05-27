@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q60_v10" title="Q60_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q60_v10" title="Q60_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,8 +8,8 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration>
   <qti-item-body>
-    <p>En un grupo de datos, la desviación de un dato se calcula como <m:math><m:mi>x</m:mi><m:mo>−</m:mo><m:mi>p</m:mi></m:math>, donde x es el dato y p es el promedio de los datos del grupo.</p>
-    <p>En un laboratorio se miden cinco valores de pH de una misma solución. Las mediciones son: Medición 1: 7,00; Medición 2: 6,99; Medición 3: 7,01; Medición 4: 7,00; Medición 5: 7,02. El promedio de estas mediciones es <m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>7,004</m:mn></m:math>. Al calcular la desviación de cada medición respecto del promedio y considerar el conjunto de estas cinco desviaciones, ¿cuál es la mediana?</p>
+    <p>En un grupo de datos, la desviación de un dato se calcula como <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>−</mo><mi>p</mi></math>, donde x es el dato y p es el promedio de los datos del grupo.</p>
+    <p>En un laboratorio se miden cinco valores de pH de una misma solución. Las mediciones son: Medición 1: 7,00; Medición 2: 6,99; Medición 3: 7,01; Medición 4: 7,00; Medición 5: 7,02. El promedio de estas mediciones es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mn>7,004</mn></math>. Al calcular la desviación de cada medición respecto del promedio y considerar el conjunto de estas cinco desviaciones, ¿cuál es la mediana?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>Selecciona una alternativa.</qti-prompt>
       
@@ -26,37 +26,37 @@
         <ol>
           <li>
             <p><strong>Paso 1: Calcular cada desviación</strong></p>
-            <p>La desviación se calcula como <m:math><m:mi>x</m:mi><m:mo>−</m:mo><m:mi>p</m:mi></m:math>, con <m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>7,004</m:mn></m:math>.</p>
+            <p>La desviación se calcula como <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>−</mo><mi>p</mi></math>, con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mn>7,004</mn></math>.</p>
             <p>Medición 1:</p>
-            <p><m:math><m:mn>7,00</m:mn><m:mo>−</m:mo><m:mn>7,004</m:mn><m:mo>=</m:mo><m:mn>-0,004</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7,00</mn><mo>−</mo><mn>7,004</mn><mo>=</mo><mn>-0,004</mn></math></p>
             <p>Medición 2:</p>
-            <p><m:math><m:mn>6,99</m:mn><m:mo>−</m:mo><m:mn>7,004</m:mn><m:mo>=</m:mo><m:mn>-0,014</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6,99</mn><mo>−</mo><mn>7,004</mn><mo>=</mo><mn>-0,014</mn></math></p>
             <p>Medición 3:</p>
-            <p><m:math><m:mn>7,01</m:mn><m:mo>−</m:mo><m:mn>7,004</m:mn><m:mo>=</m:mo><m:mn>0,006</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7,01</mn><mo>−</mo><mn>7,004</mn><mo>=</mo><mn>0,006</mn></math></p>
             <p>Medición 4:</p>
-            <p><m:math><m:mn>7,00</m:mn><m:mo>−</m:mo><m:mn>7,004</m:mn><m:mo>=</m:mo><m:mn>-0,004</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7,00</mn><mo>−</mo><mn>7,004</mn><mo>=</mo><mn>-0,004</mn></math></p>
             <p>Medición 5:</p>
-            <p><m:math><m:mn>7,02</m:mn><m:mo>−</m:mo><m:mn>7,004</m:mn><m:mo>=</m:mo><m:mn>0,016</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7,02</mn><mo>−</mo><mn>7,004</mn><mo>=</mo><mn>0,016</mn></math></p>
           </li>
           <li>
             <p><strong>Paso 2: Formar el conjunto de desviaciones</strong></p>
             <p>El conjunto es:</p>
-            <p><m:math><m:mrow><m:mo>{</m:mo><m:mn>-0,004</m:mn><m:mo>;</m:mo><m:mn>-0,014</m:mn><m:mo>;</m:mo><m:mn>0,006</m:mn><m:mo>;</m:mo><m:mn>-0,004</m:mn><m:mo>;</m:mo><m:mn>0,016</m:mn><m:mo>}</m:mo></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mn>-0,004</mn><mo>;</mo><mn>-0,014</mn><mo>;</mo><mn>0,006</mn><mo>;</mo><mn>-0,004</mn><mo>;</mo><mn>0,016</mn><mo>}</mo></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Ordenar las desviaciones de menor a mayor</strong></p>
-            <p><m:math><m:mrow><m:mn>-0,014</m:mn><m:mo>&lt;</m:mo><m:mn>-0,004</m:mn><m:mo>=</m:mo><m:mn>-0,004</m:mn><m:mo>&lt;</m:mo><m:mn>0,006</m:mn><m:mo>&lt;</m:mo><m:mn>0,016</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>-0,014</mn><mo>&lt;</mo><mn>-0,004</mn><mo>=</mo><mn>-0,004</mn><mo>&lt;</mo><mn>0,006</mn><mo>&lt;</mo><mn>0,016</mn></mrow></math></p>
             <p>Entonces, ordenadas, quedan:</p>
-            <p><m:math><m:mrow><m:mo>{</m:mo><m:mn>-0,014</m:mn><m:mo>;</m:mo><m:mn>-0,004</m:mn><m:mo>;</m:mo><m:mn>-0,004</m:mn><m:mo>;</m:mo><m:mn>0,006</m:mn><m:mo>;</m:mo><m:mn>0,016</m:mn><m:mo>}</m:mo></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mn>-0,014</mn><mo>;</mo><mn>-0,004</mn><mo>;</mo><mn>-0,004</mn><mo>;</mo><mn>0,006</mn><mo>;</mo><mn>0,016</mn><mo>}</mo></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Identificar la mediana</strong></p>
             <p>Como hay cinco datos, la mediana es el tercer valor del conjunto ordenado.</p>
-            <p>El tercer valor es <m:math><m:mn>-0,004</m:mn></m:math>.</p>
+            <p>El tercer valor es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-0,004</mn></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La mediana del conjunto de desviaciones es <m:math><m:mn>-0,004</m:mn></m:math>, por lo tanto la alternativa correcta es <strong>B</strong>.</p>
+            <p>La mediana del conjunto de desviaciones es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-0,004</mn></math>, por lo tanto la alternativa correcta es <strong>B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

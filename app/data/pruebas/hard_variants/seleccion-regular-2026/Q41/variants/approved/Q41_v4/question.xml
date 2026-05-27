@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q41_v4" title="Q41_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q41_v4" title="Q41_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,20 +14,20 @@
   <qti-item-body>
     <p>
       En un colegio se quiere pavimentar un patio de forma rectangular. Se sabe que el patio tiene un área de 
-      <m:math>
-        <m:mn>216</m:mn>
-        <m:mo> </m:mo>
-        <m:msup>
-          <m:mi>m</m:mi>
-          <m:mn>2</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>216</mn>
+        <mo> </mo>
+        <msup>
+          <mi>m</mi>
+          <mn>2</mn>
+        </msup>
+      </math>
       y que su ancho mide
-      <m:math>
-        <m:mn>6</m:mn>
-        <m:mo> </m:mo>
-        <m:mi>m</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>6</mn>
+        <mo> </mo>
+        <mi>m</mi>
+      </math>
       menos que su largo.
       
       
@@ -35,12 +35,12 @@
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
-      <qti-simple-choice identifier="ChoiceA">El patio podría medir 20 m de largo y 14 m de ancho.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta opción cumple que la diferencia entre largo y ancho es <m:math><m:mrow><m:mn>20</m:mn><m:mo>−</m:mo><m:mn>14</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>, pero el área es <m:math><m:mrow><m:mn>20</m:mn><m:mo>×</m:mo><m:mn>14</m:mn><m:mo>=</m:mo><m:mn>280</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>, y no <m:math><m:mn>216</m:mn><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">El patio podría medir 18 m de largo y 12 m de ancho.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta opción cumple las dos condiciones del problema: el área es <m:math><m:mrow><m:mn>18</m:mn><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>216</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math> y además el ancho mide <m:math><m:mrow><m:mn>18</m:mn><m:mo>−</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math> m menos que el largo.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">El patio podría medir 20 m de largo y 14 m de ancho.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta opción cumple que la diferencia entre largo y ancho es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mo>−</mo><mn>14</mn><mo>=</mo><mn>6</mn></mrow></math>, pero el área es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mo>×</mo><mn>14</mn><mo>=</mo><mn>280</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>, y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>216</mn><msup><mi>m</mi><mn>2</mn></msup></math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">El patio podría medir 18 m de largo y 12 m de ancho.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta opción cumple las dos condiciones del problema: el área es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>18</mn><mo>×</mo><mn>12</mn><mo>=</mo><mn>216</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math> y además el ancho mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>18</mn><mo>−</mo><mn>12</mn><mo>=</mo><mn>6</mn></mrow></math> m menos que el largo.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceC">El patio podría medir 24 m de largo y 9 m de ancho.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta opción sí tiene área <m:math><m:mrow><m:mn>24</m:mn><m:mo>×</m:mo><m:mn>9</m:mn><m:mo>=</m:mo><m:mn>216</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>, pero no cumple que el ancho mida 6 m menos que el largo, porque <m:math><m:mrow><m:mn>24</m:mn><m:mo>−</m:mo><m:mn>9</m:mn><m:mo>=</m:mo><m:mn>15</m:mn></m:mrow></m:math> y <m:math><m:mn>15</m:mn></m:math> es distinto de <m:math><m:mn>6</m:mn></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">El patio podría medir 24 m de largo y 9 m de ancho.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta opción sí tiene área <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>24</mn><mo>×</mo><mn>9</mn><mo>=</mo><mn>216</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>, pero no cumple que el ancho mida 6 m menos que el largo, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>24</mn><mo>−</mo><mn>9</mn><mo>=</mo><mn>15</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15</mn></math> es distinto de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">El patio podría medir 16 m de largo y 8 m de ancho.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta opción no cumple ninguna de las dos condiciones: el área es <m:math><m:mrow><m:mn>16</m:mn><m:mo>×</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>128</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>, y no <m:math><m:mn>216</m:mn><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>; además, la diferencia entre largo y ancho es <m:math><m:mrow><m:mn>16</m:mn><m:mo>−</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow></m:math> m, y no <m:math><m:mn>6</m:mn></m:math> m.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">El patio podría medir 16 m de largo y 8 m de ancho.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta opción no cumple ninguna de las dos condiciones: el área es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>128</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>, y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>216</mn><msup><mi>m</mi><mn>2</mn></msup></math>; además, la diferencia entre largo y ancho es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><mo>−</mo><mn>8</mn><mo>=</mo><mn>8</mn></mrow></math> m, y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> m.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -48,36 +48,36 @@
         <ol>
           <li>
             <p><strong>Paso 1: Representar las dimensiones</strong></p>
-            <p>Sea <m:math><m:mi>L</m:mi></m:math> el largo del patio. Como el ancho mide 6 m menos que el largo, el ancho es <m:math><m:mrow><m:mi>L</m:mi><m:mo>−</m:mo><m:mn>6</m:mn></m:mrow></m:math>.</p>
+            <p>Sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>L</mi></math> el largo del patio. Como el ancho mide 6 m menos que el largo, el ancho es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>L</mi><mo>−</mo><mn>6</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Usar la fórmula del área del rectángulo</strong></p>
             <p>El área de un rectángulo es largo por ancho. Entonces:</p>
-            <p><m:math><m:mrow><m:mi>L</m:mi><m:mo>×</m:mo><m:mrow><m:mo>(</m:mo><m:mi>L</m:mi><m:mo>−</m:mo><m:mn>6</m:mn><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>216</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>L</mi><mo>×</mo><mrow><mo>(</mo><mi>L</mi><mo>−</mo><mn>6</mn><mo>)</mo></mrow><mo>=</mo><mn>216</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Formar y resolver la ecuación</strong></p>
             <p>Desarrollando el producto:</p>
-            <p><m:math><m:mrow><m:msup><m:mi>L</m:mi><m:mn>2</m:mn></m:msup><m:mo>−</m:mo><m:mn>6</m:mn><m:mi>L</m:mi><m:mo>=</m:mo><m:mn>216</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>L</mi><mn>2</mn></msup><mo>−</mo><mn>6</mn><mi>L</mi><mo>=</mo><mn>216</mn></mrow></math></p>
             <p>Llevando todo a un lado:</p>
-            <p><m:math><m:mrow><m:msup><m:mi>L</m:mi><m:mn>2</m:mn></m:msup><m:mo>−</m:mo><m:mn>6</m:mn><m:mi>L</m:mi><m:mo>−</m:mo><m:mn>216</m:mn><m:mo>=</m:mo><m:mn>0</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>L</mi><mn>2</mn></msup><mo>−</mo><mn>6</mn><mi>L</mi><mo>−</mo><mn>216</mn><mo>=</mo><mn>0</mn></mrow></math></p>
             <p>Factorizando:</p>
-            <p><m:math><m:mrow><m:mrow><m:mo>(</m:mo><m:mi>L</m:mi><m:mo>−</m:mo><m:mn>18</m:mn><m:mo>)</m:mo></m:mrow><m:mrow><m:mo>(</m:mo><m:mi>L</m:mi><m:mo>+</m:mo><m:mn>12</m:mn><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>0</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mo>(</mo><mi>L</mi><mo>−</mo><mn>18</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>L</mi><mo>+</mo><mn>12</mn><mo>)</mo></mrow><mo>=</mo><mn>0</mn></mrow></math></p>
             <p>Por lo tanto:</p>
-            <p><m:math><m:mrow><m:mi>L</m:mi><m:mo>=</m:mo><m:mn>18</m:mn></m:mrow></m:math> o <m:math><m:mrow><m:mi>L</m:mi><m:mo>=</m:mo><m:mn>−12</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>L</mi><mo>=</mo><mn>18</mn></mrow></math> o <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>L</mi><mo>=</mo><mn>−12</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Elegir la solución que tiene sentido en el contexto</strong></p>
-            <p>Una longitud no puede ser negativa, así que se descarta <m:math><m:mrow><m:mi>L</m:mi><m:mo>=</m:mo><m:mn>−12</m:mn></m:mrow></m:math>. Entonces el largo es <m:math><m:mn>18</m:mn></m:math> m.</p>
+            <p>Una longitud no puede ser negativa, así que se descarta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>L</mi><mo>=</mo><mn>−12</mn></mrow></math>. Entonces el largo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn></math> m.</p>
             <p>El ancho es:</p>
-            <p><m:math><m:mrow><m:mn>18</m:mn><m:mo>−</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>18</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>12</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 5: Verificar</strong></p>
             <p>Área:</p>
-            <p><m:math><m:mrow><m:mn>18</m:mn><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>216</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>18</mn><mo>×</mo><mn>12</mn><mo>=</mo><mn>216</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math></p>
             <p>Diferencia entre largo y ancho:</p>
-            <p><m:math><m:mrow><m:mn>18</m:mn><m:mo>−</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math> m</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>18</mn><mo>−</mo><mn>12</mn><mo>=</mo><mn>6</mn></mrow></math> m</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q13_v10" title="Q13_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q13_v10" title="Q13_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -16,28 +16,28 @@
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/seleccion-regular-2026/Q13-Q13_v10-img1.png" alt="Mostrar, en una fila horizontal, tres íconos de botones de calculadora: primero un botón con el número '1', luego un botón con la etiqueta '000' y a continuación otro botón con la etiqueta '000'. Debajo o al lado de la fila, indicar en texto que esto produce en la pantalla el número 1 000 000 (un 1 seguido de 6 ceros)." />
     </p>
     <p>En la pantalla aparece el número 1 000 000, es decir, un 1 seguido de 6 ceros, lo que corresponde a
-      <m:math>
-        <m:msup>
-          <m:mn>10</m:mn>
-          <m:mn>6</m:mn>
-        </m:msup>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mn>10</mn>
+          <mn>6</mn>
+        </msup>
+      </math>.
     </p>
     <p>Sin borrar nada, el estudiante quiere llegar al número
-      <m:math>
-        <m:msup>
-          <m:mn>10</m:mn>
-          <m:mn>10</m:mn>
-        </m:msup>
-      </m:math>, es decir, un 1 seguido de 10 ceros, usando solo las teclas [00] y [000].</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mn>10</mn>
+          <mn>10</mn>
+        </msup>
+      </math>, es decir, un 1 seguido de 10 ceros, usando solo las teclas [00] y [000].</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>¿Cuál de las siguientes acciones de continuación permite que el número final en pantalla sea
-        <m:math>
-          <m:msup>
-            <m:mn>10</m:mn>
-            <m:mn>10</m:mn>
-          </m:msup>
-        </m:math>?</qti-prompt>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>10</mn>
+            <mn>10</mn>
+          </msup>
+        </math>?</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">Presionar una vez [000] y luego una vez [00].<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Se parte en 1 000 000, que tiene 6 ceros. Al presionar [000] se agregan 3 ceros y se obtiene 1 000 000 000, con 9 ceros. Luego, al presionar [00], se agregan 2 ceros más y se obtiene 100 000 000 000, con 11 ceros. El número final es 10 elevado a 11, no 10 elevado a 10.</qti-feedback-inline></qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">Presionar dos veces [00].<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Se parte en 1 000 000, que tiene 6 ceros. Cada tecla [00] agrega 2 ceros. Al presionarla dos veces, se agregan 4 ceros en total: 6 + 4 = 10 ceros. Así se obtiene 10 000 000 000, que corresponde a 10 elevado a 10.</qti-feedback-inline></qti-simple-choice>
@@ -54,23 +54,23 @@
             <p><strong>Paso 1: Identificar el número inicial</strong></p>
             <p>Después de presionar [1], [000] y [000], aparece 1 000 000.</p>
             <p>Ese número tiene un 1 seguido de 6 ceros, por lo tanto corresponde a
-              <m:math>
-                <m:msup>
-                  <m:mn>10</m:mn>
-                  <m:mn>6</m:mn>
-                </m:msup>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mn>10</mn>
+                  <mn>6</mn>
+                </msup>
+              </math>.
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Determinar la meta</strong></p>
             <p>Se quiere llegar a
-              <m:math>
-                <m:msup>
-                  <m:mn>10</m:mn>
-                  <m:mn>10</m:mn>
-                </m:msup>
-              </m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mn>10</mn>
+                  <mn>10</mn>
+                </msup>
+              </math>,
               que es un 1 seguido de 10 ceros.</p>
             <p>Como ya hay 6 ceros, faltan 4 ceros más.</p>
           </li>
@@ -83,36 +83,36 @@
           <li>
             <p><strong>Paso 4: Revisar cada alternativa</strong></p>
             <p><em>Opción A:</em> [000] y luego [00]. Agrega 3 + 2 = 5 ceros. Se pasa de 6 a 11 ceros. Da
-              <m:math>
-                <m:msup>
-                  <m:mn>10</m:mn>
-                  <m:mn>11</m:mn>
-                </m:msup>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mn>10</mn>
+                  <mn>11</mn>
+                </msup>
+              </math>.
             </p>
             <p><em>Opción B:</em> [00] y [00]. Agrega 2 + 2 = 4 ceros. Se pasa de 6 a 10 ceros. Da
-              <m:math>
-                <m:msup>
-                  <m:mn>10</m:mn>
-                  <m:mn>10</m:mn>
-                </m:msup>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mn>10</mn>
+                  <mn>10</mn>
+                </msup>
+              </math>.
             </p>
             <p><em>Opción C:</em> [000] y [000]. Agrega 3 + 3 = 6 ceros. Se pasa de 6 a 12 ceros. Da
-              <m:math>
-                <m:msup>
-                  <m:mn>10</m:mn>
-                  <m:mn>12</m:mn>
-                </m:msup>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mn>10</mn>
+                  <mn>12</mn>
+                </msup>
+              </math>.
             </p>
             <p><em>Opción D:</em> [00] y luego [000] y [000]. Agrega 2 + 3 + 3 = 8 ceros. Se pasa de 6 a 14 ceros. Da
-              <m:math>
-                <m:msup>
-                  <m:mn>10</m:mn>
-                  <m:mn>14</m:mn>
-                </m:msup>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mn>10</mn>
+                  <mn>14</mn>
+                </msup>
+              </math>.
             </p>
           </li>
           <li>

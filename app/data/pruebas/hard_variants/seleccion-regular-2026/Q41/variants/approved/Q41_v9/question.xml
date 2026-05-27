@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q41_v9" title="Q41_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q41_v9" title="Q41_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -12,14 +12,14 @@
     </qti-default-value>
   </qti-outcome-declaration>
   <qti-item-body>
-    <p>Una empresa diseña una pancarta rectangular uniendo dos afiches rectangulares idénticos, uno encima del otro. Se sabe que el área total de la pancarta es de <m:math><m:mn>192</m:mn><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math> y que el ancho de cada afiche mide <m:math><m:mn>4</m:mn><m:mi>m</m:mi></m:math> menos que su largo.
+    <p>Una empresa diseña una pancarta rectangular uniendo dos afiches rectangulares idénticos, uno encima del otro. Se sabe que el área total de la pancarta es de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>192</mn><msup><mi>m</mi><mn>2</mn></msup></math> y que el ancho de cada afiche mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mi>m</mi></math> menos que su largo.
 
 ¿Cuánto mide el largo de un afiche?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
-      <qti-simple-choice identifier="ChoiceA">8 m<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si el largo fuera <m:math><m:mn>8</m:mn><m:mi>m</m:mi></m:math>, entonces el ancho sería <m:math><m:mn>8</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:math>, así que el área de un afiche sería <m:math><m:mn>8</m:mn><m:mo>×</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>32</m:mn></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>. Como son dos afiches, el área total sería <m:math><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>32</m:mn><m:mo>=</m:mo><m:mn>64</m:mn></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>, y no <m:math><m:mn>192</m:mn><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">12 m<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si el largo es <m:math><m:mn>12</m:mn><m:mi>m</m:mi></m:math>, entonces el ancho es <m:math><m:mn>12</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:math> <m:math><m:mi>m</m:mi></m:math>. El área de un afiche es <m:math><m:mn>12</m:mn><m:mo>×</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>96</m:mn></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math> y, como son dos afiches, el área total es <m:math><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>96</m:mn><m:mo>=</m:mo><m:mn>192</m:mn></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>, que coincide con el enunciado.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">16 m<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si el largo fuera <m:math><m:mn>16</m:mn><m:mi>m</m:mi></m:math>, entonces el ancho sería <m:math><m:mn>16</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:math>, así que el área de un afiche sería <m:math><m:mn>16</m:mn><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>192</m:mn></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>. Como son dos afiches, el área total sería <m:math><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>192</m:mn><m:mo>=</m:mo><m:mn>384</m:mn></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>, y no <m:math><m:mn>192</m:mn><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">24 m<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si el largo fuera <m:math><m:mn>24</m:mn><m:mi>m</m:mi></m:math>, entonces el ancho sería <m:math><m:mn>24</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:math>, así que el área de un afiche sería <m:math><m:mn>24</m:mn><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>480</m:mn></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>. Como son dos afiches, el área total sería <m:math><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>480</m:mn><m:mo>=</m:mo><m:mn>960</m:mn></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>, y no <m:math><m:mn>192</m:mn><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">8 m<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si el largo fuera <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mi>m</mi></math>, entonces el ancho sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>4</mn></math>, así que el área de un afiche sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>32</mn></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>. Como son dos afiches, el área total sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>×</mo><mn>32</mn><mo>=</mo><mn>64</mn></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>, y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>192</mn><msup><mi>m</mi><mn>2</mn></msup></math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">12 m<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si el largo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn><mi>m</mi></math>, entonces el ancho es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>8</mn></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi></math>. El área de un afiche es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>96</mn></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math> y, como son dos afiches, el área total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>×</mo><mn>96</mn><mo>=</mo><mn>192</mn></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>, que coincide con el enunciado.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">16 m<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si el largo fuera <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>16</mn><mi>m</mi></math>, entonces el ancho sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>16</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>12</mn></math>, así que el área de un afiche sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>16</mn><mo>×</mo><mn>12</mn><mo>=</mo><mn>192</mn></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>. Como son dos afiches, el área total sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>×</mo><mn>192</mn><mo>=</mo><mn>384</mn></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>, y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>192</mn><msup><mi>m</mi><mn>2</mn></msup></math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">24 m<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si el largo fuera <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>24</mn><mi>m</mi></math>, entonces el ancho sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>24</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>20</mn></math>, así que el área de un afiche sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>24</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>480</mn></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>. Como son dos afiches, el área total sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>×</mo><mn>480</mn><mo>=</mo><mn>960</mn></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>, y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>192</mn><msup><mi>m</mi><mn>2</mn></msup></math>.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -27,42 +27,42 @@
         <ol>
           <li>
             <p><strong>Definir las medidas de un afiche</strong></p>
-            <p>Sea <m:math><m:mi>x</m:mi></m:math> el largo de un afiche, en metros. Como el ancho mide 4 m menos que el largo, su ancho es <m:math><m:mrow><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>4</m:mn></m:mrow></m:math>.</p>
+            <p>Sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> el largo de un afiche, en metros. Como el ancho mide 4 m menos que el largo, su ancho es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>−</mo><mn>4</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Expresar el área de un afiche</strong></p>
             <p>El área de un afiche rectangular es largo por ancho:</p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>×</m:mo><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>×</mo><mrow><mo>(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo>)</mo></mrow></mrow></math></p>
           </li>
           <li>
             <p><strong>Usar que la pancarta está formada por dos afiches iguales</strong></p>
             <p>Como la pancarta se forma con dos afiches idénticos, el área total es:</p>
-            <p><m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mi>x</m:mi><m:mo>×</m:mo><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>192</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mi>x</mi><mo>×</mo><mrow><mo>(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo>)</mo></mrow><mo>=</mo><mn>192</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Simplificar la ecuación</strong></p>
             <p>Dividimos ambos lados por 2:</p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>×</m:mo><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>96</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>×</mo><mrow><mo>(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo>)</mo></mrow><mo>=</mo><mn>96</mn></mrow></math></p>
             <p>Desarrollando:</p>
-            <p><m:math><m:mrow><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>−</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>96</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>=</mo><mn>96</mn></mrow></math></p>
             <p>Llevando todo a un lado:</p>
-            <p><m:math><m:mrow><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>−</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>96</m:mn><m:mo>=</m:mo><m:mn>0</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>96</mn><mo>=</mo><mn>0</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Resolver la ecuación</strong></p>
             <p>Factorizamos:</p>
-            <p><m:math><m:mrow><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>12</m:mn><m:mo>)</m:mo></m:mrow><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>0</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mo>(</mo><mi>x</mi><mo>−</mo><mn>12</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo>)</mo></mrow><mo>=</mo><mn>0</mn></mrow></math></p>
             <p>Entonces:</p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math> o <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>8</m:mn></m:mrow></m:math></p>
-            <p>Como una longitud debe ser positiva, se descarta <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>8</m:mn></m:mrow></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>12</mn></mrow></math> o <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mo>−</mo><mn>8</mn></mrow></math></p>
+            <p>Como una longitud debe ser positiva, se descarta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mo>−</mo><mn>8</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Verificar la respuesta</strong></p>
-            <p>Si el largo es <m:math><m:mn>12</m:mn></m:math> m, entonces el ancho es <m:math><m:mrow><m:mn>12</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow></m:math> m.</p>
+            <p>Si el largo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math> m, entonces el ancho es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>8</mn></mrow></math> m.</p>
             <p>Área de un afiche:</p>
-            <p><m:math><m:mrow><m:mn>12</m:mn><m:mo>×</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>96</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>96</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math></p>
             <p>Área de la pancarta:</p>
-            <p><m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>96</m:mn><m:mo>=</m:mo><m:mn>192</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>96</mn><mo>=</mo><mn>192</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

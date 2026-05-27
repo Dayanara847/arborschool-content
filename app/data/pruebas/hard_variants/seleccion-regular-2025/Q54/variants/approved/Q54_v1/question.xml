@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q54_v1" title="Q54_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q54_v1" title="Q54_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -15,42 +15,42 @@
       <qti-prompt>Elige la alternativa que corresponde a esa fracción.</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mfrac>
-            <m:mn>7</m:mn>
-            <m:mn>25</m:mn>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Los estudiantes que prefieren pop o baladas son <m:math><m:mrow><m:mn>14</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>22</m:mn></m:mrow></m:math> de un total de <m:math><m:mn>50</m:mn></m:math>, por lo que la fracción es <m:math><m:mfrac><m:mn>22</m:mn><m:mn>50</m:mn></m:mfrac></m:math>. Al simplificar, <m:math><m:mfrac><m:mn>22</m:mn><m:mn>50</m:mn></m:mfrac></m:math> se convierte en <m:math><m:mfrac><m:mn>11</m:mn><m:mn>25</m:mn></m:mfrac></m:math>, no en <m:math><m:mfrac><m:mn>7</m:mn><m:mn>25</m:mn></m:mfrac></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>7</mn>
+            <mn>25</mn>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Los estudiantes que prefieren pop o baladas son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>14</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>22</mn></mrow></math> de un total de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math>, por lo que la fracción es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>22</mn><mn>50</mn></mfrac></math>. Al simplificar, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>22</mn><mn>50</mn></mfrac></math> se convierte en <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>11</mn><mn>25</mn></mfrac></math>, no en <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>7</mn><mn>25</mn></mfrac></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mfrac>
-            <m:mn>11</m:mn>
-            <m:mn>25</m:mn>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Los estudiantes que prefieren pop o baladas son <m:math><m:mrow><m:mn>14</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>22</m:mn></m:mrow></m:math> de un total de <m:math><m:mn>50</m:mn></m:math>, así que la fracción es <m:math><m:mfrac><m:mn>22</m:mn><m:mn>50</m:mn></m:mfrac></m:math>. Simplificando por <m:math><m:mn>2</m:mn></m:math>, se obtiene <m:math><m:mfrac><m:mn>11</m:mn><m:mn>25</m:mn></m:mfrac></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>11</mn>
+            <mn>25</mn>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Los estudiantes que prefieren pop o baladas son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>14</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>22</mn></mrow></math> de un total de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math>, así que la fracción es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>22</mn><mn>50</mn></mfrac></math>. Simplificando por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>11</mn><mn>25</mn></mfrac></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mfrac>
-            <m:mn>4</m:mn>
-            <m:mn>25</m:mn>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La cantidad que prefiere pop o baladas es <m:math><m:mrow><m:mn>14</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>22</m:mn></m:mrow></m:math>, por lo tanto la fracción buscada es <m:math><m:mfrac><m:mn>22</m:mn><m:mn>50</m:mn></m:mfrac></m:math> y no <m:math><m:mfrac><m:mn>8</m:mn><m:mn>50</m:mn></m:mfrac></m:math>. De hecho, <m:math><m:mfrac><m:mn>4</m:mn><m:mn>25</m:mn></m:mfrac></m:math> equivale a <m:math><m:mfrac><m:mn>8</m:mn><m:mn>50</m:mn></m:mfrac></m:math>, que representa solo a 8 de 50 estudiantes.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>4</mn>
+            <mn>25</mn>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La cantidad que prefiere pop o baladas es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>14</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>22</mn></mrow></math>, por lo tanto la fracción buscada es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>22</mn><mn>50</mn></mfrac></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>8</mn><mn>50</mn></mfrac></math>. De hecho, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>4</mn><mn>25</mn></mfrac></math> equivale a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>8</mn><mn>50</mn></mfrac></math>, que representa solo a 8 de 50 estudiantes.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mfrac>
-            <m:mn>11</m:mn>
-            <m:mn>50</m:mn>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La suma correcta es <m:math><m:mrow><m:mn>14</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>22</m:mn></m:mrow></m:math>, así que la fracción es <m:math><m:mfrac><m:mn>22</m:mn><m:mn>50</m:mn></m:mfrac></m:math>. Al simplificar, resulta <m:math><m:mfrac><m:mn>11</m:mn><m:mn>25</m:mn></m:mfrac></m:math>. La opción <m:math><m:mfrac><m:mn>11</m:mn><m:mn>50</m:mn></m:mfrac></m:math> es la mitad de <m:math><m:mfrac><m:mn>22</m:mn><m:mn>50</m:mn></m:mfrac></m:math>, por eso no corresponde a la fracción pedida.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>11</mn>
+            <mn>50</mn>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La suma correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>14</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>22</mn></mrow></math>, así que la fracción es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>22</mn><mn>50</mn></mfrac></math>. Al simplificar, resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>11</mn><mn>25</mn></mfrac></math>. La opción <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>11</mn><mn>50</mn></mfrac></math> es la mitad de <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>22</mn><mn>50</mn></mfrac></math>, por eso no corresponde a la fracción pedida.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -63,26 +63,26 @@
           </li>
           <li>
             <p><strong>Paso 2: Sumar las cantidades correspondientes</strong></p>
-            <p>Prefieren pop: <m:math><m:mn>14</m:mn></m:math>.</p>
-            <p>Prefieren baladas: <m:math><m:mn>8</m:mn></m:math>.</p>
+            <p>Prefieren pop: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>14</mn></math>.</p>
+            <p>Prefieren baladas: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>.</p>
             <p>Entonces:</p>
-            <p><m:math><m:mrow><m:mn>14</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>22</m:mn></m:mrow></m:math></p>
-            <p>Hay <m:math><m:mn>22</m:mn></m:math> estudiantes que prefieren pop o baladas.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>14</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>22</mn></mrow></math></p>
+            <p>Hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>22</mn></math> estudiantes que prefieren pop o baladas.</p>
           </li>
           <li>
             <p><strong>Paso 3: Escribir la fracción sobre el total del curso</strong></p>
-            <p>El total de estudiantes es <m:math><m:mn>50</m:mn></m:math>.</p>
+            <p>El total de estudiantes es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math>.</p>
             <p>La fracción es:</p>
-            <p><m:math><m:mfrac><m:mn>22</m:mn><m:mn>50</m:mn></m:mfrac></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>22</mn><mn>50</mn></mfrac></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Simplificar la fracción</strong></p>
-            <p>Como <m:math><m:mn>22</m:mn></m:math> y <m:math><m:mn>50</m:mn></m:math> son divisibles por <m:math><m:mn>2</m:mn></m:math>, se obtiene:</p>
-            <p><m:math><m:mfrac><m:mn>22</m:mn><m:mn>50</m:mn></m:mfrac></m:math> <m:math><m:mo>=</m:mo></m:math> <m:math><m:mfrac><m:mn>11</m:mn><m:mn>25</m:mn></m:mfrac></m:math></p>
+            <p>Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>22</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math> son divisibles por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>, se obtiene:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>22</mn><mn>50</mn></mfrac></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>11</mn><mn>25</mn></mfrac></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La fracción del curso que prefiere pop o baladas como su género musical preferido es <m:math><m:mfrac><m:mn>11</m:mn><m:mn>25</m:mn></m:mfrac></m:math>.</p>
+            <p>La fracción del curso que prefiere pop o baladas como su género musical preferido es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>11</mn><mn>25</mn></mfrac></math>.</p>
             <p>La alternativa correcta es la <strong>B</strong>.</p>
           </li>
         </ol>

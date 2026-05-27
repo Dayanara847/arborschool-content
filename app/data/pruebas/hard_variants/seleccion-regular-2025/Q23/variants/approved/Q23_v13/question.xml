@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q23_v13" title="Q23_v13" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q23_v13" title="Q23_v13" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -16,291 +16,291 @@
     <p>A continuación se presentan cuatro explicaciones posibles de por qué esa afirmación es correcta.</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>¿Cuál de las siguientes explicaciones NO constituye una justificación válida de que
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac>
-            </m:mrow>
-            <m:mn>5</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mfrac><mn>2</mn><mn>3</mn></mfrac>
+            </mrow>
+            <mn>5</mn>
+          </msup>
+        </math>
         sea menor que
-        <m:math>
-          <m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac>
-        </m:math>?
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>1</mn><mn>4</mn></mfrac>
+        </math>?
       </qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">Como la fracción 2/3 está entre 0 y 1, cada vez que se multiplica una cantidad por 2/3 el resultado disminuye. Además,
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac>
-            </m:mrow>
-            <m:mn>4</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mfrac><mn>2</mn><mn>3</mn></mfrac>
+            </mrow>
+            <mn>4</mn>
+          </msup>
+        </math>
         =
-        <m:math>
-          <m:mfrac><m:mn>16</m:mn><m:mn>81</m:mn></m:mfrac>
-        </m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>16</mn><mn>81</mn></mfrac>
+        </math>,
         y esa fracción es menor que
-        <m:math>
-          <m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>1</mn><mn>4</mn></mfrac>
+        </math>.
         Por lo tanto, al multiplicar una vez más por
-        <m:math>
-          <m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac>
-        </m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>2</mn><mn>3</mn></mfrac>
+        </math>,
         se obtiene una cantidad todavía menor, así que
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac>
-            </m:mrow>
-            <m:mn>5</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mfrac><mn>2</mn><mn>3</mn></mfrac>
+            </mrow>
+            <mn>5</mn>
+          </msup>
+        </math>
         es menor que
-        <m:math>
-          <m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac>
-        </m:math>.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí constituye una justificación válida. En efecto,
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac>
-            </m:mrow>
-            <m:mn>4</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>1</mn><mn>4</mn></mfrac>
+        </math>.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí constituye una justificación válida. En efecto,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mfrac><mn>2</mn><mn>3</mn></mfrac>
+            </mrow>
+            <mn>4</mn>
+          </msup>
+        </math>
         =
-        <m:math>
-          <m:mfrac><m:mn>16</m:mn><m:mn>81</m:mn></m:mfrac>
-        </m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>16</mn><mn>81</mn></mfrac>
+        </math>,
         y como
-        <m:math>
-          <m:mrow><m:mn>16</m:mn><m:mo>×</m:mo><m:mn>4</m:mn></m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow><mn>16</mn><mo>×</mo><mn>4</mn></mrow>
+        </math>
         =
-        <m:math><m:mn>64</m:mn></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>64</mn></math>
         es menor que
-        <m:math>
-          <m:mrow><m:mn>81</m:mn><m:mo>×</m:mo><m:mn>1</m:mn></m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow><mn>81</mn><mo>×</mo><mn>1</mn></mrow>
+        </math>
         =
-        <m:math><m:mn>81</m:mn></m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>81</mn></math>,
         se cumple
-        <m:math>
-          <m:mfrac><m:mn>16</m:mn><m:mn>81</m:mn></m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>16</mn><mn>81</mn></mfrac>
+        </math>
         &lt;
-        <m:math>
-          <m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>1</mn><mn>4</mn></mfrac>
+        </math>.
         Como además
-        <m:math>
-          <m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>2</mn><mn>3</mn></mfrac>
+        </math>
         &lt;
-        <m:math><m:mn>1</m:mn></m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>,
         al pasar de 4 etapas a 5 etapas la cantidad vuelve a disminuir. Por eso
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac>
-            </m:mrow>
-            <m:mn>5</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mfrac><mn>2</mn><mn>3</mn></mfrac>
+            </mrow>
+            <mn>5</mn>
+          </msup>
+        </math>
         es menor que
-        <m:math>
-          <m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac>
-        </m:math>.</qti-feedback-inline></qti-simple-choice>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>1</mn><mn>4</mn></mfrac>
+        </math>.</qti-feedback-inline></qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">Sabemos que 
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mfrac><mn>2</mn><mn>3</mn></mfrac>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+        </math>
         es
-        <m:math>
-          <m:mfrac><m:mn>4</m:mn><m:mn>9</m:mn></m:mfrac>
-        </m:math>, que es menor que
-        <m:math>
-          <m:mfrac><m:mn>1</m:mn><m:mn>2</m:mn></m:mfrac>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>4</mn><mn>9</mn></mfrac>
+        </math>, que es menor que
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>1</mn><mn>2</mn></mfrac>
+        </math>.
         Entonces
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac>
-            </m:mrow>
-            <m:mn>4</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mfrac><mn>2</mn><mn>3</mn></mfrac>
+            </mrow>
+            <mn>4</mn>
+          </msup>
+        </math>
         es menor que
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac><m:mn>1</m:mn><m:mn>2</m:mn></m:mfrac>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mfrac><mn>1</mn><mn>2</mn></mfrac>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+        </math>
         =
-        <m:math>
-          <m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>1</mn><mn>4</mn></mfrac>
+        </math>.
         Al multiplicar una vez más por
-        <m:math>
-          <m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac>
-        </m:math>, que sigue siendo menor que 1, se obtiene
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac>
-            </m:mrow>
-            <m:mn>5</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>2</mn><mn>3</mn></mfrac>
+        </math>, que sigue siendo menor que 1, se obtiene
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mfrac><mn>2</mn><mn>3</mn></mfrac>
+            </mrow>
+            <mn>5</mn>
+          </msup>
+        </math>
         todavía menor que
-        <m:math>
-          <m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac>
-        </m:math>.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí es válida. En efecto,
-        <m:math>
-          <m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow><m:mn>2</m:mn></m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>1</mn><mn>4</mn></mfrac>
+        </math>.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí es válida. En efecto,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><mn>2</mn></msup>
+        </math>
         =
-        <m:math><m:mfrac><m:mn>4</m:mn><m:mn>9</m:mn></m:mfrac></m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>4</mn><mn>9</mn></mfrac></math>,
         y como
-        <m:math><m:mrow><m:mn>4</m:mn><m:mo>×</m:mo><m:mn>2</m:mn></m:mrow></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>×</mo><mn>2</mn></mrow></math>
         =
-        <m:math><m:mn>8</m:mn></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>
         es menor que
-        <m:math><m:mrow><m:mn>9</m:mn><m:mo>×</m:mo><m:mn>1</m:mn></m:mrow></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>×</mo><mn>1</mn></mrow></math>
         =
-        <m:math><m:mn>9</m:mn></m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math>,
         se cumple
-        <m:math><m:mfrac><m:mn>4</m:mn><m:mn>9</m:mn></m:mfrac></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>4</mn><mn>9</mn></mfrac></math>
         &lt;
-        <m:math><m:mfrac><m:mn>1</m:mn><m:mn>2</m:mn></m:mfrac></m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>2</mn></mfrac></math>.
         Al cuadrar ambos lados, como ambos son positivos, resulta
-        <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow><m:mn>4</m:mn></m:msup></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><mn>4</mn></msup></math>
         &lt;
-        <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math>.
         Luego, al multiplicar por
-        <m:math><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>3</mn></mfrac></math>,
         que es menor que
-        <m:math><m:mn>1</m:mn></m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>,
         se obtiene
-        <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow><m:mn>5</m:mn></m:msup></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><mn>5</mn></msup></math>
         &lt;
-        <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>.</qti-feedback-inline></qti-simple-choice>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math>.</qti-feedback-inline></qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">Como en cada etapa se conserva 2/3 de la suciedad, después de cinco etapas se conserva
-        <m:math>
-          <m:mrow>
-            <m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac>
-            <m:mo>·</m:mo>
-            <m:mn>5</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mfrac><mn>2</mn><mn>3</mn></mfrac>
+            <mo>·</mo>
+            <mn>5</mn>
+          </mrow>
+        </math>
         de la suciedad inicial. Esa fracción es menor que
-        <m:math>
-          <m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac>
-        </m:math>, por lo que después de cinco etapas queda menos de 1/4 de suciedad.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Esta explicación no es válida. Después de cada etapa se vuelve a conservar
-        <m:math><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>1</mn><mn>4</mn></mfrac>
+        </math>, por lo que después de cinco etapas queda menos de 1/4 de suciedad.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Esta explicación no es válida. Después de cada etapa se vuelve a conservar
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>3</mn></mfrac></math>
         de lo que quedaba antes, por lo que después de cinco etapas la fracción correcta es
-        <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow><m:mn>5</m:mn></m:msup></m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><mn>5</mn></msup></math>,
         no
-        <m:math><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>·</m:mo><m:mn>5</m:mn></m:mrow></m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac><mo>·</mo><mn>5</mn></mrow></math>.
         Además,
-        <m:math><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>·</m:mo><m:mn>5</m:mn></m:mrow></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac><mo>·</mo><mn>5</mn></mrow></math>
         =
-        <m:math><m:mfrac><m:mn>10</m:mn><m:mn>3</m:mn></m:mfrac></m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>10</mn><mn>3</mn></mfrac></math>,
         y como
-        <m:math><m:mrow><m:mn>10</m:mn><m:mo>×</m:mo><m:mn>4</m:mn></m:mrow></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>×</mo><mn>4</mn></mrow></math>
         =
-        <m:math><m:mn>40</m:mn></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn></math>
         es mayor que
-        <m:math><m:mrow><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>1</m:mn></m:mrow></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>×</mo><mn>1</mn></mrow></math>
         =
-        <m:math><m:mn>3</m:mn></m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>,
         se tiene
-        <m:math><m:mfrac><m:mn>10</m:mn><m:mn>3</m:mn></m:mfrac></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>10</mn><mn>3</mn></mfrac></math>
         &gt;
-        <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math>.
         Por eso la justificación falla.</qti-feedback-inline></qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">Tras una etapa, queda
-        <m:math>
-          <m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>2</mn><mn>3</mn></mfrac>
+        </math>
         de la suciedad inicial; tras dos etapas, queda
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>, que es menor que
-        <m:math>
-          <m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mfrac><mn>2</mn><mn>3</mn></mfrac>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+        </math>, que es menor que
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>2</mn><mn>3</mn></mfrac>
+        </math>.
         Cada nueva etapa consiste en multiplicar por
-        <m:math>
-          <m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac>
-        </m:math>, de modo que la fracción de suciedad que queda va formando una sucesión de potencias de una fracción menor que 1, que es decreciente y se acerca a 0. Además,
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac>
-            </m:mrow>
-            <m:mn>4</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>2</mn><mn>3</mn></mfrac>
+        </math>, de modo que la fracción de suciedad que queda va formando una sucesión de potencias de una fracción menor que 1, que es decreciente y se acerca a 0. Además,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mfrac><mn>2</mn><mn>3</mn></mfrac>
+            </mrow>
+            <mn>4</mn>
+          </msup>
+        </math>
         =
-        <m:math>
-          <m:mfrac><m:mn>16</m:mn><m:mn>81</m:mn></m:mfrac>
-        </m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>16</mn><mn>81</mn></mfrac>
+        </math>,
         y esa fracción es menor que
-        <m:math>
-          <m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>1</mn><mn>4</mn></mfrac>
+        </math>.
         En particular, al cabo de cinco etapas esa fracción sigue siendo menor que
-        <m:math>
-          <m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac>
-        </m:math>.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí constituye una justificación válida, porque no solo dice que la sucesión es decreciente, sino que además verifica un término concreto:
-        <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow><m:mn>4</m:mn></m:msup></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>1</mn><mn>4</mn></mfrac>
+        </math>.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta explicación sí constituye una justificación válida, porque no solo dice que la sucesión es decreciente, sino que además verifica un término concreto:
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><mn>4</mn></msup></math>
         =
-        <m:math><m:mfrac><m:mn>16</m:mn><m:mn>81</m:mn></m:mfrac></m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>16</mn><mn>81</mn></mfrac></math>.
         Como
-        <m:math><m:mrow><m:mn>16</m:mn><m:mo>×</m:mo><m:mn>4</m:mn></m:mrow></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><mo>×</mo><mn>4</mn></mrow></math>
         =
-        <m:math><m:mn>64</m:mn></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>64</mn></math>
         es menor que
-        <m:math><m:mrow><m:mn>81</m:mn><m:mo>×</m:mo><m:mn>1</m:mn></m:mrow></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>81</mn><mo>×</mo><mn>1</mn></mrow></math>
         =
-        <m:math><m:mn>81</m:mn></m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>81</mn></math>,
         se tiene
-        <m:math><m:mfrac><m:mn>16</m:mn><m:mn>81</m:mn></m:mfrac></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>16</mn><mn>81</mn></mfrac></math>
         &lt;
-        <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math>.
         Además, la sucesión es decreciente porque cada término se obtiene multiplicando por
-        <m:math><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>3</mn></mfrac></math>,
         que está entre
-        <m:math><m:mn>0</m:mn></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math>
         y
-        <m:math><m:mn>1</m:mn></m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>.
         Por eso
-        <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow><m:mn>5</m:mn></m:msup></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><mn>5</mn></msup></math>
         &lt;
-        <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow><m:mn>4</m:mn></m:msup></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><mn>4</mn></msup></math>
         &lt;
-        <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>.</qti-feedback-inline></qti-simple-choice>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math>.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -309,83 +309,83 @@
           <li>
             <p><strong>Paso 1: Modelar lo que ocurre en cada etapa</strong></p>
             <p>Si en cada etapa queda
-              <m:math><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>3</mn></mfrac></math>
               de la suciedad que había al comienzo de esa etapa, entonces después de 5 etapas queda</p>
             <p>
-              <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow><m:mn>5</m:mn></m:msup></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><mn>5</mn></msup></math>
             </p>
             <p>de la suciedad inicial.</p>
           </li>
           <li>
-            <p><strong>Paso 2: Verificar que esa fracción es menor que <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math></strong></p>
+            <p><strong>Paso 2: Verificar que esa fracción es menor que <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math></strong></p>
             <p>Calculamos:</p>
             <p>
-              <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow><m:mn>5</m:mn></m:msup></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><mn>5</mn></msup></math>
               =
-              <m:math><m:mfrac><m:mn>32</m:mn><m:mn>243</m:mn></m:mfrac></m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>32</mn><mn>243</mn></mfrac></math>.
             </p>
             <p>Ahora comparamos
-              <m:math><m:mfrac><m:mn>32</m:mn><m:mn>243</m:mn></m:mfrac></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>32</mn><mn>243</mn></mfrac></math>
               con
-              <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>:
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math>:
             </p>
             <p>
-              <m:math><m:mrow><m:mn>32</m:mn><m:mo>×</m:mo><m:mn>4</m:mn></m:mrow></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>32</mn><mo>×</mo><mn>4</mn></mrow></math>
               =
-              <m:math><m:mn>128</m:mn></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>128</mn></math>
               y
-              <m:math><m:mrow><m:mn>243</m:mn><m:mo>×</m:mo><m:mn>1</m:mn></m:mrow></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>243</mn><mo>×</mo><mn>1</mn></mrow></math>
               =
-              <m:math><m:mn>243</m:mn></m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>243</mn></math>.
             </p>
             <p>Como
-              <m:math><m:mn>128</m:mn></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>128</mn></math>
               es menor que
-              <m:math><m:mn>243</m:mn></m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>243</mn></math>,
               se concluye que
-              <m:math><m:mfrac><m:mn>32</m:mn><m:mn>243</m:mn></m:mfrac></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>32</mn><mn>243</mn></mfrac></math>
               &lt;
-              <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math>.
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Analizar las explicaciones propuestas</strong></p>
             <p>La alternativa A es válida porque muestra que
-              <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow><m:mn>4</m:mn></m:msup></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><mn>4</mn></msup></math>
               es menor que
-              <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math>
               y luego usa correctamente que al multiplicar otra vez por
-              <m:math><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>3</mn></mfrac></math>
               la cantidad sigue disminuyendo.</p>
             <p>La alternativa B es válida porque muestra que
-              <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow><m:mn>2</m:mn></m:msup></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><mn>2</mn></msup></math>
               es menor que
-              <m:math><m:mfrac><m:mn>1</m:mn><m:mn>2</m:mn></m:mfrac></m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>2</mn></mfrac></math>,
               luego deduce que
-              <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow><m:mn>4</m:mn></m:msup></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><mn>4</mn></msup></math>
               es menor que
-              <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math>,
               y después pasa correctamente a 5 etapas.</p>
             <p>La alternativa D también es válida porque no se limita a decir que la sucesión es decreciente: además verifica que
-              <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow><m:mn>4</m:mn></m:msup></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><mn>4</mn></msup></math>
               =
-              <m:math><m:mfrac><m:mn>16</m:mn><m:mn>81</m:mn></m:mfrac></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>16</mn><mn>81</mn></mfrac></math>
               es menor que
-              <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math>.
               Como la sucesión sigue disminuyendo, se concluye correctamente que tras 5 etapas la fracción restante también es menor que
-              <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>.</p>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math>.</p>
             <p>La alternativa C no es válida porque reemplaza la multiplicación repetida por una multiplicación por 5:</p>
             <p>
-              <m:math><m:msup><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow><m:mn>5</m:mn></m:msup></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><mn>5</mn></msup></math>
               no es igual a
-              <m:math><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>·</m:mo><m:mn>5</m:mn></m:mrow></m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac><mo>·</mo><mn>5</mn></mrow></math>.
             </p>
             <p>De hecho,
-              <m:math><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>·</m:mo><m:mn>5</m:mn></m:mrow></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac><mo>·</mo><mn>5</mn></mrow></math>
               =
-              <m:math><m:mfrac><m:mn>10</m:mn><m:mn>3</m:mn></m:mfrac></m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>10</mn><mn>3</mn></mfrac></math>,
               que es mayor que
-              <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>.</p>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

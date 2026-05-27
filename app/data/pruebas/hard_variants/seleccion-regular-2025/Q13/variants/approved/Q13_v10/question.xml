@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q13_v10" title="Q13_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q13_v10" title="Q13_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -9,18 +9,18 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        Restar 40 pesos al nuevo valor, es decir, calcular <m:math><m:mrow><m:mn>210</m:mn><m:mo>−</m:mo><m:mn>40</m:mn></m:mrow></m:math>.
+        Restar 40 pesos al nuevo valor, es decir, calcular <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>210</mn><mo>−</mo><mn>40</mn></mrow></math>.
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        Considerar que $210 corresponde al 140 % del valor original y calcular el 100 % haciendo <m:math><m:mrow><m:mn>210</m:mn><m:mo>·</m:mo><m:mn>100</m:mn><m:mo>/</m:mo><m:mn>140</m:mn></m:mrow></m:math>.
+        Considerar que $210 corresponde al 140 % del valor original y calcular el 100 % haciendo <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>210</mn><mo>·</mo><mn>100</mn><mo>/</mo><mn>140</mn></mrow></math>.
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        Dividir el nuevo valor por 140, es decir, calcular <m:math><m:mrow><m:mn>210</m:mn><m:mo>/</m:mo><m:mn>140</m:mn></m:mrow></m:math>.
+        Dividir el nuevo valor por 140, es decir, calcular <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>210</mn><mo>/</mo><mn>140</mn></mrow></math>.
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        Multiplicar el nuevo valor por 1,4, ya que se aumentó en 40 %, es decir, calcular <m:math><m:mrow><m:mn>210</m:mn><m:mo>·</m:mo><m:mn>1.4</m:mn></m:mrow></m:math>.
+        Multiplicar el nuevo valor por 1,4, ya que se aumentó en 40 %, es decir, calcular <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>210</mn><mo>·</mo><mn>1.4</mn></mrow></math>.
       </qti-simple-choice>
     </qti-choice-interaction>
   </qti-item-body>

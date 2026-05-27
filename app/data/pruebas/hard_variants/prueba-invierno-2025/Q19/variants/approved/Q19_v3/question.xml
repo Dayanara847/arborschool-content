@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q19_v3" title="Q19_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q19_v3" title="Q19_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -14,69 +14,69 @@
   <qti-item-body>
     <p>
       Se considera la siguiente cadena de igualdades:
-      <m:math>
-        <m:mrow>
-          <m:msup>
-            <m:mn>3</m:mn>
-            <m:mn>0</m:mn>
-          </m:msup>
-          <m:mo>+</m:mo>
-          <m:msup>
-            <m:mn>2</m:mn>
-            <m:mn>4</m:mn>
-          </m:msup>
-          <m:mo>=</m:mo>
-          <m:msup>
-            <m:mn>3</m:mn>
-            <m:mn>0</m:mn>
-          </m:msup>
-          <m:mo>+</m:mo>
-          <m:mn>2</m:mn>
-          <m:mo>⋅</m:mo>
-          <m:mn>2</m:mn>
-          <m:mo>⋅</m:mo>
-          <m:mn>2</m:mn>
-          <m:mo>⋅</m:mo>
-          <m:mn>2</m:mn>
-          <m:mo>=</m:mo>
-          <m:mn>1</m:mn>
-          <m:mo>+</m:mo>
-          <m:mn>16</m:mn>
-          <m:mo>=</m:mo>
-          <m:mn>17</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <msup>
+            <mn>3</mn>
+            <mn>0</mn>
+          </msup>
+          <mo>+</mo>
+          <msup>
+            <mn>2</mn>
+            <mn>4</mn>
+          </msup>
+          <mo>=</mo>
+          <msup>
+            <mn>3</mn>
+            <mn>0</mn>
+          </msup>
+          <mo>+</mo>
+          <mn>2</mn>
+          <mo>⋅</mo>
+          <mn>2</mn>
+          <mo>⋅</mo>
+          <mn>2</mn>
+          <mo>⋅</mo>
+          <mn>2</mn>
+          <mo>=</mo>
+          <mn>1</mn>
+          <mo>+</mo>
+          <mn>16</mn>
+          <mo>=</mo>
+          <mn>17</mn>
+        </mrow>
+      </math>
       En el paso de
-      <m:math>
-        <m:mrow>
-          <m:msup>
-            <m:mn>3</m:mn>
-            <m:mn>0</m:mn>
-          </m:msup>
-          <m:mo>+</m:mo>
-          <m:msup>
-            <m:mn>2</m:mn>
-            <m:mn>4</m:mn>
-          </m:msup>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <msup>
+            <mn>3</mn>
+            <mn>0</mn>
+          </msup>
+          <mo>+</mo>
+          <msup>
+            <mn>2</mn>
+            <mn>4</mn>
+          </msup>
+        </mrow>
+      </math>
       a
-      <m:math>
-        <m:mrow>
-          <m:msup>
-            <m:mn>3</m:mn>
-            <m:mn>0</m:mn>
-          </m:msup>
-          <m:mo>+</m:mo>
-          <m:mn>2</m:mn>
-          <m:mo>⋅</m:mo>
-          <m:mn>2</m:mn>
-          <m:mo>⋅</m:mo>
-          <m:mn>2</m:mn>
-          <m:mo>⋅</m:mo>
-          <m:mn>2</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <msup>
+            <mn>3</mn>
+            <mn>0</mn>
+          </msup>
+          <mo>+</mo>
+          <mn>2</mn>
+          <mo>⋅</mo>
+          <mn>2</mn>
+          <mo>⋅</mo>
+          <mn>2</mn>
+          <mo>⋅</mo>
+          <mn>2</mn>
+        </mrow>
+      </math>
       se escribió al margen la nota: porque ________. ¿Cuál de las siguientes opciones completa correctamente esa justificación?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">

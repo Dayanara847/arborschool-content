@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q13_v6" title="Q13_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q13_v6" title="Q13_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,12 +13,12 @@
     </p>
     <p>
       De esta manera, si se presiona primero la tecla [1] y luego varias veces la tecla [000], se pueden formar números con muchos ceros, como 10 000, 1 000 000 o 
-      <m:math>
-        <m:msup>
-          <m:mn>10</m:mn>
-          <m:mn>12</m:mn>
-        </m:msup>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mn>10</mn>
+          <mn>12</mn>
+        </msup>
+      </math>.
       En una cierta calculadora, se sigue exactamente la siguiente secuencia de teclas: [1], [000], [000], [000], [000].
     </p>
     <p>

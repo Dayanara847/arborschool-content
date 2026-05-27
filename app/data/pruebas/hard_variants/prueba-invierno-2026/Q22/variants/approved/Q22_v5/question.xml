@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q22_v5" title="Q22_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q22_v5" title="Q22_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,37 +14,37 @@
   <qti-item-body>
     <p>
       La diagonal de un prisma recto de base rectangular se calcula como 
-      <m:math>
-        <m:msqrt>
-          <m:mrow>
-            <m:msup><m:mi>a</m:mi><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:msup><m:mi>b</m:mi><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup>
-          </m:mrow>
-        </m:msqrt>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msqrt>
+          <mrow>
+            <msup><mi>a</mi><mn>2</mn></msup>
+            <mo>+</mo>
+            <msup><mi>b</mi><mn>2</mn></msup>
+            <mo>+</mo>
+            <msup><mi>c</mi><mn>2</mn></msup>
+          </mrow>
+        </msqrt>
+      </math>,
       con a, b y c las medidas de sus aristas.
     </p>
     <p>
       Un cable recorre el interior de una caja con forma de prisma recto de base rectangular desde una esquina inferior frontal hasta la esquina superior posterior y luego continúa 
-      <m:math><m:mn>4</m:mn></m:math> cm fuera de la caja en un tramo recto adicional. 
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> cm fuera de la caja en un tramo recto adicional. 
       La longitud total del cable es de 
-      <m:math><m:mn>11</m:mn></m:math> cm, y dos de las aristas de la caja miden 
-      <m:math><m:mn>3</m:mn></m:math> cm y 
-      <m:math><m:mn>6</m:mn></m:math> cm.
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11</mn></math> cm, y dos de las aristas de la caja miden 
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> cm y 
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> cm.
       ¿Cuánto mide la tercera arista de la caja?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
-      <qti-simple-choice identifier="ChoiceA">4 cm<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si la tercera arista midiera <m:math><m:mn>4</m:mn></m:math> cm, la diagonal interior sería <m:math><m:mrow><m:msqrt><m:mrow><m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:msqrt><m:mo>=</m:mo><m:msqrt><m:mn>61</m:mn></m:msqrt></m:mrow></m:math>, que no es <m:math><m:mn>7</m:mn></m:math> cm. Como el cable total mide <m:math><m:mn>11</m:mn></m:math> cm y <m:math><m:mn>4</m:mn></m:math> cm están fuera de la caja, la parte interior debe medir exactamente <m:math><m:mrow><m:mn>11</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>7</m:mn></m:mrow></m:math> cm.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">2 cm<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La parte interior del cable mide <m:math><m:mrow><m:mn>11</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>7</m:mn></m:mrow></m:math> cm. Entonces <m:math><m:mrow><m:msqrt><m:mrow><m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:msqrt><m:mo>=</m:mo><m:mn>7</m:mn></m:mrow></m:math>, es decir, <m:math><m:mrow><m:mn>9</m:mn><m:mo>+</m:mo><m:mn>36</m:mn><m:mo>+</m:mo><m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>49</m:mn></m:mrow></m:math>. De ahí se obtiene <m:math><m:mrow><m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math> y, por lo tanto, <m:math><m:mrow><m:mi>c</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:mrow></m:math> cm.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">6 cm<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si la tercera arista midiera <m:math><m:mn>6</m:mn></m:math> cm, la diagonal interior sería <m:math><m:mrow><m:msqrt><m:mrow><m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:msqrt><m:mo>=</m:mo><m:msqrt><m:mn>81</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow></m:math> cm. Al sumar los <m:math><m:mn>4</m:mn></m:math> cm fuera de la caja, el cable mediría <m:math><m:mrow><m:mn>9</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>13</m:mn></m:mrow></m:math> cm, no <m:math><m:mn>11</m:mn></m:math> cm.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">9 cm<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si la tercera arista midiera <m:math><m:mn>9</m:mn></m:math> cm, la diagonal interior sería <m:math><m:mrow><m:msqrt><m:mrow><m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>9</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:msqrt><m:mo>=</m:mo><m:msqrt><m:mn>126</m:mn></m:msqrt></m:mrow></m:math>, que es mayor que <m:math><m:mn>11</m:mn></m:math> cm. Al sumar además los <m:math><m:mn>4</m:mn></m:math> cm fuera de la caja, la longitud total sería mayor que <m:math><m:mn>15</m:mn></m:math> cm, así que no puede ser <m:math><m:mn>11</m:mn></m:math> cm.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">4 cm<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si la tercera arista midiera <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> cm, la diagonal interior sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><msup><mn>4</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mn>61</mn></msqrt></mrow></math>, que no es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math> cm. Como el cable total mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11</mn></math> cm y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> cm están fuera de la caja, la parte interior debe medir exactamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>11</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>7</mn></mrow></math> cm.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">2 cm<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La parte interior del cable mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>11</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>7</mn></mrow></math> cm. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><msup><mi>c</mi><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>7</mn></mrow></math>, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>+</mo><mn>36</mn><mo>+</mo><msup><mi>c</mi><mn>2</mn></msup><mo>=</mo><mn>49</mn></mrow></math>. De ahí se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>c</mi><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow></math> y, por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>c</mi><mo>=</mo><mn>2</mn></mrow></math> cm.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">6 cm<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si la tercera arista midiera <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> cm, la diagonal interior sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><msup><mn>6</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mn>81</mn></msqrt><mo>=</mo><mn>9</mn></mrow></math> cm. Al sumar los <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> cm fuera de la caja, el cable mediría <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>13</mn></mrow></math> cm, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11</mn></math> cm.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">9 cm<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si la tercera arista midiera <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math> cm, la diagonal interior sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><msup><mn>9</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mn>126</mn></msqrt></mrow></math>, que es mayor que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11</mn></math> cm. Al sumar además los <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> cm fuera de la caja, la longitud total sería mayor que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15</mn></math> cm, así que no puede ser <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11</mn></math> cm.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="FB_NoResponse" outcome-identifier="FEEDBACK" show-hide="show">
       <qti-content-body>
-        <p>Debes seleccionar una alternativa. Recuerda que la parte del cable dentro de la caja mide <m:math><m:mrow><m:mn>11</m:mn><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>7</m:mn></m:mrow></m:math> cm y corresponde a la diagonal interior del prisma.</p>
+        <p>Debes seleccionar una alternativa. Recuerda que la parte del cable dentro de la caja mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>11</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>7</mn></mrow></math> cm y corresponde a la diagonal interior del prisma.</p>
       </qti-content-body>
     </qti-feedback-block>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -56,104 +56,104 @@
             <p>La longitud total del cable es 11 cm, pero 4 cm están fuera de la caja.</p>
             <p>Entonces, la diagonal interior del prisma mide:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>11</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>11</mn>
+                  <mo>−</mo>
+                  <mn>4</mn>
+                  <mo>=</mo>
+                  <mn>7</mn>
+                </mrow>
+              </math>
               cm
             </p>
           </li>
           <li>
             <p><strong>Plantear la fórmula de la diagonal del prisma</strong></p>
-            <p>Dos aristas miden 3 cm y 6 cm. Si la tercera arista es <m:math><m:mi>c</m:mi></m:math>, entonces:</p>
+            <p>Dos aristas miden 3 cm y 6 cm. Si la tercera arista es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>c</mi></math>, entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msqrt>
-                    <m:mrow>
-                      <m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup>
-                      <m:mo>+</m:mo>
-                      <m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup>
-                      <m:mo>+</m:mo>
-                      <m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup>
-                    </m:mrow>
-                  </m:msqrt>
-                  <m:mo>=</m:mo>
-                  <m:mn>7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msqrt>
+                    <mrow>
+                      <msup><mn>3</mn><mn>2</mn></msup>
+                      <mo>+</mo>
+                      <msup><mn>6</mn><mn>2</mn></msup>
+                      <mo>+</mo>
+                      <msup><mi>c</mi><mn>2</mn></msup>
+                    </mrow>
+                  </msqrt>
+                  <mo>=</mo>
+                  <mn>7</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Elevar al cuadrado ambos lados</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo>
-                  <m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo>
-                  <m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>=</m:mo>
-                  <m:msup><m:mn>7</m:mn><m:mn>2</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup><mn>3</mn><mn>2</mn></msup>
+                  <mo>+</mo>
+                  <msup><mn>6</mn><mn>2</mn></msup>
+                  <mo>+</mo>
+                  <msup><mi>c</mi><mn>2</mn></msup>
+                  <mo>=</mo>
+                  <msup><mn>7</mn><mn>2</mn></msup>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>9</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>36</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>49</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>9</mn>
+                  <mo>+</mo>
+                  <mn>36</mn>
+                  <mo>+</mo>
+                  <msup><mi>c</mi><mn>2</mn></msup>
+                  <mo>=</mo>
+                  <mn>49</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Despejar la tercera arista</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>45</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>49</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>45</mn>
+                  <mo>+</mo>
+                  <msup><mi>c</mi><mn>2</mn></msup>
+                  <mo>=</mo>
+                  <mn>49</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup><m:mi>c</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>49</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>45</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>4</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup><mi>c</mi><mn>2</mn></msup>
+                  <mo>=</mo>
+                  <mn>49</mn>
+                  <mo>−</mo>
+                  <mn>45</mn>
+                  <mo>=</mo>
+                  <mn>4</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>c</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:msqrt><m:mn>4</m:mn></m:msqrt>
-                  <m:mo>=</m:mo>
-                  <m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>c</mi>
+                  <mo>=</mo>
+                  <msqrt><mn>4</mn></msqrt>
+                  <mo>=</mo>
+                  <mn>2</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

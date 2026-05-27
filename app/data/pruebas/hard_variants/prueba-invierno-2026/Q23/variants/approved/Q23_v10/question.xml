@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q23_v10" title="Q23_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q23_v10" title="Q23_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,18 +14,18 @@
   <qti-item-body>
     <p>
       Un profesor escribe en la pizarra la expresión
-      <m:math>
-        <m:msup>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>4</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>125</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-          <m:mn>3</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mrow>
+            <mo>(</mo>
+            <mn>4</mn>
+            <mo>·</mo>
+            <mn>125</mn>
+            <mo>)</mo>
+          </mrow>
+          <mn>3</mn>
+        </msup>
+      </math>
       y propone representarla como producto de potencias de base 2 y 5.
     </p>
     <p>
@@ -33,134 +33,134 @@
     </p>
     <p>
       Regla I: "Primero se reescribe
-      <m:math>
-        <m:mn>4</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>4</mn>
+      </math>
       como
-      <m:math>
-        <m:msup>
-          <m:mn>2</m:mn>
-          <m:mn>2</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mn>2</mn>
+          <mn>2</mn>
+        </msup>
+      </math>
       y
-      <m:math>
-        <m:mn>125</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>125</mn>
+      </math>
       como
-      <m:math>
-        <m:msup>
-          <m:mn>5</m:mn>
-          <m:mn>3</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mn>5</mn>
+          <mn>3</mn>
+        </msup>
+      </math>
       , quedando la expresión
-      <m:math>
-        <m:msup>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:msup>
-              <m:mn>2</m:mn>
-              <m:mn>2</m:mn>
-            </m:msup>
-            <m:mo>·</m:mo>
-            <m:msup>
-              <m:mn>5</m:mn>
-              <m:mn>3</m:mn>
-            </m:msup>
-            <m:mo>)</m:mo>
-          </m:mrow>
-          <m:mn>3</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mrow>
+            <mo>(</mo>
+            <msup>
+              <mn>2</mn>
+              <mn>2</mn>
+            </msup>
+            <mo>·</mo>
+            <msup>
+              <mn>5</mn>
+              <mn>3</mn>
+            </msup>
+            <mo>)</mo>
+          </mrow>
+          <mn>3</mn>
+        </msup>
+      </math>
       ."
     </p>
     <p>
       Regla II: "Si un producto de potencias está elevado al cubo, se pueden sumar los exponentes que aparecen dentro del paréntesis y mantener las mismas bases, por ejemplo pasar de
-      <m:math>
-        <m:msup>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:msup>
-              <m:mn>2</m:mn>
-              <m:mn>2</m:mn>
-            </m:msup>
-            <m:mo>·</m:mo>
-            <m:msup>
-              <m:mn>5</m:mn>
-              <m:mn>3</m:mn>
-            </m:msup>
-            <m:mo>)</m:mo>
-          </m:mrow>
-          <m:mn>3</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mrow>
+            <mo>(</mo>
+            <msup>
+              <mn>2</mn>
+              <mn>2</mn>
+            </msup>
+            <mo>·</mo>
+            <msup>
+              <mn>5</mn>
+              <mn>3</mn>
+            </msup>
+            <mo>)</mo>
+          </mrow>
+          <mn>3</mn>
+        </msup>
+      </math>
       a
-      <m:math>
-        <m:mrow>
-          <m:msup>
-            <m:mn>2</m:mn>
-            <m:mrow>
-              <m:mn>2</m:mn>
-              <m:mo>+</m:mo>
-              <m:mn>3</m:mn>
-            </m:mrow>
-          </m:msup>
-          <m:mo>·</m:mo>
-          <m:msup>
-            <m:mn>5</m:mn>
-            <m:mrow>
-              <m:mn>2</m:mn>
-              <m:mo>+</m:mo>
-              <m:mn>3</m:mn>
-            </m:mrow>
-          </m:msup>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <msup>
+            <mn>2</mn>
+            <mrow>
+              <mn>2</mn>
+              <mo>+</mo>
+              <mn>3</mn>
+            </mrow>
+          </msup>
+          <mo>·</mo>
+          <msup>
+            <mn>5</mn>
+            <mrow>
+              <mn>2</mn>
+              <mo>+</mo>
+              <mn>3</mn>
+            </mrow>
+          </msup>
+        </mrow>
+      </math>
       ."
     </p>
     <p>
       Regla III: "Para calcular correctamente
-      <m:math>
-        <m:msup>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:msup>
-              <m:mn>2</m:mn>
-              <m:mn>2</m:mn>
-            </m:msup>
-            <m:mo>·</m:mo>
-            <m:msup>
-              <m:mn>5</m:mn>
-              <m:mn>3</m:mn>
-            </m:msup>
-            <m:mo>)</m:mo>
-          </m:mrow>
-          <m:mn>3</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mrow>
+            <mo>(</mo>
+            <msup>
+              <mn>2</mn>
+              <mn>2</mn>
+            </msup>
+            <mo>·</mo>
+            <msup>
+              <mn>5</mn>
+              <mn>3</mn>
+            </msup>
+            <mo>)</mo>
+          </mrow>
+          <mn>3</mn>
+        </msup>
+      </math>
       , se distribuye el exponente 3 a cada factor y luego se aplica la propiedad de potencia de una potencia, obteniendo
-      <m:math>
-        <m:mrow>
-          <m:msup>
-            <m:mn>2</m:mn>
-            <m:mrow>
-              <m:mn>2</m:mn>
-              <m:mo>·</m:mo>
-              <m:mn>3</m:mn>
-            </m:mrow>
-          </m:msup>
-          <m:mo>·</m:mo>
-          <m:msup>
-            <m:mn>5</m:mn>
-            <m:mrow>
-              <m:mn>3</m:mn>
-              <m:mo>·</m:mo>
-              <m:mn>3</m:mn>
-            </m:mrow>
-          </m:msup>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <msup>
+            <mn>2</mn>
+            <mrow>
+              <mn>2</mn>
+              <mo>·</mo>
+              <mn>3</mn>
+            </mrow>
+          </msup>
+          <mo>·</mo>
+          <msup>
+            <mn>5</mn>
+            <mrow>
+              <mn>3</mn>
+              <mo>·</mo>
+              <mn>3</mn>
+            </mrow>
+          </msup>
+        </mrow>
+      </math>
       ."
     </p>
     <p>
@@ -173,12 +173,12 @@
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" max-choices="1">
       
-      <qti-simple-choice identifier="ChoiceA">La Regla I<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La Regla I sí es compatible con las propiedades de las potencias, porque <m:math><m:mn>4</m:mn><m:mo>=</m:mo><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup></m:math> y <m:math><m:mn>125</m:mn><m:mo>=</m:mo><m:msup><m:mn>5</m:mn><m:mn>3</m:mn></m:msup></m:math>. Entonces <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mn>125</m:mn><m:mo>)</m:mo></m:mrow><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mrow><m:mo>(</m:mo><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mo>·</m:mo><m:msup><m:mn>5</m:mn><m:mn>3</m:mn></m:msup><m:mo>)</m:mo></m:mrow><m:mn>3</m:mn></m:msup></m:math>. Esa reescritura es correcta.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">La Regla II<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La Regla II es incompatible con las propiedades de las potencias. Si se aplica esa regla, resulta <m:math><m:msup><m:mn>2</m:mn><m:mrow><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>3</m:mn></m:mrow></m:msup><m:mo>·</m:mo><m:msup><m:mn>5</m:mn><m:mrow><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>3</m:mn></m:mrow></m:msup><m:mo>=</m:mo><m:msup><m:mn>2</m:mn><m:mn>5</m:mn></m:msup><m:mo>·</m:mo><m:msup><m:mn>5</m:mn><m:mn>5</m:mn></m:msup></m:math>. En cambio, el cálculo correcto es <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mo>·</m:mo><m:msup><m:mn>5</m:mn><m:mn>3</m:mn></m:msup><m:mo>)</m:mo></m:mrow><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mn>2</m:mn><m:mn>6</m:mn></m:msup><m:mo>·</m:mo><m:msup><m:mn>5</m:mn><m:mn>9</m:mn></m:msup></m:math>. Como <m:math><m:msup><m:mn>2</m:mn><m:mn>5</m:mn></m:msup><m:mo>·</m:mo><m:msup><m:mn>5</m:mn><m:mn>5</m:mn></m:msup></m:math> y <m:math><m:msup><m:mn>2</m:mn><m:mn>6</m:mn></m:msup><m:mo>·</m:mo><m:msup><m:mn>5</m:mn><m:mn>9</m:mn></m:msup></m:math> no son iguales, la regla es falsa.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">La Regla I<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La Regla I sí es compatible con las propiedades de las potencias, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>125</mn><mo>=</mo><msup><mn>5</mn><mn>3</mn></msup></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>4</mn><mo>·</mo><mn>125</mn><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><msup><mrow><mo>(</mo><msup><mn>2</mn><mn>2</mn></msup><mo>·</mo><msup><mn>5</mn><mn>3</mn></msup><mo>)</mo></mrow><mn>3</mn></msup></math>. Esa reescritura es correcta.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">La Regla II<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La Regla II es incompatible con las propiedades de las potencias. Si se aplica esa regla, resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mrow><mn>2</mn><mo>+</mo><mn>3</mn></mrow></msup><mo>·</mo><msup><mn>5</mn><mrow><mn>2</mn><mo>+</mo><mn>3</mn></mrow></msup><mo>=</mo><msup><mn>2</mn><mn>5</mn></msup><mo>·</mo><msup><mn>5</mn><mn>5</mn></msup></math>. En cambio, el cálculo correcto es <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><msup><mn>2</mn><mn>2</mn></msup><mo>·</mo><msup><mn>5</mn><mn>3</mn></msup><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><msup><mn>2</mn><mn>6</mn></msup><mo>·</mo><msup><mn>5</mn><mn>9</mn></msup></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>5</mn></msup><mo>·</mo><msup><mn>5</mn><mn>5</mn></msup></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>6</mn></msup><mo>·</mo><msup><mn>5</mn><mn>9</mn></msup></math> no son iguales, la regla es falsa.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceC">La Regla III<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La Regla III sí es compatible con las propiedades de las potencias. Primero, <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mo>·</m:mo><m:msup><m:mn>5</m:mn><m:mn>3</m:mn></m:msup><m:mo>)</m:mo></m:mrow><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mrow><m:mo>(</m:mo><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mo>)</m:mo></m:mrow><m:mn>3</m:mn></m:msup><m:mo>·</m:mo><m:msup><m:mrow><m:mo>(</m:mo><m:msup><m:mn>5</m:mn><m:mn>3</m:mn></m:msup><m:mo>)</m:mo></m:mrow><m:mn>3</m:mn></m:msup></m:math>. Luego, por potencia de una potencia, <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mo>)</m:mo></m:mrow><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mn>2</m:mn><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn></m:mrow></m:msup></m:math> y <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:msup><m:mn>5</m:mn><m:mn>3</m:mn></m:msup><m:mo>)</m:mo></m:mrow><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mn>5</m:mn><m:mrow><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn></m:mrow></m:msup></m:math>. Esa transformación es correcta.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">La Regla III<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La Regla III sí es compatible con las propiedades de las potencias. Primero, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><msup><mn>2</mn><mn>2</mn></msup><mo>·</mo><msup><mn>5</mn><mn>3</mn></msup><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><msup><mrow><mo>(</mo><msup><mn>2</mn><mn>2</mn></msup><mo>)</mo></mrow><mn>3</mn></msup><mo>·</mo><msup><mrow><mo>(</mo><msup><mn>5</mn><mn>3</mn></msup><mo>)</mo></mrow><mn>3</mn></msup></math>. Luego, por potencia de una potencia, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><msup><mn>2</mn><mn>2</mn></msup><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><msup><mn>2</mn><mrow><mn>2</mn><mo>·</mo><mn>3</mn></mrow></msup></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><msup><mn>5</mn><mn>3</mn></msup><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><msup><mn>5</mn><mrow><mn>3</mn><mo>·</mo><mn>3</mn></mrow></msup></math>. Esa transformación es correcta.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">Ninguna, las tres reglas son compatibles con las propiedades de las potencias<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Sí hay una regla incompatible: la Regla II. Un contraejemplo concreto es la misma expresión del enunciado. Regla II produce <m:math><m:msup><m:mn>2</m:mn><m:mn>5</m:mn></m:msup><m:mo>·</m:mo><m:msup><m:mn>5</m:mn><m:mn>5</m:mn></m:msup></m:math>, mientras que el cálculo correcto da <m:math><m:msup><m:mn>2</m:mn><m:mn>6</m:mn></m:msup><m:mo>·</m:mo><m:msup><m:mn>5</m:mn><m:mn>9</m:mn></m:msup></m:math>. Como estos resultados no coinciden, no pueden ser correctas las tres reglas.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">Ninguna, las tres reglas son compatibles con las propiedades de las potencias<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Sí hay una regla incompatible: la Regla II. Un contraejemplo concreto es la misma expresión del enunciado. Regla II produce <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>5</mn></msup><mo>·</mo><msup><mn>5</mn><mn>5</mn></msup></math>, mientras que el cálculo correcto da <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>6</mn></msup><mo>·</mo><msup><mn>5</mn><mn>9</mn></msup></math>. Como estos resultados no coinciden, no pueden ser correctas las tres reglas.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -186,35 +186,35 @@
         <ol>
           <li>
             <p><strong>Paso 1: Reescribir los números con base 2 y base 5</strong></p>
-            <p>Se tiene <m:math><m:mn>4</m:mn><m:mo>=</m:mo><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup></m:math> y <m:math><m:mn>125</m:mn><m:mo>=</m:mo><m:msup><m:mn>5</m:mn><m:mn>3</m:mn></m:msup></m:math>.</p>
+            <p>Se tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>125</mn><mo>=</mo><msup><mn>5</mn><mn>3</mn></msup></math>.</p>
             <p>Por lo tanto, la expresión queda</p>
-            <p><m:math><m:msup><m:mrow><m:mo>(</m:mo><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mo>·</m:mo><m:msup><m:mn>5</m:mn><m:mn>3</m:mn></m:msup><m:mo>)</m:mo></m:mrow><m:mn>3</m:mn></m:msup></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><msup><mn>2</mn><mn>2</mn></msup><mo>·</mo><msup><mn>5</mn><mn>3</mn></msup><mo>)</mo></mrow><mn>3</mn></msup></math>.</p>
             <p>Esto muestra que la Regla I sí es correcta.</p>
           </li>
           <li>
             <p><strong>Paso 2: Aplicar correctamente la potencia de un producto</strong></p>
             <p>La propiedad válida es</p>
-            <p><m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mi>a</m:mi><m:mo>·</m:mo><m:mi>b</m:mi><m:mo>)</m:mo></m:mrow><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mi>a</m:mi><m:mn>3</m:mn></m:msup><m:mo>·</m:mo><m:msup><m:mi>b</m:mi><m:mn>3</m:mn></m:msup></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mi>a</mi><mo>·</mo><mi>b</mi><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><msup><mi>a</mi><mn>3</mn></msup><mo>·</mo><msup><mi>b</mi><mn>3</mn></msup></math>.</p>
             <p>Entonces,</p>
-            <p><m:math><m:msup><m:mrow><m:mo>(</m:mo><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mo>·</m:mo><m:msup><m:mn>5</m:mn><m:mn>3</m:mn></m:msup><m:mo>)</m:mo></m:mrow><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mrow><m:mo>(</m:mo><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mo>)</m:mo></m:mrow><m:mn>3</m:mn></m:msup><m:mo>·</m:mo><m:msup><m:mrow><m:mo>(</m:mo><m:msup><m:mn>5</m:mn><m:mn>3</m:mn></m:msup><m:mo>)</m:mo></m:mrow><m:mn>3</m:mn></m:msup></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><msup><mn>2</mn><mn>2</mn></msup><mo>·</mo><msup><mn>5</mn><mn>3</mn></msup><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><msup><mrow><mo>(</mo><msup><mn>2</mn><mn>2</mn></msup><mo>)</mo></mrow><mn>3</mn></msup><mo>·</mo><msup><mrow><mo>(</mo><msup><mn>5</mn><mn>3</mn></msup><mo>)</mo></mrow><mn>3</mn></msup></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Aplicar potencia de una potencia</strong></p>
-            <p>Se usa la propiedad <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:msup><m:mi>a</m:mi><m:mi>m</m:mi></m:msup><m:mo>)</m:mo></m:mrow><m:mi>n</m:mi></m:msup><m:mo>=</m:mo><m:msup><m:mi>a</m:mi><m:mrow><m:mi>m</m:mi><m:mo>·</m:mo><m:mi>n</m:mi></m:mrow></m:msup></m:math>.</p>
+            <p>Se usa la propiedad <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><msup><mi>a</mi><mi>m</mi></msup><mo>)</mo></mrow><mi>n</mi></msup><mo>=</mo><msup><mi>a</mi><mrow><mi>m</mi><mo>·</mo><mi>n</mi></mrow></msup></math>.</p>
             <p>Así,</p>
-            <p><m:math><m:msup><m:mrow><m:mo>(</m:mo><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mo>)</m:mo></m:mrow><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mn>2</m:mn><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn></m:mrow></m:msup><m:mo>=</m:mo><m:msup><m:mn>2</m:mn><m:mn>6</m:mn></m:msup></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><msup><mn>2</mn><mn>2</mn></msup><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><msup><mn>2</mn><mrow><mn>2</mn><mo>·</mo><mn>3</mn></mrow></msup><mo>=</mo><msup><mn>2</mn><mn>6</mn></msup></math></p>
             <p>y</p>
-            <p><m:math><m:msup><m:mrow><m:mo>(</m:mo><m:msup><m:mn>5</m:mn><m:mn>3</m:mn></m:msup><m:mo>)</m:mo></m:mrow><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mn>5</m:mn><m:mrow><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn></m:mrow></m:msup><m:mo>=</m:mo><m:msup><m:mn>5</m:mn><m:mn>9</m:mn></m:msup></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><msup><mn>5</mn><mn>3</mn></msup><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><msup><mn>5</mn><mrow><mn>3</mn><mo>·</mo><mn>3</mn></mrow></msup><mo>=</mo><msup><mn>5</mn><mn>9</mn></msup></math>.</p>
             <p>Por lo tanto, el resultado correcto es</p>
-            <p><m:math><m:msup><m:mn>2</m:mn><m:mn>6</m:mn></m:msup><m:mo>·</m:mo><m:msup><m:mn>5</m:mn><m:mn>9</m:mn></m:msup></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>6</mn></msup><mo>·</mo><msup><mn>5</mn><mn>9</mn></msup></math>.</p>
             <p>Esto muestra que la Regla III sí es correcta.</p>
           </li>
           <li>
             <p><strong>Paso 4: Revisar la Regla II</strong></p>
             <p>La Regla II propone pasar a</p>
-            <p><m:math><m:msup><m:mn>2</m:mn><m:mrow><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>3</m:mn></m:mrow></m:msup><m:mo>·</m:mo><m:msup><m:mn>5</m:mn><m:mrow><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>3</m:mn></m:mrow></m:msup><m:mo>=</m:mo><m:msup><m:mn>2</m:mn><m:mn>5</m:mn></m:msup><m:mo>·</m:mo><m:msup><m:mn>5</m:mn><m:mn>5</m:mn></m:msup></m:math>.</p>
-            <p>Pero este resultado no coincide con el correcto, que es <m:math><m:msup><m:mn>2</m:mn><m:mn>6</m:mn></m:msup><m:mo>·</m:mo><m:msup><m:mn>5</m:mn><m:mn>9</m:mn></m:msup></m:math>.</p>
-            <p>Como <m:math><m:mn>5</m:mn><m:mo>≠</m:mo><m:mn>6</m:mn></m:math> y <m:math><m:mn>5</m:mn><m:mo>≠</m:mo><m:mn>9</m:mn></m:math>, la Regla II es incompatible con las propiedades de las potencias.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mrow><mn>2</mn><mo>+</mo><mn>3</mn></mrow></msup><mo>·</mo><msup><mn>5</mn><mrow><mn>2</mn><mo>+</mo><mn>3</mn></mrow></msup><mo>=</mo><msup><mn>2</mn><mn>5</mn></msup><mo>·</mo><msup><mn>5</mn><mn>5</mn></msup></math>.</p>
+            <p>Pero este resultado no coincide con el correcto, que es <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>6</mn></msup><mo>·</mo><msup><mn>5</mn><mn>9</mn></msup></math>.</p>
+            <p>Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>≠</mo><mn>6</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>≠</mo><mn>9</mn></math>, la Regla II es incompatible con las propiedades de las potencias.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q21_v5" title="Q21_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q21_v5" title="Q21_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -16,38 +16,38 @@
       <qti-prompt>
         Se consideran las siguientes potencias de base negativa:
         
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-            <m:mn>1</m:mn>
-          </m:msup>
-        </m:math>,
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>,
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math> y
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-            <m:mn>4</m:mn>
-          </m:msup>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo>
+            </mrow>
+            <mn>1</mn>
+          </msup>
+        </math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+        </math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo>
+            </mrow>
+            <mn>3</mn>
+          </msup>
+        </math> y
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo>
+            </mrow>
+            <mn>4</mn>
+          </msup>
+        </math>.
         
         Al calcularlas, se observa que los resultados alternan de signo: primero negativo, luego positivo, después negativo y luego positivo.
         
@@ -81,92 +81,92 @@
         <ol>
           <li>
             <p><strong>Paso 1: Interpretar qué significa una potencia</strong></p>
-            <p>Una potencia de base <m:math><m:mrow><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow></m:math> y exponente natural <m:math><m:mi>n</m:mi></m:math> representa un producto reiterado de <m:math><m:mi>n</m:mi></m:math> factores iguales a <m:math><m:mrow><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow></m:math>:</p>
+            <p>Una potencia de base <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>3</mn></mrow></math> y exponente natural <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> representa un producto reiterado de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> factores iguales a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>3</mn></mrow></math>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mrow>
-                      <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-                    </m:mrow>
-                    <m:mi>n</m:mi>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-                    <m:mo>×</m:mo>
-                    <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-                    <m:mo>×</m:mo>
-                    <m:mo>⋯</m:mo>
-                    <m:mo>×</m:mo>
-                    <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-                  </m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mrow>
+                      <mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo>
+                    </mrow>
+                    <mi>n</mi>
+                  </msup>
+                  <mo>=</mo>
+                  <mrow>
+                    <mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo>
+                    <mo>×</mo>
+                    <mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo>
+                    <mo>×</mo>
+                    <mo>⋯</mo>
+                    <mo>×</mo>
+                    <mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo>
+                  </mrow>
+                </mrow>
+              </math>
             </p>
             <p>Entonces el signo depende de cuántos factores negativos aparecen en el producto.</p>
           </li>
           <li>
             <p><strong>Paso 2: Revisar los primeros casos</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mrow><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow>
-                    <m:mn>1</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mo>-</m:mo><m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow>
+                    <mn>1</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <mo>-</mo><mn>3</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mrow><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow>
-                    <m:mn>2</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-                  <m:mo>×</m:mo>
-                  <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>9</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow>
+                    <mn>2</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo>
+                  <mo>×</mo>
+                  <mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo>
+                  <mo>=</mo>
+                  <mn>9</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mrow><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow>
-                    <m:mn>3</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>9</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mo>-</m:mo><m:mn>27</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow>
+                    <mn>3</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <mn>9</mn>
+                  <mo>×</mo>
+                  <mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo>
+                  <mo>=</mo>
+                  <mo>-</mo><mn>27</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mrow><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow>
-                    <m:mn>4</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>9</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>9</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>81</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow>
+                    <mn>4</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <mn>9</mn>
+                  <mo>×</mo>
+                  <mn>9</mn>
+                  <mo>=</mo>
+                  <mn>81</mn>
+                </mrow>
+              </math>
             </p>
             <p>Se observa la alternancia de signos, pero todavía falta justificarla en general.</p>
           </li>
@@ -175,15 +175,15 @@
             <p>Si el exponente es par, entonces la cantidad de factores negativos es par. Eso permite agruparlos de dos en dos.</p>
             <p>Cada par cumple:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-                  <m:mo>×</m:mo>
-                  <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>9</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo>
+                  <mo>×</mo>
+                  <mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo>
+                  <mo>=</mo>
+                  <mn>9</mn>
+                </mrow>
+              </math>
             </p>
             <p>Como cada par da positivo y todos los factores negativos quedan emparejados, el producto total resulta positivo.</p>
           </li>
@@ -199,20 +199,20 @@
           <li>
             <p><strong>Conclusión</strong></p>
             <p>
-              Si <m:math><m:mi>n</m:mi></m:math> es par, entonces
-              <m:math>
-                <m:msup>
-                  <m:mrow><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow>
-                  <m:mi>n</m:mi>
-                </m:msup>
-              </m:math>
-              es positiva. Si <m:math><m:mi>n</m:mi></m:math> es impar, entonces
-              <m:math>
-                <m:msup>
-                  <m:mrow><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow>
-                  <m:mi>n</m:mi>
-                </m:msup>
-              </m:math>
+              Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> es par, entonces
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow>
+                  <mi>n</mi>
+                </msup>
+              </math>
+              es positiva. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> es impar, entonces
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mrow><mo>(</mo><mo>-</mo><mn>3</mn><mo>)</mo></mrow>
+                  <mi>n</mi>
+                </msup>
+              </math>
               es negativa. Por eso la respuesta correcta es la <strong>alternativa B</strong>.
             </p>
           </li>

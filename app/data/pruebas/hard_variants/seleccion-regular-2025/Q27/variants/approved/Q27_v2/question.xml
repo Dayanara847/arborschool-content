@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v2" title="Q27_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v2" title="Q27_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,15 +14,15 @@
   <qti-item-body>
     <p>
       Se considera la expresión algebraica
-      <m:math>
-        <m:mi>P</m:mi>
-        <m:mo>−</m:mo>
-        <m:mn>18</m:mn>
-        <m:mo>·</m:mo>
-        <m:mi>M</m:mi>
-      </m:math>,
-      donde <m:math><m:mi>P</m:mi></m:math> representa el dinero (en pesos) que lleva una persona y
-      <m:math><m:mi>M</m:mi></m:math> el precio (en pesos) de una entrada al cine.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>P</mi>
+        <mo>−</mo>
+        <mn>18</mn>
+        <mo>·</mo>
+        <mi>M</mi>
+      </math>,
+      donde <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi></math> representa el dinero (en pesos) que lleva una persona y
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>M</mi></math> el precio (en pesos) de una entrada al cine.
       
       ¿Cuál de las siguientes descripciones corresponde al significado de esta expresión?
     </p>
@@ -31,26 +31,26 @@
       
       <qti-simple-choice identifier="ChoiceA">
         El total que gasta la persona al comprar 18 entradas, cada una a
-        <m:math><m:mi>M</m:mi></m:math> pesos.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El total que gasta al comprar 18 entradas a <m:math><m:mi>M</m:mi></m:math> pesos cada una se representa por <m:math><m:mn>18</m:mn><m:mo>·</m:mo><m:mi>M</m:mi></m:math>. En cambio, la expresión dada es <m:math><m:mi>P</m:mi><m:mo>−</m:mo><m:mn>18</m:mn><m:mo>·</m:mo><m:mi>M</m:mi></m:math>, que resta ese gasto al dinero inicial <m:math><m:mi>P</m:mi></m:math>. Por ejemplo, si <m:math><m:mi>P</m:mi><m:mo>=</m:mo><m:mn>50&#160;000</m:mn></m:math> y <m:math><m:mi>M</m:mi><m:mo>=</m:mo><m:mn>2000</m:mn></m:math>, entonces el gasto es <m:math><m:mn>18</m:mn><m:mo>·</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>36&#160;000</m:mn></m:math>, pero la expresión vale <m:math><m:mn>50&#160;000</m:mn><m:mo>−</m:mo><m:mn>36&#160;000</m:mn><m:mo>=</m:mo><m:mn>14&#160;000</m:mn></m:math>, que corresponde al dinero que queda, no al total gastado.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>M</mi></math> pesos.
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El total que gasta al comprar 18 entradas a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>M</mi></math> pesos cada una se representa por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn><mo>·</mo><mi>M</mi></math>. En cambio, la expresión dada es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>−</mo><mn>18</mn><mo>·</mo><mi>M</mi></math>, que resta ese gasto al dinero inicial <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>=</mo><mn>50&#160;000</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>M</mi><mo>=</mo><mn>2000</mn></math>, entonces el gasto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn><mo>·</mo><mn>2000</mn><mo>=</mo><mn>36&#160;000</mn></math>, pero la expresión vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50&#160;000</mn><mo>−</mo><mn>36&#160;000</mn><mo>=</mo><mn>14&#160;000</mn></math>, que corresponde al dinero que queda, no al total gastado.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         El dinero que le queda a la persona después de comprar 18 entradas a
-        <m:math><m:mi>M</m:mi></m:math> pesos cada una, si inicialmente llevaba
-        <m:math><m:mi>P</m:mi></m:math> pesos.
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La expresión <m:math><m:mi>P</m:mi><m:mo>−</m:mo><m:mn>18</m:mn><m:mo>·</m:mo><m:mi>M</m:mi></m:math> significa dinero inicial menos gasto total. Comprar 18 entradas a <m:math><m:mi>M</m:mi></m:math> pesos cada una cuesta <m:math><m:mn>18</m:mn><m:mo>·</m:mo><m:mi>M</m:mi></m:math> pesos, y al restarlo de <m:math><m:mi>P</m:mi></m:math> se obtiene lo que le queda a la persona: <m:math><m:mi>P</m:mi><m:mo>−</m:mo><m:mn>18</m:mn><m:mo>·</m:mo><m:mi>M</m:mi></m:math>. Por ejemplo, si <m:math><m:mi>P</m:mi><m:mo>=</m:mo><m:mn>50&#160;000</m:mn></m:math> y <m:math><m:mi>M</m:mi><m:mo>=</m:mo><m:mn>2000</m:mn></m:math>, entonces el gasto es <m:math><m:mn>18</m:mn><m:mo>·</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>36&#160;000</m:mn></m:math> y queda <m:math><m:mn>50&#160;000</m:mn><m:mo>−</m:mo><m:mn>36&#160;000</m:mn><m:mo>=</m:mo><m:mn>14&#160;000</m:mn></m:math> pesos.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>M</mi></math> pesos cada una, si inicialmente llevaba
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi></math> pesos.
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La expresión <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>−</mo><mn>18</mn><mo>·</mo><mi>M</mi></math> significa dinero inicial menos gasto total. Comprar 18 entradas a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>M</mi></math> pesos cada una cuesta <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn><mo>·</mo><mi>M</mi></math> pesos, y al restarlo de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi></math> se obtiene lo que le queda a la persona: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>−</mo><mn>18</mn><mo>·</mo><mi>M</mi></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>=</mo><mn>50&#160;000</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>M</mi><mo>=</mo><mn>2000</mn></math>, entonces el gasto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn><mo>·</mo><mn>2000</mn><mo>=</mo><mn>36&#160;000</mn></math> y queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50&#160;000</mn><mo>−</mo><mn>36&#160;000</mn><mo>=</mo><mn>14&#160;000</mn></math> pesos.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         El precio de una entrada al cine, medido en pesos.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El precio de una entrada al cine está representado solo por <m:math><m:mi>M</m:mi></m:math>. La expresión dada incluye además el dinero inicial <m:math><m:mi>P</m:mi></m:math> y la resta del costo de 18 entradas: <m:math><m:mi>P</m:mi><m:mo>−</m:mo><m:mn>18</m:mn><m:mo>·</m:mo><m:mi>M</m:mi></m:math>. Un contraejemplo concreto es <m:math><m:mi>P</m:mi><m:mo>=</m:mo><m:mn>50&#160;000</m:mn></m:math> y <m:math><m:mi>M</m:mi><m:mo>=</m:mo><m:mn>2000</m:mn></m:math>: el precio de una entrada es <m:math><m:mn>2000</m:mn></m:math>, pero la expresión vale <m:math><m:mn>50&#160;000</m:mn><m:mo>−</m:mo><m:mn>18</m:mn><m:mo>·</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>50&#160;000</m:mn><m:mo>−</m:mo><m:mn>36&#160;000</m:mn><m:mo>=</m:mo><m:mn>14&#160;000</m:mn></m:math>. Como <m:math><m:mn>14&#160;000</m:mn></m:math> es distinto de <m:math><m:mn>2000</m:mn></m:math>, esta descripción no corresponde.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El precio de una entrada al cine está representado solo por <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>M</mi></math>. La expresión dada incluye además el dinero inicial <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi></math> y la resta del costo de 18 entradas: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>−</mo><mn>18</mn><mo>·</mo><mi>M</mi></math>. Un contraejemplo concreto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>=</mo><mn>50&#160;000</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>M</mi><mo>=</mo><mn>2000</mn></math>: el precio de una entrada es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2000</mn></math>, pero la expresión vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50&#160;000</mn><mo>−</mo><mn>18</mn><mo>·</mo><mn>2000</mn><mo>=</mo><mn>50&#160;000</mn><mo>−</mo><mn>36&#160;000</mn><mo>=</mo><mn>14&#160;000</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>14&#160;000</mn></math> es distinto de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2000</mn></math>, esta descripción no corresponde.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         La cantidad de entradas que puede comprar la persona con
-        <m:math><m:mi>P</m:mi></m:math> pesos si cada una cuesta
-        <m:math><m:mi>M</m:mi></m:math> pesos.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La cantidad de entradas que se puede comprar con <m:math><m:mi>P</m:mi></m:math> pesos, si cada una cuesta <m:math><m:mi>M</m:mi></m:math> pesos, se representa por <m:math><m:mfrac><m:mi>P</m:mi><m:mi>M</m:mi></m:mfrac></m:math>, no por <m:math><m:mi>P</m:mi><m:mo>−</m:mo><m:mn>18</m:mn><m:mo>·</m:mo><m:mi>M</m:mi></m:math>. Un contraejemplo concreto es <m:math><m:mi>P</m:mi><m:mo>=</m:mo><m:mn>50&#160;000</m:mn></m:math> y <m:math><m:mi>M</m:mi><m:mo>=</m:mo><m:mn>2000</m:mn></m:math>: la cantidad de entradas es <m:math><m:mfrac><m:mn>50&#160;000</m:mn><m:mn>2000</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>25</m:mn></m:math>, mientras que la expresión dada vale <m:math><m:mn>50&#160;000</m:mn><m:mo>−</m:mo><m:mn>18</m:mn><m:mo>·</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>14&#160;000</m:mn></m:math>. Como <m:math><m:mn>14&#160;000</m:mn></m:math> no representa una cantidad de entradas, esta opción no interpreta correctamente la expresión.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi></math> pesos si cada una cuesta
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>M</mi></math> pesos.
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La cantidad de entradas que se puede comprar con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi></math> pesos, si cada una cuesta <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>M</mi></math> pesos, se representa por <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mi>P</mi><mi>M</mi></mfrac></math>, no por <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>−</mo><mn>18</mn><mo>·</mo><mi>M</mi></math>. Un contraejemplo concreto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>=</mo><mn>50&#160;000</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>M</mi><mo>=</mo><mn>2000</mn></math>: la cantidad de entradas es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>50&#160;000</mn><mn>2000</mn></mfrac><mo>=</mo><mn>25</mn></math>, mientras que la expresión dada vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50&#160;000</mn><mo>−</mo><mn>18</mn><mo>·</mo><mn>2000</mn><mo>=</mo><mn>14&#160;000</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>14&#160;000</mn></math> no representa una cantidad de entradas, esta opción no interpreta correctamente la expresión.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="FB_NoResponse" outcome-identifier="FEEDBACK" show-hide="show">
@@ -64,30 +64,30 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar qué representa cada letra</strong></p>
-            <p><m:math><m:mi>P</m:mi></m:math> representa el dinero que lleva la persona, en pesos.</p>
-            <p><m:math><m:mi>M</m:mi></m:math> representa el precio de una entrada al cine, en pesos.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi></math> representa el dinero que lleva la persona, en pesos.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>M</mi></math> representa el precio de una entrada al cine, en pesos.</p>
           </li>
           <li>
             <p><strong>Paso 2: Interpretar el producto</strong></p>
-            <p>La expresión <m:math><m:mn>18</m:mn><m:mo>·</m:mo><m:mi>M</m:mi></m:math> representa el costo de 18 entradas, porque son 18 entradas de <m:math><m:mi>M</m:mi></m:math> pesos cada una.</p>
+            <p>La expresión <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn><mo>·</mo><mi>M</mi></math> representa el costo de 18 entradas, porque son 18 entradas de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>M</mi></math> pesos cada una.</p>
           </li>
           <li>
             <p><strong>Paso 3: Interpretar la resta completa</strong></p>
-            <p>La expresión total es <m:math><m:mi>P</m:mi><m:mo>−</m:mo><m:mn>18</m:mn><m:mo>·</m:mo><m:mi>M</m:mi></m:math>.</p>
+            <p>La expresión total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>−</mo><mn>18</mn><mo>·</mo><mi>M</mi></math>.</p>
             <p>Esto significa: dinero inicial menos el costo de las 18 entradas.</p>
             <p>Por lo tanto, representa el dinero que le queda a la persona después de comprar 18 entradas.</p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar con un ejemplo numérico</strong></p>
-            <p>Si <m:math><m:mi>P</m:mi><m:mo>=</m:mo><m:mn>50&#160;000</m:mn></m:math> y <m:math><m:mi>M</m:mi><m:mo>=</m:mo><m:mn>2000</m:mn></m:math>, entonces:</p>
-            <p><m:math><m:mn>18</m:mn><m:mo>·</m:mo><m:mn>2000</m:mn><m:mo>=</m:mo><m:mn>36&#160;000</m:mn></m:math></p>
+            <p>Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>=</mo><mn>50&#160;000</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>M</mi><mo>=</mo><mn>2000</mn></math>, entonces:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn><mo>·</mo><mn>2000</mn><mo>=</mo><mn>36&#160;000</mn></math></p>
             <p>Luego,</p>
-            <p><m:math><m:mn>50&#160;000</m:mn><m:mo>−</m:mo><m:mn>36&#160;000</m:mn><m:mo>=</m:mo><m:mn>14&#160;000</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50&#160;000</mn><mo>−</mo><mn>36&#160;000</mn><mo>=</mo><mn>14&#160;000</mn></math></p>
             <p>Ese resultado corresponde al dinero que queda después de pagar las 18 entradas.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La descripción correcta es: <strong>El dinero que le queda a la persona después de comprar 18 entradas a <m:math><m:mi>M</m:mi></m:math> pesos cada una, si inicialmente llevaba <m:math><m:mi>P</m:mi></m:math> pesos.</strong></p>
+            <p>La descripción correcta es: <strong>El dinero que le queda a la persona después de comprar 18 entradas a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>M</mi></math> pesos cada una, si inicialmente llevaba <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi></math> pesos.</strong></p>
             <p>Por eso, la alternativa correcta es <strong>ChoiceB</strong>.</p>
           </li>
         </ol>

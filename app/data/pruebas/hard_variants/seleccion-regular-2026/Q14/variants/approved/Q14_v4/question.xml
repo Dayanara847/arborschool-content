@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q14_v4" title="Q14_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q14_v4" title="Q14_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -8,99 +8,99 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>Una persona realiza el siguiente procedimiento para simplificar la fracción 
-      <m:math>
-        <m:mfrac>
-          <m:mn>54</m:mn>
-          <m:mn>72</m:mn>
-        </m:mfrac>
-      </m:math>. A continuación se describen los pasos que siguió y luego se proponen algunas afirmaciones sobre este procedimiento, de las cuales solo una es incorrecta.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mn>54</mn>
+          <mn>72</mn>
+        </mfrac>
+      </math>. A continuación se describen los pasos que siguió y luego se proponen algunas afirmaciones sobre este procedimiento, de las cuales solo una es incorrecta.</p>
     <p>Paso 1: descompone el numerador en factores primos, obteniendo 
-      <m:math>
-        <m:mrow>
-          <m:mn>54</m:mn>
-          <m:mo>=</m:mo>
-          <m:mn>2</m:mn>
-          <m:mo>·</m:mo>
-          <m:mn>3</m:mn>
-          <m:mo>·</m:mo>
-          <m:mn>3</m:mn>
-          <m:mo>·</m:mo>
-          <m:mn>3</m:mn>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>54</mn>
+          <mo>=</mo>
+          <mn>2</mn>
+          <mo>·</mo>
+          <mn>3</mn>
+          <mo>·</mo>
+          <mn>3</mn>
+          <mo>·</mo>
+          <mn>3</mn>
+        </mrow>
+      </math>.
     </p>
     <p>Paso 2: descompone el denominador en factores primos, obteniendo 
-      <m:math>
-        <m:mrow>
-          <m:mn>72</m:mn>
-          <m:mo>=</m:mo>
-          <m:mn>2</m:mn>
-          <m:mo>·</m:mo>
-          <m:mn>2</m:mn>
-          <m:mo>·</m:mo>
-          <m:mn>2</m:mn>
-          <m:mo>·</m:mo>
-          <m:mn>3</m:mn>
-          <m:mo>·</m:mo>
-          <m:mn>3</m:mn>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>72</mn>
+          <mo>=</mo>
+          <mn>2</mn>
+          <mo>·</mo>
+          <mn>2</mn>
+          <mo>·</mo>
+          <mn>2</mn>
+          <mo>·</mo>
+          <mn>3</mn>
+          <mo>·</mo>
+          <mn>3</mn>
+        </mrow>
+      </math>.
     </p>
     <p>Paso 3: reescribe la fracción original usando estos factores primos, obteniendo 
-      <m:math>
-        <m:mfrac>
-          <m:mrow>
-            <m:mn>2</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>3</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>3</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>3</m:mn>
-          </m:mrow>
-          <m:mrow>
-            <m:mn>2</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>3</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>3</m:mn>
-          </m:mrow>
-        </m:mfrac>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mrow>
+            <mn>2</mn>
+            <mo>·</mo>
+            <mn>3</mn>
+            <mo>·</mo>
+            <mn>3</mn>
+            <mo>·</mo>
+            <mn>3</mn>
+          </mrow>
+          <mrow>
+            <mn>2</mn>
+            <mo>·</mo>
+            <mn>2</mn>
+            <mo>·</mo>
+            <mn>2</mn>
+            <mo>·</mo>
+            <mn>3</mn>
+            <mo>·</mo>
+            <mn>3</mn>
+          </mrow>
+        </mfrac>
+      </math>.
     </p>
     <p>Paso 4: cancela los factores que considera comunes (un 2 y tres 3), y obtiene 
-      <m:math>
-        <m:mfrac>
-          <m:mn>1</m:mn>
-          <m:mn>4</m:mn>
-        </m:mfrac>
-      </m:math> como fracción simplificada.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mn>1</mn>
+          <mn>4</mn>
+        </mfrac>
+      </math> como fracción simplificada.</p>
     <p>¿Cuál de las siguientes afirmaciones sobre este procedimiento es incorrecta?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
-      <qti-simple-choice identifier="ChoiceA">En los Pasos 1 y 2 se descompone correctamente a 54 y 72 en factores primos.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Se verifica que <m:math><m:mrow><m:mn>54</m:mn><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn></m:mrow></m:math> porque <m:math><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>, <m:math><m:mrow><m:mn>6</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>18</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>18</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>54</m:mn></m:mrow></m:math>. También <m:math><m:mrow><m:mn>72</m:mn><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn></m:mrow></m:math> porque <m:math><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>8</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>8</m:mn><m:mo>·</m:mo><m:mn>9</m:mn><m:mo>=</m:mo><m:mn>72</m:mn></m:mrow></m:math>. Por lo tanto, la afirmación es verdadera y no es la incorrecta.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">En los Pasos 1 y 2 se descompone correctamente a 54 y 72 en factores primos.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Se verifica que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>54</mn><mo>=</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn></mrow></math> porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>6</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>18</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>18</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>54</mn></mrow></math>. También <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>72</mn><mo>=</mo><mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn></mrow></math> porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>2</mn><mo>=</mo><mn>8</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>8</mn><mo>·</mo><mn>9</mn><mo>=</mo><mn>72</mn></mrow></math>. Por lo tanto, la afirmación es verdadera y no es la incorrecta.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceB">En el Paso 4 se cambia el valor de la fracción original.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. La fracción original vale <m:math><m:mfrac><m:mn>54</m:mn><m:mn>72</m:mn></m:mfrac></m:math> y se simplifica correctamente cancelando solo los factores comunes <m:math><m:mrow><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn></m:mrow></m:math>, quedando <m:math><m:mfrac><m:mn>3</m:mn><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>2</m:mn></m:mrow></m:mfrac></m:math><m:math><m:mo>=</m:mo></m:math><m:math><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac></m:math>. Como <m:math><m:mrow><m:mn>54</m:mn><m:mo>·</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>216</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>72</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>216</m:mn></m:mrow></m:math>, se cumple que <m:math><m:mfrac><m:mn>54</m:mn><m:mn>72</m:mn></m:mfrac></m:math> es equivalente a <m:math><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac></m:math>. En cambio, el procedimiento dado llega a <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>, así que efectivamente en el Paso 4 se cambia el valor de la fracción. La afirmación es verdadera y no es la incorrecta.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">En el Paso 4 se cambia el valor de la fracción original.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. La fracción original vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>54</mn><mn>72</mn></mfrac></math> y se simplifica correctamente cancelando solo los factores comunes <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>3</mn></mrow></math>, quedando <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mrow><mn>2</mn><mo>·</mo><mn>2</mn></mrow></mfrac></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>4</mn></mfrac></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>54</mn><mo>·</mo><mn>4</mn><mo>=</mo><mn>216</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>72</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>216</mn></mrow></math>, se cumple que <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>54</mn><mn>72</mn></mfrac></math> es equivalente a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>4</mn></mfrac></math>. En cambio, el procedimiento dado llega a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math>, así que efectivamente en el Paso 4 se cambia el valor de la fracción. La afirmación es verdadera y no es la incorrecta.</qti-feedback-inline></qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">La fracción obtenida al final, 
-        <m:math>
-          <m:mfrac>
-            <m:mn>1</m:mn>
-            <m:mn>4</m:mn>
-          </m:mfrac>
-        </m:math>, es equivalente a 
-        <m:math>
-          <m:mfrac>
-            <m:mn>54</m:mn>
-            <m:mn>72</m:mn>
-          </m:mfrac>
-        </m:math>.
-      <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Esta es la afirmación incorrecta. Se puede comprobar que <m:math><m:mfrac><m:mn>54</m:mn><m:mn>72</m:mn></m:mfrac></m:math> se simplifica a <m:math><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac></m:math>, porque al cancelar los factores comunes <m:math><m:mrow><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn></m:mrow></m:math> queda <m:math><m:mfrac><m:mn>3</m:mn><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>2</m:mn></m:mrow></m:mfrac></m:math><m:math><m:mo>=</m:mo></m:math><m:math><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac></m:math>. Además, <m:math><m:mrow><m:mn>54</m:mn><m:mo>·</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>216</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>72</m:mn><m:mo>·</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>72</m:mn></m:mrow></m:math>, y como <m:math><m:mrow><m:mn>216</m:mn><m:mo>≠</m:mo><m:mn>72</m:mn></m:mrow></m:math>, resulta que <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math> no es equivalente a <m:math><m:mfrac><m:mn>54</m:mn><m:mn>72</m:mn></m:mfrac></m:math>.</qti-feedback-inline></qti-simple-choice>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>1</mn>
+            <mn>4</mn>
+          </mfrac>
+        </math>, es equivalente a 
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>54</mn>
+            <mn>72</mn>
+          </mfrac>
+        </math>.
+      <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Esta es la afirmación incorrecta. Se puede comprobar que <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>54</mn><mn>72</mn></mfrac></math> se simplifica a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>4</mn></mfrac></math>, porque al cancelar los factores comunes <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>3</mn></mrow></math> queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mrow><mn>2</mn><mo>·</mo><mn>2</mn></mrow></mfrac></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>4</mn></mfrac></math>. Además, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>54</mn><mo>·</mo><mn>4</mn><mo>=</mo><mn>216</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>72</mn><mo>·</mo><mn>1</mn><mo>=</mo><mn>72</mn></mrow></math>, y como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>216</mn><mo>≠</mo><mn>72</mn></mrow></math>, resulta que <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math> no es equivalente a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>54</mn><mn>72</mn></mfrac></math>.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">El error del procedimiento consiste en cancelar un factor que no es común al numerador y al denominador.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. En el numerador de <m:math><m:mfrac><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn></m:mrow><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn></m:mrow></m:mfrac></m:math> hay un solo factor <m:math><m:mn>2</m:mn></m:math> y tres factores <m:math><m:mn>3</m:mn></m:math>. En el denominador hay tres factores <m:math><m:mn>2</m:mn></m:math> y dos factores <m:math><m:mn>3</m:mn></m:math>. Por eso, los factores comunes son un <m:math><m:mn>2</m:mn></m:math> y dos <m:math><m:mn>3</m:mn></m:math>, pero no tres <m:math><m:mn>3</m:mn></m:math>. El tercer <m:math><m:mn>3</m:mn></m:math> del numerador no tiene par en el denominador. Así, el error sí consiste en cancelar un factor que no es común. La afirmación es verdadera y no es la incorrecta.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">El error del procedimiento consiste en cancelar un factor que no es común al numerador y al denominador.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. En el numerador de <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>2</mn><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn></mrow><mrow><mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn></mrow></mfrac></math> hay un solo factor <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> y tres factores <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>. En el denominador hay tres factores <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> y dos factores <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>. Por eso, los factores comunes son un <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> y dos <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, pero no tres <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>. El tercer <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> del numerador no tiene par en el denominador. Así, el error sí consiste en cancelar un factor que no es común. La afirmación es verdadera y no es la incorrecta.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -109,48 +109,48 @@
           <li>
             <p><strong>Paso 1: Verificar las descomposiciones en factores primos</strong></p>
             <p>Para el numerador:</p>
-            <p><m:math><m:mrow><m:mn>54</m:mn><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>54</mn><mo>=</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn></mrow></math></p>
             <p>Comprobación:</p>
-            <p><m:math><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>, <m:math><m:mrow><m:mn>6</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>18</m:mn></m:mrow></m:math>, <m:math><m:mrow><m:mn>18</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>54</m:mn></m:mrow></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>6</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>18</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>18</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>54</mn></mrow></math>.</p>
             <p>Para el denominador:</p>
-            <p><m:math><m:mrow><m:mn>72</m:mn><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>72</mn><mo>=</mo><mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn></mrow></math></p>
             <p>Comprobación:</p>
-            <p><m:math><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>8</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>8</m:mn><m:mo>·</m:mo><m:mn>9</m:mn><m:mo>=</m:mo><m:mn>72</m:mn></m:mrow></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>2</mn><mo>=</mo><mn>8</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>8</mn><mo>·</mo><mn>9</mn><mo>=</mo><mn>72</mn></mrow></math>.</p>
             <p>Entonces, los Pasos 1 y 2 están correctos.</p>
           </li>
           <li>
             <p><strong>Paso 2: Reescribir la fracción</strong></p>
             <p>La fracción queda:</p>
-            <p><m:math><m:mfrac><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn></m:mrow><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn></m:mrow></m:mfrac></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>2</mn><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn></mrow><mrow><mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn></mrow></mfrac></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Identificar correctamente los factores comunes</strong></p>
             <p>En el numerador hay:</p>
-            <p><m:math><m:mrow><m:mn>1</m:mn><m:mtext> factor </m:mtext><m:mn>2</m:mn><m:mtext> y </m:mtext><m:mn>3</m:mn><m:mtext> factores </m:mtext><m:mn>3</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mtext> factor </mtext><mn>2</mn><mtext> y </mtext><mn>3</mn><mtext> factores </mtext><mn>3</mn></mrow></math></p>
             <p>En el denominador hay:</p>
-            <p><m:math><m:mrow><m:mn>3</m:mn><m:mtext> factores </m:mtext><m:mn>2</m:mn><m:mtext> y </m:mtext><m:mn>2</m:mn><m:mtext> factores </m:mtext><m:mn>3</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mtext> factores </mtext><mn>2</mn><mtext> y </mtext><mn>2</mn><mtext> factores </mtext><mn>3</mn></mrow></math></p>
             <p>Por lo tanto, se puede cancelar:</p>
-            <p><m:math><m:mrow><m:mn>1</m:mn><m:mtext> factor </m:mtext><m:mn>2</m:mn><m:mtext> y </m:mtext><m:mn>2</m:mn><m:mtext> factores </m:mtext><m:mn>3</m:mn></m:mrow></m:math></p>
-            <p>No se puede cancelar un tercer <m:math><m:mn>3</m:mn></m:math> porque ese factor no aparece en ambos.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mtext> factor </mtext><mn>2</mn><mtext> y </mtext><mn>2</mn><mtext> factores </mtext><mn>3</mn></mrow></math></p>
+            <p>No se puede cancelar un tercer <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> porque ese factor no aparece en ambos.</p>
           </li>
           <li>
             <p><strong>Paso 4: Simplificar correctamente</strong></p>
             <p>Cancelando solo los factores comunes:</p>
-            <p><m:math><m:mfrac><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn></m:mrow><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>·</m:mo><m:mn>3</m:mn></m:mrow></m:mfrac></m:math><m:math><m:mo>=</m:mo></m:math><m:math><m:mfrac><m:mn>3</m:mn><m:mrow><m:mn>2</m:mn><m:mo>·</m:mo><m:mn>2</m:mn></m:mrow></m:mfrac></m:math><m:math><m:mo>=</m:mo></m:math><m:math><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac></m:math></p>
-            <p>Entonces, la fracción simplificada correcta es <m:math><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>2</mn><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn></mrow><mrow><mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>2</mn><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn></mrow></mfrac></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mrow><mn>2</mn><mo>·</mo><mn>2</mn></mrow></mfrac></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>4</mn></mfrac></math></p>
+            <p>Entonces, la fracción simplificada correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>4</mn></mfrac></math>.</p>
           </li>
           <li>
             <p><strong>Paso 5: Comparar con el resultado del procedimiento dado</strong></p>
-            <p>El procedimiento dado obtuvo <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>.</p>
-            <p>Pero <m:math><m:mfrac><m:mn>54</m:mn><m:mn>72</m:mn></m:mfrac></m:math> es equivalente a <m:math><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac></m:math>, no a <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math>.</p>
+            <p>El procedimiento dado obtuvo <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math>.</p>
+            <p>Pero <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>54</mn><mn>72</mn></mfrac></math> es equivalente a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>4</mn></mfrac></math>, no a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math>.</p>
             <p>Se puede comprobar con productos cruzados:</p>
-            <p><m:math><m:mrow><m:mn>54</m:mn><m:mo>·</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>216</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mn>72</m:mn><m:mo>·</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>72</m:mn></m:mrow></m:math></p>
-            <p>Como <m:math><m:mrow><m:mn>216</m:mn><m:mo>≠</m:mo><m:mn>72</m:mn></m:mrow></m:math>, las fracciones no son equivalentes.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>54</mn><mo>·</mo><mn>4</mn><mo>=</mo><mn>216</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>72</mn><mo>·</mo><mn>1</mn><mo>=</mo><mn>72</mn></mrow></math></p>
+            <p>Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>216</mn><mo>≠</mo><mn>72</mn></mrow></math>, las fracciones no son equivalentes.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La única afirmación incorrecta es la alternativa C, porque <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math> no es equivalente a <m:math><m:mfrac><m:mn>54</m:mn><m:mn>72</m:mn></m:mfrac></m:math>.</p>
+            <p>La única afirmación incorrecta es la alternativa C, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math> no es equivalente a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>54</mn><mn>72</mn></mfrac></math>.</p>
           </li>
         </ol>
       </qti-content-body>

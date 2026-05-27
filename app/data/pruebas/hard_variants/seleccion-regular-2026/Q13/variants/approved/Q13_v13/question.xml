@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q13_v13" title="Q13_v13" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q13_v13" title="Q13_v13" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -22,17 +22,17 @@
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>¿Cuál de las siguientes tiras representa una cantidad de ceros equivalente a la de la expresión 
-        <m:math>
-          <m:msup>
-            <m:mn>10</m:mn>
-            <m:mn>10</m:mn>
-          </m:msup>
-        </m:math>?
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>10</mn>
+            <mn>10</mn>
+          </msup>
+        </math>?
       </qti-prompt>
-      <qti-simple-choice identifier="ChoiceA">La tira 2.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La tira 2 tiene tres bloques 000, por lo tanto representa 3 + 3 + 3 = 9 ceros. Pero <m:math><m:msup><m:mn>10</m:mn><m:mn>10</m:mn></m:msup></m:math> representa un 1 seguido de 10 ceros, no de 9 ceros.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">La tira 1.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La tira 1 tiene dos bloques 000 y dos bloques 00, así que representa 3 + 3 + 2 + 2 = 10 ceros. Eso coincide exactamente con <m:math><m:msup><m:mn>10</m:mn><m:mn>10</m:mn></m:msup></m:math>, que es un 1 seguido de 10 ceros.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">La tira 3.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La tira 3 tiene tres bloques 000 y un bloque 00, por lo tanto representa 3 + 3 + 3 + 2 = 11 ceros. Pero <m:math><m:msup><m:mn>10</m:mn><m:mn>10</m:mn></m:msup></m:math> representa un 1 seguido de 10 ceros, no de 11 ceros.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">La tira 4.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La tira 4 tiene dos bloques 000 y tres bloques 00, así que representa 3 + 3 + 2 + 2 + 2 = 12 ceros. Pero <m:math><m:msup><m:mn>10</m:mn><m:mn>10</m:mn></m:msup></m:math> representa un 1 seguido de 10 ceros, no de 12 ceros.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">La tira 2.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La tira 2 tiene tres bloques 000, por lo tanto representa 3 + 3 + 3 = 9 ceros. Pero <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>10</mn></msup></math> representa un 1 seguido de 10 ceros, no de 9 ceros.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">La tira 1.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La tira 1 tiene dos bloques 000 y dos bloques 00, así que representa 3 + 3 + 2 + 2 = 10 ceros. Eso coincide exactamente con <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>10</mn></msup></math>, que es un 1 seguido de 10 ceros.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">La tira 3.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La tira 3 tiene tres bloques 000 y un bloque 00, por lo tanto representa 3 + 3 + 3 + 2 = 11 ceros. Pero <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>10</mn></msup></math> representa un 1 seguido de 10 ceros, no de 11 ceros.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">La tira 4.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La tira 4 tiene dos bloques 000 y tres bloques 00, así que representa 3 + 3 + 2 + 2 + 2 = 12 ceros. Pero <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>10</mn></msup></math> representa un 1 seguido de 10 ceros, no de 12 ceros.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -45,22 +45,22 @@
           <li>
             <p><strong>Paso 2: Recordar qué significa la expresión dada</strong></p>
             <p>La expresión 
-              <m:math>
-                <m:msup>
-                  <m:mn>10</m:mn>
-                  <m:mn>10</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mn>10</mn>
+                  <mn>10</mn>
+                </msup>
+              </math>
               representa:</p>
             <p>
-              <m:math>
-                <m:msup>
-                  <m:mn>10</m:mn>
-                  <m:mn>10</m:mn>
-                </m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>10&#160;000&#160;000&#160;000</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mn>10</mn>
+                  <mn>10</mn>
+                </msup>
+                <mo>=</mo>
+                <mn>10&#160;000&#160;000&#160;000</mn>
+              </math>
             </p>
             <p>Es decir, un 1 seguido de 10 ceros. Entonces la tira correcta debe representar exactamente 10 ceros.</p>
           </li>
@@ -68,59 +68,59 @@
             <p><strong>Paso 3: Contar los ceros de cada tira</strong></p>
             <p><em>Tira 1:</em></p>
             <p>
-              <m:math>
-                <m:mn>3</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>3</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>10</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>3</mn>
+                <mo>+</mo>
+                <mn>3</mn>
+                <mo>+</mo>
+                <mn>2</mn>
+                <mo>+</mo>
+                <mn>2</mn>
+                <mo>=</mo>
+                <mn>10</mn>
+              </math>
             </p>
             <p><em>Tira 2:</em></p>
             <p>
-              <m:math>
-                <m:mn>3</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>3</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>3</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>9</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>3</mn>
+                <mo>+</mo>
+                <mn>3</mn>
+                <mo>+</mo>
+                <mn>3</mn>
+                <mo>=</mo>
+                <mn>9</mn>
+              </math>
             </p>
             <p><em>Tira 3:</em></p>
             <p>
-              <m:math>
-                <m:mn>3</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>3</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>3</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>11</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>3</mn>
+                <mo>+</mo>
+                <mn>3</mn>
+                <mo>+</mo>
+                <mn>3</mn>
+                <mo>+</mo>
+                <mn>2</mn>
+                <mo>=</mo>
+                <mn>11</mn>
+              </math>
             </p>
             <p><em>Tira 4:</em></p>
             <p>
-              <m:math>
-                <m:mn>3</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>3</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>12</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>3</mn>
+                <mo>+</mo>
+                <mn>3</mn>
+                <mo>+</mo>
+                <mn>2</mn>
+                <mo>+</mo>
+                <mn>2</mn>
+                <mo>+</mo>
+                <mn>2</mn>
+                <mo>=</mo>
+                <mn>12</mn>
+              </math>
             </p>
           </li>
           <li>
@@ -130,12 +130,12 @@
           <li>
             <p><strong>Conclusión</strong></p>
             <p>La tira que representa una cantidad de ceros equivalente a 
-              <m:math>
-                <m:msup>
-                  <m:mn>10</m:mn>
-                  <m:mn>10</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mn>10</mn>
+                  <mn>10</mn>
+                </msup>
+              </math>
               es la <strong>tira 1</strong>, correspondiente a la <strong>alternativa B</strong>.</p>
           </li>
         </ol>

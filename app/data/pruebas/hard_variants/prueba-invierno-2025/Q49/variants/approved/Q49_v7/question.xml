@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q49_v7" title="Q49_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q49_v7" title="Q49_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -11,72 +11,72 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>2</m:mn>
-            <m:msqrt>
-              <m:mn>128</m:mn>
-            </m:msqrt>
-            <m:mo>+</m:mo>
-            <m:msqrt>
-              <m:mn>256</m:mn>
-            </m:msqrt>
-            <m:mo>)</m:mo>
-            <m:mi>cm</m:mi>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El lado del cuadrado mide <m:math><m:mrow><m:mn>16</m:mn></m:mrow></m:math>, por lo tanto el área del cuadrado es <m:math><m:mrow><m:msup><m:mn>16</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>256</m:mn></m:mrow></m:math> y el área del techo es <m:math><m:mrow><m:mfrac><m:mn>256</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>128</m:mn></m:mrow></m:math>. Como el techo es un triángulo rectángulo isósceles apoyado sobre un lado del cuadrado, sus catetos miden <m:math><m:mrow><m:mn>16</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>16</m:mn></m:mrow></m:math>, así que su perímetro debe ser <m:math><m:mrow><m:mn>16</m:mn><m:mo>+</m:mo><m:mn>16</m:mn><m:mo>+</m:mo><m:mn>16</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>32</m:mn><m:mo>+</m:mo><m:mn>16</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt></m:mrow></m:math>. En cambio, esta opción es <m:math><m:mrow><m:mn>2</m:mn><m:msqrt><m:mn>128</m:mn></m:msqrt><m:mo>+</m:mo><m:msqrt><m:mn>256</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>16</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt><m:mo>+</m:mo><m:mn>16</m:mn></m:mrow></m:math>, que no coincide con el perímetro correcto.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>2</mn>
+            <msqrt>
+              <mn>128</mn>
+            </msqrt>
+            <mo>+</mo>
+            <msqrt>
+              <mn>256</mn>
+            </msqrt>
+            <mo>)</mo>
+            <mi>cm</mi>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El lado del cuadrado mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn></mrow></math>, por lo tanto el área del cuadrado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>16</mn><mn>2</mn></msup><mo>=</mo><mn>256</mn></mrow></math> y el área del techo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>256</mn><mn>2</mn></mfrac><mo>=</mo><mn>128</mn></mrow></math>. Como el techo es un triángulo rectángulo isósceles apoyado sobre un lado del cuadrado, sus catetos miden <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn></mrow></math>, así que su perímetro debe ser <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><mo>+</mo><mn>16</mn><mo>+</mo><mn>16</mn><msqrt><mn>2</mn></msqrt><mo>=</mo><mn>32</mn><mo>+</mo><mn>16</mn><msqrt><mn>2</mn></msqrt></mrow></math>. En cambio, esta opción es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><msqrt><mn>128</mn></msqrt><mo>+</mo><msqrt><mn>256</mn></msqrt><mo>=</mo><mn>16</mn><msqrt><mn>2</mn></msqrt><mo>+</mo><mn>16</mn></mrow></math>, que no coincide con el perímetro correcto.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>32</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>16</m:mn>
-            <m:msqrt>
-              <m:mn>2</m:mn>
-            </m:msqrt>
-            <m:mo>)</m:mo>
-            <m:mi>cm</m:mi>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El área del cuadrado es <m:math><m:mrow><m:msup><m:mn>16</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>256</m:mn></m:mrow></m:math>, entonces el área del techo es la mitad: <m:math><m:mrow><m:mfrac><m:mn>256</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>128</m:mn></m:mrow></m:math>. Como el triángulo es rectángulo isósceles y está apoyado exactamente sobre un lado del cuadrado, sus catetos miden <m:math><m:mrow><m:mn>16</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>16</m:mn></m:mrow></m:math>. Su hipotenusa es <m:math><m:mrow><m:msqrt><m:mrow><m:msup><m:mn>16</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>16</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:msqrt><m:mo>=</m:mo><m:msqrt><m:mn>512</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>16</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt></m:mrow></m:math>. Por lo tanto, el perímetro es <m:math><m:mrow><m:mn>16</m:mn><m:mo>+</m:mo><m:mn>16</m:mn><m:mo>+</m:mo><m:mn>16</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>32</m:mn><m:mo>+</m:mo><m:mn>16</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>32</mn>
+            <mo>+</mo>
+            <mn>16</mn>
+            <msqrt>
+              <mn>2</mn>
+            </msqrt>
+            <mo>)</mo>
+            <mi>cm</mi>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El área del cuadrado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>16</mn><mn>2</mn></msup><mo>=</mo><mn>256</mn></mrow></math>, entonces el área del techo es la mitad: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>256</mn><mn>2</mn></mfrac><mo>=</mo><mn>128</mn></mrow></math>. Como el triángulo es rectángulo isósceles y está apoyado exactamente sobre un lado del cuadrado, sus catetos miden <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn></mrow></math>. Su hipotenusa es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mrow><msup><mn>16</mn><mn>2</mn></msup><mo>+</mo><msup><mn>16</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mn>512</mn></msqrt><mo>=</mo><mn>16</mn><msqrt><mn>2</mn></msqrt></mrow></math>. Por lo tanto, el perímetro es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><mo>+</mo><mn>16</mn><mo>+</mo><mn>16</mn><msqrt><mn>2</mn></msqrt><mo>=</mo><mn>32</mn><mo>+</mo><mn>16</mn><msqrt><mn>2</mn></msqrt></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>2</m:mn>
-            <m:msqrt>
-              <m:mn>256</m:mn>
-            </m:msqrt>
-            <m:mo>+</m:mo>
-            <m:mn>256</m:mn>
-            <m:mo>)</m:mo>
-            <m:mi>cm</m:mi>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Como <m:math><m:mrow><m:msqrt><m:mn>256</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>16</m:mn></m:mrow></m:math>, esta opción vale <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>16</m:mn><m:mo>+</m:mo><m:mn>256</m:mn><m:mo>=</m:mo><m:mn>32</m:mn><m:mo>+</m:mo><m:mn>256</m:mn><m:mo>=</m:mo><m:mn>288</m:mn></m:mrow></m:math>. Un perímetro se obtiene sumando longitudes de lados, y en este triángulo los lados son <m:math><m:mrow><m:mn>16</m:mn></m:mrow></m:math>, <m:math><m:mrow><m:mn>16</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>16</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt></m:mrow></m:math>; por eso el perímetro correcto es <m:math><m:mrow><m:mn>32</m:mn><m:mo>+</m:mo><m:mn>16</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt></m:mrow></m:math>, no <m:math><m:mrow><m:mn>288</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>2</mn>
+            <msqrt>
+              <mn>256</mn>
+            </msqrt>
+            <mo>+</mo>
+            <mn>256</mn>
+            <mo>)</mo>
+            <mi>cm</mi>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mn>256</mn></msqrt><mo>=</mo><mn>16</mn></mrow></math>, esta opción vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>16</mn><mo>+</mo><mn>256</mn><mo>=</mo><mn>32</mn><mo>+</mo><mn>256</mn><mo>=</mo><mn>288</mn></mrow></math>. Un perímetro se obtiene sumando longitudes de lados, y en este triángulo los lados son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><msqrt><mn>2</mn></msqrt></mrow></math>; por eso el perímetro correcto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>32</mn><mo>+</mo><mn>16</mn><msqrt><mn>2</mn></msqrt></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>288</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>2</m:mn>
-            <m:msqrt>
-              <m:mn>128</m:mn>
-            </m:msqrt>
-            <m:mo>+</m:mo>
-            <m:mn>256</m:mn>
-            <m:mo>)</m:mo>
-            <m:mi>cm</m:mi>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Como <m:math><m:mrow><m:msqrt><m:mn>128</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>8</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt></m:mrow></m:math>, esta opción vale <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:msqrt><m:mn>128</m:mn></m:msqrt><m:mo>+</m:mo><m:mn>256</m:mn><m:mo>=</m:mo><m:mn>16</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt><m:mo>+</m:mo><m:mn>256</m:mn></m:mrow></m:math>. Pero <m:math><m:mrow><m:mn>256</m:mn></m:mrow></m:math> es un área, no una longitud de lado. El perímetro del techo debe formarse con sus tres lados: <m:math><m:mrow><m:mn>16</m:mn><m:mo>+</m:mo><m:mn>16</m:mn><m:mo>+</m:mo><m:mn>16</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>32</m:mn><m:mo>+</m:mo><m:mn>16</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt></m:mrow></m:math>, por lo que esta expresión no satisface el problema.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>2</mn>
+            <msqrt>
+              <mn>128</mn>
+            </msqrt>
+            <mo>+</mo>
+            <mn>256</mn>
+            <mo>)</mo>
+            <mi>cm</mi>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mn>128</mn></msqrt><mo>=</mo><mn>8</mn><msqrt><mn>2</mn></msqrt></mrow></math>, esta opción vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><msqrt><mn>128</mn></msqrt><mo>+</mo><mn>256</mn><mo>=</mo><mn>16</mn><msqrt><mn>2</mn></msqrt><mo>+</mo><mn>256</mn></mrow></math>. Pero <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>256</mn></mrow></math> es un área, no una longitud de lado. El perímetro del techo debe formarse con sus tres lados: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><mo>+</mo><mn>16</mn><mo>+</mo><mn>16</mn><msqrt><mn>2</mn></msqrt><mo>=</mo><mn>32</mn><mo>+</mo><mn>16</mn><msqrt><mn>2</mn></msqrt></mrow></math>, por lo que esta expresión no satisface el problema.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -86,126 +86,126 @@
           <li>
             <p><strong>Calcular el área del cuarto cuadrado</strong></p>
             <p>El lado del cuadrado mide 16 cm, entonces su área es:</p>
-            <m:math>
-              <m:mrow>
-                <m:msup>
-                  <m:mn>16</m:mn>
-                  <m:mn>2</m:mn>
-                </m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>256</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup>
+                  <mn>16</mn>
+                  <mn>2</mn>
+                </msup>
+                <mo>=</mo>
+                <mn>256</mn>
+              </mrow>
+            </math>
             <p>Por lo tanto, el área del cuarto es 256 cm².</p>
           </li>
           <li>
             <p><strong>Usar que el área del techo es la mitad del área del cuadrado</strong></p>
             <p>Entonces:</p>
-            <m:math>
-              <m:mrow>
-                <m:mfrac>
-                  <m:mn>256</m:mn>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mn>128</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mfrac>
+                  <mn>256</mn>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mn>128</mn>
+              </mrow>
+            </math>
             <p>El área del techo es 128 cm².</p>
           </li>
           <li>
             <p><strong>Determinar las medidas del triángulo</strong></p>
             <p>El techo es un triángulo rectángulo isósceles apoyado exactamente sobre uno de los lados del cuadrado. Eso significa que uno de sus catetos coincide con ese lado del cuadrado, por lo tanto mide 16 cm. Como el triángulo es isósceles rectángulo, el otro cateto también mide 16 cm.</p>
             <p>Verificamos su área:</p>
-            <m:math>
-              <m:mrow>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mn>16</m:mn>
-                    <m:mo>×</m:mo>
-                    <m:mn>16</m:mn>
-                  </m:mrow>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mn>256</m:mn>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mn>128</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mfrac>
+                  <mrow>
+                    <mn>16</mn>
+                    <mo>×</mo>
+                    <mn>16</mn>
+                  </mrow>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mfrac>
+                  <mn>256</mn>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mn>128</mn>
+              </mrow>
+            </math>
             <p>Coincide con la condición del enunciado.</p>
           </li>
           <li>
             <p><strong>Calcular la hipotenusa del techo</strong></p>
             <p>Aplicamos el teorema de Pitágoras:</p>
-            <m:math>
-              <m:mrow>
-                <m:msqrt>
-                  <m:mrow>
-                    <m:msup>
-                      <m:mn>16</m:mn>
-                      <m:mn>2</m:mn>
-                    </m:msup>
-                    <m:mo>+</m:mo>
-                    <m:msup>
-                      <m:mn>16</m:mn>
-                      <m:mn>2</m:mn>
-                    </m:msup>
-                  </m:mrow>
-                </m:msqrt>
-                <m:mo>=</m:mo>
-                <m:msqrt>
-                  <m:mrow>
-                    <m:mn>256</m:mn>
-                    <m:mo>+</m:mo>
-                    <m:mn>256</m:mn>
-                  </m:mrow>
-                </m:msqrt>
-                <m:mo>=</m:mo>
-                <m:msqrt>
-                  <m:mn>512</m:mn>
-                </m:msqrt>
-                <m:mo>=</m:mo>
-                <m:msqrt>
-                  <m:mrow>
-                    <m:mn>256</m:mn>
-                    <m:mo>×</m:mo>
-                    <m:mn>2</m:mn>
-                  </m:mrow>
-                </m:msqrt>
-                <m:mo>=</m:mo>
-                <m:mn>16</m:mn>
-                <m:msqrt>
-                  <m:mn>2</m:mn>
-                </m:msqrt>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msqrt>
+                  <mrow>
+                    <msup>
+                      <mn>16</mn>
+                      <mn>2</mn>
+                    </msup>
+                    <mo>+</mo>
+                    <msup>
+                      <mn>16</mn>
+                      <mn>2</mn>
+                    </msup>
+                  </mrow>
+                </msqrt>
+                <mo>=</mo>
+                <msqrt>
+                  <mrow>
+                    <mn>256</mn>
+                    <mo>+</mo>
+                    <mn>256</mn>
+                  </mrow>
+                </msqrt>
+                <mo>=</mo>
+                <msqrt>
+                  <mn>512</mn>
+                </msqrt>
+                <mo>=</mo>
+                <msqrt>
+                  <mrow>
+                    <mn>256</mn>
+                    <mo>×</mo>
+                    <mn>2</mn>
+                  </mrow>
+                </msqrt>
+                <mo>=</mo>
+                <mn>16</mn>
+                <msqrt>
+                  <mn>2</mn>
+                </msqrt>
+              </mrow>
+            </math>
             <p>La hipotenusa mide 16√2 cm.</p>
           </li>
           <li>
             <p><strong>Calcular el perímetro del techo</strong></p>
-            <m:math>
-              <m:mrow>
-                <m:mn>16</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>16</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>16</m:mn>
-                <m:msqrt>
-                  <m:mn>2</m:mn>
-                </m:msqrt>
-                <m:mo>=</m:mo>
-                <m:mn>32</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>16</m:mn>
-                <m:msqrt>
-                  <m:mn>2</m:mn>
-                </m:msqrt>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>16</mn>
+                <mo>+</mo>
+                <mn>16</mn>
+                <mo>+</mo>
+                <mn>16</mn>
+                <msqrt>
+                  <mn>2</mn>
+                </msqrt>
+                <mo>=</mo>
+                <mn>32</mn>
+                <mo>+</mo>
+                <mn>16</mn>
+                <msqrt>
+                  <mn>2</mn>
+                </msqrt>
+              </mrow>
+            </math>
             <p>Por lo tanto, el perímetro del techo es <strong>32 + 16√2 cm</strong>.</p>
           </li>
           <li>

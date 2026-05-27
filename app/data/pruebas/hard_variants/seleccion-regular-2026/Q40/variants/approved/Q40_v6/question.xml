@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q40_v6" title="Q40_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q40_v6" title="Q40_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,17 +14,17 @@
   <qti-item-body>
     <p>
       En un hospital se administra un medicamento por vía intravenosa desde una bolsa que contiene inicialmente 300 mililitros de solución. La cantidad de medicamento que queda en la bolsa después de <em>t</em> minutos de infusión continua se modela mediante la función
-      <m:math>
-        <m:mi>M</m:mi>
-        <m:mo>(</m:mo>
-        <m:mi>t</m:mi>
-        <m:mo>)</m:mo>
-        <m:mo>=</m:mo>
-        <m:mn>300</m:mn>
-        <m:mo>-</m:mo>
-        <m:mn>5</m:mn>
-        <m:mi>t</m:mi>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>M</mi>
+        <mo>(</mo>
+        <mi>t</mi>
+        <mo>)</mo>
+        <mo>=</mo>
+        <mn>300</mn>
+        <mo>-</mo>
+        <mn>5</mn>
+        <mi>t</mi>
+      </math>,
       donde <em>M(t)</em> se mide en mililitros.
       
       
@@ -58,19 +58,19 @@
           <li>
             <p><strong>Paso 1: Identificar qué representa cada parte del modelo</strong></p>
             <p>La función es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>M</m:mi>
-                <m:mo>(</m:mo>
-                <m:mi>t</m:mi>
-                <m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mn>300</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>5</m:mn>
-                <m:mi>t</m:mi>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>M</mi>
+                <mo>(</mo>
+                <mi>t</mi>
+                <mo>)</mo>
+                <mo>=</mo>
+                <mn>300</mn>
+                <mo>−</mo>
+                <mn>5</mn>
+                <mi>t</mi>
+              </mrow>
+            </math>
             <p>El número 300 representa la cantidad inicial de solución en la bolsa, en mililitros.</p>
             <p>El número −5 acompaña a la variable <em>t</em>, por lo que representa el cambio de la cantidad de medicamento que queda en la bolsa por cada minuto.</p>
           </li>
@@ -82,61 +82,61 @@
           <li>
             <p><strong>Paso 3: Verificar con un cálculo concreto</strong></p>
             <p>Al inicio, cuando</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>t</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>0</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>t</mi>
+                <mo>=</mo>
+                <mn>0</mn>
+              </mrow>
+            </math>
             <p>se tiene:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>M</m:mi>
-                <m:mo>(</m:mo>
-                <m:mn>0</m:mn>
-                <m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mn>300</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>5</m:mn>
-                <m:mo>×</m:mo>
-                <m:mn>0</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>300</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>M</mi>
+                <mo>(</mo>
+                <mn>0</mn>
+                <mo>)</mo>
+                <mo>=</mo>
+                <mn>300</mn>
+                <mo>−</mo>
+                <mn>5</mn>
+                <mo>×</mo>
+                <mn>0</mn>
+                <mo>=</mo>
+                <mn>300</mn>
+              </mrow>
+            </math>
             <p>Después de 10 minutos:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>M</m:mi>
-                <m:mo>(</m:mo>
-                <m:mn>10</m:mn>
-                <m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mn>300</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>5</m:mn>
-                <m:mo>×</m:mo>
-                <m:mn>10</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>300</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>50</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>250</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>M</mi>
+                <mo>(</mo>
+                <mn>10</mn>
+                <mo>)</mo>
+                <mo>=</mo>
+                <mn>300</mn>
+                <mo>−</mo>
+                <mn>5</mn>
+                <mo>×</mo>
+                <mn>10</mn>
+                <mo>=</mo>
+                <mn>300</mn>
+                <mo>−</mo>
+                <mn>50</mn>
+                <mo>=</mo>
+                <mn>250</mn>
+              </mrow>
+            </math>
             <p>Como al inicio había 300 mililitros y después de 10 minutos quedan 250 mililitros, se han administrado:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>300</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>250</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>50</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>300</mn>
+                <mo>−</mo>
+                <mn>250</mn>
+                <mo>=</mo>
+                <mn>50</mn>
+              </mrow>
+            </math>
             <p>mililitros.</p>
           </li>
           <li>

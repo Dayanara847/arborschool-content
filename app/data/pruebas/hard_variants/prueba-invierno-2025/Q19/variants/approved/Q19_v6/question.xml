@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q19_v6" title="Q19_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q19_v6" title="Q19_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceD</qti-value>
@@ -15,26 +15,26 @@
     <p>
       Un estudiante afirma: 
       «
-      <m:math>
-        <m:msup>
-          <m:mn>1</m:mn>
-          <m:mn>0</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mn>1</mn>
+          <mn>0</mn>
+        </msup>
+      </math>
       +
-      <m:math>
-        <m:msup>
-          <m:mn>2</m:mn>
-          <m:mn>3</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mn>2</mn>
+          <mn>3</mn>
+        </msup>
+      </math>
       = 8, porque 
-      <m:math>
-        <m:msup>
-          <m:mn>1</m:mn>
-          <m:mn>0</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mn>1</mn>
+          <mn>0</mn>
+        </msup>
+      </math>
       = 0».
       <br />
       ¿Cuál de las siguientes críticas NO corrige adecuadamente el error del estudiante?
@@ -43,103 +43,103 @@
       
       <qti-simple-choice identifier="ChoiceA">
         Es falso que 
-        <m:math>
-          <m:msup>
-            <m:mn>1</m:mn>
-            <m:mn>0</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>1</mn>
+            <mn>0</mn>
+          </msup>
+        </math>
         sea 0: por definición, cualquier número distinto de 0 elevado a exponente 0 vale 1, por lo que 
-        <m:math>
-          <m:msup>
-            <m:mn>1</m:mn>
-            <m:mn>0</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>1</mn>
+            <mn>0</mn>
+          </msup>
+        </math>
         = 1.
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta crítica sí corrige adecuadamente el error, porque 1⁰ = 1. Entonces la suma correcta es 1 + 2³ = 1 + 8 = 9, no 8. Como la pregunta pide la crítica que NO corrige adecuadamente, esta alternativa no puede ser la respuesta.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
         La afirmación completa es incorrecta: como 
-        <m:math>
-          <m:msup>
-            <m:mn>1</m:mn>
-            <m:mn>0</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>1</mn>
+            <mn>0</mn>
+          </msup>
+        </math>
         = 1, se tiene 
-        <m:math>
-          <m:msup>
-            <m:mn>1</m:mn>
-            <m:mn>0</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>1</mn>
+            <mn>0</mn>
+          </msup>
+        </math>
         +
-        <m:math>
-          <m:msup>
-            <m:mn>2</m:mn>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>2</mn>
+            <mn>3</mn>
+          </msup>
+        </math>
         = 1 + 8 = 9, no 8, así que el estudiante se equivoca al decir que 
-        <m:math>
-          <m:msup>
-            <m:mn>1</m:mn>
-            <m:mn>0</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>1</mn>
+            <mn>0</mn>
+          </msup>
+        </math>
         = 0.
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta crítica sí corrige adecuadamente el error, porque verifica el valor de 1⁰ y además recalcula la expresión completa: 1⁰ = 1 y 2³ = 8, de modo que 1⁰ + 2³ = 1 + 8 = 9. Por eso esta alternativa no es la que se pide.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         Está mal decir que 
-        <m:math>
-          <m:msup>
-            <m:mn>1</m:mn>
-            <m:mn>0</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>1</mn>
+            <mn>0</mn>
+          </msup>
+        </math>
         = 0, porque todas las potencias de base 1 valen 1: 
-        <m:math>
-          <m:msup>
-            <m:mn>1</m:mn>
-            <m:mn>1</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>1</mn>
+            <mn>1</mn>
+          </msup>
+        </math>
         = 1, 
-        <m:math>
-          <m:msup>
-            <m:mn>1</m:mn>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>1</mn>
+            <mn>2</mn>
+          </msup>
+        </math>
         = 1, etc., y se mantiene esa regla también para exponente 0, de modo que 
-        <m:math>
-          <m:msup>
-            <m:mn>1</m:mn>
-            <m:mn>0</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>1</mn>
+            <mn>0</mn>
+          </msup>
+        </math>
         = 1.
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta crítica también corrige adecuadamente el error, porque entrega un valor correcto: 1⁰ = 1. Con ese dato, la expresión queda 1 + 8 = 9. Como la pregunta pide la crítica que NO corrige adecuadamente, esta opción no corresponde.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
         La afirmación está mal solo porque 
-        <m:math>
-          <m:msup>
-            <m:mn>2</m:mn>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>2</mn>
+            <mn>3</mn>
+          </msup>
+        </math>
         no es 8 sino 6, ya que elevar al cubo significa sumar el número tres veces: 2 + 2 + 2 = 6. En cambio, sí es cierto que 
-        <m:math>
-          <m:msup>
-            <m:mn>1</m:mn>
-            <m:mn>0</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>1</mn>
+            <mn>0</mn>
+          </msup>
+        </math>
         = 0, porque cualquier número elevado a 0 se hace 0.
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">¡Correcto! Esta crítica NO corrige adecuadamente el error. Afirma que 2³ = 6, pero en realidad 2³ = 2 × 2 × 2 = 8, y también afirma que 1⁰ = 0, pero en realidad 1⁰ = 1. Por lo tanto, esta opción reemplaza un error por otros errores y no corrige adecuadamente la afirmación del estudiante.</qti-feedback-inline>
       </qti-simple-choice>
@@ -156,80 +156,80 @@
             <p><strong>Paso 2: Evaluar correctamente las potencias involucradas</strong></p>
             <p>Para la primera potencia:</p>
             <p>
-              <m:math>
-                <m:msup>
-                  <m:mn>1</m:mn>
-                  <m:mn>0</m:mn>
-                </m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>1</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mn>1</mn>
+                  <mn>0</mn>
+                </msup>
+                <mo>=</mo>
+                <mn>1</mn>
+              </math>
             </p>
             <p>Para la segunda potencia:</p>
             <p>
-              <m:math>
-                <m:msup>
-                  <m:mn>2</m:mn>
-                  <m:mn>3</m:mn>
-                </m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>×</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>×</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>8</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mn>2</mn>
+                  <mn>3</mn>
+                </msup>
+                <mo>=</mo>
+                <mn>2</mn>
+                <mo>×</mo>
+                <mn>2</mn>
+                <mo>×</mo>
+                <mn>2</mn>
+                <mo>=</mo>
+                <mn>8</mn>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Verificar la afirmación original del estudiante</strong></p>
             <p>
-              <m:math>
-                <m:msup>
-                  <m:mn>1</m:mn>
-                  <m:mn>0</m:mn>
-                </m:msup>
-                <m:mo>+</m:mo>
-                <m:msup>
-                  <m:mn>2</m:mn>
-                  <m:mn>3</m:mn>
-                </m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>1</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>8</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>9</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mn>1</mn>
+                  <mn>0</mn>
+                </msup>
+                <mo>+</mo>
+                <msup>
+                  <mn>2</mn>
+                  <mn>3</mn>
+                </msup>
+                <mo>=</mo>
+                <mn>1</mn>
+                <mo>+</mo>
+                <mn>8</mn>
+                <mo>=</mo>
+                <mn>9</mn>
+              </math>
             </p>
-            <p>Entonces el estudiante se equivoca, porque dijo que el resultado era 8 al suponer incorrectamente que <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup></m:math> = 0.</p>
+            <p>Entonces el estudiante se equivoca, porque dijo que el resultado era 8 al suponer incorrectamente que <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup></math> = 0.</p>
           </li>
           <li>
             <p><strong>Paso 4: Revisar cada crítica</strong></p>
-            <p><strong>Opción A:</strong> dice que <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup></m:math> = 1. Eso es correcto, así que sí corrige el error.</p>
-            <p><strong>Opción B:</strong> dice que <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup></m:math> = 1 y recalcula la suma como 9. Eso es correcto, así que sí corrige el error.</p>
-            <p><strong>Opción C:</strong> sostiene que todas las potencias de base 1 valen 1 y concluye que <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup></m:math> = 1. En este contexto, entrega el valor correcto, así que también corrige el error.</p>
-            <p><strong>Opción D:</strong> afirma que <m:math><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup></m:math> = 6 y que <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup></m:math> = 0. Ambas afirmaciones son falsas, porque</p>
+            <p><strong>Opción A:</strong> dice que <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup></math> = 1. Eso es correcto, así que sí corrige el error.</p>
+            <p><strong>Opción B:</strong> dice que <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup></math> = 1 y recalcula la suma como 9. Eso es correcto, así que sí corrige el error.</p>
+            <p><strong>Opción C:</strong> sostiene que todas las potencias de base 1 valen 1 y concluye que <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup></math> = 1. En este contexto, entrega el valor correcto, así que también corrige el error.</p>
+            <p><strong>Opción D:</strong> afirma que <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>3</mn></msup></math> = 6 y que <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup></math> = 0. Ambas afirmaciones son falsas, porque</p>
             <p>
-              <m:math>
-                <m:msup>
-                  <m:mn>2</m:mn>
-                  <m:mn>3</m:mn>
-                </m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>8</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mn>2</mn>
+                  <mn>3</mn>
+                </msup>
+                <mo>=</mo>
+                <mn>8</mn>
+              </math>
               y
-              <m:math>
-                <m:msup>
-                  <m:mn>1</m:mn>
-                  <m:mn>0</m:mn>
-                </m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>1</m:mn>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mn>1</mn>
+                  <mn>0</mn>
+                </msup>
+                <mo>=</mo>
+                <mn>1</mn>
+              </math>.
             </p>
             <p>Por eso, la opción D no corrige adecuadamente el error.</p>
           </li>

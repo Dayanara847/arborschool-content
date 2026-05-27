@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v11" title="Q18_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v11" title="Q18_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,15 +14,15 @@
   <qti-item-body>
     <p>
       La cantidad Q de cierto químico en un tanque se modela mediante la expresión
-      <m:math>
-        <m:mi>Q</m:mi><m:mo>(</m:mo><m:mi>t</m:mi><m:mo>)</m:mo>
-        <m:mo>=</m:mo>
-        <m:mn>5000</m:mn><m:mo>·</m:mo>
-        <m:msup>
-          <m:mn>1,1</m:mn>
-          <m:mrow><m:mo>−</m:mo><m:mi>t</m:mi></m:mrow>
-        </m:msup>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>Q</mi><mo>(</mo><mi>t</mi><mo>)</mo>
+        <mo>=</mo>
+        <mn>5000</mn><mo>·</mo>
+        <msup>
+          <mn>1,1</mn>
+          <mrow><mo>−</mo><mi>t</mi></mrow>
+        </msup>
+      </math>,
       donde t es la cantidad de horas transcurridas desde que comenzó la medición.
       
       A partir de este modelo, se afirma: «La cantidad de químico disminuye en aproximadamente un 9 % cada hora».
@@ -33,56 +33,56 @@
       
       <qti-simple-choice identifier="ChoiceA">
         Porque
-        <m:math>
-          <m:msup>
-            <m:mn>1,1</m:mn>
-            <m:mrow><m:mo>−</m:mo><m:mi>t</m:mi></m:mrow>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>1,1</mn>
+            <mrow><mo>−</mo><mi>t</mi></mrow>
+          </msup>
+        </math>
         se puede reescribir como
-        <m:math>
-          <m:msup>
-            <m:mrow><m:mn>1</m:mn><m:mo>/</m:mo><m:mn>1,1</m:mn></m:mrow>
-            <m:mi>t</m:mi>
-          </m:msup>
-        </m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow><mn>1</mn><mo>/</mo><mn>1,1</mn></mrow>
+            <mi>t</mi>
+          </msup>
+        </math>,
         y como
-        <m:math>
-          <m:mrow><m:mn>1</m:mn><m:mo>/</m:mo><m:mn>1,1</m:mn></m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow><mn>1</mn><mo>/</mo><mn>1,1</mn></mrow>
+        </math>
         es aproximadamente 0,909, en cada hora la cantidad se multiplica por 0,909, es decir, se conserva cerca del 90,9 % y se pierde alrededor del 9 %.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta sí es una justificación válida. En efecto, <m:math><m:msup><m:mn>1,1</m:mn><m:mrow><m:mo>−</m:mo><m:mi>t</m:mi></m:mrow></m:msup></m:math> es igual a <m:math><m:msup><m:mrow><m:mn>1</m:mn><m:mo>/</m:mo><m:mn>1,1</m:mn></m:mrow><m:mi>t</m:mi></m:msup></m:math>. Además, <m:math><m:mrow><m:mn>1</m:mn><m:mo>/</m:mo><m:mn>1,1</m:mn><m:mo>=</m:mo><m:mn>0,909...</m:mn></m:mrow></m:math>, por lo que cada hora queda aproximadamente el 90,9 % de la cantidad anterior y disminuye aproximadamente el 9,1 %.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta sí es una justificación válida. En efecto, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1,1</mn><mrow><mo>−</mo><mi>t</mi></mrow></msup></math> es igual a <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mn>1</mn><mo>/</mo><mn>1,1</mn></mrow><mi>t</mi></msup></math>. Además, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>/</mo><mn>1,1</mn><mo>=</mo><mn>0,909...</mn></mrow></math>, por lo que cada hora queda aproximadamente el 90,9 % de la cantidad anterior y disminuye aproximadamente el 9,1 %.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         Porque el exponente negativo significa que cada hora se le resta 1,1 a la cantidad de químico, de modo que al cabo de una hora hay aproximadamente un 9 % menos.
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta explicación NO es válida. Un exponente negativo no significa restar <m:math><m:mn>1,1</m:mn></m:math>; significa tomar el inverso. Por ejemplo, en <m:math><m:msup><m:mn>1,1</m:mn><m:mrow><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow></m:msup><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>1,1</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>0,909...</m:mn></m:math>, no se obtiene <m:math><m:mn>1,1</m:mn><m:mo>−</m:mo><m:mn>1,1</m:mn><m:mo>=</m:mo><m:mn>0</m:mn></m:math>. El modelo describe una variación multiplicativa, no una resta fija de <m:math><m:mn>1,1</m:mn></m:math> cada hora.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta explicación NO es válida. Un exponente negativo no significa restar <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,1</mn></math>; significa tomar el inverso. Por ejemplo, en <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1,1</mn><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>=</mo><mfrac><mn>1</mn><mn>1,1</mn></mfrac><mo>=</mo><mn>0,909...</mn></math>, no se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,1</mn><mo>−</mo><mn>1,1</mn><mo>=</mo><mn>0</mn></math>. El modelo describe una variación multiplicativa, no una resta fija de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,1</mn></math> cada hora.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         Porque al escribir el modelo como
-        <m:math>
-          <m:mi>Q</m:mi><m:mo>(</m:mo><m:mi>t</m:mi><m:mo>)</m:mo>
-          <m:mo>=</m:mo>
-          <m:mn>5000</m:mn><m:mo>·</m:mo>
-          <m:msup>
-            <m:mrow><m:mn>1</m:mn><m:mo>/</m:mo><m:mn>1,1</m:mn></m:mrow>
-            <m:mi>t</m:mi>
-          </m:msup>
-        </m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>Q</mi><mo>(</mo><mi>t</mi><mo>)</mo>
+          <mo>=</mo>
+          <mn>5000</mn><mo>·</mo>
+          <msup>
+            <mrow><mn>1</mn><mo>/</mo><mn>1,1</mn></mrow>
+            <mi>t</mi>
+          </msup>
+        </math>,
         se ve que cada hora se divide la cantidad previa por 1,1, lo que equivale a reducirla siempre en una fracción cercana al 10 %, es decir, en torno a un 9 %.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta sí es una justificación válida. Si <m:math><m:mi>Q</m:mi><m:mo>(</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>5000</m:mn><m:mo>·</m:mo><m:msup><m:mrow><m:mn>1</m:mn><m:mo>/</m:mo><m:mn>1,1</m:mn></m:mrow><m:mi>t</m:mi></m:msup></m:math>, entonces <m:math><m:mi>Q</m:mi><m:mo>(</m:mo><m:mi>t</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>Q</m:mi><m:mo>(</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>·</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>1,1</m:mn></m:mfrac></m:math>. Como <m:math><m:mfrac><m:mn>1</m:mn><m:mn>1,1</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>0,909...</m:mn></m:math>, cada hora queda aproximadamente el 90,9 % de la cantidad anterior, es decir, disminuye aproximadamente un 9,1 %.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta sí es una justificación válida. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Q</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>5000</mn><mo>·</mo><msup><mrow><mn>1</mn><mo>/</mo><mn>1,1</mn></mrow><mi>t</mi></msup></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Q</mi><mo>(</mo><mi>t</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>=</mo><mi>Q</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>·</mo><mfrac><mn>1</mn><mn>1,1</mn></mfrac></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>1,1</mn></mfrac><mo>=</mo><mn>0,909...</mn></math>, cada hora queda aproximadamente el 90,9 % de la cantidad anterior, es decir, disminuye aproximadamente un 9,1 %.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         Porque el factor
-        <m:math>
-          <m:msup>
-            <m:mn>1,1</m:mn>
-            <m:mrow><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>1,1</mn>
+            <mrow><mo>−</mo><mn>1</mn></mrow>
+          </msup>
+        </math>
         corresponde a dividir por 1,1 en una hora, y repetir esa división en cada hora siguiente produce una disminución porcentual constante algo menor que el 10 %, compatible con una reducción de aproximadamente un 9 % por hora.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta también es una justificación válida. En una hora, el factor es <m:math><m:msup><m:mn>1,1</m:mn><m:mrow><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow></m:msup><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>1,1</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>0,909...</m:mn></m:math>. Por ejemplo, si inicialmente hay <m:math><m:mn>5000</m:mn></m:math>, al cabo de una hora hay <m:math><m:mrow><m:mn>5000</m:mn><m:mo>·</m:mo><m:mn>0,909...</m:mn><m:mo>=</m:mo><m:mn>4545,45...</m:mn></m:mrow></m:math>. La disminución es <m:math><m:mrow><m:mn>5000</m:mn><m:mo>−</m:mo><m:mn>4545,45...</m:mn><m:mo>=</m:mo><m:mn>454,54...</m:mn></m:mrow></m:math>, que corresponde aproximadamente al <m:math><m:mn>9,09</m:mn><m:mo>%</m:mo></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta también es una justificación válida. En una hora, el factor es <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1,1</mn><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>=</mo><mfrac><mn>1</mn><mn>1,1</mn></mfrac><mo>=</mo><mn>0,909...</mn></math>. Por ejemplo, si inicialmente hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5000</mn></math>, al cabo de una hora hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5000</mn><mo>·</mo><mn>0,909...</mn><mo>=</mo><mn>4545,45...</mn></mrow></math>. La disminución es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5000</mn><mo>−</mo><mn>4545,45...</mn><mo>=</mo><mn>454,54...</mn></mrow></math>, que corresponde aproximadamente al <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9,09</mn><mo>%</mo></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -91,25 +91,25 @@
         <ol>
           <li>
             <p><strong>Paso 1: Reescribir el modelo</strong></p>
-            <p>El modelo dado es <m:math><m:mi>Q</m:mi><m:mo>(</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>5000</m:mn><m:mo>·</m:mo><m:msup><m:mn>1,1</m:mn><m:mrow><m:mo>−</m:mo><m:mi>t</m:mi></m:mrow></m:msup></m:math>.</p>
-            <p>Usando exponentes, <m:math><m:msup><m:mn>1,1</m:mn><m:mrow><m:mo>−</m:mo><m:mi>t</m:mi></m:mrow></m:msup><m:mo>=</m:mo><m:msup><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>1,1</m:mn></m:mfrac></m:mrow><m:mi>t</m:mi></m:msup></m:math>.</p>
-            <p>Entonces <m:math><m:mi>Q</m:mi><m:mo>(</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>5000</m:mn><m:mo>·</m:mo><m:msup><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>1,1</m:mn></m:mfrac></m:mrow><m:mi>t</m:mi></m:msup></m:math>.</p>
+            <p>El modelo dado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Q</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>5000</mn><mo>·</mo><msup><mn>1,1</mn><mrow><mo>−</mo><mi>t</mi></mrow></msup></math>.</p>
+            <p>Usando exponentes, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1,1</mn><mrow><mo>−</mo><mi>t</mi></mrow></msup><mo>=</mo><msup><mrow><mfrac><mn>1</mn><mn>1,1</mn></mfrac></mrow><mi>t</mi></msup></math>.</p>
+            <p>Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Q</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>5000</mn><mo>·</mo><msup><mrow><mfrac><mn>1</mn><mn>1,1</mn></mfrac></mrow><mi>t</mi></msup></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Identificar el factor de cambio por hora</strong></p>
-            <p>En una función exponencial de la forma <m:math><m:mi>A</m:mi><m:mo>·</m:mo><m:msup><m:mi>r</m:mi><m:mi>t</m:mi></m:msup></m:math>, el número <m:math><m:mi>r</m:mi></m:math> es el factor por cada unidad de tiempo.</p>
-            <p>Aquí, el factor es <m:math><m:mfrac><m:mn>1</m:mn><m:mn>1,1</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>0,909...</m:mn></m:math>.</p>
-            <p>Eso significa que cada hora queda aproximadamente el <m:math><m:mn>90,9</m:mn><m:mo>%</m:mo></m:math> de la cantidad anterior.</p>
+            <p>En una función exponencial de la forma <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>A</mi><mo>·</mo><msup><mi>r</mi><mi>t</mi></msup></math>, el número <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi></math> es el factor por cada unidad de tiempo.</p>
+            <p>Aquí, el factor es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>1,1</mn></mfrac><mo>=</mo><mn>0,909...</mn></math>.</p>
+            <p>Eso significa que cada hora queda aproximadamente el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>90,9</mn><mo>%</mo></math> de la cantidad anterior.</p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular la disminución porcentual</strong></p>
-            <p>Si queda el <m:math><m:mn>90,9</m:mn><m:mo>%</m:mo></m:math>, entonces se pierde aproximadamente <m:math><m:mn>100</m:mn><m:mo>%</m:mo><m:mo>−</m:mo><m:mn>90,9</m:mn><m:mo>%</m:mo><m:mo>=</m:mo><m:mn>9,1</m:mn><m:mo>%</m:mo></m:math>.</p>
+            <p>Si queda el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>90,9</mn><mo>%</mo></math>, entonces se pierde aproximadamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn><mo>%</mo><mo>−</mo><mn>90,9</mn><mo>%</mo><mo>=</mo><mn>9,1</mn><mo>%</mo></math>.</p>
             <p>Por eso la afirmación “disminuye en aproximadamente un 9 % cada hora” es razonable.</p>
           </li>
           <li>
             <p><strong>Paso 4: Revisar cuál explicación NO justifica correctamente</strong></p>
-            <p>Las opciones A, C y D describen correctamente que el cambio es multiplicativo por el factor <m:math><m:mfrac><m:mn>1</m:mn><m:mn>1,1</m:mn></m:mfrac></m:math>, que es aproximadamente <m:math><m:mn>0,909</m:mn></m:math>.</p>
-            <p>La opción B dice que el exponente negativo significa restar <m:math><m:mn>1,1</m:mn></m:math> cada hora. Eso es falso, porque un exponente negativo indica inverso multiplicativo: <m:math><m:msup><m:mn>1,1</m:mn><m:mrow><m:mo>−</m:mo><m:mn>1</m:mn></m:mrow></m:msup><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>1,1</m:mn></m:mfrac></m:math>.</p>
+            <p>Las opciones A, C y D describen correctamente que el cambio es multiplicativo por el factor <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>1,1</mn></mfrac></math>, que es aproximadamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,909</mn></math>.</p>
+            <p>La opción B dice que el exponente negativo significa restar <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,1</mn></math> cada hora. Eso es falso, porque un exponente negativo indica inverso multiplicativo: <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1,1</mn><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>=</mo><mfrac><mn>1</mn><mn>1,1</mn></mfrac></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

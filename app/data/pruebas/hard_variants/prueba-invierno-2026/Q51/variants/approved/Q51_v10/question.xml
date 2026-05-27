@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q51_v10" title="Traslación en el plano cartesiano" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q51_v10" title="Traslación en el plano cartesiano" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -9,54 +9,54 @@
     <p>
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q51-Q51_v10-img0.png" alt="Plano cartesiano con ejes X y Y y cuadrícula. En el cuarto cuadrante se marca el punto P con la etiqueta P(4, -1). En el segundo cuadrante se marca el punto P' con la etiqueta P'(-1, 2). No hay flechas dibujadas entre los puntos." />
     </p>
-    <p>Un estudiante afirma que el desplazamiento horizontal y vertical acumulado que lleva de P a P' puede describirse con el vector <m:math><m:mrow><m:mo>(</m:mo><m:mi>a</m:mi><m:mo>,</m:mo><m:mi>b</m:mi><m:mo>)</m:mo></m:mrow></m:math>. ¿Cuál de las siguientes opciones podría ser ese vector?</p>
+    <p>Un estudiante afirma que el desplazamiento horizontal y vertical acumulado que lleva de P a P' puede describirse con el vector <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo>)</mo></mrow></math>. ¿Cuál de las siguientes opciones podría ser ese vector?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>5</m:mn>
-            <m:mo>,</m:mo>
-            <m:mo>-</m:mo><m:mn>3</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>5</mn>
+            <mo>,</mo>
+            <mo>-</mo><mn>3</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mo>-</m:mo><m:mn>5</m:mn>
-            <m:mo>,</m:mo>
-            <m:mn>3</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mo>-</mo><mn>5</mn>
+            <mo>,</mo>
+            <mn>3</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>3</m:mn>
-            <m:mo>,</m:mo>
-            <m:mo>-</m:mo><m:mn>5</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>3</mn>
+            <mo>,</mo>
+            <mo>-</mo><mn>5</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mo>-</m:mo><m:mn>5</m:mn>
-            <m:mo>,</m:mo>
-            <m:mo>-</m:mo><m:mn>3</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mo>-</mo><mn>5</mn>
+            <mo>,</mo>
+            <mo>-</mo><mn>3</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
       </qti-simple-choice>
     </qti-choice-interaction>
   </qti-item-body>

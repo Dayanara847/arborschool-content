@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q58_v9" title="Q58_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q58_v9" title="Q58_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -9,13 +9,13 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration>
   <qti-item-body>
     <p>En un parque temático se construye una "flor" de cinco fuentes circulares: una fuente central y cuatro fuentes idénticas que la rodean. El perímetro de la fuente central es 
-      <m:math>
-        <m:mn>10</m:mn><m:mi>π</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>10</mn><mi>π</mi>
+      </math>
       m y el perímetro de cada una de las fuentes laterales es 
-      <m:math>
-        <m:mn>6</m:mn><m:mi>π</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>6</mn><mi>π</mi>
+      </math>
       m.
     </p>
     <p>Se desea conocer el área total ocupada por el agua de las cinco fuentes para calcular la cantidad de productos de limpieza necesarios.
@@ -24,29 +24,29 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mn>244</m:mn><m:mi>π</m:mi><m:mo>·</m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>244</mn><mi>π</mi><mo>·</mo><msup><mi>m</mi><mn>2</mn></msup>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. De los perímetros se obtiene que el radio central es 5 y el radio lateral es 3, porque 2πr = 10π y 2πr = 6π. Entonces el área total es 25π + 4·9π = 25π + 36π = 61π m². Por lo tanto, 244π m² no corresponde al área total pedida.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mn>61</m:mn><m:mi>π</m:mi><m:mo>·</m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>61</mn><mi>π</mi><mo>·</mo><msup><mi>m</mi><mn>2</mn></msup>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Como 2πr = 10π, el radio de la fuente central es 5 y su área es 25π m². Como 2πr = 6π, el radio de cada fuente lateral es 3 y el área de cada una es 9π m². Las cuatro laterales suman 36π m². Entonces el área total es 25π + 36π = 61π m².</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mn>34</m:mn><m:mi>π</m:mi><m:mo>·</m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>34</mn><mi>π</mi><mo>·</mo><msup><mi>m</mi><mn>2</mn></msup>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El área de la fuente central es 25π m² y el área de cada fuente lateral es 9π m². El total de las cuatro laterales es 4·9π = 36π m². Por eso, el área total es 25π + 36π = 61π m², no 34π m².</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mn>17</m:mn><m:mi>π</m:mi><m:mo>·</m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>17</mn><mi>π</mi><mo>·</mo><msup><mi>m</mi><mn>2</mn></msup>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si el perímetro de la fuente central es 10π, entonces su radio es 5 y su área es 25π m², que ya es mayor que 17π m². Además, las cuatro fuentes laterales aportan 4·9π = 36π m². En consecuencia, el área total es 25π + 36π = 61π m², no 17π m².</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -58,104 +58,104 @@
             <p><strong>Paso 1: Hallar el radio de la fuente central</strong></p>
             <p>El perímetro de un círculo es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>P</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mi>π</m:mi><m:mi>r</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>P</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi>
+                </mrow>
+              </math>
             </p>
             <p>Para la fuente central:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mi>π</m:mi><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>10</m:mn><m:mi>π</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mi>π</mi><mi>r</mi><mo>=</mo><mn>10</mn><mi>π</mi>
+                </mrow>
+              </math>
             </p>
-            <p>Dividiendo por <m:math><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:math>:</p>
+            <p>Dividiendo por <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>π</mi></mrow></math>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>r</m:mi><m:mo>=</m:mo><m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>r</mi><mo>=</mo><mn>5</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Hallar el área de la fuente central</strong></p>
             <p>El área de un círculo es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>A</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mi>r</m:mi><m:mn>2</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>A</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup>
+                </mrow>
+              </math>
             </p>
-            <p>Reemplazando <m:math><m:mn>5</m:mn></m:math> por el radio:</p>
+            <p>Reemplazando <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> por el radio:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>A</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mn>5</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>25</m:mn><m:mi>π</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>A</mi><mo>=</mo><mi>π</mi><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn><mi>π</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Hallar el radio de cada fuente lateral</strong></p>
             <p>Para cada fuente lateral:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mi>π</m:mi><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>6</m:mn><m:mi>π</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mi>π</mi><mi>r</mi><mo>=</mo><mn>6</mn><mi>π</mi>
+                </mrow>
+              </math>
             </p>
-            <p>Dividiendo por <m:math><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:math>:</p>
+            <p>Dividiendo por <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>π</mi></mrow></math>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>r</m:mi><m:mo>=</m:mo><m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>r</mi><mo>=</mo><mn>3</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Hallar el área de cada fuente lateral</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>A</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>9</m:mn><m:mi>π</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>A</mi><mo>=</mo><mi>π</mi><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn><mi>π</mi>
+                </mrow>
+              </math>
             </p>
             <p>Como son cuatro fuentes laterales, el área total lateral es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>4</m:mn><m:mo>·</m:mo><m:mn>9</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>36</m:mn><m:mi>π</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4</mn><mo>·</mo><mn>9</mn><mi>π</mi><mo>=</mo><mn>36</mn><mi>π</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 5: Sumar las áreas</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>25</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>36</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>61</m:mn><m:mi>π</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>25</mn><mi>π</mi><mo>+</mo><mn>36</mn><mi>π</mi><mo>=</mo><mn>61</mn><mi>π</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
             <p>El área total ocupada por el agua de las cinco fuentes es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>61</m:mn><m:mi>π</m:mi><m:mo>·</m:mo><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>61</mn><mi>π</mi><mo>·</mo><msup><mi>m</mi><mn>2</mn></msup>
+                </mrow>
+              </math>
             </p>
             <p>La alternativa correcta es la <strong>B</strong>.</p>
           </li>

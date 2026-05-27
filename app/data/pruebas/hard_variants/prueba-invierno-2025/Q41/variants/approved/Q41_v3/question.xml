@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q41_v3" title="Q41_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q41_v3" title="Q41_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -17,79 +17,79 @@
     <p>Para saber cuántos lápices y cuadernos compró, efectúa el siguiente desarrollo.</p>
     <p>Paso 1: considera que x es la cantidad de lápices e y es la cantidad de cuadernos, planteando el siguiente sistema de ecuaciones:</p>
     <p>
-      <m:math>
-        <m:mo>{</m:mo>
-        <m:mtable>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mn>200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>600</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>16&#160;000</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>40</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-        </m:mtable>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mo>{</mo>
+        <mtable>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mn>200</mn><mi>x</mi><mo>+</mo><mn>600</mn><mi>y</mi><mo>=</mo><mn>16&#160;000</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>40</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+        </mtable>
+      </math>
     </p>
     <p>Paso 2: multiplica la segunda ecuación por -200, obteniendo:</p>
     <p>
-      <m:math>
-        <m:mo>{</m:mo>
-        <m:mtable>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mn>200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>600</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>16&#160;000</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mo>-</m:mo><m:mn>200</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>8000</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-        </m:mtable>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mo>{</mo>
+        <mtable>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mn>200</mn><mi>x</mi><mo>+</mo><mn>600</mn><mi>y</mi><mo>=</mo><mn>16&#160;000</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mo>-</mo><mn>200</mn><mi>x</mi><mo>-</mo><mn>200</mn><mi>y</mi><mo>=</mo><mo>-</mo><mn>8000</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+        </mtable>
+      </math>
     </p>
     <p>Paso 3: luego suma hacia abajo las ecuaciones anteriores y obtiene:</p>
     <p>
-      <m:math>
-        <m:mrow>
-          <m:mn>400</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6000</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>400</mn><mi>y</mi><mo>=</mo><mn>6000</mn>
+        </mrow>
+      </math>
       , por lo que deduce que
-      <m:math>
-        <m:mrow>
-          <m:mi>y</m:mi><m:mo>=</m:mo><m:mn>15</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mi>y</mi><mo>=</mo><mn>15</mn>
+        </mrow>
+      </math>
       .
     </p>
-    <p>Paso 4: reemplaza el valor anterior en la ecuación <m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>40</m:mn></m:mrow></m:math> y obtiene:</p>
+    <p>Paso 4: reemplaza el valor anterior en la ecuación <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>40</mn></mrow></math> y obtiene:</p>
     <p>
-      <m:math>
-        <m:mrow>
-          <m:mi>x</m:mi><m:mo>=</m:mo><m:mn>25</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mi>x</mi><mo>=</mo><mn>25</mn>
+        </mrow>
+      </math>
       . Por último, concluye que compró 15 cuadernos y 25 lápices.
     </p>
     <p>¿En cuál de los pasos se cometió una transformación de ecuaciones que NO mantiene el sistema equivalente al original?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>Elige una alternativa.</qti-prompt>
-      <qti-simple-choice identifier="ChoiceA">En el Paso 1<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En el Paso 1 aún no se realiza una transformación de ecuaciones: solo se modela la situación con el sistema <m:math><m:mo>{</m:mo><m:mtable><m:mtr><m:mtd><m:mrow><m:mn>200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>600</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>16&#160;000</m:mn></m:mrow></m:mtd></m:mtr><m:mtr><m:mtd><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>40</m:mn></m:mrow></m:mtd></m:mtr></m:mtable></m:math>. Ese planteamiento corresponde correctamente al contexto: la primera ecuación representa el costo total y la segunda, la cantidad total de artículos. Como en este paso no se reemplaza una ecuación por otra, no puede ser el paso donde se pierde equivalencia del sistema.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">En el Paso 2<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. En el Paso 2 sí se mantiene un sistema equivalente, porque la ecuación <m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>40</m:mn></m:mrow></m:math> se multiplica completa por <m:math><m:mrow><m:mo>-</m:mo><m:mn>200</m:mn></m:mrow></m:math>, obteniendo <m:math><m:mrow><m:mo>-</m:mo><m:mn>200</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>8000</m:mn></m:mrow></m:math>. Multiplicar ambos lados de una ecuación por un número distinto de cero produce una ecuación equivalente, por lo que el sistema sigue teniendo las mismas soluciones.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">En el Paso 3<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! En el Paso 3 la suma está mal hecha. Al sumar <m:math><m:mrow><m:mn>200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>600</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>16&#160;000</m:mn></m:mrow></m:math> con <m:math><m:mrow><m:mo>-</m:mo><m:mn>200</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>8000</m:mn></m:mrow></m:math>, resulta <m:math><m:mrow><m:mn>400</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>8000</m:mn></m:mrow></m:math>, no <m:math><m:mrow><m:mn>400</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6000</m:mn></m:mrow></m:math>, porque <m:math><m:mrow><m:mn>16&#160;000</m:mn><m:mo>+</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>8000</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>8000</m:mn></m:mrow></m:math>. Entonces <m:math><m:mrow><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:mrow></m:math> y no 15. Por eso en ese paso ya no se mantiene un sistema equivalente al original.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">En el Paso 4<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. En el Paso 4 el reemplazo está bien hecho respecto del valor obtenido antes: si se toma <m:math><m:mrow><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>15</m:mn></m:mrow></m:math>, entonces de <m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>40</m:mn></m:mrow></m:math> se obtiene <m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:mn>40</m:mn></m:mrow></m:math> y luego <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>25</m:mn></m:mrow></m:math>. Esa transformación sí conserva equivalencia con la ecuación usada. El problema es que el valor <m:math><m:mrow><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>15</m:mn></m:mrow></m:math> proviene de una suma incorrecta en el Paso 3, así que el error que rompe la equivalencia ocurre antes.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">En el Paso 1<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En el Paso 1 aún no se realiza una transformación de ecuaciones: solo se modela la situación con el sistema <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>{</mo><mtable><mtr><mtd><mrow><mn>200</mn><mi>x</mi><mo>+</mo><mn>600</mn><mi>y</mi><mo>=</mo><mn>16&#160;000</mn></mrow></mtd></mtr><mtr><mtd><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>40</mn></mrow></mtd></mtr></mtable></math>. Ese planteamiento corresponde correctamente al contexto: la primera ecuación representa el costo total y la segunda, la cantidad total de artículos. Como en este paso no se reemplaza una ecuación por otra, no puede ser el paso donde se pierde equivalencia del sistema.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">En el Paso 2<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. En el Paso 2 sí se mantiene un sistema equivalente, porque la ecuación <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>40</mn></mrow></math> se multiplica completa por <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>200</mn></mrow></math>, obteniendo <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>200</mn><mi>x</mi><mo>-</mo><mn>200</mn><mi>y</mi><mo>=</mo><mo>-</mo><mn>8000</mn></mrow></math>. Multiplicar ambos lados de una ecuación por un número distinto de cero produce una ecuación equivalente, por lo que el sistema sigue teniendo las mismas soluciones.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">En el Paso 3<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! En el Paso 3 la suma está mal hecha. Al sumar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>200</mn><mi>x</mi><mo>+</mo><mn>600</mn><mi>y</mi><mo>=</mo><mn>16&#160;000</mn></mrow></math> con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>200</mn><mi>x</mi><mo>-</mo><mn>200</mn><mi>y</mi><mo>=</mo><mo>-</mo><mn>8000</mn></mrow></math>, resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>400</mn><mi>y</mi><mo>=</mo><mn>8000</mn></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>400</mn><mi>y</mi><mo>=</mo><mn>6000</mn></mrow></math>, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16&#160;000</mn><mo>+</mo><mo>(</mo><mo>-</mo><mn>8000</mn><mo>)</mo><mo>=</mo><mn>8000</mn></mrow></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi><mo>=</mo><mn>20</mn></mrow></math> y no 15. Por eso en ese paso ya no se mantiene un sistema equivalente al original.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">En el Paso 4<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. En el Paso 4 el reemplazo está bien hecho respecto del valor obtenido antes: si se toma <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi><mo>=</mo><mn>15</mn></mrow></math>, entonces de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>40</mn></mrow></math> se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mn>15</mn><mo>=</mo><mn>40</mn></mrow></math> y luego <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>25</mn></mrow></math>. Esa transformación sí conserva equivalencia con la ecuación usada. El problema es que el valor <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi><mo>=</mo><mn>15</mn></mrow></math> proviene de una suma incorrecta en el Paso 3, así que el error que rompe la equivalencia ocurre antes.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -97,27 +97,27 @@
         <ol>
           <li>
             <p><strong>Paso 1: Verificar el sistema original</strong></p>
-            <p>Si <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math> es la cantidad de lápices y <m:math><m:mrow><m:mi>y</m:mi></m:mrow></m:math> la cantidad de cuadernos, entonces el sistema es:</p>
+            <p>Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math> es la cantidad de lápices y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi></mrow></math> la cantidad de cuadernos, entonces el sistema es:</p>
             <p>
-              <m:math>
-                <m:mo>{</m:mo>
-                <m:mtable>
-                  <m:mtr>
-                    <m:mtd>
-                      <m:mrow>
-                        <m:mn>200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>600</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>16&#160;000</m:mn>
-                      </m:mrow>
-                    </m:mtd>
-                  </m:mtr>
-                  <m:mtr>
-                    <m:mtd>
-                      <m:mrow>
-                        <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>40</m:mn>
-                      </m:mrow>
-                    </m:mtd>
-                  </m:mtr>
-                </m:mtable>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mo>{</mo>
+                <mtable>
+                  <mtr>
+                    <mtd>
+                      <mrow>
+                        <mn>200</mn><mi>x</mi><mo>+</mo><mn>600</mn><mi>y</mi><mo>=</mo><mn>16&#160;000</mn>
+                      </mrow>
+                    </mtd>
+                  </mtr>
+                  <mtr>
+                    <mtd>
+                      <mrow>
+                        <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>40</mn>
+                      </mrow>
+                    </mtd>
+                  </mtr>
+                </mtable>
+              </math>
             </p>
             <p>Este planteamiento es correcto porque el costo total es $16 000 y el total de artículos es 40.</p>
           </li>
@@ -125,19 +125,19 @@
             <p><strong>Paso 2: Multiplicar la segunda ecuación por −200</strong></p>
             <p>Desde</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>40</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>40</mn>
+                </mrow>
+              </math>
             </p>
             <p>se obtiene</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo><m:mn>200</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>8000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo><mn>200</mn><mi>x</mi><mo>-</mo><mn>200</mn><mi>y</mi><mo>=</mo><mo>-</mo><mn>8000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Esta transformación sí mantiene un sistema equivalente, porque toda la ecuación fue multiplicada por el mismo número distinto de cero.</p>
           </li>
@@ -145,110 +145,110 @@
             <p><strong>Paso 3: Sumar correctamente las ecuaciones</strong></p>
             <p>Ahora sumamos:</p>
             <p>
-              <m:math>
-                <m:mtable>
-                  <m:mtr>
-                    <m:mtd>
-                      <m:mrow>
-                        <m:mn>200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>600</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>16&#160;000</m:mn>
-                      </m:mrow>
-                    </m:mtd>
-                  </m:mtr>
-                  <m:mtr>
-                    <m:mtd>
-                      <m:mrow>
-                        <m:mo>-</m:mo><m:mn>200</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>8000</m:mn>
-                      </m:mrow>
-                    </m:mtd>
-                  </m:mtr>
-                </m:mtable>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mtable>
+                  <mtr>
+                    <mtd>
+                      <mrow>
+                        <mn>200</mn><mi>x</mi><mo>+</mo><mn>600</mn><mi>y</mi><mo>=</mo><mn>16&#160;000</mn>
+                      </mrow>
+                    </mtd>
+                  </mtr>
+                  <mtr>
+                    <mtd>
+                      <mrow>
+                        <mo>-</mo><mn>200</mn><mi>x</mi><mo>-</mo><mn>200</mn><mi>y</mi><mo>=</mo><mo>-</mo><mn>8000</mn>
+                      </mrow>
+                    </mtd>
+                  </mtr>
+                </mtable>
+              </math>
             </p>
             <p>En el lado izquierdo:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>200</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>200</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>600</m:mn><m:mi>y</m:mi><m:mo>-</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>400</m:mn><m:mi>y</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>200</mn><mi>x</mi><mo>-</mo><mn>200</mn><mi>x</mi><mo>+</mo><mn>600</mn><mi>y</mi><mo>-</mo><mn>200</mn><mi>y</mi><mo>=</mo><mn>400</mn><mi>y</mi>
+                </mrow>
+              </math>
             </p>
             <p>En el lado derecho:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>16&#160;000</m:mn><m:mo>+</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>8000</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>8000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>16&#160;000</mn><mo>+</mo><mo>(</mo><mo>-</mo><mn>8000</mn><mo>)</mo><mo>=</mo><mn>8000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, la ecuación correcta es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>400</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>8000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>400</mn><mi>y</mi><mo>=</mo><mn>8000</mn>
+                </mrow>
+              </math>
             </p>
             <p>y entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>y</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>8000</m:mn><m:mn>400</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>20</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>y</mi><mo>=</mo><mfrac><mn>8000</mn><mn>400</mn></mfrac><mo>=</mo><mn>20</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Aquí se ve el error del desarrollo dado: escribió <m:math><m:mrow><m:mn>400</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6000</m:mn></m:mrow></m:math>, pero el resultado correcto es <m:math><m:mrow><m:mn>400</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>8000</m:mn></m:mrow></m:math>.</p>
+            <p>Aquí se ve el error del desarrollo dado: escribió <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>400</mn><mi>y</mi><mo>=</mo><mn>6000</mn></mrow></math>, pero el resultado correcto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>400</mn><mi>y</mi><mo>=</mo><mn>8000</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Hallar el valor de x</strong></p>
-            <p>Reemplazamos <m:math><m:mrow><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:mrow></m:math> en</p>
+            <p>Reemplazamos <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi><mo>=</mo><mn>20</mn></mrow></math> en</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>40</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>40</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi><m:mo>+</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>40</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi><mo>+</mo><mn>20</mn><mo>=</mo><mn>40</mn>
+                </mrow>
+              </math>
             </p>
             <p>Restando 20 a ambos lados:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi><m:mo>=</m:mo><m:mn>20</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi><mo>=</mo><mn>20</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 5: Verificación en el contexto</strong></p>
-            <p>Cantidad de lápices: <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:mrow></m:math>.</p>
-            <p>Cantidad de cuadernos: <m:math><m:mrow><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:mrow></m:math>.</p>
+            <p>Cantidad de lápices: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>20</mn></mrow></math>.</p>
+            <p>Cantidad de cuadernos: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi><mo>=</mo><mn>20</mn></mrow></math>.</p>
             <p>Verificamos el total de artículos:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>20</m:mn><m:mo>+</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>40</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>20</mn><mo>+</mo><mn>20</mn><mo>=</mo><mn>40</mn>
+                </mrow>
+              </math>
             </p>
             <p>Verificamos el costo total:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>200</m:mn><m:mo>·</m:mo><m:mn>20</m:mn><m:mo>+</m:mo><m:mn>600</m:mn><m:mo>·</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>4000</m:mn><m:mo>+</m:mo><m:mn>12&#160;000</m:mn><m:mo>=</m:mo><m:mn>16&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>200</mn><mo>·</mo><mn>20</mn><mo>+</mo><mn>600</mn><mo>·</mo><mn>20</mn><mo>=</mo><mn>4000</mn><mo>+</mo><mn>12&#160;000</mn><mo>=</mo><mn>16&#160;000</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La transformación que no mantiene un sistema equivalente al original ocurre en el <strong>Paso 3</strong>, porque la suma correcta debía dar <m:math><m:mrow><m:mn>400</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>8000</m:mn></m:mrow></m:math> y no <m:math><m:mrow><m:mn>400</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6000</m:mn></m:mrow></m:math>. Por eso la alternativa correcta es la <strong>C</strong>.</p>
+            <p>La transformación que no mantiene un sistema equivalente al original ocurre en el <strong>Paso 3</strong>, porque la suma correcta debía dar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>400</mn><mi>y</mi><mo>=</mo><mn>8000</mn></mrow></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>400</mn><mi>y</mi><mo>=</mo><mn>6000</mn></mrow></math>. Por eso la alternativa correcta es la <strong>C</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

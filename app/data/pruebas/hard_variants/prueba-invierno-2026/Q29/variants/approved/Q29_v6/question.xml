@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q29_v6" title="Q29_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q29_v6" title="Q29_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -10,63 +10,63 @@
   <qti-item-body>
     <p>En un taller de impresión 3D se cobra un precio proporcional al número de horas de uso de la máquina. En el siguiente registro se muestran algunos valores del cobro.</p>
     <div>
-      <m:math display="block">
-        <m:mtable>
-          <m:mtr>
-            <m:mtd><m:mtext>Horas de uso de la máquina</m:mtext></m:mtd>
-            <m:mtd><m:mtext>Precio en pesos</m:mtext></m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd><m:mn>1</m:mn></m:mtd>
-            <m:mtd><m:mn>7000</m:mn></m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd><m:mn>2</m:mn></m:mtd>
-            <m:mtd><m:mn>14&#160;000</m:mn></m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd><m:mn>3</m:mn></m:mtd>
-            <m:mtd><m:mn>21&#160;000</m:mn></m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd><m:mn>5</m:mn></m:mtd>
-            <m:mtd><m:mn>35&#160;000</m:mn></m:mtd>
-          </m:mtr>
-        </m:mtable>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+        <mtable>
+          <mtr>
+            <mtd><mtext>Horas de uso de la máquina</mtext></mtd>
+            <mtd><mtext>Precio en pesos</mtext></mtd>
+          </mtr>
+          <mtr>
+            <mtd><mn>1</mn></mtd>
+            <mtd><mn>7000</mn></mtd>
+          </mtr>
+          <mtr>
+            <mtd><mn>2</mn></mtd>
+            <mtd><mn>14&#160;000</mn></mtd>
+          </mtr>
+          <mtr>
+            <mtd><mn>3</mn></mtd>
+            <mtd><mn>21&#160;000</mn></mtd>
+          </mtr>
+          <mtr>
+            <mtd><mn>5</mn></mtd>
+            <mtd><mn>35&#160;000</mn></mtd>
+          </mtr>
+        </mtable>
+      </math>
     </div>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
-      <qti-prompt>Sea <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mi>h</m:mi><m:mo>)</m:mo></m:math> el precio, en pesos, por <m:math><m:mi>h</m:mi></m:math> horas de uso. ¿Cuál de las siguientes fórmulas es consistente con la información anterior y con que el cobro sea estrictamente proporcional al número de horas?</qti-prompt>
+      <qti-prompt>Sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mi>h</mi><mo>)</mo></math> el precio, en pesos, por <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi></math> horas de uso. ¿Cuál de las siguientes fórmulas es consistente con la información anterior y con que el cobro sea estrictamente proporcional al número de horas?</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mi>P</m:mi><m:mo>(</m:mo><m:mi>h</m:mi><m:mo>)</m:mo><m:mo>=</m:mo>
-          <m:mfrac><m:mn>35&#160;000</m:mn><m:mi>h</m:mi></m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mi>h</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mfrac><m:mn>35&#160;000</m:mn><m:mi>h</m:mi></m:mfrac></m:math>, entonces para <m:math><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:math> se obtiene <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mfrac><m:mn>35&#160;000</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>17&#160;500</m:mn></m:math>, pero en la tabla para 2 horas aparece <m:math><m:mn>14&#160;000</m:mn></m:math>. Por lo tanto, esta fórmula no es consistente con los datos.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>P</mi><mo>(</mo><mi>h</mi><mo>)</mo><mo>=</mo>
+          <mfrac><mn>35&#160;000</mn><mi>h</mi></mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mi>h</mi><mo>)</mo><mo>=</mo><mfrac><mn>35&#160;000</mn><mi>h</mi></mfrac></math>, entonces para <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi><mo>=</mo><mn>2</mn></math> se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mn>2</mn><mo>)</mo><mo>=</mo><mfrac><mn>35&#160;000</mn><mn>2</mn></mfrac><mo>=</mo><mn>17&#160;500</mn></math>, pero en la tabla para 2 horas aparece <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>14&#160;000</mn></math>. Por lo tanto, esta fórmula no es consistente con los datos.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mi>P</m:mi><m:mo>(</m:mo><m:mi>h</m:mi><m:mo>)</m:mo><m:mo>=</m:mo>
-          <m:mn>7000</m:mn><m:mi>h</m:mi>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Como el cobro es estrictamente proporcional, debe tener la forma <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mi>h</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>k</m:mi><m:mi>h</m:mi></m:math>. De la tabla, para <m:math><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:math> se tiene <m:math><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>7000</m:mn></m:math>. Entonces <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mi>h</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>7000</m:mn><m:mi>h</m:mi></m:math>. Verificación: <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>7000</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>14&#160;000</m:mn></m:math>, <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>7000</m:mn><m:mo>×</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>21&#160;000</m:mn></m:math> y <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>7000</m:mn><m:mo>×</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>35&#160;000</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>P</mi><mo>(</mo><mi>h</mi><mo>)</mo><mo>=</mo>
+          <mn>7000</mn><mi>h</mi>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Como el cobro es estrictamente proporcional, debe tener la forma <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mi>h</mi><mo>)</mo><mo>=</mo><mi>k</mi><mi>h</mi></math>. De la tabla, para <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi><mo>=</mo><mn>1</mn></math> se tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><mn>7000</mn></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mi>h</mi><mo>)</mo><mo>=</mo><mn>7000</mn><mi>h</mi></math>. Verificación: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>7000</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>14&#160;000</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>7000</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>21&#160;000</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mn>5</mn><mo>)</mo><mo>=</mo><mn>7000</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>35&#160;000</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mi>P</m:mi><m:mo>(</m:mo><m:mi>h</m:mi><m:mo>)</m:mo><m:mo>=</m:mo>
-          <m:mi>h</m:mi><m:mo>+</m:mo><m:mn>34&#160;995</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mi>h</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>h</m:mi><m:mo>+</m:mo><m:mn>34&#160;995</m:mn></m:math>, entonces para <m:math><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:math> se obtiene <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>34&#160;995</m:mn><m:mo>=</m:mo><m:mn>34&#160;996</m:mn></m:math>, pero la tabla indica <m:math><m:mn>7000</m:mn></m:math> para 1 hora. Por lo tanto, esta fórmula no coincide con la información dada.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>P</mi><mo>(</mo><mi>h</mi><mo>)</mo><mo>=</mo>
+          <mi>h</mi><mo>+</mo><mn>34&#160;995</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mi>h</mi><mo>)</mo><mo>=</mo><mi>h</mi><mo>+</mo><mn>34&#160;995</mn></math>, entonces para <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi><mo>=</mo><mn>1</mn></math> se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>1</mn><mo>+</mo><mn>34&#160;995</mn><mo>=</mo><mn>34&#160;996</mn></math>, pero la tabla indica <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7000</mn></math> para 1 hora. Por lo tanto, esta fórmula no coincide con la información dada.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mi>P</m:mi><m:mo>(</m:mo><m:mi>h</m:mi><m:mo>)</m:mo><m:mo>=</m:mo>
-          <m:mn>7000</m:mn><m:mi>h</m:mi><m:mo>+</m:mo><m:mn>1000</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mi>h</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>7000</m:mn><m:mi>h</m:mi><m:mo>+</m:mo><m:mn>1000</m:mn></m:math>, entonces para <m:math><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:math> se obtiene <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>7000</m:mn><m:mo>×</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>1000</m:mn><m:mo>=</m:mo><m:mn>8000</m:mn></m:math>, pero la tabla muestra <m:math><m:mn>7000</m:mn></m:math>. Además, una proporcionalidad estricta debe tener la forma <m:math><m:mi>P</m:mi><m:mo>(</m:mo><m:mi>h</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>k</m:mi><m:mi>h</m:mi></m:math>, sin término constante adicional.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>P</mi><mo>(</mo><mi>h</mi><mo>)</mo><mo>=</mo>
+          <mn>7000</mn><mi>h</mi><mo>+</mo><mn>1000</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mi>h</mi><mo>)</mo><mo>=</mo><mn>7000</mn><mi>h</mi><mo>+</mo><mn>1000</mn></math>, entonces para <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi><mo>=</mo><mn>1</mn></math> se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>7000</mn><mo>×</mo><mn>1</mn><mo>+</mo><mn>1000</mn><mo>=</mo><mn>8000</mn></math>, pero la tabla muestra <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7000</mn></math>. Además, una proporcionalidad estricta debe tener la forma <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>(</mo><mi>h</mi><mo>)</mo><mo>=</mo><mi>k</mi><mi>h</mi></math>, sin término constante adicional.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -77,38 +77,38 @@
             <p><strong>Paso 1: Identificar el valor por cada hora</strong></p>
             <p>De la tabla se observa que por 1 hora se cobran 7 000 pesos.</p>
             <p>También se puede verificar con otros datos:</p>
-            <p><m:math><m:mrow><m:mn>14&#160;000</m:mn><m:mo>÷</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>7000</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mn>21&#160;000</m:mn><m:mo>÷</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>7000</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mn>35&#160;000</m:mn><m:mo>÷</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>7000</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>14&#160;000</mn><mo>÷</mo><mn>2</mn><mo>=</mo><mn>7000</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>21&#160;000</mn><mo>÷</mo><mn>3</mn><mo>=</mo><mn>7000</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>35&#160;000</mn><mo>÷</mo><mn>5</mn><mo>=</mo><mn>7000</mn></mrow></math></p>
             <p>La razón precio por hora es constante e igual a 7 000.</p>
           </li>
           <li>
             <p><strong>Paso 2: Usar que la relación es estrictamente proporcional</strong></p>
             <p>Si el cobro es estrictamente proporcional al número de horas, entonces la función debe tener la forma:</p>
-            <p><m:math><m:mrow><m:mi>P</m:mi><m:mo>(</m:mo><m:mi>h</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>k</m:mi><m:mi>h</m:mi></m:mrow></m:math></p>
-            <p>donde <m:math><m:mi>k</m:mi></m:math> es una constante.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi><mo>(</mo><mi>h</mi><mo>)</mo><mo>=</mo><mi>k</mi><mi>h</mi></mrow></math></p>
+            <p>donde <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math> es una constante.</p>
           </li>
           <li>
             <p><strong>Paso 3: Determinar la constante de proporcionalidad</strong></p>
             <p>Como para 1 hora el precio es 7 000, se tiene:</p>
-            <p><m:math><m:mrow><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>k</m:mi><m:mo>×</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>7000</m:mn></m:mrow></m:math></p>
-            <p>Por lo tanto, <m:math><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>7000</m:mn></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi><mo>(</mo><mn>1</mn><mo>)</mo><mo>=</mo><mi>k</mi><mo>×</mo><mn>1</mn><mo>=</mo><mn>7000</mn></mrow></math></p>
+            <p>Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><mn>7000</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Escribir la fórmula</strong></p>
-            <p>Sustituyendo el valor de <m:math><m:mi>k</m:mi></m:math>, resulta:</p>
-            <p><m:math><m:mrow><m:mi>P</m:mi><m:mo>(</m:mo><m:mi>h</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>7000</m:mn><m:mi>h</m:mi></m:mrow></m:math></p>
+            <p>Sustituyendo el valor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math>, resulta:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi><mo>(</mo><mi>h</mi><mo>)</mo><mo>=</mo><mn>7000</mn><mi>h</mi></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 5: Verificar con la tabla</strong></p>
-            <p><m:math><m:mrow><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>7000</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>14&#160;000</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>7000</m:mn><m:mo>×</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>21&#160;000</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mi>P</m:mi><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>7000</m:mn><m:mo>×</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>35&#160;000</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi><mo>(</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>7000</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>14&#160;000</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi><mo>(</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>7000</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>21&#160;000</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi><mo>(</mo><mn>5</mn><mo>)</mo><mo>=</mo><mn>7000</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>35&#160;000</mn></mrow></math></p>
             <p>Todos los valores coinciden con el registro.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La fórmula correcta es <m:math><m:mrow><m:mi>P</m:mi><m:mo>(</m:mo><m:mi>h</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>7000</m:mn><m:mi>h</m:mi></m:mrow></m:math>, que corresponde a la alternativa B.</p>
+            <p>La fórmula correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi><mo>(</mo><mi>h</mi><mo>)</mo><mo>=</mo><mn>7000</mn><mi>h</mi></mrow></math>, que corresponde a la alternativa B.</p>
           </li>
         </ol>
       </qti-content-body>

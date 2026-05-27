@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v6" title="Q15_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v6" title="Q15_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,9 +13,9 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>En una ficha de resultados de una encuesta de curso se registra:</p>
-    <p>- Estudiantes matriculados: <m:math><m:mn>100</m:mn><m:mo>%</m:mo></m:math></p>
-    <p>- Estudiantes que no respondieron la encuesta: <m:math><m:mn>30</m:mn><m:mo>%</m:mo></m:math></p>
-    <p>- Entre quienes sí respondieron, el <m:math><m:mn>70</m:mn><m:mo>%</m:mo></m:math> calificó el curso como "muy bueno".</p>
+    <p>- Estudiantes matriculados: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn><mo>%</mo></math></p>
+    <p>- Estudiantes que no respondieron la encuesta: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn><mo>%</mo></math></p>
+    <p>- Entre quienes sí respondieron, el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>70</mn><mo>%</mo></math> calificó el curso como "muy bueno".</p>
     <p>¿Qué porcentaje de todos los estudiantes matriculados calificó el curso como "muy bueno"?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>Selecciona la alternativa correcta.</qti-prompt>
@@ -30,23 +30,23 @@
         <ol>
           <li>
             <p><strong>Paso 1: Determinar qué porcentaje sí respondió la encuesta</strong></p>
-            <p>Si el <m:math><m:mn>30</m:mn><m:mo>%</m:mo></m:math> no respondió, entonces el porcentaje que sí respondió es:</p>
-            <p><m:math><m:mrow><m:mn>100</m:mn><m:mo>%</m:mo><m:mo>−</m:mo><m:mn>30</m:mn><m:mo>%</m:mo><m:mo>=</m:mo><m:mn>70</m:mn><m:mo>%</m:mo></m:mrow></m:math></p>
+            <p>Si el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn><mo>%</mo></math> no respondió, entonces el porcentaje que sí respondió es:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mo>%</mo><mo>−</mo><mn>30</mn><mo>%</mo><mo>=</mo><mn>70</mn><mo>%</mo></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular qué porcentaje del total calificó el curso como "muy bueno"</strong></p>
-            <p>Entre quienes respondieron, el <m:math><m:mn>70</m:mn><m:mo>%</m:mo></m:math> calificó el curso como "muy bueno". Como quienes respondieron son el <m:math><m:mn>70</m:mn><m:mo>%</m:mo></m:math> del total, calculamos:</p>
-            <p><m:math><m:mrow><m:mn>70</m:mn><m:mo>%</m:mo><m:mo>×</m:mo><m:mn>70</m:mn><m:mo>%</m:mo></m:mrow></m:math></p>
+            <p>Entre quienes respondieron, el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>70</mn><mo>%</mo></math> calificó el curso como "muy bueno". Como quienes respondieron son el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>70</mn><mo>%</mo></math> del total, calculamos:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>70</mn><mo>%</mo><mo>×</mo><mn>70</mn><mo>%</mo></mrow></math></p>
             <p>En forma decimal:</p>
-            <p><m:math><m:mrow><m:mn>0,7</m:mn><m:mo>×</m:mo><m:mn>0,7</m:mn><m:mo>=</m:mo><m:mn>0,49</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,7</mn><mo>×</mo><mn>0,7</mn><mo>=</mo><mn>0,49</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Expresar el resultado como porcentaje</strong></p>
-            <p><m:math><m:mrow><m:mn>0,49</m:mn><m:mo>=</m:mo><m:mn>49</m:mn><m:mo>%</m:mo></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,49</mn><mo>=</mo><mn>49</mn><mo>%</mo></mrow></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El <m:math><m:mn>49</m:mn><m:mo>%</m:mo></m:math> de todos los estudiantes matriculados calificó el curso como "muy bueno". La alternativa correcta es <strong>B</strong>.</p>
+            <p>El <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>49</mn><mo>%</mo></math> de todos los estudiantes matriculados calificó el curso como "muy bueno". La alternativa correcta es <strong>B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

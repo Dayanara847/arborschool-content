@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v6" title="Q35_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v6" title="Q35_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,100 +8,100 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En una tienda de electrónica, una persona compra un computador portátil a precio normal y un mouse con un descuento de un 50 %, es decir, de 
-      <m:math>
-        <m:mfrac>
-          <m:mn>50</m:mn>
-          <m:mn>100</m:mn>
-        </m:mfrac>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mn>50</mn>
+          <mn>100</mn>
+        </mfrac>
+      </math>
       de su precio original. Por ambos artículos paga en total $450 000. Además, el precio del portátil corresponde al 80 % del total pagado.</p>
     <p>Se define L como el precio original del portátil y R como el precio original del mouse.</p>
     <p>Se proponen los siguientes sistemas de ecuaciones para modelar esta situación, usando L y R (en pesos):
-      <m:math>
-        <m:mrow>
-          <m:mtext>(I)</m:mtext>
-          <m:mo>:</m:mo>
-          <m:mfrac>
-            <m:mi>L</m:mi>
-            <m:mn>450&#160;000</m:mn>
-          </m:mfrac>
-          <m:mo>=</m:mo>
-          <m:mfrac>
-            <m:mn>80</m:mn>
-            <m:mn>100</m:mn>
-          </m:mfrac>
-          <m:mo>,</m:mo>
-          <m:mi>L</m:mi>
-          <m:mo>+</m:mo>
-          <m:mfrac>
-            <m:mn>1</m:mn>
-            <m:mn>2</m:mn>
-          </m:mfrac>
-          <m:mi>R</m:mi>
-          <m:mo>=</m:mo>
-          <m:mn>450&#160;000</m:mn>
-          <m:mo>;</m:mo>
-          <m:mtext> (II)</m:mtext>
-          <m:mo>:</m:mo>
-          <m:mfrac>
-            <m:mi>L</m:mi>
-            <m:mn>450&#160;000</m:mn>
-          </m:mfrac>
-          <m:mo>=</m:mo>
-          <m:mfrac>
-            <m:mn>80</m:mn>
-            <m:mn>100</m:mn>
-          </m:mfrac>
-          <m:mo>,</m:mo>
-          <m:mi>L</m:mi>
-          <m:mo>+</m:mo>
-          <m:mi>R</m:mi>
-          <m:mo>=</m:mo>
-          <m:mn>450&#160;000</m:mn>
-          <m:mo>;</m:mo>
-          <m:mtext> (III)</m:mtext>
-          <m:mo>:</m:mo>
-          <m:mfrac>
-            <m:mi>L</m:mi>
-            <m:mn>450&#160;000</m:mn>
-          </m:mfrac>
-          <m:mo>=</m:mo>
-          <m:mfrac>
-            <m:mn>20</m:mn>
-            <m:mn>100</m:mn>
-          </m:mfrac>
-          <m:mo>,</m:mo>
-          <m:mi>L</m:mi>
-          <m:mo>+</m:mo>
-          <m:mfrac>
-            <m:mn>1</m:mn>
-            <m:mn>2</m:mn>
-          </m:mfrac>
-          <m:mi>R</m:mi>
-          <m:mo>=</m:mo>
-          <m:mn>450&#160;000</m:mn>
-          <m:mo>;</m:mo>
-          <m:mtext> (IV)</m:mtext>
-          <m:mo>:</m:mo>
-          <m:mfrac>
-            <m:mi>L</m:mi>
-            <m:mn>450&#160;000</m:mn>
-          </m:mfrac>
-          <m:mo>=</m:mo>
-          <m:mfrac>
-            <m:mn>80</m:mn>
-            <m:mn>100</m:mn>
-          </m:mfrac>
-          <m:mo>,</m:mo>
-          <m:mfrac>
-            <m:mn>1</m:mn>
-            <m:mn>2</m:mn>
-          </m:mfrac>
-          <m:mi>R</m:mi>
-          <m:mo>=</m:mo>
-          <m:mn>450&#160;000</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mtext>(I)</mtext>
+          <mo>:</mo>
+          <mfrac>
+            <mi>L</mi>
+            <mn>450&#160;000</mn>
+          </mfrac>
+          <mo>=</mo>
+          <mfrac>
+            <mn>80</mn>
+            <mn>100</mn>
+          </mfrac>
+          <mo>,</mo>
+          <mi>L</mi>
+          <mo>+</mo>
+          <mfrac>
+            <mn>1</mn>
+            <mn>2</mn>
+          </mfrac>
+          <mi>R</mi>
+          <mo>=</mo>
+          <mn>450&#160;000</mn>
+          <mo>;</mo>
+          <mtext> (II)</mtext>
+          <mo>:</mo>
+          <mfrac>
+            <mi>L</mi>
+            <mn>450&#160;000</mn>
+          </mfrac>
+          <mo>=</mo>
+          <mfrac>
+            <mn>80</mn>
+            <mn>100</mn>
+          </mfrac>
+          <mo>,</mo>
+          <mi>L</mi>
+          <mo>+</mo>
+          <mi>R</mi>
+          <mo>=</mo>
+          <mn>450&#160;000</mn>
+          <mo>;</mo>
+          <mtext> (III)</mtext>
+          <mo>:</mo>
+          <mfrac>
+            <mi>L</mi>
+            <mn>450&#160;000</mn>
+          </mfrac>
+          <mo>=</mo>
+          <mfrac>
+            <mn>20</mn>
+            <mn>100</mn>
+          </mfrac>
+          <mo>,</mo>
+          <mi>L</mi>
+          <mo>+</mo>
+          <mfrac>
+            <mn>1</mn>
+            <mn>2</mn>
+          </mfrac>
+          <mi>R</mi>
+          <mo>=</mo>
+          <mn>450&#160;000</mn>
+          <mo>;</mo>
+          <mtext> (IV)</mtext>
+          <mo>:</mo>
+          <mfrac>
+            <mi>L</mi>
+            <mn>450&#160;000</mn>
+          </mfrac>
+          <mo>=</mo>
+          <mfrac>
+            <mn>80</mn>
+            <mn>100</mn>
+          </mfrac>
+          <mo>,</mo>
+          <mfrac>
+            <mn>1</mn>
+            <mn>2</mn>
+          </mfrac>
+          <mi>R</mi>
+          <mo>=</mo>
+          <mn>450&#160;000</mn>
+        </mrow>
+      </math>
     </p>
     <p>¿Cuál de estos sistemas representa adecuadamente la compra descrita, considerando que R es el precio original del mouse?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -126,19 +126,19 @@
             <p>El enunciado dice que el precio del portátil corresponde al 80 % del total pagado, y el total pagado es $450 000.</p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mi>L</m:mi>
-                    <m:mn>450&#160;000</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>80</m:mn>
-                    <m:mn>100</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mi>L</mi>
+                    <mn>450&#160;000</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>80</mn>
+                    <mn>100</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Esta es la primera ecuación correcta.</p>
           </li>
@@ -147,31 +147,31 @@
             <p>El mouse tiene un descuento de 50 %, por lo tanto se paga la mitad de su precio original.</p>
             <p>La mitad de R es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mi>R</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mi>R</mi>
+                </mrow>
+              </math>
             </p>
             <p>Como el total pagado por ambos artículos es $450 000, se cumple:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>L</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mi>R</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>450&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>L</mi>
+                  <mo>+</mo>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mi>R</mi>
+                  <mo>=</mo>
+                  <mn>450&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Esta es la segunda ecuación correcta.</p>
           </li>
@@ -179,29 +179,29 @@
             <p><strong>Paso 4: Comparar con los sistemas propuestos</strong></p>
             <p>El sistema (I) es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mi>L</m:mi>
-                    <m:mn>450&#160;000</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>80</m:mn>
-                    <m:mn>100</m:mn>
-                  </m:mfrac>
-                  <m:mo>,</m:mo>
-                  <m:mi>L</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mi>R</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>450&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mi>L</mi>
+                    <mn>450&#160;000</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>80</mn>
+                    <mn>100</mn>
+                  </mfrac>
+                  <mo>,</mo>
+                  <mi>L</mi>
+                  <mo>+</mo>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mi>R</mi>
+                  <mo>=</mo>
+                  <mn>450&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Coincide exactamente con la situación descrita.</p>
           </li>
@@ -209,47 +209,47 @@
             <p><strong>Paso 5: Verificar por qué las otras opciones no sirven</strong></p>
             <p>El sistema (II) usa:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>L</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mi>R</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>450&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>L</mi>
+                  <mo>+</mo>
+                  <mi>R</mi>
+                  <mo>=</mo>
+                  <mn>450&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Eso supone que se paga el precio completo del mouse, pero el mouse tiene 50 % de descuento.</p>
             <p>El sistema (III) usa:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mi>L</m:mi>
-                    <m:mn>450&#160;000</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>20</m:mn>
-                    <m:mn>100</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mi>L</mi>
+                    <mn>450&#160;000</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>20</mn>
+                    <mn>100</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Pero el portátil corresponde al 80 % del total, no al 20 %.</p>
             <p>El sistema (IV) usa:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mi>R</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>450&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mi>R</mi>
+                  <mo>=</mo>
+                  <mn>450&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Eso haría que los $450 000 correspondieran solo al mouse con descuento, y no al total de ambos artículos.</p>
           </li>

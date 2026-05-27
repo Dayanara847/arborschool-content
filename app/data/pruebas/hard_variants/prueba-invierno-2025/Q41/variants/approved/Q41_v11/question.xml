@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q41_v11" title="Q41_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q41_v11" title="Q41_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -8,21 +8,21 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>Una persona dispone de $9 000 en monedas de $100 y de $200. En total tiene 60 monedas.</p>
-    <p>Se define <m:math><m:mi>x</m:mi></m:math> como la cantidad de monedas de $100 y <m:math><m:mi>y</m:mi></m:math> como la cantidad de monedas de $200.</p>
+    <p>Se define <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> como la cantidad de monedas de $100 y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> como la cantidad de monedas de $200.</p>
     <p>Con estos datos, el sistema de ecuaciones que modela la situación es:</p>
     <p>
-      <m:math>
-        <m:mrow>
-          <m:mn>100</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>9000</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>100</mn><mi>x</mi><mo>+</mo><mn>200</mn><mi>y</mi><mo>=</mo><mn>9000</mn>
+        </mrow>
+      </math>
     </p>
     <p>
-      <m:math>
-        <m:mrow>
-          <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>60</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>60</mn>
+        </mrow>
+      </math>
     </p>
     <p>Un compañero intenta explicar cómo resolver este sistema por el método de reducción y escribe algunas frases sobre su procedimiento.</p>
     <p>¿Cuál de las siguientes afirmaciones del compañero NO está correctamente justificada según el sistema planteado?</p>
@@ -30,50 +30,50 @@
       
       <qti-simple-choice identifier="ChoiceA">
         Como el total de dinero es $9 000, se plantea la ecuación 
-        <m:math>
-          <m:mrow>
-            <m:mn>100</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>9000</m:mn>
-          </m:mrow>
-        </m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta afirmación sí está correctamente justificada, porque si <m:math><m:mi>x</m:mi></m:math> es la cantidad de monedas de $100 e <m:math><m:mi>y</m:mi></m:math> la cantidad de monedas de $200, entonces el dinero total es <m:math><m:mrow><m:mn>100</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>200</m:mn><m:mi>y</m:mi></m:mrow></m:math>. Como el enunciado dice que ese total es $9 000, se obtiene exactamente <m:math><m:mrow><m:mn>100</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>9000</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>100</mn><mi>x</mi><mo>+</mo><mn>200</mn><mi>y</mi><mo>=</mo><mn>9000</mn>
+          </mrow>
+        </math>.
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta afirmación sí está correctamente justificada, porque si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> es la cantidad de monedas de $100 e <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> la cantidad de monedas de $200, entonces el dinero total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mi>x</mi><mo>+</mo><mn>200</mn><mi>y</mi></mrow></math>. Como el enunciado dice que ese total es $9 000, se obtiene exactamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mi>x</mi><mo>+</mo><mn>200</mn><mi>y</mi><mo>=</mo><mn>9000</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
         Como el total de monedas es 60, se plantea la ecuación 
-        <m:math>
-          <m:mrow>
-            <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>60</m:mn>
-          </m:mrow>
-        </m:math>.
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta afirmación sí está correctamente justificada, porque <m:math><m:mi>x</m:mi></m:math> representa la cantidad de monedas de $100 y <m:math><m:mi>y</m:mi></m:math> la cantidad de monedas de $200. Al sumar ambas cantidades se obtiene el total de monedas: <m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi></m:mrow></m:math>. Como el enunciado dice que hay 60 monedas en total, resulta <m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>60</mn>
+          </mrow>
+        </math>.
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta afirmación sí está correctamente justificada, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> representa la cantidad de monedas de $100 y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> la cantidad de monedas de $200. Al sumar ambas cantidades se obtiene el total de monedas: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi></mrow></math>. Como el enunciado dice que hay 60 monedas en total, resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>60</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         Para eliminar la variable 
-        <m:math><m:mi>x</m:mi></m:math>, se multiplica la ecuación 
-        <m:math>
-          <m:mrow>
-            <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>60</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, se multiplica la ecuación 
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>60</mn>
+          </mrow>
+        </math>
         por −50 y se suma con la ecuación 
-        <m:math>
-          <m:mrow>
-            <m:mn>100</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>9000</m:mn>
-          </m:mrow>
-        </m:math>, de modo que el término con 
-        <m:math><m:mi>x</m:mi></m:math> desaparece.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Esta afirmación no está correctamente justificada. Si se multiplica <m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math> por <m:math><m:mn>−50</m:mn></m:math>, se obtiene <m:math><m:mrow><m:mn>−50</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>−50</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>−3000</m:mn></m:mrow></m:math>. Al sumar con <m:math><m:mrow><m:mn>100</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>9000</m:mn></m:mrow></m:math>, resulta <m:math><m:mrow><m:mn>50</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>150</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6000</m:mn></m:mrow></m:math>. El término con <m:math><m:mi>x</m:mi></m:math> no desaparece, porque <m:math><m:mrow><m:mn>100</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mrow><m:mo>(</m:mo><m:mn>−50</m:mn><m:mi>x</m:mi><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>50</m:mn><m:mi>x</m:mi></m:mrow></m:math>. Para eliminar <m:math><m:mi>x</m:mi></m:math>, habría que multiplicar la segunda ecuación por <m:math><m:mn>−100</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>100</mn><mi>x</mi><mo>+</mo><mn>200</mn><mi>y</mi><mo>=</mo><mn>9000</mn>
+          </mrow>
+        </math>, de modo que el término con 
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> desaparece.
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Esta afirmación no está correctamente justificada. Si se multiplica <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>60</mn></mrow></math> por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>−50</mn></math>, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>−50</mn><mi>x</mi><mo>+</mo><mn>−50</mn><mi>y</mi><mo>=</mo><mn>−3000</mn></mrow></math>. Al sumar con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mi>x</mi><mo>+</mo><mn>200</mn><mi>y</mi><mo>=</mo><mn>9000</mn></mrow></math>, resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>50</mn><mi>x</mi><mo>+</mo><mn>150</mn><mi>y</mi><mo>=</mo><mn>6000</mn></mrow></math>. El término con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> no desaparece, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mi>x</mi><mo>+</mo><mrow><mo>(</mo><mn>−50</mn><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>50</mn><mi>x</mi></mrow></math>. Para eliminar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, habría que multiplicar la segunda ecuación por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>−100</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         Una vez conocida una de las variables, se reemplaza su valor en la ecuación 
-        <m:math>
-          <m:mrow>
-            <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>60</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>60</mn>
+          </mrow>
+        </math>
         para hallar la otra.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta afirmación sí está correctamente justificada. Después de obtener una variable, se puede sustituir en una de las ecuaciones del sistema. Por ejemplo, si se obtiene <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>30</m:mn></m:math>, entonces al reemplazar en <m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math> queda <m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>30</m:mn><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math>, y de ahí <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>30</m:mn></m:mrow></m:math>. Por lo tanto, el reemplazo permite hallar la otra variable.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta afirmación sí está correctamente justificada. Después de obtener una variable, se puede sustituir en una de las ecuaciones del sistema. Por ejemplo, si se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>30</mn></math>, entonces al reemplazar en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>60</mn></mrow></math> queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mn>30</mn><mo>=</mo><mn>60</mn></mrow></math>, y de ahí <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>30</mn></mrow></math>. Por lo tanto, el reemplazo permite hallar la otra variable.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -82,60 +82,60 @@
         <ol>
           <li>
             <p><strong>Paso 1: Interpretar las variables y el sistema</strong></p>
-            <p><m:math><m:mi>x</m:mi></m:math> es la cantidad de monedas de $100 y <m:math><m:mi>y</m:mi></m:math> es la cantidad de monedas de $200.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> es la cantidad de monedas de $100 y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> es la cantidad de monedas de $200.</p>
             <p>Por el dinero total:</p>
-            <p><m:math><m:mrow><m:mn>100</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>9000</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mi>x</mi><mo>+</mo><mn>200</mn><mi>y</mi><mo>=</mo><mn>9000</mn></mrow></math></p>
             <p>Por la cantidad total de monedas:</p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>60</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 2: Revisar la afirmación de la alternativa C</strong></p>
-            <p>La alternativa C dice que para eliminar <m:math><m:mi>x</m:mi></m:math> se multiplica la segunda ecuación por <m:math><m:mn>−50</m:mn></m:math>.</p>
+            <p>La alternativa C dice que para eliminar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> se multiplica la segunda ecuación por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>−50</mn></math>.</p>
             <p>Haciendo esa multiplicación:</p>
-            <p><m:math><m:mrow><m:mn>−50</m:mn><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>60</m:mn><m:mo>)</m:mo></m:mrow></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>−50</mn><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>60</mn><mo>)</mo></mrow></mrow></math></p>
             <p>queda</p>
-            <p><m:math><m:mrow><m:mn>−50</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>−50</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>−3000</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>−50</mn><mi>x</mi><mo>+</mo><mn>−50</mn><mi>y</mi><mo>=</mo><mn>−3000</mn></mrow></math></p>
             <p>Ahora se suma con la primera ecuación:</p>
-            <p><m:math><m:mrow><m:mn>100</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>9000</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mi>x</mi><mo>+</mo><mn>200</mn><mi>y</mi><mo>=</mo><mn>9000</mn></mrow></math></p>
             <p>Al sumar miembro a miembro:</p>
-            <p><m:math><m:mrow><m:mn>50</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>150</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6000</m:mn></m:mrow></m:math></p>
-            <p>Como aparece <m:math><m:mn>50</m:mn><m:mi>x</m:mi></m:math>, la variable <m:math><m:mi>x</m:mi></m:math> no se eliminó. Por eso la afirmación C es la que NO está correctamente justificada.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>50</mn><mi>x</mi><mo>+</mo><mn>150</mn><mi>y</mi><mo>=</mo><mn>6000</mn></mrow></math></p>
+            <p>Como aparece <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn><mi>x</mi></math>, la variable <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> no se eliminó. Por eso la afirmación C es la que NO está correctamente justificada.</p>
           </li>
           <li>
             <p><strong>Paso 3: Mostrar cómo sí se elimina una variable</strong></p>
-            <p>Si queremos eliminar <m:math><m:mi>x</m:mi></m:math>, multiplicamos</p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math></p>
-            <p>por <m:math><m:mn>−100</m:mn></m:math>:</p>
-            <p><m:math><m:mrow><m:mn>−100</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>−100</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>−6000</m:mn></m:mrow></m:math></p>
+            <p>Si queremos eliminar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, multiplicamos</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>60</mn></mrow></math></p>
+            <p>por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>−100</mn></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>−100</mn><mi>x</mi><mo>+</mo><mn>−100</mn><mi>y</mi><mo>=</mo><mn>−6000</mn></mrow></math></p>
             <p>Ahora sumamos con</p>
-            <p><m:math><m:mrow><m:mn>100</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>9000</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mi>x</mi><mo>+</mo><mn>200</mn><mi>y</mi><mo>=</mo><mn>9000</mn></mrow></math></p>
             <p>y obtenemos:</p>
-            <p><m:math><m:mrow><m:mn>100</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mrow><m:mo>(</m:mo><m:mn>−100</m:mn><m:mi>x</m:mi><m:mo>)</m:mo></m:mrow><m:mo>+</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>+</m:mo><m:mrow><m:mo>(</m:mo><m:mn>−100</m:mn><m:mi>y</m:mi><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>9000</m:mn><m:mo>+</m:mo><m:mrow><m:mo>(</m:mo><m:mn>−6000</m:mn><m:mo>)</m:mo></m:mrow></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mi>x</mi><mo>+</mo><mrow><mo>(</mo><mn>−100</mn><mi>x</mi><mo>)</mo></mrow><mo>+</mo><mn>200</mn><mi>y</mi><mo>+</mo><mrow><mo>(</mo><mn>−100</mn><mi>y</mi><mo>)</mo></mrow><mo>=</mo><mn>9000</mn><mo>+</mo><mrow><mo>(</mo><mn>−6000</mn><mo>)</mo></mrow></mrow></math></p>
             <p>es decir,</p>
-            <p><m:math><m:mrow><m:mn>100</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>3000</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mi>y</mi><mo>=</mo><mn>3000</mn></mrow></math></p>
             <p>Entonces:</p>
-            <p><m:math><m:mrow><m:mi>y</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>3000</m:mn><m:mn>100</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>30</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi><mo>=</mo><mfrac><mn>3000</mn><mn>100</mn></mfrac><mo>=</mo><mn>30</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Sustituir para hallar la otra variable</strong></p>
-            <p>Reemplazamos <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>30</m:mn></m:math> en</p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math></p>
+            <p>Reemplazamos <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>30</mn></math> en</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>60</mn></mrow></math></p>
             <p>y queda:</p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>30</m:mn><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mn>30</mn><mo>=</mo><mn>60</mn></mrow></math></p>
             <p>Por lo tanto:</p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>60</m:mn><m:mo>−</m:mo><m:mn>30</m:mn><m:mo>=</m:mo><m:mn>30</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>60</mn><mo>−</mo><mn>30</mn><mo>=</mo><mn>30</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 5: Verificar la solución del sistema</strong></p>
-            <p>Si <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>30</m:mn></m:math> e <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>30</m:mn></m:math>, entonces:</p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>30</m:mn><m:mo>+</m:mo><m:mn>30</m:mn><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math></p>
+            <p>Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>30</mn></math> e <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>30</mn></math>, entonces:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>30</mn><mo>+</mo><mn>30</mn><mo>=</mo><mn>60</mn></mrow></math></p>
             <p>y</p>
-            <p><m:math><m:mrow><m:mn>100</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>200</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>100</m:mn><m:mo>×</m:mo><m:mn>30</m:mn><m:mo>+</m:mo><m:mn>200</m:mn><m:mo>×</m:mo><m:mn>30</m:mn><m:mo>=</m:mo><m:mn>3000</m:mn><m:mo>+</m:mo><m:mn>6000</m:mn><m:mo>=</m:mo><m:mn>9000</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mi>x</mi><mo>+</mo><mn>200</mn><mi>y</mi><mo>=</mo><mn>100</mn><mo>×</mo><mn>30</mn><mo>+</mo><mn>200</mn><mo>×</mo><mn>30</mn><mo>=</mo><mn>3000</mn><mo>+</mo><mn>6000</mn><mo>=</mo><mn>9000</mn></mrow></math></p>
             <p>La solución cumple el sistema.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La afirmación que NO está correctamente justificada es la alternativa C, porque multiplicar la ecuación <m:math><m:mrow><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>60</m:mn></m:mrow></m:math> por <m:math><m:mn>−50</m:mn></m:math> no elimina la variable <m:math><m:mi>x</m:mi></m:math>.</p>
+            <p>La afirmación que NO está correctamente justificada es la alternativa C, porque multiplicar la ecuación <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>60</mn></mrow></math> por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>−50</mn></math> no elimina la variable <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>.</p>
           </li>
         </ol>
       </qti-content-body>

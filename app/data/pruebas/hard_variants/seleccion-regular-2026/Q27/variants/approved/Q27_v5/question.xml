@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v5" title="Q27_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v5" title="Q27_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -15,65 +15,65 @@
     <p>
       Se desea decorar con una cinta el borde de un escenario rectangular.
       Se cuenta con una cantidad total de cinta igual a
-      <m:math>
-        <m:mrow>
-          <m:mn>1</m:mn><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mn>0</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>1</mn><mn>8</mn><mi>x</mi><mo>+</mo><mn>1</mn><mn>0</mn>
+        </mrow>
+      </math>
       metros. La información de las dimensiones del escenario es la siguiente:<br />
       Lado largo:
-      <m:math>
-        <m:mrow>
-          <m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn>
+        </mrow>
+      </math>
       metros<br />
       Lado corto:
-      <m:math>
-        <m:mrow>
-          <m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mi>x</mi><mo>-</mo><mn>3</mn>
+        </mrow>
+      </math>
       metros<br /><br />
       Se utilizará la cinta para rodear el escenario una sola vez.
       ¿Cuál de las siguientes expresiones simplificadas representa la cantidad de metros de cinta que sobra?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mn>1</m:mn><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>1</mn><mn>3</mn><mi>x</mi><mo>+</mo><mn>8</mn>
+          </mrow>
+        </math>
         metros
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El perímetro del escenario es <m:math><m:mrow><m:mn>2</m:mn><m:mo>(</m:mo><m:mrow><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn></m:mrow><m:mo>+</m:mo><m:mrow><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>(</m:mo><m:mrow><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn></m:mrow><m:mo>)</m:mo><m:mo>=</m:mo><m:mrow><m:mn>1</m:mn><m:mn>0</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn></m:mrow></m:mrow></m:math>. Entonces la cinta que sobra es <m:math><m:mrow><m:mrow><m:mn>1</m:mn><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mn>0</m:mn></m:mrow><m:mo>-</m:mo><m:mrow><m:mn>1</m:mn><m:mn>0</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn></m:mrow><m:mo>=</m:mo><m:mrow><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>6</m:mn></m:mrow></m:mrow></m:math>, no <m:math><m:mrow><m:mn>1</m:mn><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El perímetro del escenario es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>(</mo><mrow><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn></mrow><mo>+</mo><mrow><mi>x</mi><mo>-</mo><mn>3</mn></mrow><mo>)</mo><mo>=</mo><mn>2</mn><mo>(</mo><mrow><mn>5</mn><mi>x</mi><mo>+</mo><mn>2</mn></mrow><mo>)</mo><mo>=</mo><mrow><mn>1</mn><mn>0</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow></mrow></math>. Entonces la cinta que sobra es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mn>1</mn><mn>8</mn><mi>x</mi><mo>+</mo><mn>1</mn><mn>0</mn></mrow><mo>-</mo><mrow><mn>1</mn><mn>0</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow><mo>=</mo><mrow><mn>8</mn><mi>x</mi><mo>+</mo><mn>6</mn></mrow></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mn>3</mn><mi>x</mi><mo>+</mo><mn>8</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>6</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>8</mn><mi>x</mi><mo>+</mo><mn>6</mn>
+          </mrow>
+        </math>
         metros
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Para rodear el escenario una sola vez se usa su perímetro: <m:math><m:mrow><m:mn>2</m:mn><m:mo>(</m:mo><m:mrow><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn></m:mrow><m:mo>+</m:mo><m:mrow><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>(</m:mo><m:mrow><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn></m:mrow><m:mo>)</m:mo><m:mo>=</m:mo><m:mrow><m:mn>1</m:mn><m:mn>0</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn></m:mrow></m:mrow></m:math>. Entonces sobra <m:math><m:mrow><m:mrow><m:mn>1</m:mn><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mn>0</m:mn></m:mrow><m:mo>-</m:mo><m:mrow><m:mn>1</m:mn><m:mn>0</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn></m:mrow><m:mo>=</m:mo><m:mrow><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>6</m:mn></m:mrow></m:mrow></m:math> metros.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Para rodear el escenario una sola vez se usa su perímetro: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>(</mo><mrow><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn></mrow><mo>+</mo><mrow><mi>x</mi><mo>-</mo><mn>3</mn></mrow><mo>)</mo><mo>=</mo><mn>2</mn><mo>(</mo><mrow><mn>5</mn><mi>x</mi><mo>+</mo><mn>2</mn></mrow><mo>)</mo><mo>=</mo><mrow><mn>1</mn><mn>0</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow></mrow></math>. Entonces sobra <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mn>1</mn><mn>8</mn><mi>x</mi><mo>+</mo><mn>1</mn><mn>0</mn></mrow><mo>-</mo><mrow><mn>1</mn><mn>0</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow><mo>=</mo><mrow><mn>8</mn><mi>x</mi><mo>+</mo><mn>6</mn></mrow></mrow></math> metros.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>9</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>9</mn><mi>x</mi><mo>+</mo><mn>3</mn>
+          </mrow>
+        </math>
         metros
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La cinta usada para rodear el escenario una sola vez es el perímetro, que vale <m:math><m:mrow><m:mn>2</m:mn><m:mo>(</m:mo><m:mrow><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn></m:mrow><m:mo>+</m:mo><m:mrow><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow><m:mo>)</m:mo><m:mo>=</m:mo><m:mrow><m:mn>1</m:mn><m:mn>0</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn></m:mrow></m:mrow></m:math>. Por eso la sobra es <m:math><m:mrow><m:mrow><m:mn>1</m:mn><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mn>0</m:mn></m:mrow><m:mo>-</m:mo><m:mrow><m:mn>1</m:mn><m:mn>0</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn></m:mrow><m:mo>=</m:mo><m:mrow><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>6</m:mn></m:mrow></m:mrow></m:math>, no <m:math><m:mrow><m:mn>9</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La cinta usada para rodear el escenario una sola vez es el perímetro, que vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>(</mo><mrow><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn></mrow><mo>+</mo><mrow><mi>x</mi><mo>-</mo><mn>3</mn></mrow><mo>)</mo><mo>=</mo><mrow><mn>1</mn><mn>0</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow></mrow></math>. Por eso la sobra es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mn>1</mn><mn>8</mn><mi>x</mi><mo>+</mo><mn>1</mn><mn>0</mn></mrow><mo>-</mo><mrow><mn>1</mn><mn>0</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow><mo>=</mo><mrow><mn>8</mn><mi>x</mi><mo>+</mo><mn>6</mn></mrow></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mi>x</mi><mo>+</mo><mn>3</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>2</m:mn><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mn>4</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>2</mn><mn>8</mn><mi>x</mi><mo>+</mo><mn>1</mn><mn>4</mn>
+          </mrow>
+        </math>
         metros
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La cantidad <m:math><m:mrow><m:mn>2</m:mn><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mn>4</m:mn></m:mrow></m:math> corresponde a sumar la cinta total y el perímetro, porque <m:math><m:mrow><m:mrow><m:mn>1</m:mn><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mn>0</m:mn></m:mrow><m:mo>+</m:mo><m:mrow><m:mn>1</m:mn><m:mn>0</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn></m:mrow><m:mo>=</m:mo><m:mrow><m:mn>2</m:mn><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mn>4</m:mn></m:mrow></m:mrow></m:math>. Pero la cinta que sobra se obtiene restando: <m:math><m:mrow><m:mrow><m:mn>1</m:mn><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mn>0</m:mn></m:mrow><m:mo>-</m:mo><m:mrow><m:mn>1</m:mn><m:mn>0</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn></m:mrow><m:mo>=</m:mo><m:mrow><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>6</m:mn></m:mrow></m:mrow></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La cantidad <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mn>8</mn><mi>x</mi><mo>+</mo><mn>1</mn><mn>4</mn></mrow></math> corresponde a sumar la cinta total y el perímetro, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mn>1</mn><mn>8</mn><mi>x</mi><mo>+</mo><mn>1</mn><mn>0</mn></mrow><mo>+</mo><mrow><mn>1</mn><mn>0</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow><mo>=</mo><mrow><mn>2</mn><mn>8</mn><mi>x</mi><mo>+</mo><mn>1</mn><mn>4</mn></mrow></mrow></math>. Pero la cinta que sobra se obtiene restando: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mn>1</mn><mn>8</mn><mi>x</mi><mo>+</mo><mn>1</mn><mn>0</mn></mrow><mo>-</mo><mrow><mn>1</mn><mn>0</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow><mo>=</mo><mrow><mn>8</mn><mi>x</mi><mo>+</mo><mn>6</mn></mrow></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -84,11 +84,11 @@
             <p><strong>Paso 1: Identificar la cinta total</strong></p>
             <p>La cantidad total de cinta disponible es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1</m:mn><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mn>0</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1</mn><mn>8</mn><mi>x</mi><mo>+</mo><mn>1</mn><mn>0</mn>
+                </mrow>
+              </math>
               metros.
             </p>
           </li>
@@ -96,53 +96,53 @@
             <p><strong>Paso 2: Calcular el perímetro del escenario</strong></p>
             <p>Como el escenario es rectangular, su perímetro se calcula con:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mo>(</m:mo><m:mtext>lado largo</m:mtext><m:mo>+</m:mo><m:mtext>lado corto</m:mtext><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mo>(</mo><mtext>lado largo</mtext><mo>+</mo><mtext>lado corto</mtext><mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>Sustituyendo los datos:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mo>(</m:mo>
-                  <m:mrow><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn></m:mrow>
-                  <m:mo>+</m:mo>
-                  <m:mrow><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mo>(</mo>
+                  <mrow><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn></mrow>
+                  <mo>+</mo>
+                  <mrow><mi>x</mi><mo>-</mo><mn>3</mn></mrow>
+                  <mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>Primero se suman las expresiones dentro del paréntesis:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mrow><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn></m:mrow>
-                  <m:mo>+</m:mo>
-                  <m:mrow><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mrow><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn></m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mrow><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn></mrow>
+                  <mo>+</mo>
+                  <mrow><mi>x</mi><mo>-</mo><mn>3</mn></mrow>
+                  <mo>=</mo>
+                  <mrow><mn>5</mn><mi>x</mi><mo>+</mo><mn>2</mn></mrow>
+                </mrow>
+              </math>
             </p>
             <p>Ahora se multiplica por 2:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mo>(</m:mo><m:mrow><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn></m:mrow><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mrow><m:mn>1</m:mn><m:mn>0</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn></m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mo>(</mo><mrow><mn>5</mn><mi>x</mi><mo>+</mo><mn>2</mn></mrow><mo>)</mo>
+                  <mo>=</mo>
+                  <mrow><mn>1</mn><mn>0</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, para rodear el escenario una sola vez se necesitan:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1</m:mn><m:mn>0</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1</mn><mn>0</mn><mi>x</mi><mo>+</mo><mn>4</mn>
+                </mrow>
+              </math>
               metros de cinta.
             </p>
           </li>
@@ -150,55 +150,55 @@
             <p><strong>Paso 3: Calcular la cinta que sobra</strong></p>
             <p>La cinta sobrante es la diferencia entre la cinta total y la cinta usada:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mrow><m:mn>1</m:mn><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mn>0</m:mn></m:mrow>
-                  <m:mo>-</m:mo>
-                  <m:mrow><m:mn>1</m:mn><m:mn>0</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn></m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mrow><mn>1</mn><mn>8</mn><mi>x</mi><mo>+</mo><mn>1</mn><mn>0</mn></mrow>
+                  <mo>-</mo>
+                  <mrow><mn>1</mn><mn>0</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow>
+                </mrow>
+              </math>
             </p>
             <p>Restando términos semejantes:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1</m:mn><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>1</m:mn><m:mn>0</m:mn><m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>8</m:mn><m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1</mn><mn>8</mn><mi>x</mi><mo>-</mo><mn>1</mn><mn>0</mn><mi>x</mi>
+                  <mo>=</mo>
+                  <mn>8</mn><mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1</m:mn><m:mn>0</m:mn><m:mo>-</m:mo><m:mn>4</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1</mn><mn>0</mn><mo>-</mo><mn>4</mn>
+                  <mo>=</mo>
+                  <mn>6</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mrow><m:mn>1</m:mn><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mn>0</m:mn></m:mrow>
-                  <m:mo>-</m:mo>
-                  <m:mrow><m:mn>1</m:mn><m:mn>0</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn></m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mrow><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>6</m:mn></m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mrow><mn>1</mn><mn>8</mn><mi>x</mi><mo>+</mo><mn>1</mn><mn>0</mn></mrow>
+                  <mo>-</mo>
+                  <mrow><mn>1</mn><mn>0</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow>
+                  <mo>=</mo>
+                  <mrow><mn>8</mn><mi>x</mi><mo>+</mo><mn>6</mn></mrow>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
             <p>La expresión simplificada que representa la cantidad de cinta que sobra es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>8</mn><mi>x</mi><mo>+</mo><mn>6</mn>
+                </mrow>
+              </math>
               metros.
             </p>
             <p>La alternativa correcta es <strong>B</strong>.</p>

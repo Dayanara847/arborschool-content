@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q60_v4" title="Q60_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q60_v4" title="Q60_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceD</qti-value>
@@ -13,29 +13,29 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>En un grupo de datos, la desviación de un dato se calcula como 
-      <m:math>
-        <m:mi>x</m:mi>
-        <m:mo>−</m:mo>
-        <m:mi>p</m:mi>
-      </m:math>, tal que x es el dato y p es el promedio de los datos del grupo.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>x</mi>
+        <mo>−</mo>
+        <mi>p</mi>
+      </math>, tal que x es el dato y p es el promedio de los datos del grupo.
     </p>
     <p>
       Considera las temperaturas (en °C) registradas en un experimento:
-      <m:math>
-        <m:mn>20,03</m:mn>
-        <m:mo>;</m:mo>
-        <m:mn>20,01</m:mn>
-        <m:mo>;</m:mo>
-        <m:mn>19,98</m:mn>
-        <m:mo>;</m:mo>
-        <m:mn>19,97</m:mn>
-        <m:mo>;</m:mo>
-        <m:mn>20,01</m:mn>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>20,03</mn>
+        <mo>;</mo>
+        <mn>20,01</mn>
+        <mo>;</mo>
+        <mn>19,98</mn>
+        <mo>;</mo>
+        <mn>19,97</mn>
+        <mo>;</mo>
+        <mn>20,01</mn>
+      </math>,
       cuyo promedio es
-      <m:math>
-        <m:mn>20,00</m:mn>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>20,00</mn>
+      </math>.
       Si se calcula la desviación de cada una de estas cinco temperaturas, ¿cuál de las siguientes afirmaciones sobre la mediana de las desviaciones es falsa?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
@@ -50,154 +50,154 @@
         <ol>
           <li>
             <p><strong>Paso 1: Calcular cada desviación</strong></p>
-            <p>La desviación se obtiene restando el promedio <m:math><m:mn>20,00</m:mn></m:math> a cada temperatura.</p>
-            <p>Para <m:math><m:mn>20,03</m:mn></m:math>:
-              <m:math>
-                <m:mrow>
-                  <m:mn>20,03</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>20,00</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,03</m:mn>
-                </m:mrow>
-              </m:math>
+            <p>La desviación se obtiene restando el promedio <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20,00</mn></math> a cada temperatura.</p>
+            <p>Para <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20,03</mn></math>:
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>20,03</mn>
+                  <mo>−</mo>
+                  <mn>20,00</mn>
+                  <mo>=</mo>
+                  <mn>0,03</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Para <m:math><m:mn>20,01</m:mn></m:math>:
-              <m:math>
-                <m:mrow>
-                  <m:mn>20,01</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>20,00</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,01</m:mn>
-                </m:mrow>
-              </m:math>
+            <p>Para <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20,01</mn></math>:
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>20,01</mn>
+                  <mo>−</mo>
+                  <mn>20,00</mn>
+                  <mo>=</mo>
+                  <mn>0,01</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Para <m:math><m:mn>19,98</m:mn></m:math>:
-              <m:math>
-                <m:mrow>
-                  <m:mn>19,98</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>20,00</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>−0,02</m:mn>
-                </m:mrow>
-              </m:math>
+            <p>Para <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>19,98</mn></math>:
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>19,98</mn>
+                  <mo>−</mo>
+                  <mn>20,00</mn>
+                  <mo>=</mo>
+                  <mn>−0,02</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Para <m:math><m:mn>19,97</m:mn></m:math>:
-              <m:math>
-                <m:mrow>
-                  <m:mn>19,97</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>20,00</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>−0,03</m:mn>
-                </m:mrow>
-              </m:math>
+            <p>Para <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>19,97</mn></math>:
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>19,97</mn>
+                  <mo>−</mo>
+                  <mn>20,00</mn>
+                  <mo>=</mo>
+                  <mn>−0,03</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Para <m:math><m:mn>20,01</m:mn></m:math>:
-              <m:math>
-                <m:mrow>
-                  <m:mn>20,01</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>20,00</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,01</m:mn>
-                </m:mrow>
-              </m:math>
+            <p>Para <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20,01</mn></math>:
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>20,01</mn>
+                  <mo>−</mo>
+                  <mn>20,00</mn>
+                  <mo>=</mo>
+                  <mn>0,01</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, las desviaciones son:
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,03</m:mn>
-                  <m:mo>;</m:mo>
-                  <m:mn>0,01</m:mn>
-                  <m:mo>;</m:mo>
-                  <m:mn>−0,02</m:mn>
-                  <m:mo>;</m:mo>
-                  <m:mn>−0,03</m:mn>
-                  <m:mo>;</m:mo>
-                  <m:mn>0,01</m:mn>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,03</mn>
+                  <mo>;</mo>
+                  <mn>0,01</mn>
+                  <mo>;</mo>
+                  <mn>−0,02</mn>
+                  <mo>;</mo>
+                  <mn>−0,03</mn>
+                  <mo>;</mo>
+                  <mn>0,01</mn>
+                </mrow>
+              </math>.
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Ordenar las desviaciones</strong></p>
             <p>Ordenándolas de menor a mayor se obtiene:
-              <m:math>
-                <m:mrow>
-                  <m:mn>−0,03</m:mn>
-                  <m:mo>;</m:mo>
-                  <m:mn>−0,02</m:mn>
-                  <m:mo>;</m:mo>
-                  <m:mn>0,01</m:mn>
-                  <m:mo>;</m:mo>
-                  <m:mn>0,01</m:mn>
-                  <m:mo>;</m:mo>
-                  <m:mn>0,03</m:mn>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>−0,03</mn>
+                  <mo>;</mo>
+                  <mn>−0,02</mn>
+                  <mo>;</mo>
+                  <mn>0,01</mn>
+                  <mo>;</mo>
+                  <mn>0,01</mn>
+                  <mo>;</mo>
+                  <mn>0,03</mn>
+                </mrow>
+              </math>.
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Determinar la mediana</strong></p>
-            <p>Como hay <m:math><m:mn>5</m:mn></m:math> datos, la mediana es el tercer valor de la lista ordenada.</p>
+            <p>Como hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> datos, la mediana es el tercer valor de la lista ordenada.</p>
             <p>Ese tercer valor es
-              <m:math>
-                <m:mn>0,01</m:mn>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>0,01</mn>
+              </math>.
             </p>
             <p>Por lo tanto, la mediana de las desviaciones es
-              <m:math>
-                <m:mn>0,01</m:mn>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>0,01</mn>
+              </math>.
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Evaluar las afirmaciones</strong></p>
             <p>A: “La mediana de las desviaciones es positiva.” Es verdadera, porque
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,01</m:mn>
-                  <m:mo>&gt;</m:mo>
-                  <m:mn>0</m:mn>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,01</mn>
+                  <mo>&gt;</mo>
+                  <mn>0</mn>
+                </mrow>
+              </math>.
             </p>
             <p>B: “La mediana de las desviaciones es igual a 0,01.” Es verdadera.</p>
             <p>C: “La mediana de las desviaciones coincide con la desviación del dato central original.” Si se ordenan las temperaturas originales:
-              <m:math>
-                <m:mrow>
-                  <m:mn>19,97</m:mn>
-                  <m:mo>;</m:mo>
-                  <m:mn>19,98</m:mn>
-                  <m:mo>;</m:mo>
-                  <m:mn>20,01</m:mn>
-                  <m:mo>;</m:mo>
-                  <m:mn>20,01</m:mn>
-                  <m:mo>;</m:mo>
-                  <m:mn>20,03</m:mn>
-                </m:mrow>
-              </m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>19,97</mn>
+                  <mo>;</mo>
+                  <mn>19,98</mn>
+                  <mo>;</mo>
+                  <mn>20,01</mn>
+                  <mo>;</mo>
+                  <mn>20,01</mn>
+                  <mo>;</mo>
+                  <mn>20,03</mn>
+                </mrow>
+              </math>,
               el dato central es
-              <m:math><m:mn>20,01</m:mn></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20,01</mn></math>
               y su desviación es
-              <m:math>
-                <m:mrow>
-                  <m:mn>20,01</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>20,00</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,01</m:mn>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>20,01</mn>
+                  <mo>−</mo>
+                  <mn>20,00</mn>
+                  <mo>=</mo>
+                  <mn>0,01</mn>
+                </mrow>
+              </math>.
               También es verdadera.
             </p>
             <p>D: “La mediana de las desviaciones es 0.” Es falsa, porque la mediana calculada es
-              <m:math><m:mn>0,01</m:mn></m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,01</mn></math>,
               no
-              <m:math><m:mn>0</m:mn></m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math>.
             </p>
           </li>
           <li>

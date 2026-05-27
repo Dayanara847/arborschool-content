@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q45_v1" title="Q45_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q45_v1" title="Q45_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -17,82 +17,82 @@
       ¿Cuál de las siguientes expresiones permite determinar el volumen total de esta estantería, dependiendo de la altura <em>x</em> de la base?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mrow>
-              <m:mi>x</m:mi><m:mo>·</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-            </m:mrow>
-            <m:mo>+</m:mo>
-            <m:mrow>
-              <m:mn>1,5</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-            </m:mrow>
-            <m:mo>)</m:mo>
-            <m:mo> </m:mo>
-            <m:msup>
-              <m:mi>cm</m:mi>
-              <m:mn>3</m:mn>
-            </m:msup>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mrow>
+              <mi>x</mi><mo>·</mo><mn>3</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi>
+            </mrow>
+            <mo>+</mo>
+            <mrow>
+              <mn>1,5</mn><mi>x</mi><mo>·</mo><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi>
+            </mrow>
+            <mo>)</mo>
+            <mo> </mo>
+            <msup>
+              <mi>cm</mi>
+              <mn>3</mn>
+            </msup>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! El volumen total se obtiene sumando los volúmenes de los dos paralelepípedos adosados. Base: x·3x·2x = 6x³. Lateral: 1,5x·x·2x = 3x³. Entonces el volumen total es 6x³ + 3x³ = 9x³, y esta opción representa exactamente esa suma.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mrow>
-              <m:mn>1,5</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-            </m:mrow>
-            <m:mo>)</m:mo>
-            <m:mo> </m:mo>
-            <m:msup>
-              <m:mi>cm</m:mi>
-              <m:mn>3</m:mn>
-            </m:msup>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mrow>
+              <mn>1,5</mn><mi>x</mi><mo>·</mo><mn>4</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi>
+            </mrow>
+            <mo>)</mo>
+            <mo> </mo>
+            <msup>
+              <mi>cm</mi>
+              <mn>3</mn>
+            </msup>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión calcula un solo paralelepípedo de dimensiones 1,5x, 4x y 2x, es decir, 1,5x·4x·2x = 12x³. Pero la estantería está formada por dos bloques adosados con alturas distintas, por lo que el volumen debe calcularse como suma de volúmenes: x·3x·2x + 1,5x·x·2x = 6x³ + 3x³ = 9x³. Como 12x³ ≠ 9x³, esta opción no determina el volumen total.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mrow>
-              <m:mi>x</m:mi><m:mo>·</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-            </m:mrow>
-            <m:mo>)</m:mo>
-            <m:mo> </m:mo>
-            <m:msup>
-              <m:mi>cm</m:mi>
-              <m:mn>3</m:mn>
-            </m:msup>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mrow>
+              <mi>x</mi><mo>·</mo><mn>3</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi>
+            </mrow>
+            <mo>)</mo>
+            <mo> </mo>
+            <msup>
+              <mi>cm</mi>
+              <mn>3</mn>
+            </msup>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión solo calcula el volumen de la base: x·3x·2x = 6x³. Falta sumar el volumen del lateral, que es 1,5x·x·2x = 3x³. El volumen total es 6x³ + 3x³ = 9x³, no solo 6x³.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mrow>
-              <m:mi>x</m:mi><m:mo>·</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-            </m:mrow>
-            <m:mo>+</m:mo>
-            <m:mrow>
-              <m:mn>1,5</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-            </m:mrow>
-            <m:mo>)</m:mo>
-            <m:mo> </m:mo>
-            <m:msup>
-              <m:mi>cm</m:mi>
-              <m:mn>3</m:mn>
-            </m:msup>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mrow>
+              <mi>x</mi><mo>·</mo><mn>3</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi>
+            </mrow>
+            <mo>+</mo>
+            <mrow>
+              <mn>1,5</mn><mi>x</mi><mo>·</mo><mn>3</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi>
+            </mrow>
+            <mo>)</mo>
+            <mo> </mo>
+            <msup>
+              <mi>cm</mi>
+              <mn>3</mn>
+            </msup>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La base sí tiene dimensiones x, 3x y 2x, pero el lateral no tiene ancho 3x. Según el enunciado, el lateral tiene alto 1,5x, ancho x y profundidad 2x. Por eso su volumen correcto es 1,5x·x·2x = 3x³, no 1,5x·3x·2x = 9x³. Esta opción da 6x³ + 9x³ = 15x³, y el volumen total correcto es 9x³.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -110,68 +110,68 @@
             <p><strong>Paso 2: Calcular el volumen de la base</strong></p>
             <p>El volumen de un paralelepípedo recto se calcula multiplicando sus tres dimensiones.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi><m:mo>=</m:mo><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi><mo>=</mo><mi>x</mi><mo>·</mo><mn>3</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi><m:mo>=</m:mo><m:mn>6</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi><mo>=</mo><mn>6</mn><msup><mi>x</mi><mn>3</mn></msup>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular el volumen del lateral</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi><m:mo>=</m:mo><m:mn>1,5</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi><mo>=</mo><mn>1,5</mn><mi>x</mi><mo>·</mo><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi><m:mo>=</m:mo><m:mn>3</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi><mo>=</mo><mn>3</mn><msup><mi>x</mi><mn>3</mn></msup>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Sumar ambos volúmenes</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi><m:mo>=</m:mo><m:mn>6</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup><m:mo>+</m:mo><m:mn>3</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi><mo>=</mo><mn>6</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>3</mn><msup><mi>x</mi><mn>3</mn></msup>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi><m:mo>=</m:mo><m:mn>9</m:mn><m:msup><m:mi>x</m:mi><m:mn>3</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi><mo>=</mo><mn>9</mn><msup><mi>x</mi><mn>3</mn></msup>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 5: Comparar con las alternativas</strong></p>
             <p>La expresión que representa exactamente esa suma es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mi>x</m:mi><m:mo>·</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>1,5</m:mn><m:mi>x</m:mi><m:mo>·</m:mo><m:mi>x</m:mi><m:mo>·</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-                  <m:mo>)</m:mo>
-                  <m:msup><m:mi>cm</m:mi><m:mn>3</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo>
+                  <mi>x</mi><mo>·</mo><mn>3</mn><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi>
+                  <mo>+</mo>
+                  <mn>1,5</mn><mi>x</mi><mo>·</mo><mi>x</mi><mo>·</mo><mn>2</mn><mi>x</mi>
+                  <mo>)</mo>
+                  <msup><mi>cm</mi><mn>3</mn></msup>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, la alternativa correcta es <strong>A</strong>.</p>
           </li>

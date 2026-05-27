@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q52_v3" title="Q52_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q52_v3" title="Q52_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -15,24 +15,24 @@
     <p>En una librería se venden lápices y marcadores. Un cliente compra en total 20 artículos entre lápices y marcadores, paga $300 por cada lápiz y $800 por cada marcador, y en total gasta $10 000.</p>
     <p>El siguiente sistema de ecuaciones modela la situación descrita:</p>
     <p>
-      <m:math>
-        <m:mtable>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mn>300</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>800</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>10&#160;000</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>20</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-        </m:mtable>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mtable>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mn>300</mn><mi>x</mi><mo>+</mo><mn>800</mn><mi>y</mi><mo>=</mo><mn>10&#160;000</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>20</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+        </mtable>
+      </math>
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-prompt>¿Qué representa la variable x en este sistema?</qti-prompt>
@@ -49,11 +49,11 @@
             <p><strong>Paso 1: Leer qué informa cada ecuación</strong></p>
             <p>La segunda ecuación es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>20</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>20</mn>
+                </mrow>
+              </math>
             </p>
             <p>Esto indica que <strong>x</strong> e <strong>y</strong> son cantidades de artículos, porque al sumarlas se obtiene el total de 20 artículos.</p>
           </li>
@@ -61,29 +61,29 @@
             <p><strong>Paso 2: Relacionar cada variable con su precio</strong></p>
             <p>La primera ecuación es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>300</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>800</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>10&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>300</mn><mi>x</mi><mo>+</mo><mn>800</mn><mi>y</mi><mo>=</mo><mn>10&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>El enunciado dice que cada lápiz cuesta $300 y cada marcador cuesta $800.</p>
             <p>Entonces:</p>
             <ul>
               <li>
-                <m:math>
-                  <m:mrow>
-                    <m:mn>300</m:mn><m:mi>x</m:mi>
-                  </m:mrow>
-                </m:math>
+                <math xmlns="http://www.w3.org/1998/Math/MathML">
+                  <mrow>
+                    <mn>300</mn><mi>x</mi>
+                  </mrow>
+                </math>
                 representa el dinero gastado en lápices.
               </li>
               <li>
-                <m:math>
-                  <m:mrow>
-                    <m:mn>800</m:mn><m:mi>y</m:mi>
-                  </m:mrow>
-                </m:math>
+                <math xmlns="http://www.w3.org/1998/Math/MathML">
+                  <mrow>
+                    <mn>800</mn><mi>y</mi>
+                  </mrow>
+                </math>
                 representa el dinero gastado en marcadores.
               </li>
             </ul>
@@ -92,11 +92,11 @@
             <p><strong>Paso 3: Identificar qué representa x</strong></p>
             <p>Si el término</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>300</m:mn><m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>300</mn><mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p>corresponde al gasto en lápices, entonces <strong>x</strong> debe representar la cantidad de lápices comprados.</p>
           </li>

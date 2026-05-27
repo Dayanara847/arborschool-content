@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q9_v4" title="Q9_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q9_v4" title="Q9_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -9,21 +9,21 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       En una peluquería se ofrecen tres servicios: masaje capilar, peinado y manicure. El monto total que paga una persona por utilizar estos servicios se puede calcular con la siguiente expresión:
-      <m:math>
-        <m:mrow>
-          <m:mn>1,5</m:mn>
-          <m:mo>·</m:mo>
-          <m:mi>A</m:mi>
-          <m:mo>+</m:mo>
-          <m:mn>0,75</m:mn>
-          <m:mo>·</m:mo>
-          <m:mi>B</m:mi>
-          <m:mo>+</m:mo>
-          <m:mn>0,5</m:mn>
-          <m:mo>·</m:mo>
-          <m:mi>C</m:mi>
-        </m:mrow>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>1,5</mn>
+          <mo>·</mo>
+          <mi>A</mi>
+          <mo>+</mo>
+          <mn>0,75</mn>
+          <mo>·</mo>
+          <mi>B</mi>
+          <mo>+</mo>
+          <mn>0,5</mn>
+          <mo>·</mo>
+          <mi>C</mi>
+        </mrow>
+      </math>,
       donde A, B y C representan los precios por hora (en pesos) de cada uno de los servicios.
     </p>
     <p>
@@ -35,21 +35,21 @@
       
       <qti-simple-choice identifier="ChoiceA">
         La persona estuvo 1,5 horas en un masaje capilar que cuesta A pesos por hora, 0,5 horas en un peinado que cuesta B pesos por hora y 0,75 horas en una manicure que cuesta C pesos por hora.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta descripción representa el total <m:math><m:mrow><m:mn>1,5</m:mn><m:mo>·</m:mo><m:mi>A</m:mi><m:mo>+</m:mo><m:mn>0,5</m:mn><m:mo>·</m:mo><m:mi>B</m:mi><m:mo>+</m:mo><m:mn>0,75</m:mn><m:mo>·</m:mo><m:mi>C</m:mi></m:mrow></m:math>. Pero la expresión dada es <m:math><m:mrow><m:mn>1,5</m:mn><m:mo>·</m:mo><m:mi>A</m:mi><m:mo>+</m:mo><m:mn>0,75</m:mn><m:mo>·</m:mo><m:mi>B</m:mi><m:mo>+</m:mo><m:mn>0,5</m:mn><m:mo>·</m:mo><m:mi>C</m:mi></m:mrow></m:math>. No coinciden porque en el peinado aparece <m:math><m:mrow><m:mn>0,5</m:mn><m:mi>B</m:mi></m:mrow></m:math> y en la manicure <m:math><m:mrow><m:mn>0,75</m:mn><m:mi>C</m:mi></m:mrow></m:math>, cuando debería ser al revés.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta descripción representa el total <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,5</mn><mo>·</mo><mi>A</mi><mo>+</mo><mn>0,5</mn><mo>·</mo><mi>B</mi><mo>+</mo><mn>0,75</mn><mo>·</mo><mi>C</mi></mrow></math>. Pero la expresión dada es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,5</mn><mo>·</mo><mi>A</mi><mo>+</mo><mn>0,75</mn><mo>·</mo><mi>B</mi><mo>+</mo><mn>0,5</mn><mo>·</mo><mi>C</mi></mrow></math>. No coinciden porque en el peinado aparece <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,5</mn><mi>B</mi></mrow></math> y en la manicure <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,75</mn><mi>C</mi></mrow></math>, cuando debería ser al revés.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
         La persona estuvo 1,5 horas en un masaje capilar que cuesta A pesos por hora, 0,75 horas en un peinado que cuesta C pesos por hora y 0,5 horas en una manicure que cuesta B pesos por hora.
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta descripción representa el total <m:math><m:mrow><m:mn>1,5</m:mn><m:mo>·</m:mo><m:mi>A</m:mi><m:mo>+</m:mo><m:mn>0,75</m:mn><m:mo>·</m:mo><m:mi>C</m:mi><m:mo>+</m:mo><m:mn>0,5</m:mn><m:mo>·</m:mo><m:mi>B</m:mi></m:mrow></m:math>. Pero la expresión dada es <m:math><m:mrow><m:mn>1,5</m:mn><m:mo>·</m:mo><m:mi>A</m:mi><m:mo>+</m:mo><m:mn>0,75</m:mn><m:mo>·</m:mo><m:mi>B</m:mi><m:mo>+</m:mo><m:mn>0,5</m:mn><m:mo>·</m:mo><m:mi>C</m:mi></m:mrow></m:math>. No coinciden porque en esta opción se intercambian los precios por hora de peinado y manicure.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta descripción representa el total <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,5</mn><mo>·</mo><mi>A</mi><mo>+</mo><mn>0,75</mn><mo>·</mo><mi>C</mi><mo>+</mo><mn>0,5</mn><mo>·</mo><mi>B</mi></mrow></math>. Pero la expresión dada es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,5</mn><mo>·</mo><mi>A</mi><mo>+</mo><mn>0,75</mn><mo>·</mo><mi>B</mi><mo>+</mo><mn>0,5</mn><mo>·</mo><mi>C</mi></mrow></math>. No coinciden porque en esta opción se intercambian los precios por hora de peinado y manicure.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         La persona estuvo 1,5 horas en un masaje capilar que cuesta A pesos por hora, 0,75 horas en un peinado que cuesta B pesos por hora y 0,5 horas en una manicure que cuesta C pesos por hora.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! El costo de 1,5 horas de masaje capilar es <m:math><m:mrow><m:mn>1,5</m:mn><m:mo>·</m:mo><m:mi>A</m:mi></m:mrow></m:math>, el de 0,75 horas de peinado es <m:math><m:mrow><m:mn>0,75</m:mn><m:mo>·</m:mo><m:mi>B</m:mi></m:mrow></m:math> y el de 0,5 horas de manicure es <m:math><m:mrow><m:mn>0,5</m:mn><m:mo>·</m:mo><m:mi>C</m:mi></m:mrow></m:math>. Al sumar, se obtiene exactamente <m:math><m:mrow><m:mn>1,5</m:mn><m:mo>·</m:mo><m:mi>A</m:mi><m:mo>+</m:mo><m:mn>0,75</m:mn><m:mo>·</m:mo><m:mi>B</m:mi><m:mo>+</m:mo><m:mn>0,5</m:mn><m:mo>·</m:mo><m:mi>C</m:mi></m:mrow></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! El costo de 1,5 horas de masaje capilar es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,5</mn><mo>·</mo><mi>A</mi></mrow></math>, el de 0,75 horas de peinado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,75</mn><mo>·</mo><mi>B</mi></mrow></math> y el de 0,5 horas de manicure es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,5</mn><mo>·</mo><mi>C</mi></mrow></math>. Al sumar, se obtiene exactamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,5</mn><mo>·</mo><mi>A</mi><mo>+</mo><mn>0,75</mn><mo>·</mo><mi>B</mi><mo>+</mo><mn>0,5</mn><mo>·</mo><mi>C</mi></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         La persona estuvo 0,75 horas en un masaje capilar que cuesta A pesos por hora, 1,5 horas en un peinado que cuesta B pesos por hora y 0,5 horas en una manicure que cuesta C pesos por hora.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta descripción representa el total <m:math><m:mrow><m:mn>0,75</m:mn><m:mo>·</m:mo><m:mi>A</m:mi><m:mo>+</m:mo><m:mn>1,5</m:mn><m:mo>·</m:mo><m:mi>B</m:mi><m:mo>+</m:mo><m:mn>0,5</m:mn><m:mo>·</m:mo><m:mi>C</m:mi></m:mrow></m:math>. Pero la expresión dada es <m:math><m:mrow><m:mn>1,5</m:mn><m:mo>·</m:mo><m:mi>A</m:mi><m:mo>+</m:mo><m:mn>0,75</m:mn><m:mo>·</m:mo><m:mi>B</m:mi><m:mo>+</m:mo><m:mn>0,5</m:mn><m:mo>·</m:mo><m:mi>C</m:mi></m:mrow></m:math>. No coinciden porque se intercambian los tiempos del masaje capilar y del peinado.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta descripción representa el total <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,75</mn><mo>·</mo><mi>A</mi><mo>+</mo><mn>1,5</mn><mo>·</mo><mi>B</mi><mo>+</mo><mn>0,5</mn><mo>·</mo><mi>C</mi></mrow></math>. Pero la expresión dada es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,5</mn><mo>·</mo><mi>A</mi><mo>+</mo><mn>0,75</mn><mo>·</mo><mi>B</mi><mo>+</mo><mn>0,5</mn><mo>·</mo><mi>C</mi></mrow></math>. No coinciden porque se intercambian los tiempos del masaje capilar y del peinado.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -60,21 +60,21 @@
             <p><strong>Paso 1: Interpretar la expresión</strong></p>
             <p>La expresión total es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1,5</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mi>A</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>0,75</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mi>B</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>0,5</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mi>C</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1,5</mn>
+                  <mo>·</mo>
+                  <mi>A</mi>
+                  <mo>+</mo>
+                  <mn>0,75</mn>
+                  <mo>·</mo>
+                  <mi>B</mi>
+                  <mo>+</mo>
+                  <mn>0,5</mn>
+                  <mo>·</mo>
+                  <mi>C</mi>
+                </mrow>
+              </math>
             </p>
             <p>Cada término tiene la forma tiempo × precio por hora.</p>
           </li>
@@ -82,27 +82,27 @@
             <p><strong>Paso 2: Asociar cada letra con el servicio indicado</strong></p>
             <p>Según el enunciado y la imagen:</p>
             <ul>
-              <li>Masaje capilar: <m:math><m:mrow><m:mi>A</m:mi></m:mrow></m:math> pesos por hora.</li>
-              <li>Peinado: <m:math><m:mrow><m:mi>B</m:mi></m:mrow></m:math> pesos por hora.</li>
-              <li>Manicure: <m:math><m:mrow><m:mi>C</m:mi></m:mrow></m:math> pesos por hora.</li>
+              <li>Masaje capilar: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi></mrow></math> pesos por hora.</li>
+              <li>Peinado: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>B</mi></mrow></math> pesos por hora.</li>
+              <li>Manicure: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi></mrow></math> pesos por hora.</li>
             </ul>
           </li>
           <li>
             <p><strong>Paso 3: Leer los tiempos en cada término</strong></p>
             <p>Los coeficientes indican las horas usadas en cada servicio:</p>
             <ul>
-              <li><m:math><m:mrow><m:mn>1,5</m:mn><m:mo>·</m:mo><m:mi>A</m:mi></m:mrow></m:math>: 1,5 horas de masaje capilar.</li>
-              <li><m:math><m:mrow><m:mn>0,75</m:mn><m:mo>·</m:mo><m:mi>B</m:mi></m:mrow></m:math>: 0,75 horas de peinado.</li>
-              <li><m:math><m:mrow><m:mn>0,5</m:mn><m:mo>·</m:mo><m:mi>C</m:mi></m:mrow></m:math>: 0,5 horas de manicure.</li>
+              <li><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,5</mn><mo>·</mo><mi>A</mi></mrow></math>: 1,5 horas de masaje capilar.</li>
+              <li><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,75</mn><mo>·</mo><mi>B</mi></mrow></math>: 0,75 horas de peinado.</li>
+              <li><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,5</mn><mo>·</mo><mi>C</mi></mrow></math>: 0,5 horas de manicure.</li>
             </ul>
           </li>
           <li>
             <p><strong>Paso 4: Comparar con las alternativas</strong></p>
             <p>La única opción que mantiene simultáneamente:</p>
             <ul>
-              <li>1,5 horas con <m:math><m:mrow><m:mi>A</m:mi></m:mrow></m:math> para masaje capilar,</li>
-              <li>0,75 horas con <m:math><m:mrow><m:mi>B</m:mi></m:mrow></m:math> para peinado,</li>
-              <li>0,5 horas con <m:math><m:mrow><m:mi>C</m:mi></m:mrow></m:math> para manicure,</li>
+              <li>1,5 horas con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi></mrow></math> para masaje capilar,</li>
+              <li>0,75 horas con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>B</mi></mrow></math> para peinado,</li>
+              <li>0,5 horas con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi></mrow></math> para manicure,</li>
             </ul>
             <p>es la alternativa C.</p>
           </li>
