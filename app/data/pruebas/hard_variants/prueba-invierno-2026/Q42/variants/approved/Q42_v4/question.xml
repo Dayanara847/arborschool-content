@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q42_v4" title="Q42_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q42_v4" title="Q42_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -13,14 +13,14 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>En un cine se quiere instalar una pantalla de proyección rectangular. Se sabe que el largo de la pantalla mide “una vez y media” su ancho, es decir, el largo es una vez y media la medida del ancho. Si el área de la superficie de proyección es de 
-      <m:math>
-        <m:mn>150</m:mn>
-        <m:mo> </m:mo>
-        <m:msup>
-          <m:mi>m</m:mi>
-          <m:mn>2</m:mn>
-        </m:msup>
-      </m:math>, ¿cuál de las siguientes opciones podría corresponder al perímetro de la pantalla?</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>150</mn>
+        <mo> </mo>
+        <msup>
+          <mi>m</mi>
+          <mn>2</mn>
+        </msup>
+      </math>, ¿cuál de las siguientes opciones podría corresponder al perímetro de la pantalla?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">50 m<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Si el ancho es a, entonces el largo es 1,5a. Como el área es 150, se cumple a × 1,5a = 150, es decir, 1,5a² = 150 y por tanto a² = 100. Entonces a = 10 y el largo es 15. El perímetro resulta 2(10 + 15) = 50, así que 50 m sí corresponde.</qti-feedback-inline></qti-simple-choice>
       
@@ -37,128 +37,128 @@
           <li>
             <p><strong>Paso 1: Representar las medidas</strong></p>
             <p>Sea el ancho de la pantalla</p>
-            <m:math>
-              <m:mi>a</m:mi>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mi>a</mi>
+            </math>
             <p>Entonces el largo mide una vez y media el ancho, es decir,</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>1,5</m:mn>
-                <m:mi>a</m:mi>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>1,5</mn>
+                <mi>a</mi>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 2: Usar la fórmula del área del rectángulo</strong></p>
             <p>El área es ancho por largo, por lo tanto:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>a</m:mi>
-                <m:mo>×</m:mo>
-                <m:mrow>
-                  <m:mn>1,5</m:mn>
-                  <m:mi>a</m:mi>
-                </m:mrow>
-                <m:mo>=</m:mo>
-                <m:mn>150</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>a</mi>
+                <mo>×</mo>
+                <mrow>
+                  <mn>1,5</mn>
+                  <mi>a</mi>
+                </mrow>
+                <mo>=</mo>
+                <mn>150</mn>
+              </mrow>
+            </math>
             <p>Esto da:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>1,5</m:mn>
-                <m:msup>
-                  <m:mi>a</m:mi>
-                  <m:mn>2</m:mn>
-                </m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>150</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>1,5</mn>
+                <msup>
+                  <mi>a</mi>
+                  <mn>2</mn>
+                </msup>
+                <mo>=</mo>
+                <mn>150</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 3: Despejar el ancho</strong></p>
             <p>Dividimos por 1,5:</p>
-            <m:math>
-              <m:mrow>
-                <m:msup>
-                  <m:mi>a</m:mi>
-                  <m:mn>2</m:mn>
-                </m:msup>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mn>150</m:mn>
-                  <m:mn>1,5</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mn>100</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup>
+                  <mi>a</mi>
+                  <mn>2</mn>
+                </msup>
+                <mo>=</mo>
+                <mfrac>
+                  <mn>150</mn>
+                  <mn>1,5</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mn>100</mn>
+              </mrow>
+            </math>
             <p>Como una medida de longitud es positiva, se toma la raíz positiva:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>a</m:mi>
-                <m:mo>=</m:mo>
-                <m:msqrt>
-                  <m:mn>100</m:mn>
-                </m:msqrt>
-                <m:mo>=</m:mo>
-                <m:mn>10</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>a</mi>
+                <mo>=</mo>
+                <msqrt>
+                  <mn>100</mn>
+                </msqrt>
+                <mo>=</mo>
+                <mn>10</mn>
+              </mrow>
+            </math>
             <p>Entonces el ancho es 10 m.</p>
           </li>
           <li>
             <p><strong>Paso 4: Calcular el largo</strong></p>
-            <m:math>
-              <m:mrow>
-                <m:mn>1,5</m:mn>
-                <m:mo>×</m:mo>
-                <m:mn>10</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>15</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>1,5</mn>
+                <mo>×</mo>
+                <mn>10</mn>
+                <mo>=</mo>
+                <mn>15</mn>
+              </mrow>
+            </math>
             <p>Entonces el largo es 15 m.</p>
           </li>
           <li>
             <p><strong>Paso 5: Calcular el perímetro</strong></p>
             <p>El perímetro de un rectángulo es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>P</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>2</m:mn>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mi>ancho</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mi>largo</m:mi>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>P</mi>
+                <mo>=</mo>
+                <mn>2</mn>
+                <mrow>
+                  <mo>(</mo>
+                  <mi>ancho</mi>
+                  <mo>+</mo>
+                  <mi>largo</mi>
+                  <mo>)</mo>
+                </mrow>
+              </mrow>
+            </math>
             <p>Sustituyendo:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>P</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>2</m:mn>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mn>10</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>15</m:mn>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-                <m:mo>=</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>×</m:mo>
-                <m:mn>25</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>50</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>P</mi>
+                <mo>=</mo>
+                <mn>2</mn>
+                <mrow>
+                  <mo>(</mo>
+                  <mn>10</mn>
+                  <mo>+</mo>
+                  <mn>15</mn>
+                  <mo>)</mo>
+                </mrow>
+                <mo>=</mo>
+                <mn>2</mn>
+                <mo>×</mo>
+                <mn>25</mn>
+                <mo>=</mo>
+                <mn>50</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

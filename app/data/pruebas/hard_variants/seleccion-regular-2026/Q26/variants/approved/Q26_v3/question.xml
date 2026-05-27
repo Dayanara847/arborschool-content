@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q26_v3" title="Q26_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q26_v3" title="Q26_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -9,88 +9,88 @@
     <div>
       <p>
         Ingreso:
-        <m:math>
-          <m:mrow>
-            <m:mi>R</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-            <m:mo>=</m:mo>
-            <m:mn>1800</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>950000</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>R</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+            <mo>=</mo>
+            <mn>1800</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>950000</mn>
+          </mrow>
+        </math>
       </p>
       <p>
         Beneficio neto:
-        <m:math>
-          <m:mrow>
-            <m:mi>B</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-            <m:mo>=</m:mo>
-            <m:mn>1350</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>560000</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>B</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+            <mo>=</mo>
+            <mn>1350</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>560000</mn>
+          </mrow>
+        </math>
       </p>
     </div>
     <p>Considera que el beneficio neto al atender <mi>x</mi> clientes se puede calcular como
-      <m:math>
-        <m:mrow>
-          <m:mi>B</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-          <m:mo>=</m:mo>
-          <m:mi>R</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-          <m:mo>-</m:mo>
-          <m:mi>E</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mi>B</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+          <mo>=</mo>
+          <mi>R</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+          <mo>-</mo>
+          <mi>E</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+        </mrow>
+      </math>,
       tal que <mi>E</mi> es la función de gastos.</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-prompt>¿Cuál es la función de gastos de la empresa?</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mi>E</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-            <m:mo>=</m:mo>
-            <m:mo>-</m:mo><m:mn>450</m:mn><m:mi>x</m:mi>
-            <m:mo>-</m:mo>
-            <m:mn>390000</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>E</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+            <mo>=</mo>
+            <mo>-</mo><mn>450</mn><mi>x</mi>
+            <mo>-</mo>
+            <mn>390000</mn>
+          </mrow>
+        </math>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mi>E</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-            <m:mo>=</m:mo>
-            <m:mn>450</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>390000</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>E</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+            <mo>=</mo>
+            <mn>450</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>390000</mn>
+          </mrow>
+        </math>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mi>E</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-            <m:mo>=</m:mo>
-            <m:mn>450</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>1510000</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>E</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+            <mo>=</mo>
+            <mn>450</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>1510000</mn>
+          </mrow>
+        </math>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mi>E</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-            <m:mo>=</m:mo>
-            <m:mn>3150</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>1510000</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>E</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+            <mo>=</mo>
+            <mn>3150</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>1510000</mn>
+          </mrow>
+        </math>
       </qti-simple-choice>
     </qti-choice-interaction>
   </qti-item-body>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q52_v10" title="Q52_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q52_v10" title="Q52_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -10,22 +10,22 @@
     </p>
     <p>
       El siguiente sistema de ecuaciones representa esta situación:
-      <m:math>
-        <m:mo>[</m:mo>
-        <m:mtable>
-          <m:mtr>
-            <m:mtd>
-              <m:mn>1800</m:mn><m:mi>p</m:mi><m:mo>+</m:mo><m:mn>2200</m:mn><m:mi>q</m:mi><m:mo>=</m:mo><m:mn>40000</m:mn>
-            </m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd>
-              <m:mi>p</m:mi><m:mo>+</m:mo><m:mi>q</m:mi><m:mo>=</m:mo><m:mn>20</m:mn>
-            </m:mtd>
-          </m:mtr>
-        </m:mtable>
-        <m:mo>]</m:mo>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mo>[</mo>
+        <mtable>
+          <mtr>
+            <mtd>
+              <mn>1800</mn><mi>p</mi><mo>+</mo><mn>2200</mn><mi>q</mi><mo>=</mo><mn>40000</mn>
+            </mtd>
+          </mtr>
+          <mtr>
+            <mtd>
+              <mi>p</mi><mo>+</mo><mi>q</mi><mo>=</mo><mn>20</mn>
+            </mtd>
+          </mtr>
+        </mtable>
+        <mo>]</mo>
+      </math>
     </p>
     <p>
       Según este modelo, ¿cuál de las siguientes afirmaciones describe correctamente el significado de la variable p?

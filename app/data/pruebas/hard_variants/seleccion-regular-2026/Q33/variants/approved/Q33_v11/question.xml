@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q33_v11" title="Q33_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q33_v11" title="Q33_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -12,105 +12,105 @@
     </qti-default-value>
   </qti-outcome-declaration>
   <qti-item-body>
-    <p>En un certamen, un estudiante rindió tres pruebas. Al relacionar los puntajes de estas pruebas con una cantidad <m:math><m:mi>x</m:mi></m:math> de puntos base, se obtuvieron las siguientes expresiones:</p>
+    <p>En un certamen, un estudiante rindió tres pruebas. Al relacionar los puntajes de estas pruebas con una cantidad <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> de puntos base, se obtuvieron las siguientes expresiones:</p>
     <p>
-      <m:math>
-        <m:mtable>
-          <m:mtr>
-            <m:mtd><m:mtext>Prueba</m:mtext></m:mtd>
-            <m:mtd><m:mtext>Puntaje (en puntos)</m:mtext></m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd><m:mtext>Primera</m:mtext></m:mtd>
-            <m:mtd>
-              <m:mrow>
-                <m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd><m:mtext>Segunda</m:mtext></m:mtd>
-            <m:mtd>
-              <m:mrow>
-                <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd><m:mtext>Tercera</m:mtext></m:mtd>
-            <m:mtd>
-              <m:mrow>
-                <m:mn>2</m:mn><m:mo>−</m:mo><m:mi>x</m:mi>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-        </m:mtable>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mtable>
+          <mtr>
+            <mtd><mtext>Prueba</mtext></mtd>
+            <mtd><mtext>Puntaje (en puntos)</mtext></mtd>
+          </mtr>
+          <mtr>
+            <mtd><mtext>Primera</mtext></mtd>
+            <mtd>
+              <mrow>
+                <mn>4</mn><mi>x</mi><mo>+</mo><mn>2</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+          <mtr>
+            <mtd><mtext>Segunda</mtext></mtd>
+            <mtd>
+              <mrow>
+                <mn>3</mn><mi>x</mi><mo>−</mo><mn>1</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+          <mtr>
+            <mtd><mtext>Tercera</mtext></mtd>
+            <mtd>
+              <mrow>
+                <mn>2</mn><mo>−</mo><mi>x</mi>
+              </mrow>
+            </mtd>
+          </mtr>
+        </mtable>
+      </math>
     </p>
     <p>Además, se sabe que <strong>el puntaje de la primera prueba es mayor que la diferencia entre los puntajes de la segunda y la tercera prueba</strong>. ¿Cuál de las siguientes inecuaciones representa correctamente esta situación?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn>
-            <m:mo>&gt;</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn>
-            <m:mo>)</m:mo>
-            <m:mo>+</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>2</m:mn><m:mo>−</m:mo><m:mi>x</m:mi>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>4</mn><mi>x</mi><mo>+</mo><mn>2</mn>
+            <mo>&gt;</mo>
+            <mo>(</mo>
+            <mn>3</mn><mi>x</mi><mo>−</mo><mn>1</mn>
+            <mo>)</mo>
+            <mo>+</mo>
+            <mo>(</mo>
+            <mn>2</mn><mo>−</mo><mi>x</mi>
+            <mo>)</mo>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La frase dice diferencia entre los puntajes de la segunda y la tercera prueba, es decir, segunda menos tercera: (3x − 1) − (2 − x). Esta opción usa una suma: (3x − 1) + (2 − x), por lo que no representa la situación pedida.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn>
-            <m:mo>&gt;</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>2</m:mn><m:mo>−</m:mo><m:mi>x</m:mi>
-            <m:mo>)</m:mo>
-            <m:mo>−</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>4</mn><mi>x</mi><mo>+</mo><mn>2</mn>
+            <mo>&gt;</mo>
+            <mo>(</mo>
+            <mn>2</mn><mo>−</mo><mi>x</mi>
+            <mo>)</mo>
+            <mo>−</mo>
+            <mo>(</mo>
+            <mn>3</mn><mi>x</mi><mo>−</mo><mn>1</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Aquí se escribió tercera menos segunda: (2 − x) − (3x − 1). Pero el enunciado pide la diferencia entre los puntajes de la segunda y la tercera prueba, o sea, segunda menos tercera: (3x − 1) − (2 − x). El orden de la resta sí cambia el resultado.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn>
-            <m:mo>&gt;</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn>
-            <m:mo>)</m:mo>
-            <m:mo>−</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>2</m:mn><m:mo>−</m:mo><m:mi>x</m:mi>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>4</mn><mi>x</mi><mo>+</mo><mn>2</mn>
+            <mo>&gt;</mo>
+            <mo>(</mo>
+            <mn>3</mn><mi>x</mi><mo>−</mo><mn>1</mn>
+            <mo>)</mo>
+            <mo>−</mo>
+            <mo>(</mo>
+            <mn>2</mn><mo>−</mo><mi>x</mi>
+            <mo>)</mo>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! La primera prueba es 4x + 2. La diferencia entre la segunda y la tercera prueba es (3x − 1) − (2 − x). Como el enunciado dice que la primera es mayor que esa diferencia, la inecuación correcta es 4x + 2 &gt; (3x − 1) − (2 − x).</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn>
-            <m:mo>&lt;</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn>
-            <m:mo>)</m:mo>
-            <m:mo>−</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>2</m:mn><m:mo>−</m:mo><m:mi>x</m:mi>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>4</mn><mi>x</mi><mo>+</mo><mn>2</mn>
+            <mo>&lt;</mo>
+            <mo>(</mo>
+            <mn>3</mn><mi>x</mi><mo>−</mo><mn>1</mn>
+            <mo>)</mo>
+            <mo>−</mo>
+            <mo>(</mo>
+            <mn>2</mn><mo>−</mo><mi>x</mi>
+            <mo>)</mo>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La diferencia entre la segunda y la tercera prueba está bien escrita como (3x − 1) − (2 − x), pero el enunciado dice que el puntaje de la primera prueba es mayor que esa diferencia. Por eso el signo debe ser &gt; y no &lt;.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -122,38 +122,38 @@
             <p><strong>Paso 1: Identificar el puntaje de cada prueba</strong></p>
             <p>Según la tabla:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mtext>Primera:</m:mtext><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mtext>Primera:</mtext><mn>4</mn><mi>x</mi><mo>+</mo><mn>2</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mtext>Segunda:</m:mtext><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mtext>Segunda:</mtext><mn>3</mn><mi>x</mi><mo>−</mo><mn>1</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mtext>Tercera:</m:mtext><m:mn>2</m:mn><m:mo>−</m:mo><m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mtext>Tercera:</mtext><mn>2</mn><mo>−</mo><mi>x</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Traducir la expresión “la diferencia entre los puntajes de la segunda y la tercera prueba”</strong></p>
             <p>La diferencia entre la segunda y la tercera se escribe en ese orden:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                  <m:mo>−</m:mo>
-                  <m:mo>(</m:mo><m:mn>2</m:mn><m:mo>−</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>1</mn><mo>)</mo>
+                  <mo>−</mo>
+                  <mo>(</mo><mn>2</mn><mo>−</mo><mi>x</mi><mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>No corresponde sumar, ni tampoco restar en el orden contrario.</p>
           </li>
@@ -161,9 +161,9 @@
             <p><strong>Paso 3: Traducir la expresión “el puntaje de la primera prueba es mayor que”</strong></p>
             <p>“Es mayor que” se representa con el símbolo:</p>
             <p>
-              <m:math>
-                <m:mo>&gt;</m:mo>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mo>&gt;</mo>
+              </math>
             </p>
             <p>Entonces debemos comparar el puntaje de la primera prueba con la diferencia recién formada.</p>
           </li>
@@ -171,15 +171,15 @@
             <p><strong>Paso 4: Escribir la inecuación completa</strong></p>
             <p>La traducción directa del enunciado es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn>
-                  <m:mo>&gt;</m:mo>
-                  <m:mo>(</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                  <m:mo>−</m:mo>
-                  <m:mo>(</m:mo><m:mn>2</m:mn><m:mo>−</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4</mn><mi>x</mi><mo>+</mo><mn>2</mn>
+                  <mo>&gt;</mo>
+                  <mo>(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>1</mn><mo>)</mo>
+                  <mo>−</mo>
+                  <mo>(</mo><mn>2</mn><mo>−</mo><mi>x</mi><mo>)</mo>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
@@ -193,15 +193,15 @@
             <p><strong>Conclusión</strong></p>
             <p>La inecuación correcta es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn>
-                  <m:mo>&gt;</m:mo>
-                  <m:mo>(</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                  <m:mo>−</m:mo>
-                  <m:mo>(</m:mo><m:mn>2</m:mn><m:mo>−</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4</mn><mi>x</mi><mo>+</mo><mn>2</mn>
+                  <mo>&gt;</mo>
+                  <mo>(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>1</mn><mo>)</mo>
+                  <mo>−</mo>
+                  <mo>(</mo><mn>2</mn><mo>−</mo><mi>x</mi><mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, la respuesta correcta es la <strong>alternativa C</strong>.</p>
           </li>

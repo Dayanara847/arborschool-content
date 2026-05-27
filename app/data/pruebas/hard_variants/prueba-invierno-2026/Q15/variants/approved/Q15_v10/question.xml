@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v10" title="Q15_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v10" title="Q15_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -8,29 +8,29 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En el informe diario de un museo se registra:
-      <br />- Visitantes del día: <m:math><m:mn>100</m:mn><m:mo>%</m:mo></m:math>
-      <br />- Visitantes que no entraron a la tienda de recuerdos: <m:math><m:mn>40</m:mn><m:mo>%</m:mo></m:math>
-      <br />- Entre quienes sí entraron a la tienda, el <m:math><m:mn>70</m:mn><m:mo>%</m:mo></m:math> compró al menos un recuerdo.
+      <br />- Visitantes del día: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn><mo>%</mo></math>
+      <br />- Visitantes que no entraron a la tienda de recuerdos: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn><mo>%</mo></math>
+      <br />- Entre quienes sí entraron a la tienda, el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>70</mn><mo>%</mo></math> compró al menos un recuerdo.
     </p>
     <p>Según este registro, ¿qué porcentaje de todos los visitantes del museo compró al menos un recuerdo?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <p><m:math><m:mn>28</m:mn><m:mo>%</m:mo></m:math></p>
+        <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>28</mn><mo>%</mo></math></p>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si el 40% no entró a la tienda, entonces sí entró el 60% de los visitantes. De ese 60%, compró el 70%, por lo tanto el porcentaje de todos los visitantes que compró es 60% × 70% = 42%. Como 28% ≠ 42%, esta opción no satisface el problema.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
-        <p><m:math><m:mn>60</m:mn><m:mo>%</m:mo></m:math></p>
+        <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn><mo>%</mo></math></p>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. El 60% corresponde a quienes sí entraron a la tienda, no a quienes compraron. Como entre quienes entraron compró el 70%, el porcentaje de todos los visitantes que compró es 60% × 70% = 42%. Como 60% ≠ 42%, esta opción no satisface el problema.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <p><m:math><m:mn>42</m:mn><m:mo>%</m:mo></m:math></p>
+        <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>42</mn><mo>%</mo></math></p>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Si el 40% no entró a la tienda, entonces entró el 60%. De ese grupo, compró el 70%, así que el porcentaje de todos los visitantes que compró al menos un recuerdo es 60% × 70% = 42%.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <p><m:math><m:mn>70</m:mn><m:mo>%</m:mo></m:math></p>
+        <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>70</mn><mo>%</mo></math></p>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El 70% se aplica solo a quienes sí entraron a la tienda, no a todos los visitantes del museo. Primero, quienes entraron son el 60%, porque 100% − 40% = 60%. Luego, el porcentaje total que compró es 60% × 70% = 42%. Como 70% ≠ 42%, esta opción no satisface el problema.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -40,22 +40,22 @@
         <ol>
           <li>
             <p><strong>Paso 1: Determinar qué porcentaje sí entró a la tienda</strong></p>
-            <p>El total de visitantes corresponde al <m:math><m:mn>100</m:mn><m:mo>%</m:mo></m:math>.</p>
-            <p>Como el <m:math><m:mn>40</m:mn><m:mo>%</m:mo></m:math> no entró a la tienda, el porcentaje que sí entró es:</p>
-            <p><m:math><m:mrow><m:mn>100</m:mn><m:mo>%</m:mo><m:mo>−</m:mo><m:mn>40</m:mn><m:mo>%</m:mo><m:mo>=</m:mo><m:mn>60</m:mn><m:mo>%</m:mo></m:mrow></m:math></p>
+            <p>El total de visitantes corresponde al <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn><mo>%</mo></math>.</p>
+            <p>Como el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn><mo>%</mo></math> no entró a la tienda, el porcentaje que sí entró es:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mo>%</mo><mo>−</mo><mn>40</mn><mo>%</mo><mo>=</mo><mn>60</mn><mo>%</mo></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular qué porcentaje de todos los visitantes compró</strong></p>
-            <p>Entre quienes sí entraron a la tienda, compró el <m:math><m:mn>70</m:mn><m:mo>%</m:mo></m:math>.</p>
-            <p>Entonces se debe calcular el <m:math><m:mn>70</m:mn><m:mo>%</m:mo></m:math> de <m:math><m:mn>60</m:mn><m:mo>%</m:mo></m:math>:</p>
-            <p><m:math><m:mrow><m:mn>60</m:mn><m:mo>%</m:mo><m:mo>×</m:mo><m:mn>70</m:mn><m:mo>%</m:mo></m:mrow></m:math></p>
+            <p>Entre quienes sí entraron a la tienda, compró el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>70</mn><mo>%</mo></math>.</p>
+            <p>Entonces se debe calcular el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>70</mn><mo>%</mo></math> de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn><mo>%</mo></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>60</mn><mo>%</mo><mo>×</mo><mn>70</mn><mo>%</mo></mrow></math></p>
             <p>Expresando los porcentajes como decimales:</p>
-            <p><m:math><m:mrow><m:mn>0,60</m:mn><m:mo>×</m:mo><m:mn>0,70</m:mn><m:mo>=</m:mo><m:mn>0,42</m:mn></m:mrow></m:math></p>
-            <p>Y <m:math><m:mn>0,42</m:mn></m:math> equivale a <m:math><m:mn>42</m:mn><m:mo>%</m:mo></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,60</mn><mo>×</mo><mn>0,70</mn><mo>=</mo><mn>0,42</mn></mrow></math></p>
+            <p>Y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,42</mn></math> equivale a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>42</mn><mo>%</mo></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Concluir</strong></p>
-            <p>El porcentaje de todos los visitantes del museo que compró al menos un recuerdo es <m:math><m:mn>42</m:mn><m:mo>%</m:mo></m:math>.</p>
+            <p>El porcentaje de todos los visitantes del museo que compró al menos un recuerdo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>42</mn><mo>%</mo></math>.</p>
             <p>La alternativa correcta es la <strong>C</strong>.</p>
           </li>
         </ol>

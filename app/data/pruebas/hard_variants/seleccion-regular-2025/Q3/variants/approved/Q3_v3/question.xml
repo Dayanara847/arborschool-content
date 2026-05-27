@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q3_v3" title="Q3_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q3_v3" title="Q3_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,107 +8,107 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>Para encontrar el resultado de la expresión 
-      <m:math>
-        <m:mo>(</m:mo>
-        <m:mo>(</m:mo>
-        <m:mfrac>
-          <m:mn>5</m:mn>
-          <m:mn>6</m:mn>
-        </m:mfrac>
-        <m:mo>·</m:mo>
-        <m:mo>(</m:mo>
-        <m:mn>3</m:mn>
-        <m:mo>·</m:mo>
-        <m:mn>4</m:mn>
-        <m:mo>-</m:mo>
-        <m:mn>5</m:mn>
-        <m:mo>)</m:mo>
-        <m:mo>)</m:mo>
-        <m:mo>:</m:mo>
-        <m:mo>(</m:mo>
-        <m:mo>(</m:mo>
-        <m:mfrac>
-          <m:mn>4</m:mn>
-          <m:mn>3</m:mn>
-        </m:mfrac>
-        <m:mo>·</m:mo>
-        <m:mo>(</m:mo>
-        <m:mn>9</m:mn>
-        <m:mo>-</m:mo>
-        <m:mn>2</m:mn>
-        <m:mo>·</m:mo>
-        <m:mn>3</m:mn>
-        <m:mo>)</m:mo>
-        <m:mo>)</m:mo>
-        <m:mo>)</m:mo>
-      </m:math>, dos estudiantes proponen los siguientes procedimientos.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mo>(</mo>
+        <mo>(</mo>
+        <mfrac>
+          <mn>5</mn>
+          <mn>6</mn>
+        </mfrac>
+        <mo>·</mo>
+        <mo>(</mo>
+        <mn>3</mn>
+        <mo>·</mo>
+        <mn>4</mn>
+        <mo>-</mo>
+        <mn>5</mn>
+        <mo>)</mo>
+        <mo>)</mo>
+        <mo>:</mo>
+        <mo>(</mo>
+        <mo>(</mo>
+        <mfrac>
+          <mn>4</mn>
+          <mn>3</mn>
+        </mfrac>
+        <mo>·</mo>
+        <mo>(</mo>
+        <mn>9</mn>
+        <mo>-</mo>
+        <mn>2</mn>
+        <mo>·</mo>
+        <mn>3</mn>
+        <mo>)</mo>
+        <mo>)</mo>
+        <mo>)</mo>
+      </math>, dos estudiantes proponen los siguientes procedimientos.</p>
     <p>Procedimiento A: Paso A1: se resuelven las operaciones dentro de los paréntesis. El estudiante calcula 3·4-5=7 y 9-2·3 como (9-2)·3=21, por lo que obtiene la expresión 
-      <m:math>
-        <m:mo>(</m:mo>
-        <m:mo>(</m:mo>
-        <m:mfrac>
-          <m:mn>5</m:mn>
-          <m:mn>6</m:mn>
-        </m:mfrac>
-        <m:mo>·</m:mo>
-        <m:mn>7</m:mn>
-        <m:mo>)</m:mo>
-        <m:mo>:</m:mo>
-        <m:mo>(</m:mo>
-        <m:mo>(</m:mo>
-        <m:mfrac>
-          <m:mn>4</m:mn>
-          <m:mn>3</m:mn>
-        </m:mfrac>
-        <m:mo>·</m:mo>
-        <m:mn>21</m:mn>
-        <m:mo>)</m:mo>
-        <m:mo>)</m:mo>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mo>(</mo>
+        <mo>(</mo>
+        <mfrac>
+          <mn>5</mn>
+          <mn>6</mn>
+        </mfrac>
+        <mo>·</mo>
+        <mn>7</mn>
+        <mo>)</mo>
+        <mo>:</mo>
+        <mo>(</mo>
+        <mo>(</mo>
+        <mfrac>
+          <mn>4</mn>
+          <mn>3</mn>
+        </mfrac>
+        <mo>·</mo>
+        <mn>21</mn>
+        <mo>)</mo>
+        <mo>)</mo>
+      </math>.
       Paso A2: se realizan las multiplicaciones y, después de simplificar, se llega a la división de fracciones
-      <m:math>
-        <m:mfrac>
-          <m:mn>35</m:mn>
-          <m:mn>6</m:mn>
-        </m:mfrac>
-        <m:mo>:</m:mo>
-        <m:mn>28</m:mn>
-        <m:mo>=</m:mo>
-        <m:mfrac>
-          <m:mn>35</m:mn>
-          <m:mn>6</m:mn>
-        </m:mfrac>
-        <m:mo>·</m:mo>
-        <m:mfrac>
-          <m:mn>1</m:mn>
-          <m:mn>28</m:mn>
-        </m:mfrac>
-      </m:math>, donde se transforma la división en una multiplicación por el inverso de la segunda fracción y se continúa hasta obtener un resultado.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mn>35</mn>
+          <mn>6</mn>
+        </mfrac>
+        <mo>:</mo>
+        <mn>28</mn>
+        <mo>=</mo>
+        <mfrac>
+          <mn>35</mn>
+          <mn>6</mn>
+        </mfrac>
+        <mo>·</mo>
+        <mfrac>
+          <mn>1</mn>
+          <mn>28</mn>
+        </mfrac>
+      </math>, donde se transforma la división en una multiplicación por el inverso de la segunda fracción y se continúa hasta obtener un resultado.</p>
     <p>Procedimiento B: Paso B1: se resuelven correctamente los paréntesis internos, obteniéndose 3·4-5=7 y 9-2·3=3. En el Paso B2 se efectúan las multiplicaciones y se llega a la división de fracciones
-      <m:math>
-        <m:mfrac>
-          <m:mn>35</m:mn>
-          <m:mn>6</m:mn>
-        </m:mfrac>
-        <m:mo>:</m:mo>
-        <m:mn>4</m:mn>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mn>35</mn>
+          <mn>6</mn>
+        </mfrac>
+        <mo>:</mo>
+        <mn>4</mn>
+      </math>.
       En el Paso B3, el estudiante transforma esa división como se muestra en
-      <m:math>
-        <m:mfrac>
-          <m:mn>35</m:mn>
-          <m:mn>6</m:mn>
-        </m:mfrac>
-        <m:mo>:</m:mo>
-        <m:mn>4</m:mn>
-        <m:mo>→</m:mo>
-        <m:mfrac>
-          <m:mn>6</m:mn>
-          <m:mn>35</m:mn>
-        </m:mfrac>
-        <m:mo>·</m:mo>
-        <m:mn>4</m:mn>
-      </m:math> y continúa hasta obtener un resultado.</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mn>35</mn>
+          <mn>6</mn>
+        </mfrac>
+        <mo>:</mo>
+        <mn>4</mn>
+        <mo>→</mo>
+        <mfrac>
+          <mn>6</mn>
+          <mn>35</mn>
+        </mfrac>
+        <mo>·</mo>
+        <mn>4</mn>
+      </math> y continúa hasta obtener un resultado.</p>
     <p>En cada procedimiento se comete un solo error.</p>
     <p>¿En cuál(es) de los procedimientos se comete un error al transformar una división de fracciones en una multiplicación por el inverso multiplicativo?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -131,119 +131,119 @@
           <li>
             <p><strong>Paso 2: Revisar el procedimiento A</strong></p>
             <p>En A aparece la división</p>
-            <m:math>
-              <m:mfrac>
-                <m:mn>35</m:mn>
-                <m:mn>6</m:mn>
-              </m:mfrac>
-              <m:mo>:</m:mo>
-              <m:mn>28</m:mn>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mfrac>
+                <mn>35</mn>
+                <mn>6</mn>
+              </mfrac>
+              <mo>:</mo>
+              <mn>28</mn>
+            </math>
             <p>Como</p>
-            <m:math>
-              <m:mn>28</m:mn>
-              <m:mo>=</m:mo>
-              <m:mfrac>
-                <m:mn>28</m:mn>
-                <m:mn>1</m:mn>
-              </m:mfrac>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mn>28</mn>
+              <mo>=</mo>
+              <mfrac>
+                <mn>28</mn>
+                <mn>1</mn>
+              </mfrac>
+            </math>
             <p>entonces</p>
-            <m:math>
-              <m:mfrac>
-                <m:mn>35</m:mn>
-                <m:mn>6</m:mn>
-              </m:mfrac>
-              <m:mo>:</m:mo>
-              <m:mfrac>
-                <m:mn>28</m:mn>
-                <m:mn>1</m:mn>
-              </m:mfrac>
-              <m:mo>=</m:mo>
-              <m:mfrac>
-                <m:mn>35</m:mn>
-                <m:mn>6</m:mn>
-              </m:mfrac>
-              <m:mo>·</m:mo>
-              <m:mfrac>
-                <m:mn>1</m:mn>
-                <m:mn>28</m:mn>
-              </m:mfrac>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mfrac>
+                <mn>35</mn>
+                <mn>6</mn>
+              </mfrac>
+              <mo>:</mo>
+              <mfrac>
+                <mn>28</mn>
+                <mn>1</mn>
+              </mfrac>
+              <mo>=</mo>
+              <mfrac>
+                <mn>35</mn>
+                <mn>6</mn>
+              </mfrac>
+              <mo>·</mo>
+              <mfrac>
+                <mn>1</mn>
+                <mn>28</mn>
+              </mfrac>
+            </math>
             <p>Esta transformación sí es correcta. Por lo tanto, en A no está el error de transformación de la división. El error de A ocurre antes, cuando se calcula mal</p>
-            <m:math>
-              <m:mn>9</m:mn>
-              <m:mo>-</m:mo>
-              <m:mn>2</m:mn>
-              <m:mo>·</m:mo>
-              <m:mn>3</m:mn>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mn>9</mn>
+              <mo>-</mo>
+              <mn>2</mn>
+              <mo>·</mo>
+              <mn>3</mn>
+            </math>
             <p>porque debe hacerse primero la multiplicación:</p>
-            <m:math>
-              <m:mn>9</m:mn>
-              <m:mo>-</m:mo>
-              <m:mn>2</m:mn>
-              <m:mo>·</m:mo>
-              <m:mn>3</m:mn>
-              <m:mo>=</m:mo>
-              <m:mn>9</m:mn>
-              <m:mo>-</m:mo>
-              <m:mn>6</m:mn>
-              <m:mo>=</m:mo>
-              <m:mn>3</m:mn>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mn>9</mn>
+              <mo>-</mo>
+              <mn>2</mn>
+              <mo>·</mo>
+              <mn>3</mn>
+              <mo>=</mo>
+              <mn>9</mn>
+              <mo>-</mo>
+              <mn>6</mn>
+              <mo>=</mo>
+              <mn>3</mn>
+            </math>
           </li>
           <li>
             <p><strong>Paso 3: Revisar el procedimiento B</strong></p>
             <p>En B se llega correctamente a</p>
-            <m:math>
-              <m:mfrac>
-                <m:mn>35</m:mn>
-                <m:mn>6</m:mn>
-              </m:mfrac>
-              <m:mo>:</m:mo>
-              <m:mn>4</m:mn>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mfrac>
+                <mn>35</mn>
+                <mn>6</mn>
+              </mfrac>
+              <mo>:</mo>
+              <mn>4</mn>
+            </math>
             <p>y como</p>
-            <m:math>
-              <m:mn>4</m:mn>
-              <m:mo>=</m:mo>
-              <m:mfrac>
-                <m:mn>4</m:mn>
-                <m:mn>1</m:mn>
-              </m:mfrac>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mn>4</mn>
+              <mo>=</mo>
+              <mfrac>
+                <mn>4</mn>
+                <mn>1</mn>
+              </mfrac>
+            </math>
             <p>la transformación correcta es</p>
-            <m:math>
-              <m:mfrac>
-                <m:mn>35</m:mn>
-                <m:mn>6</m:mn>
-              </m:mfrac>
-              <m:mo>:</m:mo>
-              <m:mfrac>
-                <m:mn>4</m:mn>
-                <m:mn>1</m:mn>
-              </m:mfrac>
-              <m:mo>=</m:mo>
-              <m:mfrac>
-                <m:mn>35</m:mn>
-                <m:mn>6</m:mn>
-              </m:mfrac>
-              <m:mo>·</m:mo>
-              <m:mfrac>
-                <m:mn>1</m:mn>
-                <m:mn>4</m:mn>
-              </m:mfrac>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mfrac>
+                <mn>35</mn>
+                <mn>6</mn>
+              </mfrac>
+              <mo>:</mo>
+              <mfrac>
+                <mn>4</mn>
+                <mn>1</mn>
+              </mfrac>
+              <mo>=</mo>
+              <mfrac>
+                <mn>35</mn>
+                <mn>6</mn>
+              </mfrac>
+              <mo>·</mo>
+              <mfrac>
+                <mn>1</mn>
+                <mn>4</mn>
+              </mfrac>
+            </math>
             <p>Pero el estudiante escribió</p>
-            <m:math>
-              <m:mfrac>
-                <m:mn>6</m:mn>
-                <m:mn>35</m:mn>
-              </m:mfrac>
-              <m:mo>·</m:mo>
-              <m:mn>4</m:mn>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mfrac>
+                <mn>6</mn>
+                <mn>35</mn>
+              </mfrac>
+              <mo>·</mo>
+              <mn>4</mn>
+            </math>
             <p>Eso es incorrecto, porque invirtió la primera fracción en vez de invertir el divisor.</p>
           </li>
           <li>

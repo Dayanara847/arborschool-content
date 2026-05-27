@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q50_v11" title="Q50_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q50_v11" title="Q50_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -9,24 +9,24 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       En el plano cartesiano de la figura se muestra una flecha que parte del origen y termina en el punto
-      <m:math>
-        <m:mrow>
-          <m:mfenced open="(" close=")">
-            <m:mn>4</m:mn>
-            <m:mo>,</m:mo>
-            <m:mn>1</m:mn>
-          </m:mfenced>
-        </m:mrow>
-      </m:math>, apuntando hacia el Este-Noreste. También se muestra su imagen, que parte del origen y termina en el punto
-      <m:math>
-        <m:mrow>
-          <m:mfenced open="(" close=")">
-            <m:mo>-</m:mo><m:mn>4</m:mn>
-            <m:mo>,</m:mo>
-            <m:mn>1</m:mn>
-          </m:mfenced>
-        </m:mrow>
-      </m:math>, apuntando hacia el Oeste-Noroeste. Se sabe que la imagen se obtuvo mediante una única reflexión.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mfenced open="(" close=")">
+            <mn>4</mn>
+            <mo>,</mo>
+            <mn>1</mn>
+          </mfenced>
+        </mrow>
+      </math>, apuntando hacia el Este-Noreste. También se muestra su imagen, que parte del origen y termina en el punto
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mfenced open="(" close=")">
+            <mo>-</mo><mn>4</mn>
+            <mo>,</mo>
+            <mn>1</mn>
+          </mfenced>
+        </mrow>
+      </math>, apuntando hacia el Oeste-Noroeste. Se sabe que la imagen se obtuvo mediante una única reflexión.
       <br />
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/seleccion-regular-2026/Q50-Q50_v11-img0.png" alt="[Plano cartesiano con origen; una flecha negra (flecha original) va desde (0,0) hasta (4,1); otra flecha negra (imagen) va desde (0,0) hasta (-4,1); ambas con líneas punteadas a los ejes marcando las coordenadas 4 en X y 1 en Y; se etiquetan los ejes X e Y; no se dibuja ningún eje de reflexión ni las rectas y=x o y=-x.]" />
     </p>
@@ -44,25 +44,25 @@
       
       <qti-simple-choice identifier="ChoiceC">
         La recta
-        <m:math>
-          <m:mrow>
-            <m:mi>y</m:mi>
-            <m:mo>=</m:mo>
-            <m:mi>x</m:mi>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>y</mi>
+            <mo>=</mo>
+            <mi>x</mi>
+          </mrow>
+        </math>
       <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Al reflejar un punto respecto de la recta <strong>y = x</strong>, las coordenadas se intercambian. Así, <strong>(4,1)</strong> se transforma en <strong>(1,4)</strong>, que no coincide con <strong>(-4,1)</strong>.</qti-feedback-inline></qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         La recta
-        <m:math>
-          <m:mrow>
-            <m:mi>y</m:mi>
-            <m:mo>=</m:mo>
-            <m:mo>-</m:mo>
-            <m:mi>x</m:mi>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>y</mi>
+            <mo>=</mo>
+            <mo>-</mo>
+            <mi>x</mi>
+          </mrow>
+        </math>
       <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al reflejar un punto respecto de la recta <strong>y = -x</strong>, las coordenadas se intercambian y cambian de signo. Así, <strong>(4,1)</strong> se transforma en <strong>(-1,-4)</strong>, que no coincide con <strong>(-4,1)</strong>.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -72,74 +72,74 @@
           <li>
             <p><strong>Paso 1: Identificar el punto original y su imagen</strong></p>
             <p>La flecha original termina en el punto
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo><mn>4</mn><mo>,</mo><mn>1</mn><mo>)</mo>
+                </mrow>
+              </math>
               y la imagen termina en
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo><mo>-</mo><mn>4</mn><mo>,</mo><mn>1</mn><mo>)</mo>
+                </mrow>
+              </math>.
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Comparar las coordenadas</strong></p>
             <p>La coordenada
-              <m:math>
-                <m:mrow><m:mi>x</m:mi></m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow><mi>x</mi></mrow>
+              </math>
               cambia de
-              <m:math>
-                <m:mrow><m:mn>4</m:mn></m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow><mn>4</mn></mrow>
+              </math>
               a
-              <m:math>
-                <m:mrow><m:mo>-</m:mo><m:mn>4</m:mn></m:mrow>
-              </m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow><mo>-</mo><mn>4</mn></mrow>
+              </math>,
               mientras que la coordenada
-              <m:math>
-                <m:mrow><m:mi>y</m:mi></m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow><mi>y</mi></mrow>
+              </math>
               se mantiene igual en
-              <m:math>
-                <m:mrow><m:mn>1</m:mn></m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow><mn>1</mn></mrow>
+              </math>.
             </p>
             <p>Es decir, ocurre la transformación
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo>
-                  <m:mo>→</m:mo>
-                  <m:mo>(</m:mo><m:mo>-</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo>
+                  <mo>→</mo>
+                  <mo>(</mo><mo>-</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo>
+                </mrow>
+              </math>.
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Relacionar la transformación con una reflexión conocida</strong></p>
             <p>Reflexionar respecto del eje Y produce exactamente la regla
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo>
-                  <m:mo>→</m:mo>
-                  <m:mo>(</m:mo><m:mo>-</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo>
+                  <mo>→</mo>
+                  <mo>(</mo><mo>-</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo>
+                </mrow>
+              </math>.
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar con el punto dado</strong></p>
             <p>Aplicando esa reflexión al punto original:
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                  <m:mo>→</m:mo>
-                  <m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo><mn>4</mn><mo>,</mo><mn>1</mn><mo>)</mo>
+                  <mo>→</mo>
+                  <mo>(</mo><mo>-</mo><mn>4</mn><mo>,</mo><mn>1</mn><mo>)</mo>
+                </mrow>
+              </math>.
             </p>
             <p>Ese resultado coincide exactamente con la imagen mostrada.</p>
           </li>

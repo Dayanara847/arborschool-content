@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q60_v1" title="Q60_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q60_v1" title="Q60_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,11 +8,11 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En un grupo de datos, la desviación de un dato se calcula como 
-      <m:math>
-        <m:mi>x</m:mi>
-        <m:mo>−</m:mo>
-        <m:mi>p</m:mi>
-      </m:math>, donde x es el dato y p es el promedio de los datos del grupo.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>x</mi>
+        <mo>−</mo>
+        <mi>p</mi>
+      </math>, donde x es el dato y p es el promedio de los datos del grupo.
     </p>
     <p>En un experimento se midió cinco veces la masa (en gramos) de una misma pieza metálica, obteniéndose los valores 9,9; 10,0; 10,1; 10,4 y 10,6, cuyo promedio es 10,2. Aunque hay mediciones tanto por encima como por debajo del promedio, se desea analizar las desviaciones de cada medición respecto de él.</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
@@ -31,50 +31,50 @@
         <ol>
           <li>
             <p><strong>Paso 1: Calcular cada desviación</strong></p>
-            <p>La desviación se obtiene restando el promedio <m:math><m:mi>p</m:mi></m:math> al dato <m:math><m:mi>x</m:mi></m:math>, es decir, <m:math><m:mi>x</m:mi><m:mo>−</m:mo><m:mi>p</m:mi></m:math>. Aquí el promedio es 10,2.</p>
+            <p>La desviación se obtiene restando el promedio <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> al dato <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>−</mo><mi>p</mi></math>. Aquí el promedio es 10,2.</p>
             <p>Para 9,9:
-              <m:math><m:mn>9,9</m:mn><m:mo>−</m:mo><m:mn>10,2</m:mn><m:mo>=</m:mo><m:mn>−0,3</m:mn></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9,9</mn><mo>−</mo><mn>10,2</mn><mo>=</mo><mn>−0,3</mn></math>
             </p>
             <p>Para 10,0:
-              <m:math><m:mn>10,0</m:mn><m:mo>−</m:mo><m:mn>10,2</m:mn><m:mo>=</m:mo><m:mn>−0,2</m:mn></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10,0</mn><mo>−</mo><mn>10,2</mn><mo>=</mo><mn>−0,2</mn></math>
             </p>
             <p>Para 10,1:
-              <m:math><m:mn>10,1</m:mn><m:mo>−</m:mo><m:mn>10,2</m:mn><m:mo>=</m:mo><m:mn>−0,1</m:mn></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10,1</mn><mo>−</mo><mn>10,2</mn><mo>=</mo><mn>−0,1</mn></math>
             </p>
             <p>Para 10,4:
-              <m:math><m:mn>10,4</m:mn><m:mo>−</m:mo><m:mn>10,2</m:mn><m:mo>=</m:mo><m:mn>0,2</m:mn></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10,4</mn><mo>−</mo><mn>10,2</mn><mo>=</mo><mn>0,2</mn></math>
             </p>
             <p>Para 10,6:
-              <m:math><m:mn>10,6</m:mn><m:mo>−</m:mo><m:mn>10,2</m:mn><m:mo>=</m:mo><m:mn>0,4</m:mn></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10,6</mn><mo>−</mo><mn>10,2</mn><mo>=</mo><mn>0,4</mn></math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Escribir las cinco desviaciones ordenadas</strong></p>
             <p>Las desviaciones ya ordenadas de menor a mayor son:</p>
             <p>
-              <m:math>
-                <m:mn>−0,3</m:mn>
-                <m:mo>;</m:mo>
-                <m:mn>−0,2</m:mn>
-                <m:mo>;</m:mo>
-                <m:mn>−0,1</m:mn>
-                <m:mo>;</m:mo>
-                <m:mn>0,2</m:mn>
-                <m:mo>;</m:mo>
-                <m:mn>0,4</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>−0,3</mn>
+                <mo>;</mo>
+                <mn>−0,2</mn>
+                <mo>;</mo>
+                <mn>−0,1</mn>
+                <mo>;</mo>
+                <mn>0,2</mn>
+                <mo>;</mo>
+                <mn>0,4</mn>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Identificar la mediana</strong></p>
             <p>Como hay 5 datos, la mediana es el valor central, es decir, el tercer valor de la lista ordenada.</p>
             <p>El tercer valor es:
-              <m:math><m:mn>−0,1</m:mn></m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>−0,1</mn></math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La mediana de las cinco desviaciones es <m:math><m:mn>−0,1</m:mn></m:math>. Por lo tanto, la alternativa correcta es la <strong>B</strong>.</p>
+            <p>La mediana de las cinco desviaciones es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>−0,1</mn></math>. Por lo tanto, la alternativa correcta es la <strong>B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

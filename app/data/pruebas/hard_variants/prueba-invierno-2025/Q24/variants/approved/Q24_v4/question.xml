@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q24_v4" title="Q24_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q24_v4" title="Q24_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -9,19 +9,19 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       Cuatro estudiantes quieren factorizar la expresión 
-      <m:math>
-        <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-        <m:mo>+</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-        <m:mo>-</m:mo><m:mn>15</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup><mi>x</mi><mn>2</mn></msup>
+        <mo>+</mo><mn>2</mn><mi>x</mi>
+        <mo>-</mo><mn>15</mn>
+      </math>
       como 
-      <m:math>
-        <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>m</m:mi><m:mo>)</m:mo>
-        <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>)</m:mo>
-      </m:math>.
-      Cada uno propone un par distinto <m:math><m:mo>(</m:mo><m:mi>m</m:mi><m:mo>,</m:mo><m:mi>n</m:mi><m:mo>)</m:mo></m:math> y da una breve explicación.
-      Para que la factorización sea correcta, el par <m:math><m:mi>m</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:math> y que 
-      <m:math><m:mi>m</m:mi><m:mo>⋅</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>15</m:mn></m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mo>(</mo><mi>x</mi><mo>+</mo><mi>m</mi><mo>)</mo>
+        <mo>(</mo><mi>x</mi><mo>+</mo><mi>n</mi><mo>)</mo>
+      </math>.
+      Cada uno propone un par distinto <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>m</mi><mo>,</mo><mi>n</mi><mo>)</mo></math> y da una breve explicación.
+      Para que la factorización sea correcta, el par <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>+</mo><mi>n</mi><mo>=</mo><mn>2</mn></math> y que 
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>⋅</mo><mi>n</mi><mo>=</mo><mo>-</mo><mn>15</mn></math>.
       
       ¿Cuál de las siguientes propuestas corresponde a una factorización completamente correcta de la expresión dada?
     </p>
@@ -29,54 +29,54 @@
       
       <qti-simple-choice identifier="ChoiceA">
         Camila: "Propongo el par 
-        <m:math>
-          <m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>5</mn><mo>)</mo>
+        </math>
         porque 
-        <m:math>
-          <m:mn>3</m:mn><m:mo>⋅</m:mo><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>15</m:mn>
-        </m:math>." 
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Este par cumple el producto, porque <m:math><m:mn>3</m:mn><m:mo>⋅</m:mo><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>15</m:mn></m:math>, pero no cumple simultáneamente la suma exigida: <m:math><m:mn>3</m:mn><m:mo>+</m:mo><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>2</m:mn></m:math> y <m:math><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>≠</m:mo><m:mn>2</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>3</mn><mo>⋅</mo><mo>-</mo><mn>5</mn><mo>=</mo><mo>-</mo><mn>15</mn>
+        </math>." 
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Este par cumple el producto, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn><mo>⋅</mo><mo>-</mo><mn>5</mn><mo>=</mo><mo>-</mo><mn>15</mn></math>, pero no cumple simultáneamente la suma exigida: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn><mo>+</mo><mo>-</mo><mn>5</mn><mo>=</mo><mo>-</mo><mn>2</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>-</mo><mn>2</mn><mo>≠</mo><mn>2</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         Diego: "Propongo el par 
-        <m:math>
-          <m:mo>(</m:mo><m:mn>5</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mn>5</mn><mo>,</mo><mo>-</mo><mn>3</mn><mo>)</mo>
+        </math>
         porque, además de que 
-        <m:math>
-          <m:mn>5</m:mn><m:mo>+</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>2</m:mn>
-        </m:math>, también se cumple que 
-        <m:math>
-          <m:mn>5</m:mn><m:mo>⋅</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>15</m:mn>
-        </m:math>." 
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El par <m:math><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math> satisface las dos condiciones: <m:math><m:mn>5</m:mn><m:mo>+</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:math> y <m:math><m:mn>5</m:mn><m:mo>⋅</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>15</m:mn></m:math>. Por eso, <m:math><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>5</mn><mo>+</mo><mo>-</mo><mn>3</mn><mo>=</mo><mn>2</mn>
+        </math>, también se cumple que 
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>5</mn><mo>⋅</mo><mo>-</mo><mn>3</mn><mo>=</mo><mo>-</mo><mn>15</mn>
+        </math>." 
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El par <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>5</mn><mo>,</mo><mo>-</mo><mn>3</mn><mo>)</mo></math> satisface las dos condiciones: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>+</mo><mo>-</mo><mn>3</mn><mo>=</mo><mn>2</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>⋅</mo><mo>-</mo><mn>3</mn><mo>=</mo><mo>-</mo><mn>15</mn></math>. Por eso, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>15</mn><mo>=</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         Antonio: "Propongo el par 
-        <m:math>
-          <m:mo>(</m:mo><m:mn>5</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mn>5</mn><mo>,</mo><mn>3</mn><mo>)</mo>
+        </math>
         porque 
-        <m:math>
-          <m:mn>5</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>8</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>5</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>8</mn>
+        </math>
         y así el número de la suma es mayor." 
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Este par no satisface ninguna de las dos condiciones pedidas: <m:math><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:math> y <m:math><m:mn>8</m:mn><m:mo>≠</m:mo><m:mn>2</m:mn></m:math>; además, <m:math><m:mn>5</m:mn><m:mo>⋅</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>15</m:mn></m:math> y <m:math><m:mn>15</m:mn><m:mo>≠</m:mo><m:mo>-</m:mo><m:mn>15</m:mn></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Este par no satisface ninguna de las dos condiciones pedidas: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>8</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mo>≠</mo><mn>2</mn></math>; además, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>15</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15</mn><mo>≠</mo><mo>-</mo><mn>15</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         Beatriz: "Propongo el par 
-        <m:math>
-          <m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>)</mo>
+        </math>
         porque 
-        <m:math>
-          <m:mn>1</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>2</m:mn>
-        </m:math>, que es el coeficiente de 
-        <m:math><m:mi>x</m:mi></m:math>." 
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Este par cumple la suma, porque <m:math><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:math>, pero no cumple el producto exigido: <m:math><m:mn>1</m:mn><m:mo>⋅</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:math> y <m:math><m:mn>1</m:mn><m:mo>≠</m:mo><m:mo>-</m:mo><m:mn>15</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>2</mn>
+        </math>, que es el coeficiente de 
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>." 
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Este par cumple la suma, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>2</mn></math>, pero no cumple el producto exigido: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>⋅</mo><mn>1</mn><mo>=</mo><mn>1</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>≠</mo><mo>-</mo><mn>15</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -84,33 +84,33 @@
         <p><strong>Resolución paso a paso de la factorización</strong></p>
         <ol>
           <li>
-            <p><strong>Paso 1: Identificar las condiciones que deben cumplir <m:math><m:mo>(</m:mo><m:mi>m</m:mi><m:mo>,</m:mo><m:mi>n</m:mi><m:mo>)</m:mo></m:math></strong></p>
-            <p>Si una expresión de la forma <m:math><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mi>b</m:mi><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>c</m:mi></m:math> se escribe como <m:math><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>m</m:mi><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>)</m:mo></m:math>, entonces deben cumplirse simultáneamente dos condiciones: la suma <m:math><m:mi>m</m:mi><m:mo>+</m:mo><m:mi>n</m:mi></m:math> debe ser el coeficiente de <m:math><m:mi>x</m:mi></m:math> y el producto <m:math><m:mi>m</m:mi><m:mo>⋅</m:mo><m:mi>n</m:mi></m:math> debe ser el término independiente.</p>
-            <p>En este problema, por lo tanto, se necesita que <m:math><m:mi>m</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:math> y que <m:math><m:mi>m</m:mi><m:mo>⋅</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>15</m:mn></m:math>.</p>
+            <p><strong>Paso 1: Identificar las condiciones que deben cumplir <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>m</mi><mo>,</mo><mi>n</mi><mo>)</mo></math></strong></p>
+            <p>Si una expresión de la forma <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></math> se escribe como <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>x</mi><mo>+</mo><mi>m</mi><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mi>n</mi><mo>)</mo></math>, entonces deben cumplirse simultáneamente dos condiciones: la suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>+</mo><mi>n</mi></math> debe ser el coeficiente de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> y el producto <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>⋅</mo><mi>n</mi></math> debe ser el término independiente.</p>
+            <p>En este problema, por lo tanto, se necesita que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>+</mo><mi>n</mi><mo>=</mo><mn>2</mn></math> y que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>⋅</mo><mi>n</mi><mo>=</mo><mo>-</mo><mn>15</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Revisar cada propuesta</strong></p>
-            <p><em>Camila:</em> propone <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:math>.</p>
-            <p>Suma: <m:math><m:mn>3</m:mn><m:mo>+</m:mo><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>2</m:mn></m:math>.</p>
-            <p>Producto: <m:math><m:mn>3</m:mn><m:mo>⋅</m:mo><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>15</m:mn></m:math>.</p>
-            <p>Falla porque <m:math><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>≠</m:mo><m:mn>2</m:mn></m:math>.</p>
-            <p><em>Diego:</em> propone <m:math><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>.</p>
-            <p>Suma: <m:math><m:mn>5</m:mn><m:mo>+</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:math>.</p>
-            <p>Producto: <m:math><m:mn>5</m:mn><m:mo>⋅</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>15</m:mn></m:math>.</p>
+            <p><em>Camila:</em> propone <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>5</mn><mo>)</mo></math>.</p>
+            <p>Suma: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn><mo>+</mo><mo>-</mo><mn>5</mn><mo>=</mo><mo>-</mo><mn>2</mn></math>.</p>
+            <p>Producto: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn><mo>⋅</mo><mo>-</mo><mn>5</mn><mo>=</mo><mo>-</mo><mn>15</mn></math>.</p>
+            <p>Falla porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>-</mo><mn>2</mn><mo>≠</mo><mn>2</mn></math>.</p>
+            <p><em>Diego:</em> propone <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>5</mn><mo>,</mo><mo>-</mo><mn>3</mn><mo>)</mo></math>.</p>
+            <p>Suma: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>+</mo><mo>-</mo><mn>3</mn><mo>=</mo><mn>2</mn></math>.</p>
+            <p>Producto: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>⋅</mo><mo>-</mo><mn>3</mn><mo>=</mo><mo>-</mo><mn>15</mn></math>.</p>
             <p>Cumple ambas condiciones.</p>
-            <p><em>Antonio:</em> propone <m:math><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>.</p>
-            <p>Suma: <m:math><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:math>.</p>
-            <p>Producto: <m:math><m:mn>5</m:mn><m:mo>⋅</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>15</m:mn></m:math>.</p>
-            <p>Falla porque <m:math><m:mn>8</m:mn><m:mo>≠</m:mo><m:mn>2</m:mn></m:math> y <m:math><m:mn>15</m:mn><m:mo>≠</m:mo><m:mo>-</m:mo><m:mn>15</m:mn></m:math>.</p>
-            <p><em>Beatriz:</em> propone <m:math><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:math>.</p>
-            <p>Suma: <m:math><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:math>.</p>
-            <p>Producto: <m:math><m:mn>1</m:mn><m:mo>⋅</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:math>.</p>
-            <p>Falla porque <m:math><m:mn>1</m:mn><m:mo>≠</m:mo><m:mo>-</m:mo><m:mn>15</m:mn></m:math>.</p>
+            <p><em>Antonio:</em> propone <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>5</mn><mo>,</mo><mn>3</mn><mo>)</mo></math>.</p>
+            <p>Suma: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>8</mn></math>.</p>
+            <p>Producto: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>15</mn></math>.</p>
+            <p>Falla porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mo>≠</mo><mn>2</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15</mn><mo>≠</mo><mo>-</mo><mn>15</mn></math>.</p>
+            <p><em>Beatriz:</em> propone <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>)</mo></math>.</p>
+            <p>Suma: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>2</mn></math>.</p>
+            <p>Producto: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>⋅</mo><mn>1</mn><mo>=</mo><mn>1</mn></math>.</p>
+            <p>Falla porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>≠</mo><mo>-</mo><mn>15</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Escribir la factorización correcta</strong></p>
-            <p>El único par que satisface simultáneamente <m:math><m:mi>m</m:mi><m:mo>+</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:math> y <m:math><m:mi>m</m:mi><m:mo>⋅</m:mo><m:mi>n</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>15</m:mn></m:math> es <m:math><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>.</p>
-            <p>Entonces, la expresión se factoriza como <m:math><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>15</m:mn><m:mo>=</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>.</p>
+            <p>El único par que satisface simultáneamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>+</mo><mi>n</mi><mo>=</mo><mn>2</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi><mo>⋅</mo><mi>n</mi><mo>=</mo><mo>-</mo><mn>15</mn></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>5</mn><mo>,</mo><mo>-</mo><mn>3</mn><mo>)</mo></math>.</p>
+            <p>Entonces, la expresión se factoriza como <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>15</mn><mo>=</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

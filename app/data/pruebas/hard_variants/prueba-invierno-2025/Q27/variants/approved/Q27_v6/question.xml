@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v6" title="Q27_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v6" title="Q27_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -20,305 +20,305 @@
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>
-        Si el volumen de agua que ha salido después de <m:math><m:mi>x</m:mi></m:math> horas se denota por V(x), según el gráfico, ¿cuál de las siguientes expresiones podría representar aproximadamente V(x) en litros en función de x?
+        Si el volumen de agua que ha salido después de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> horas se denota por V(x), según el gráfico, ¿cuál de las siguientes expresiones podría representar aproximadamente V(x) en litros en función de x?
       </qti-prompt>
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mfrac>
-              <m:mrow><m:mn>6,8</m:mn></m:mrow>
-              <m:mrow><m:mn>3</m:mn></m:mrow>
-            </m:mfrac>
-            <m:mo>⁢</m:mo>
-            <m:mi>x</m:mi>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mfrac>
+              <mrow><mn>6,8</mn></mrow>
+              <mrow><mn>3</mn></mrow>
+            </mfrac>
+            <mo>⁢</mo>
+            <mi>x</mi>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">
           ¡Correcto! Como la relación es directamente proporcional, la función debe tener la forma
-          <m:math>
-            <m:mrow>
-              <m:mi>V</m:mi>
-              <m:mo>(</m:mo>
-              <m:mi>x</m:mi>
-              <m:mo>)</m:mo>
-              <m:mo>=</m:mo>
-              <m:mi>k</m:mi>
-              <m:mi>x</m:mi>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>V</mi>
+              <mo>(</mo>
+              <mi>x</mi>
+              <mo>)</mo>
+              <mo>=</mo>
+              <mi>k</mi>
+              <mi>x</mi>
+            </mrow>
+          </math>
           y pasar por el origen. Del punto del gráfico se obtiene
-          <m:math>
-            <m:mrow>
-              <m:mi>k</m:mi>
-              <m:mo>=</m:mo>
-              <m:mfrac>
-                <m:mrow><m:mn>6,8</m:mn></m:mrow>
-                <m:mrow><m:mn>3</m:mn></m:mrow>
-              </m:mfrac>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>k</mi>
+              <mo>=</mo>
+              <mfrac>
+                <mrow><mn>6,8</mn></mrow>
+                <mrow><mn>3</mn></mrow>
+              </mfrac>
+            </mrow>
+          </math>
           , aproximadamente
-          <m:math>
-            <m:mrow>
-              <m:mi>k</m:mi>
-              <m:mo>≈</m:mo>
-              <m:mn>2,27</m:mn>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>k</mi>
+              <mo>≈</mo>
+              <mn>2,27</mn>
+            </mrow>
+          </math>
           . Entonces
-          <m:math>
-            <m:mrow>
-              <m:mi>V</m:mi>
-              <m:mo>(</m:mo>
-              <m:mi>x</m:mi>
-              <m:mo>)</m:mo>
-              <m:mo>=</m:mo>
-              <m:mfrac>
-                <m:mrow><m:mn>6,8</m:mn></m:mrow>
-                <m:mrow><m:mn>3</m:mn></m:mrow>
-              </m:mfrac>
-              <m:mi>x</m:mi>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>V</mi>
+              <mo>(</mo>
+              <mi>x</mi>
+              <mo>)</mo>
+              <mo>=</mo>
+              <mfrac>
+                <mrow><mn>6,8</mn></mrow>
+                <mrow><mn>3</mn></mrow>
+              </mfrac>
+              <mi>x</mi>
+            </mrow>
+          </math>
           , y al verificar en
-          <m:math>
-            <m:mrow>
-              <m:mi>x</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>3</m:mn>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>x</mi>
+              <mo>=</mo>
+              <mn>3</mn>
+            </mrow>
+          </math>
           se obtiene
-          <m:math>
-            <m:mrow>
-              <m:mi>V</m:mi>
-              <m:mo>(</m:mo>
-              <m:mn>3</m:mn>
-              <m:mo>)</m:mo>
-              <m:mo>=</m:mo>
-              <m:mn>6,8</m:mn>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>V</mi>
+              <mo>(</mo>
+              <mn>3</mn>
+              <mo>)</mo>
+              <mo>=</mo>
+              <mn>6,8</mn>
+            </mrow>
+          </math>
           .
         </qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mfrac>
-              <m:mrow><m:mn>3</m:mn></m:mrow>
-              <m:mrow><m:mn>6,8</m:mn></m:mrow>
-            </m:mfrac>
-            <m:mo>⁢</m:mo>
-            <m:mi>x</m:mi>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mfrac>
+              <mrow><mn>3</mn></mrow>
+              <mrow><mn>6,8</mn></mrow>
+            </mfrac>
+            <mo>⁢</mo>
+            <mi>x</mi>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">
           Incorrecto. Si
-          <m:math>
-            <m:mrow>
-              <m:mi>V</m:mi>
-              <m:mo>(</m:mo>
-              <m:mi>x</m:mi>
-              <m:mo>)</m:mo>
-              <m:mo>=</m:mo>
-              <m:mfrac>
-                <m:mrow><m:mn>3</m:mn></m:mrow>
-                <m:mrow><m:mn>6,8</m:mn></m:mrow>
-              </m:mfrac>
-              <m:mi>x</m:mi>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>V</mi>
+              <mo>(</mo>
+              <mi>x</mi>
+              <mo>)</mo>
+              <mo>=</mo>
+              <mfrac>
+                <mrow><mn>3</mn></mrow>
+                <mrow><mn>6,8</mn></mrow>
+              </mfrac>
+              <mi>x</mi>
+            </mrow>
+          </math>
           , al reemplazar
-          <m:math>
-            <m:mrow>
-              <m:mi>x</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>3</m:mn>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>x</mi>
+              <mo>=</mo>
+              <mn>3</mn>
+            </mrow>
+          </math>
           resulta
-          <m:math>
-            <m:mrow>
-              <m:mi>V</m:mi>
-              <m:mo>(</m:mo>
-              <m:mn>3</m:mn>
-              <m:mo>)</m:mo>
-              <m:mo>=</m:mo>
-              <m:mfrac>
-                <m:mrow><m:mn>3</m:mn></m:mrow>
-                <m:mrow><m:mn>6,8</m:mn></m:mrow>
-              </m:mfrac>
-              <m:mo>·</m:mo>
-              <m:mn>3</m:mn>
-              <m:mo>=</m:mo>
-              <m:mfrac>
-                <m:mrow><m:mn>9</m:mn></m:mrow>
-                <m:mrow><m:mn>6,8</m:mn></m:mrow>
-              </m:mfrac>
-              <m:mo>≈</m:mo>
-              <m:mn>1,32</m:mn>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>V</mi>
+              <mo>(</mo>
+              <mn>3</mn>
+              <mo>)</mo>
+              <mo>=</mo>
+              <mfrac>
+                <mrow><mn>3</mn></mrow>
+                <mrow><mn>6,8</mn></mrow>
+              </mfrac>
+              <mo>·</mo>
+              <mn>3</mn>
+              <mo>=</mo>
+              <mfrac>
+                <mrow><mn>9</mn></mrow>
+                <mrow><mn>6,8</mn></mrow>
+              </mfrac>
+              <mo>≈</mo>
+              <mn>1,32</mn>
+            </mrow>
+          </math>
           , y no
-          <m:math>
-            <m:mrow>
-              <m:mn>6,8</m:mn>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mn>6,8</mn>
+            </mrow>
+          </math>
           . Por lo tanto, esa expresión no representa el punto
-          <m:math>
-            <m:mrow>
-              <m:mo>(</m:mo>
-              <m:mn>3</m:mn>
-              <m:mo>;</m:mo>
-              <m:mn>6,8</m:mn>
-              <m:mo>)</m:mo>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mo>(</mo>
+              <mn>3</mn>
+              <mo>;</mo>
+              <mn>6,8</mn>
+              <mo>)</mo>
+            </mrow>
+          </math>
           del gráfico.
         </qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>3,8</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>x</mi>
+            <mo>+</mo>
+            <mn>3,8</mn>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">
           Incorrecto. Una relación directamente proporcional debe pasar por el origen, es decir, debe cumplir
-          <m:math>
-            <m:mrow>
-              <m:mi>V</m:mi>
-              <m:mo>(</m:mo>
-              <m:mn>0</m:mn>
-              <m:mo>)</m:mo>
-              <m:mo>=</m:mo>
-              <m:mn>0</m:mn>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>V</mi>
+              <mo>(</mo>
+              <mn>0</mn>
+              <mo>)</mo>
+              <mo>=</mo>
+              <mn>0</mn>
+            </mrow>
+          </math>
           . En esta opción,
-          <m:math>
-            <m:mrow>
-              <m:mi>V</m:mi>
-              <m:mo>(</m:mo>
-              <m:mn>0</m:mn>
-              <m:mo>)</m:mo>
-              <m:mo>=</m:mo>
-              <m:mn>0</m:mn>
-              <m:mo>+</m:mo>
-              <m:mn>3,8</m:mn>
-              <m:mo>=</m:mo>
-              <m:mn>3,8</m:mn>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>V</mi>
+              <mo>(</mo>
+              <mn>0</mn>
+              <mo>)</mo>
+              <mo>=</mo>
+              <mn>0</mn>
+              <mo>+</mo>
+              <mn>3,8</mn>
+              <mo>=</mo>
+              <mn>3,8</mn>
+            </mrow>
+          </math>
           , que no coincide con el origen. Además, al usar
-          <m:math>
-            <m:mrow>
-              <m:mi>x</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>3</m:mn>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>x</mi>
+              <mo>=</mo>
+              <mn>3</mn>
+            </mrow>
+          </math>
           se obtiene
-          <m:math>
-            <m:mrow>
-              <m:mi>V</m:mi>
-              <m:mo>(</m:mo>
-              <m:mn>3</m:mn>
-              <m:mo>)</m:mo>
-              <m:mo>=</m:mo>
-              <m:mn>3</m:mn>
-              <m:mo>+</m:mo>
-              <m:mn>3,8</m:mn>
-              <m:mo>=</m:mo>
-              <m:mn>6,8</m:mn>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>V</mi>
+              <mo>(</mo>
+              <mn>3</mn>
+              <mo>)</mo>
+              <mo>=</mo>
+              <mn>3</mn>
+              <mo>+</mo>
+              <mn>3,8</mn>
+              <mo>=</mo>
+              <mn>6,8</mn>
+            </mrow>
+          </math>
           , pero eso no basta porque la recta del gráfico también pasa por
-          <m:math>
-            <m:mrow>
-              <m:mo>(</m:mo>
-              <m:mn>0</m:mn>
-              <m:mo>;</m:mo>
-              <m:mn>0</m:mn>
-              <m:mo>)</m:mo>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mo>(</mo>
+              <mn>0</mn>
+              <mo>;</mo>
+              <mn>0</mn>
+              <mo>)</mo>
+            </mrow>
+          </math>
           .
         </qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mi>x</m:mi>
-            <m:mo>-</m:mo>
-            <m:mn>3,8</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>x</mi>
+            <mo>-</mo>
+            <mn>3,8</mn>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">
           Incorrecto. Una relación directamente proporcional debe cumplir
-          <m:math>
-            <m:mrow>
-              <m:mi>V</m:mi>
-              <m:mo>(</m:mo>
-              <m:mn>0</m:mn>
-              <m:mo>)</m:mo>
-              <m:mo>=</m:mo>
-              <m:mn>0</m:mn>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>V</mi>
+              <mo>(</mo>
+              <mn>0</mn>
+              <mo>)</mo>
+              <mo>=</mo>
+              <mn>0</mn>
+            </mrow>
+          </math>
           porque la recta pasa por el origen. En esta opción,
-          <m:math>
-            <m:mrow>
-              <m:mi>V</m:mi>
-              <m:mo>(</m:mo>
-              <m:mn>0</m:mn>
-              <m:mo>)</m:mo>
-              <m:mo>=</m:mo>
-              <m:mn>0</m:mn>
-              <m:mo>−</m:mo>
-              <m:mn>3,8</m:mn>
-              <m:mo>=</m:mo>
-              <m:mo>−</m:mo>
-              <m:mn>3,8</m:mn>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>V</mi>
+              <mo>(</mo>
+              <mn>0</mn>
+              <mo>)</mo>
+              <mo>=</mo>
+              <mn>0</mn>
+              <mo>−</mo>
+              <mn>3,8</mn>
+              <mo>=</mo>
+              <mo>−</mo>
+              <mn>3,8</mn>
+            </mrow>
+          </math>
           , que no corresponde al gráfico. Además, al reemplazar
-          <m:math>
-            <m:mrow>
-              <m:mi>x</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>3</m:mn>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>x</mi>
+              <mo>=</mo>
+              <mn>3</mn>
+            </mrow>
+          </math>
           se obtiene
-          <m:math>
-            <m:mrow>
-              <m:mi>V</m:mi>
-              <m:mo>(</m:mo>
-              <m:mn>3</m:mn>
-              <m:mo>)</m:mo>
-              <m:mo>=</m:mo>
-              <m:mn>3</m:mn>
-              <m:mo>−</m:mo>
-              <m:mn>3,8</m:mn>
-              <m:mo>=</m:mo>
-              <m:mo>−</m:mo>
-              <m:mn>0,8</m:mn>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mi>V</mi>
+              <mo>(</mo>
+              <mn>3</mn>
+              <mo>)</mo>
+              <mo>=</mo>
+              <mn>3</mn>
+              <mo>−</mo>
+              <mn>3,8</mn>
+              <mo>=</mo>
+              <mo>−</mo>
+              <mn>0,8</mn>
+            </mrow>
+          </math>
           , y no
-          <m:math>
-            <m:mrow>
-              <m:mn>6,8</m:mn>
-            </m:mrow>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mrow>
+              <mn>6,8</mn>
+            </mrow>
+          </math>
           .
         </qti-feedback-inline>
       </qti-simple-choice>
@@ -336,19 +336,19 @@
             <p><strong>Paso 1: Identificar el tipo de relación</strong></p>
             <p>El enunciado dice que el volumen es directamente proporcional al tiempo. Eso significa que la función debe tener la forma:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mi>x</m:mi>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mi>k</m:mi>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi>
+                  <mrow>
+                    <mo>(</mo>
+                    <mi>x</mi>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <mi>k</mi>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p>Además, una proporcionalidad directa se representa con una recta que pasa por el origen.</p>
           </li>
@@ -356,152 +356,152 @@
             <p><strong>Paso 2: Usar el punto dado en el gráfico</strong></p>
             <p>La recta pasa por el punto:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>;</m:mo>
-                  <m:mn>6,8</m:mn>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo>
+                  <mn>3</mn>
+                  <mo>;</mo>
+                  <mn>6,8</mn>
+                  <mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, cuando:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                </mrow>
+              </math>
             </p>
             <p>se cumple:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mn>6,8</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <mn>6,8</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular la constante de proporcionalidad</strong></p>
             <p>Como:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mi>x</m:mi>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mi>k</m:mi>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi>
+                  <mrow>
+                    <mo>(</mo>
+                    <mi>x</mi>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <mi>k</mi>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p>al reemplazar el punto se obtiene:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>6,8</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mi>k</m:mi>
-                  <m:mo>·</m:mo>
-                  <m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>6,8</mn>
+                  <mo>=</mo>
+                  <mi>k</mi>
+                  <mo>·</mo>
+                  <mn>3</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>k</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>6,8</m:mn>
-                    </m:mrow>
-                    <m:mrow>
-                      <m:mn>3</m:mn>
-                    </m:mrow>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>k</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mn>6,8</mn>
+                    </mrow>
+                    <mrow>
+                      <mn>3</mn>
+                    </mrow>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Escribir la función</strong></p>
             <p>Entonces la expresión queda:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mi>x</m:mi>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>6,8</m:mn>
-                    </m:mrow>
-                    <m:mrow>
-                      <m:mn>3</m:mn>
-                    </m:mrow>
-                  </m:mfrac>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi>
+                  <mrow>
+                    <mo>(</mo>
+                    <mi>x</mi>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mn>6,8</mn>
+                    </mrow>
+                    <mrow>
+                      <mn>3</mn>
+                    </mrow>
+                  </mfrac>
+                  <mi>x</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 5: Verificar la alternativa correcta</strong></p>
             <p>Probamos con:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>V</m:mi>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>6,8</m:mn>
-                    </m:mrow>
-                    <m:mrow>
-                      <m:mn>3</m:mn>
-                    </m:mrow>
-                  </m:mfrac>
-                  <m:mo>·</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>6,8</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>V</mi>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mn>6,8</mn>
+                    </mrow>
+                    <mrow>
+                      <mn>3</mn>
+                    </mrow>
+                  </mfrac>
+                  <mo>·</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mn>6,8</mn>
+                </mrow>
+              </math>
             </p>
             <p>Coincide exactamente con el gráfico.</p>
           </li>

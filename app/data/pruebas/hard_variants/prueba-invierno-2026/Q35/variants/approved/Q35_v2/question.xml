@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v2" title="Q35_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v2" title="Q35_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -12,102 +12,102 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mi>A</m:mi>
-            <m:mo>+</m:mo>
-            <m:mfrac>
-              <m:mn>30</m:mn>
-              <m:mn>100</m:mn>
-            </m:mfrac>
-            <m:mi>E</m:mi>
-            <m:mo>=</m:mo>
-            <m:mn>26000</m:mn>
-            <m:mtext> y </m:mtext>
-            <m:mfrac>
-              <m:mn>70</m:mn>
-              <m:mn>100</m:mn>
-            </m:mfrac>
-            <m:mi>E</m:mi>
-            <m:mo>=</m:mo>
-            <m:mi>E</m:mi>
-            <m:mo>−</m:mo>
-            <m:mfrac>
-              <m:mn>30</m:mn>
-              <m:mn>100</m:mn>
-            </m:mfrac>
-            <m:mi>E</m:mi>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>A</mi>
+            <mo>+</mo>
+            <mfrac>
+              <mn>30</mn>
+              <mn>100</mn>
+            </mfrac>
+            <mi>E</mi>
+            <mo>=</mo>
+            <mn>26000</mn>
+            <mtext> y </mtext>
+            <mfrac>
+              <mn>70</mn>
+              <mn>100</mn>
+            </mfrac>
+            <mi>E</mi>
+            <mo>=</mo>
+            <mi>E</mi>
+            <mo>−</mo>
+            <mfrac>
+              <mn>30</mn>
+              <mn>100</mn>
+            </mfrac>
+            <mi>E</mi>
+          </mrow>
+        </math>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mi>A</m:mi>
-            <m:mo>+</m:mo>
-            <m:mfrac>
-              <m:mn>70</m:mn>
-              <m:mn>100</m:mn>
-            </m:mfrac>
-            <m:mi>E</m:mi>
-            <m:mo>=</m:mo>
-            <m:mn>26000</m:mn>
-            <m:mtext> y </m:mtext>
-            <m:mfrac>
-              <m:mn>30</m:mn>
-              <m:mn>100</m:mn>
-            </m:mfrac>
-            <m:mi>E</m:mi>
-            <m:mo>=</m:mo>
-            <m:mi>E</m:mi>
-            <m:mo>−</m:mo>
-            <m:mfrac>
-              <m:mn>70</m:mn>
-              <m:mn>100</m:mn>
-            </m:mfrac>
-            <m:mi>E</m:mi>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>A</mi>
+            <mo>+</mo>
+            <mfrac>
+              <mn>70</mn>
+              <mn>100</mn>
+            </mfrac>
+            <mi>E</mi>
+            <mo>=</mo>
+            <mn>26000</mn>
+            <mtext> y </mtext>
+            <mfrac>
+              <mn>30</mn>
+              <mn>100</mn>
+            </mfrac>
+            <mi>E</mi>
+            <mo>=</mo>
+            <mi>E</mi>
+            <mo>−</mo>
+            <mfrac>
+              <mn>70</mn>
+              <mn>100</mn>
+            </mfrac>
+            <mi>E</mi>
+          </mrow>
+        </math>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mi>A</m:mi>
-            <m:mo>+</m:mo>
-            <m:mi>E</m:mi>
-            <m:mo>=</m:mo>
-            <m:mn>26000</m:mn>
-            <m:mtext> y </m:mtext>
-            <m:mi>E</m:mi>
-            <m:mo>=</m:mo>
-            <m:mfrac>
-              <m:mn>70</m:mn>
-              <m:mn>100</m:mn>
-            </m:mfrac>
-            <m:mi>E</m:mi>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>A</mi>
+            <mo>+</mo>
+            <mi>E</mi>
+            <mo>=</mo>
+            <mn>26000</mn>
+            <mtext> y </mtext>
+            <mi>E</mi>
+            <mo>=</mo>
+            <mfrac>
+              <mn>70</mn>
+              <mn>100</mn>
+            </mfrac>
+            <mi>E</mi>
+          </mrow>
+        </math>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mi>A</m:mi>
-            <m:mo>+</m:mo>
-            <m:mi>E</m:mi>
-            <m:mo>=</m:mo>
-            <m:mn>26000</m:mn>
-            <m:mtext> y </m:mtext>
-            <m:mi>E</m:mi>
-            <m:mo>=</m:mo>
-            <m:mfrac>
-              <m:mn>70</m:mn>
-              <m:mn>100</m:mn>
-            </m:mfrac>
-            <m:mn>26000</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>A</mi>
+            <mo>+</mo>
+            <mi>E</mi>
+            <mo>=</mo>
+            <mn>26000</mn>
+            <mtext> y </mtext>
+            <mi>E</mi>
+            <mo>=</mo>
+            <mfrac>
+              <mn>70</mn>
+              <mn>100</mn>
+            </mfrac>
+            <mn>26000</mn>
+          </mrow>
+        </math>
       </qti-simple-choice>
     </qti-choice-interaction>
   </qti-item-body>

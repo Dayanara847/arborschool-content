@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q28_v4" title="Q28_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q28_v4" title="Q28_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,7 +8,7 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>Para controlar la cantidad de agua que se entrega a un invernadero, se instala un sistema de riego automático que puede funcionar en modo lento o en modo rápido. En modo lento suministra 500 L/h y en modo rápido 2000 L/h.</p>
-    <p>La rapidez <m:math><m:mi>r</m:mi></m:math>, medida en litros por hora (L/h), se modela con la expresión <m:math><m:mi>r</m:mi><m:mo>=</m:mo><m:mfrac><m:mi>V</m:mi><m:mi>t</m:mi></m:mfrac></m:math>, donde <m:math><m:mi>V</m:mi></m:math> es el volumen total de agua, en litros, y <m:math><m:mi>t</m:mi></m:math> es la cantidad de horas en que se suministra ese volumen.</p>
+    <p>La rapidez <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi></math>, medida en litros por hora (L/h), se modela con la expresión <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi><mo>=</mo><mfrac><mi>V</mi><mi>t</mi></mfrac></math>, donde <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi></math> es el volumen total de agua, en litros, y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi></math> es la cantidad de horas en que se suministra ese volumen.</p>
     <p>Si, para cierto cultivo, el sistema se programa en modo rápido para entregar 1500 L de agua, ¿cuánto tiempo durará ese riego? Responde en minutos.</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
@@ -26,27 +26,27 @@
           <li>
             <p><strong>Paso 1: Identificar los datos</strong></p>
             <p>El sistema está en modo rápido, por lo tanto la rapidez es:</p>
-            <p><m:math><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>2000</m:mn></m:math> L/h</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi><mo>=</mo><mn>2000</mn></math> L/h</p>
             <p>El volumen que se quiere entregar es:</p>
-            <p><m:math><m:mi>V</m:mi><m:mo>=</m:mo><m:mn>1500</m:mn></m:math> L</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>=</mo><mn>1500</mn></math> L</p>
           </li>
           <li>
             <p><strong>Paso 2: Usar la fórmula</strong></p>
             <p>La relación dada es:</p>
-            <p><m:math><m:mi>r</m:mi><m:mo>=</m:mo><m:mfrac><m:mi>V</m:mi><m:mi>t</m:mi></m:mfrac></m:math></p>
-            <p>Despejando <m:math><m:mi>t</m:mi></m:math>:</p>
-            <p><m:math><m:mi>t</m:mi><m:mo>=</m:mo><m:mfrac><m:mi>V</m:mi><m:mi>r</m:mi></m:mfrac></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi><mo>=</mo><mfrac><mi>V</mi><mi>t</mi></mfrac></math></p>
+            <p>Despejando <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi><mo>=</mo><mfrac><mi>V</mi><mi>r</mi></mfrac></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Reemplazar los valores</strong></p>
-            <p><m:math><m:mi>t</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>1500</m:mn><m:mn>2000</m:mn></m:mfrac></m:math></p>
-            <p><m:math><m:mi>t</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac></m:math> horas</p>
-            <p><m:math><m:mi>t</m:mi><m:mo>=</m:mo><m:mn>0,75</m:mn></m:math> horas</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi><mo>=</mo><mfrac><mn>1500</mn><mn>2000</mn></mfrac></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi><mo>=</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></math> horas</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi><mo>=</mo><mn>0,75</mn></math> horas</p>
           </li>
           <li>
             <p><strong>Paso 4: Convertir horas a minutos</strong></p>
             <p>Como 1 hora = 60 minutos, entonces:</p>
-            <p><m:math><m:mn>0,75</m:mn><m:mo>×</m:mo><m:mn>60</m:mn><m:mo>=</m:mo><m:mn>45</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,75</mn><mo>×</mo><mn>60</mn><mo>=</mo><mn>45</mn></math></p>
             <p>Por lo tanto, el riego dura 45 minutos.</p>
           </li>
           <li>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q24_v3" title="Q24_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q24_v3" title="Q24_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -9,53 +9,53 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       Un fabricante diseña un panel rectangular cuya área, en función de una medida variable
-      <m:math><m:mi>x</m:mi></m:math>, está dada por
-      <m:math>
-        <m:mi>A</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-        <m:mo>=</m:mo>
-        <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-        <m:mo>+</m:mo>
-        <m:mn>3</m:mn><m:mi>x</m:mi>
-        <m:mo>-</m:mo>
-        <m:mn>10</m:mn>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, está dada por
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+        <mo>=</mo>
+        <msup><mi>x</mi><mn>2</mn></msup>
+        <mo>+</mo>
+        <mn>3</mn><mi>x</mi>
+        <mo>-</mo>
+        <mn>10</mn>
+      </math>.
       El fabricante desea expresar esta área como el producto de la base y la altura del panel, ambas de la forma
-      <m:math><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>a</m:mi><m:mo>)</m:mo></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>x</mi><mo>+</mo><mi>a</mi><mo>)</mo></math>
       y
-      <m:math><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo></m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>x</mi><mo>+</mo><mi>b</mi><mo>)</mo></math>.
       ¿Cuál de las siguientes expresiones podría representar las dimensiones (base y altura) de este panel?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al desarrollar <m:math><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>7</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>10</m:mn></m:math>, que no coincide con <m:math><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>10</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+          <mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al desarrollar <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>10</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>10</mn></math>, que no coincide con <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>10</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al desarrollar <m:math><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>10</m:mn></m:math>, que coincide exactamente con el área dada.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+          <mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al desarrollar <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>5</mn><mi>x</mi><mo>-</mo><mn>10</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>10</mn></math>, que coincide exactamente con el área dada.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Al desarrollar <m:math><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>10</m:mn></m:math>, y el término lineal es <m:math><m:mo>-</m:mo><m:mn>3</m:mn><m:mi>x</m:mi></m:math>, no <m:math><m:mn>3</m:mn><m:mi>x</m:mi></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mi>x</mi><mo>-</mo><mn>5</mn><mo>)</mo>
+          <mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Al desarrollar <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>x</mi><mo>-</mo><mn>5</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>5</mn><mi>x</mi><mo>-</mo><mn>10</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>10</mn></math>, y el término lineal es <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>-</mo><mn>3</mn><mi>x</mi></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn><mi>x</mi></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al desarrollar <m:math><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:mn>7</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>10</m:mn></m:math>, que no coincide con <m:math><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>10</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mi>x</mi><mo>-</mo><mn>5</mn><mo>)</mo>
+          <mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al desarrollar <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>x</mi><mo>-</mo><mn>5</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>2</mn><mi>x</mi><mo>-</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>10</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>10</mn></math>, que no coincide con <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>10</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -66,68 +66,68 @@
             <p><strong>Paso 1: Escribir el polinomio del área</strong></p>
             <p>El área del panel es:</p>
             <p>
-              <m:math>
-                <m:mi>A</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                <m:mo>+</m:mo>
-                <m:mn>3</m:mn><m:mi>x</m:mi>
-                <m:mo>-</m:mo>
-                <m:mn>10</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+                <mo>=</mo>
+                <msup><mi>x</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mn>3</mn><mi>x</mi>
+                <mo>-</mo>
+                <mn>10</mn>
+              </math>
             </p>
             <p>Se busca escribirlo como producto de dos binomios.</p>
           </li>
           <li>
             <p><strong>Paso 2: Buscar dos números cuyo producto sea −10 y cuya suma sea 3</strong></p>
-            <p>Probamos pares de enteros que multiplicados den <m:math><m:mo>-</m:mo><m:mn>10</m:mn></m:math>:</p>
+            <p>Probamos pares de enteros que multiplicados den <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>-</mo><mn>10</mn></math>:</p>
             <p>
-              <m:math>
-                <m:mn>5</m:mn><m:mo>·</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>10</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>5</mn><mo>·</mo><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo><mo>=</mo><mo>-</mo><mn>10</mn>
+              </math>
               y
-              <m:math>
-                <m:mn>5</m:mn><m:mo>+</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>3</m:mn>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>5</mn><mo>+</mo><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>3</mn>
+              </math>.
             </p>
-            <p>Entonces los números que sirven son <m:math><m:mn>5</m:mn></m:math> y <m:math><m:mo>-</m:mo><m:mn>2</m:mn></m:math>.</p>
+            <p>Entonces los números que sirven son <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>-</mo><mn>2</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Formar la factorización</strong></p>
             <p>
-              <m:math>
-                <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                <m:mo>+</m:mo>
-                <m:mn>3</m:mn><m:mi>x</m:mi>
-                <m:mo>-</m:mo>
-                <m:mn>10</m:mn>
-                <m:mo>=</m:mo>
-                <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-                <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup><mi>x</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mn>3</mn><mi>x</mi>
+                <mo>-</mo>
+                <mn>10</mn>
+                <mo>=</mo>
+                <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+                <mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar desarrollando</strong></p>
             <p>
-              <m:math>
-                <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-                <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                <m:mo>-</m:mo>
-                <m:mn>2</m:mn><m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mn>5</m:mn><m:mi>x</m:mi>
-                <m:mo>-</m:mo>
-                <m:mn>10</m:mn>
-                <m:mo>=</m:mo>
-                <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                <m:mo>+</m:mo>
-                <m:mn>3</m:mn><m:mi>x</m:mi>
-                <m:mo>-</m:mo>
-                <m:mn>10</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+                <mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo>
+                <mo>=</mo>
+                <msup><mi>x</mi><mn>2</mn></msup>
+                <mo>-</mo>
+                <mn>2</mn><mi>x</mi>
+                <mo>+</mo>
+                <mn>5</mn><mi>x</mi>
+                <mo>-</mo>
+                <mn>10</mn>
+                <mo>=</mo>
+                <msup><mi>x</mi><mn>2</mn></msup>
+                <mo>+</mo>
+                <mn>3</mn><mi>x</mi>
+                <mo>-</mo>
+                <mn>10</mn>
+              </math>
             </p>
             <p>La expresión coincide exactamente con el área dada.</p>
           </li>
@@ -135,11 +135,11 @@
             <p><strong>Conclusión</strong></p>
             <p>Las dimensiones del panel pueden ser:</p>
             <p>
-              <m:math>
-                <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-                <m:mtext> y </m:mtext>
-                <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+                <mtext> y </mtext>
+                <mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo>
+              </math>
             </p>
             <p>Por lo tanto, la alternativa correcta es la <strong>B</strong>.</p>
           </li>

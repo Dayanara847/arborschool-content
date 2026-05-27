@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q43_v1" title="Q43 Variante 1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q43_v1" title="Q43 Variante 1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -7,21 +7,21 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       La posición <em>x</em>, en metros, de un carrito que parte del reposo sobre una pista recta está dada por el modelo:
-      <m:math>
-        <m:mi>x</m:mi>
-        <m:mo>(</m:mo><m:mi>t</m:mi><m:mo>)</m:mo>
-        <m:mo>=</m:mo>
-        <m:mi>b</m:mi>
-        <m:mo>⋅</m:mo>
-        <m:mfrac>
-          <m:msup><m:mi>t</m:mi><m:mn>2</m:mn></m:msup>
-          <m:mn>2</m:mn>
-        </m:mfrac>
-      </m:math>,
-      donde <em>t</em> es el tiempo transcurrido en segundos y <em>b</em> es la aceleración constante del carrito, en m/s<m:msup><m:mn>2</m:mn></m:msup>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>x</mi>
+        <mo>(</mo><mi>t</mi><mo>)</mo>
+        <mo>=</mo>
+        <mi>b</mi>
+        <mo>⋅</mo>
+        <mfrac>
+          <msup><mi>t</mi><mn>2</mn></msup>
+          <mn>2</mn>
+        </mfrac>
+      </math>,
+      donde <em>t</em> es el tiempo transcurrido en segundos y <em>b</em> es la aceleración constante del carrito, en m/s<msup><mn>2</mn></msup>.
     </p>
     <p>
-      En una experiencia de laboratorio se ajusta el equipo para que la aceleración sea de 8 m/s<m:msup><m:mn>2</m:mn></m:msup>. ¿Durante cuántos segundos debe moverse el carrito para que, según este modelo, alcance una posición de 64 metros desde el punto de partida?
+      En una experiencia de laboratorio se ajusta el equipo para que la aceleración sea de 8 m/s<msup><mn>2</mn></msup>. ¿Durante cuántos segundos debe moverse el carrito para que, según este modelo, alcance una posición de 64 metros desde el punto de partida?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
@@ -29,9 +29,9 @@
       <qti-simple-choice identifier="ChoiceB">4</qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:msqrt><m:mn>8</m:mn></m:msqrt>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msqrt><mn>8</mn></msqrt>
+        </math>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">8</qti-simple-choice>

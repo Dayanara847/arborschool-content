@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q64_v3" title="Q64_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q64_v3" title="Q64_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,12 +14,12 @@
   <qti-item-body>
     <p>En una urna hay 36 bolitas: 12 son ROJAS y 24 son AZULES. Todas las bolitas tienen la misma probabilidad de ser extraídas.</p>
     <p>Al sacar una bolita al azar, ¿cuál de las siguientes fracciones representa la probabilidad de obtener una bolita AZUL? Recuerda que una probabilidad se puede escribir como una fracción del tipo
-      <m:math>
-        <m:mfrac>
-          <m:mtext>casos favorables</m:mtext>
-          <m:mtext>casos posibles</m:mtext>
-        </m:mfrac>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mtext>casos favorables</mtext>
+          <mtext>casos posibles</mtext>
+        </mfrac>
+      </math>
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>Selecciona una alternativa.</qti-prompt>
@@ -44,21 +44,21 @@
             <p><strong>Paso 3: Escribir la probabilidad como fracción</strong></p>
             <p>La probabilidad se escribe como:</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mtext>casos favorables</m:mtext>
-                  </m:mrow>
-                  <m:mrow>
-                    <m:mtext>casos posibles</m:mtext>
-                  </m:mrow>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mn>24</m:mn>
-                  <m:mn>36</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mrow>
+                    <mtext>casos favorables</mtext>
+                  </mrow>
+                  <mrow>
+                    <mtext>casos posibles</mtext>
+                  </mrow>
+                </mfrac>
+                <mo>=</mo>
+                <mfrac>
+                  <mn>24</mn>
+                  <mn>36</mn>
+                </mfrac>
+              </math>
             </p>
           </li>
           <li>

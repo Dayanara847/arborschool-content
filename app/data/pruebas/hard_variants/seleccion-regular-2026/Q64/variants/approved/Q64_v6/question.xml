@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q64_v6" title="Q64_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q64_v6" title="Q64_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -10,38 +10,38 @@
   <qti-item-body>
     <p>
       En la figura adjunta se representa un trapecio rectángulo de área 
-      <m:math>
-        <m:mn>1,05</m:mn>
-        <m:mo> </m:mo>
-        <m:msup>
-          <m:mi>m</m:mi>
-          <m:mn>2</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>1,05</mn>
+        <mo> </mo>
+        <msup>
+          <mi>m</mi>
+          <mn>2</mn>
+        </msup>
+      </math>
       y altura 
-      <m:math>
-        <m:mn>0,75</m:mn>
-        <m:mo> </m:mo>
-        <m:mi>m</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>0,75</mn>
+        <mo> </mo>
+        <mi>m</mi>
+      </math>
       . La base menor mide 
-      <m:math>
-        <m:mn>0,90</m:mn>
-        <m:mo> </m:mo>
-        <m:mi>m</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>0,90</mn>
+        <mo> </mo>
+        <mi>m</mi>
+      </math>
       .<br />
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/seleccion-regular-2026/Q64-Q64_v6-img0.png" alt="Trapecio rectángulo: dos bases horizontales paralelas. La base menor, ubicada en la parte inferior y hacia la izquierda, está etiquetada como 0,90 m. El lado derecho es perpendicular a la base menor y está etiquetado como altura = 0,75 m. En el interior del trapecio aparece el texto 'Área = 1,05 m²'. La base superior (base mayor) no tiene medida indicada." />
     </p>
     <p>¿Cuál de las siguientes afirmaciones sobre la base mayor del trapecio es correcta?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
-      <qti-simple-choice identifier="ChoiceA">La base mayor del trapecio mide 1,20 m.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si la base mayor midiera 1,20 m, entonces el área sería <m:math><m:mrow><m:mfrac><m:mrow><m:mo>(</m:mo><m:mn>0,90</m:mn><m:mo>+</m:mo><m:mn>1,20</m:mn><m:mo>)</m:mo><m:mo>×</m:mo><m:mn>0,75</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>2,10</m:mn><m:mo>×</m:mo><m:mn>0,75</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1,575</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>0,7875</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>, que no coincide con <m:math><m:mn>1,05</m:mn><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">La base mayor del trapecio mide 1,90 m.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Usando el área del trapecio, <m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mo>(</m:mo><m:mi>B</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo><m:mi>h</m:mi></m:mrow><m:mn>2</m:mn></m:mfrac></m:mrow></m:math>. Si <m:math><m:mrow><m:mi>B</m:mi><m:mo>=</m:mo><m:mn>1,90</m:mn></m:mrow></m:math>, entonces <m:math><m:mrow><m:mfrac><m:mrow><m:mo>(</m:mo><m:mn>0,90</m:mn><m:mo>+</m:mo><m:mn>1,90</m:mn><m:mo>)</m:mo><m:mo>×</m:mo><m:mn>0,75</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>2,80</m:mn><m:mo>×</m:mo><m:mn>0,75</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>2,10</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>1,05</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>, exactamente el área dada.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">La base mayor del trapecio mide 1,20 m.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si la base mayor midiera 1,20 m, entonces el área sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mo>(</mo><mn>0,90</mn><mo>+</mo><mn>1,20</mn><mo>)</mo><mo>×</mo><mn>0,75</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mrow><mn>2,10</mn><mo>×</mo><mn>0,75</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mn>1,575</mn><mn>2</mn></mfrac><mo>=</mo><mn>0,7875</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>, que no coincide con <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,05</mn><msup><mi>m</mi><mn>2</mn></msup></math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">La base mayor del trapecio mide 1,90 m.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Usando el área del trapecio, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mo>(</mo><mi>B</mi><mo>+</mo><mi>b</mi><mo>)</mo><mi>h</mi></mrow><mn>2</mn></mfrac></mrow></math>. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>B</mi><mo>=</mo><mn>1,90</mn></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mo>(</mo><mn>0,90</mn><mo>+</mo><mn>1,90</mn><mo>)</mo><mo>×</mo><mn>0,75</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mrow><mn>2,80</mn><mo>×</mo><mn>0,75</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mn>2,10</mn><mn>2</mn></mfrac><mo>=</mo><mn>1,05</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>, exactamente el área dada.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceC">La base mayor del trapecio mide 0,68 m.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si la base mayor midiera 0,68 m, entonces el área sería <m:math><m:mrow><m:mfrac><m:mrow><m:mo>(</m:mo><m:mn>0,90</m:mn><m:mo>+</m:mo><m:mn>0,68</m:mn><m:mo>)</m:mo><m:mo>×</m:mo><m:mn>0,75</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>1,58</m:mn><m:mo>×</m:mo><m:mn>0,75</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>1,185</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>0,5925</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>, que no coincide con <m:math><m:mn>1,05</m:mn><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">La base mayor del trapecio mide 0,68 m.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si la base mayor midiera 0,68 m, entonces el área sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mo>(</mo><mn>0,90</mn><mo>+</mo><mn>0,68</mn><mo>)</mo><mo>×</mo><mn>0,75</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mrow><mn>1,58</mn><mo>×</mo><mn>0,75</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mn>1,185</mn><mn>2</mn></mfrac><mo>=</mo><mn>0,5925</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>, que no coincide con <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,05</mn><msup><mi>m</mi><mn>2</mn></msup></math>.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">La base mayor del trapecio mide 3,70 m.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si la base mayor midiera 3,70 m, entonces el área sería <m:math><m:mrow><m:mfrac><m:mrow><m:mo>(</m:mo><m:mn>0,90</m:mn><m:mo>+</m:mo><m:mn>3,70</m:mn><m:mo>)</m:mo><m:mo>×</m:mo><m:mn>0,75</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>4,60</m:mn><m:mo>×</m:mo><m:mn>0,75</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>3,45</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>1,725</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>, que no coincide con <m:math><m:mn>1,05</m:mn><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">La base mayor del trapecio mide 3,70 m.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si la base mayor midiera 3,70 m, entonces el área sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mo>(</mo><mn>0,90</mn><mo>+</mo><mn>3,70</mn><mo>)</mo><mo>×</mo><mn>0,75</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mrow><mn>4,60</mn><mo>×</mo><mn>0,75</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mn>3,45</mn><mn>2</mn></mfrac><mo>=</mo><mn>1,725</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>, que no coincide con <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,05</mn><msup><mi>m</mi><mn>2</mn></msup></math>.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -50,28 +50,28 @@
           <li>
             <p><strong>Paso 1: Escribir la fórmula del área</strong></p>
             <p>Para un trapecio, el área se calcula con:</p>
-            <p><m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mo>(</m:mo><m:mi>B</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo><m:mi>h</m:mi></m:mrow><m:mn>2</m:mn></m:mfrac></m:mrow></m:math></p>
-            <p>donde <m:math><m:mi>B</m:mi></m:math> es la base mayor, <m:math><m:mi>b</m:mi></m:math> es la base menor y <m:math><m:mi>h</m:mi></m:math> es la altura.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mo>(</mo><mi>B</mi><mo>+</mo><mi>b</mi><mo>)</mo><mi>h</mi></mrow><mn>2</mn></mfrac></mrow></math></p>
+            <p>donde <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>B</mi></math> es la base mayor, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi></math> es la base menor y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi></math> es la altura.</p>
           </li>
           <li>
             <p><strong>Paso 2: Reemplazar los datos del problema</strong></p>
             <p>Se sabe que:</p>
-            <p><m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mn>1,05</m:mn></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>, <m:math><m:mrow><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>0,90</m:mn></m:mrow></m:math> <m:math><m:mi>m</m:mi></m:math> y <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>0,75</m:mn></m:mrow></m:math> <m:math><m:mi>m</m:mi></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mn>1,05</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>b</mi><mo>=</mo><mn>0,90</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>h</mi><mo>=</mo><mn>0,75</mn></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>m</mi></math>.</p>
             <p>Entonces:</p>
-            <p><m:math><m:mrow><m:mn>1,05</m:mn><m:mo>=</m:mo><m:mfrac><m:mrow><m:mo>(</m:mo><m:mi>B</m:mi><m:mo>+</m:mo><m:mn>0,90</m:mn><m:mo>)</m:mo><m:mo>×</m:mo><m:mn>0,75</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1,05</mn><mo>=</mo><mfrac><mrow><mo>(</mo><mi>B</mi><mo>+</mo><mn>0,90</mn><mo>)</mo><mo>×</mo><mn>0,75</mn></mrow><mn>2</mn></mfrac></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Despejar la base mayor</strong></p>
-            <p>Multiplicamos ambos lados por <m:math><m:mn>2</m:mn></m:math>:</p>
-            <p><m:math><m:mrow><m:mn>2,10</m:mn><m:mo>=</m:mo><m:mrow><m:mo>(</m:mo><m:mi>B</m:mi><m:mo>+</m:mo><m:mn>0,90</m:mn><m:mo>)</m:mo></m:mrow><m:mo>×</m:mo><m:mn>0,75</m:mn></m:mrow></m:math></p>
-            <p>Ahora dividimos ambos lados por <m:math><m:mn>0,75</m:mn></m:math>:</p>
-            <p><m:math><m:mrow><m:mrow><m:mo>(</m:mo><m:mi>B</m:mi><m:mo>+</m:mo><m:mn>0,90</m:mn><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mfrac><m:mn>2,10</m:mn><m:mn>0,75</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>2,80</m:mn></m:mrow></m:math></p>
-            <p>Restamos <m:math><m:mn>0,90</m:mn></m:math> en ambos lados:</p>
-            <p><m:math><m:mrow><m:mi>B</m:mi><m:mo>=</m:mo><m:mn>2,80</m:mn><m:mo>−</m:mo><m:mn>0,90</m:mn><m:mo>=</m:mo><m:mn>1,90</m:mn></m:mrow></m:math></p>
+            <p>Multiplicamos ambos lados por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2,10</mn><mo>=</mo><mrow><mo>(</mo><mi>B</mi><mo>+</mo><mn>0,90</mn><mo>)</mo></mrow><mo>×</mo><mn>0,75</mn></mrow></math></p>
+            <p>Ahora dividimos ambos lados por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,75</mn></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mo>(</mo><mi>B</mi><mo>+</mo><mn>0,90</mn><mo>)</mo></mrow><mo>=</mo><mfrac><mn>2,10</mn><mn>0,75</mn></mfrac><mo>=</mo><mn>2,80</mn></mrow></math></p>
+            <p>Restamos <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,90</mn></math> en ambos lados:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>B</mi><mo>=</mo><mn>2,80</mn><mo>−</mo><mn>0,90</mn><mo>=</mo><mn>1,90</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar con la fórmula</strong></p>
-            <p><m:math><m:mrow><m:mfrac><m:mrow><m:mo>(</m:mo><m:mn>1,90</m:mn><m:mo>+</m:mo><m:mn>0,90</m:mn><m:mo>)</m:mo><m:mo>×</m:mo><m:mn>0,75</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>2,80</m:mn><m:mo>×</m:mo><m:mn>0,75</m:mn></m:mrow><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>2,10</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>1,05</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mo>(</mo><mn>1,90</mn><mo>+</mo><mn>0,90</mn><mo>)</mo><mo>×</mo><mn>0,75</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mrow><mn>2,80</mn><mo>×</mo><mn>0,75</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mn>2,10</mn><mn>2</mn></mfrac><mo>=</mo><mn>1,05</mn></mrow></math></p>
             <p>La verificación coincide con el área dada.</p>
           </li>
           <li>

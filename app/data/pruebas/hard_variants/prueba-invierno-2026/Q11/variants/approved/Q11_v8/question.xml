@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q11_v8" title="Q11_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q11_v8" title="Q11_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceD</qti-value>
@@ -13,7 +13,7 @@
       <qti-prompt>¿Cuál de las siguientes afirmaciones expresa de otra forma esta misma relación?</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <p>Que <m:math><m:mn>40</m:mn><m:mo>+</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>52</m:mn></m:math>.</p>
+        <p>Que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn><mo>+</mo><mn>12</mn><mo>=</mo><mn>52</mn></math>.</p>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La igualdad 40 + 12 = 52 es verdadera, pero no expresa que 12 sea el 30% de 40. Para hablar de porcentaje se debe comparar 12 con 40: 12/40 = 3/10 = 0,3 = 30%.</qti-feedback-inline>
       </qti-simple-choice>
       
@@ -28,19 +28,19 @@
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
         <p>Que la fracción 
-          <m:math>
-            <m:mfrac>
-              <m:mrow><m:mn>12</m:mn></m:mrow>
-              <m:mrow><m:mn>40</m:mn></m:mrow>
-            </m:mfrac>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mfrac>
+              <mrow><mn>12</mn></mrow>
+              <mrow><mn>40</mn></mrow>
+            </mfrac>
+          </math>
           es equivalente a 
-          <m:math>
-            <m:mfrac>
-              <m:mrow><m:mn>3</m:mn></m:mrow>
-              <m:mrow><m:mn>10</m:mn></m:mrow>
-            </m:mfrac>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mfrac>
+              <mrow><mn>3</mn></mrow>
+              <mrow><mn>10</mn></mrow>
+            </mfrac>
+          </math>.
         </p>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">¡Correcto! Si 12 es el 30% de 40, entonces 12/40 representa 30/100. Al simplificar 12/40, dividiendo numerador y denominador por 4, se obtiene 3/10. Y 3/10 = 0,3 = 30%, por lo tanto esta afirmación expresa la misma relación.</qti-feedback-inline>
       </qti-simple-choice>
@@ -54,81 +54,81 @@
             <p>Decir que 12 es el 30% de 40 significa que 12 corresponde a 30 de cada 100 partes de 40.</p>
             <p>Eso se puede escribir como la razón entre parte y total:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mrow><m:mn>12</m:mn></m:mrow>
-                    <m:mrow><m:mn>40</m:mn></m:mrow>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow><m:mn>30</m:mn></m:mrow>
-                    <m:mrow><m:mn>100</m:mn></m:mrow>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mrow><mn>12</mn></mrow>
+                    <mrow><mn>40</mn></mrow>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow><mn>30</mn></mrow>
+                    <mrow><mn>100</mn></mrow>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Simplificar la fracción</strong></p>
-            <p>Simplificamos la fracción <m:math><m:mfrac><m:mrow><m:mn>12</m:mn></m:mrow><m:mrow><m:mn>40</m:mn></m:mrow></m:mfrac></m:math> dividiendo numerador y denominador por 4:</p>
+            <p>Simplificamos la fracción <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>12</mn></mrow><mrow><mn>40</mn></mrow></mfrac></math> dividiendo numerador y denominador por 4:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mrow><m:mn>12</m:mn></m:mrow>
-                    <m:mrow><m:mn>40</m:mn></m:mrow>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow><m:mn>3</m:mn></m:mrow>
-                    <m:mrow><m:mn>10</m:mn></m:mrow>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mrow><mn>12</mn></mrow>
+                    <mrow><mn>40</mn></mrow>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow><mn>3</mn></mrow>
+                    <mrow><mn>10</mn></mrow>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Relacionar la fracción con el porcentaje</strong></p>
-            <p>La fracción <m:math><m:mfrac><m:mrow><m:mn>3</m:mn></m:mrow><m:mrow><m:mn>10</m:mn></m:mrow></m:mfrac></m:math> equivale a:</p>
+            <p>La fracción <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>10</mn></mrow></mfrac></math> equivale a:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mrow><m:mn>3</m:mn></m:mrow>
-                    <m:mrow><m:mn>10</m:mn></m:mrow>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow><m:mn>30</m:mn></m:mrow>
-                    <m:mrow><m:mn>100</m:mn></m:mrow>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>30</m:mn>
-                  <m:mo>%</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mrow><mn>3</mn></mrow>
+                    <mrow><mn>10</mn></mrow>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow><mn>30</mn></mrow>
+                    <mrow><mn>100</mn></mrow>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>30</mn>
+                  <mo>%</mo>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Revisar las opciones</strong></p>
-            <p>La opción A solo indica una suma: <m:math><m:mrow><m:mn>40</m:mn><m:mo>+</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>52</m:mn></m:mrow></m:math>. Eso no expresa una relación porcentual.</p>
+            <p>La opción A solo indica una suma: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mo>+</mo><mn>12</mn><mo>=</mo><mn>52</mn></mrow></math>. Eso no expresa una relación porcentual.</p>
             <p>La opción B dice que 12 y 40 son múltiplos de 4. Eso también es verdadero, pero no equivale a decir que 12 es el 30% de 40.</p>
             <p>La opción C afirma que 12 es la tercera parte de 40. Pero la tercera parte de 40 es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mrow><m:mn>40</m:mn></m:mrow>
-                    <m:mrow><m:mn>3</m:mn></m:mrow>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>13,333...</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mrow><mn>40</mn></mrow>
+                    <mrow><mn>3</mn></mrow>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>13,333...</mn>
+                </mrow>
+              </math>
             </p>
             <p>Como 13,333... no es 12, esa opción es falsa.</p>
-            <p>La opción D afirma que <m:math><m:mfrac><m:mrow><m:mn>12</m:mn></m:mrow><m:mrow><m:mn>40</m:mn></m:mrow></m:mfrac></m:math> es equivalente a <m:math><m:mfrac><m:mrow><m:mn>3</m:mn></m:mrow><m:mrow><m:mn>10</m:mn></m:mrow></m:mfrac></m:math>, lo cual sí representa exactamente el 30%.</p>
+            <p>La opción D afirma que <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>12</mn></mrow><mrow><mn>40</mn></mrow></mfrac></math> es equivalente a <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>10</mn></mrow></mfrac></math>, lo cual sí representa exactamente el 30%.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

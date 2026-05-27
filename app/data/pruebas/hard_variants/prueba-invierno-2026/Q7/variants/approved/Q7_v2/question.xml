@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v2_item" title="Q7_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v2_item" title="Q7_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -16,21 +16,21 @@
         <p>Una persona realiza las siguientes acciones con el agua del estanque:</p>
         <ul>
           <li>Abre una llave y gasta 
-            <m:math>
-              <m:mfrac>
-                <m:mn>1</m:mn>
-                <m:mn>3</m:mn>
-              </m:mfrac>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mfrac>
+                <mn>1</mn>
+                <mn>3</mn>
+              </mfrac>
+            </math>
             del agua del estanque para regar el jardín.
           </li>
           <li>Luego utiliza 
-            <m:math>
-              <m:mfrac>
-                <m:mn>1</m:mn>
-                <m:mn>4</m:mn>
-              </m:mfrac>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mfrac>
+                <mn>1</mn>
+                <mn>4</mn>
+              </mfrac>
+            </math>
             del agua que queda en el estanque para lavar el auto.
           </li>
           <li>Después usa la mitad del agua que aún queda para limpiar la terraza.</li>
@@ -41,21 +41,21 @@
       
       <qti-simple-choice identifier="ChoiceA">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v2-img1.png" alt="Estanque rectangular dividido en 12 secciones horizontales iguales, todas sin sombrear, representando 0 secciones con agua." />
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Partiendo de 12 secciones, primero se gasta <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math> y quedan 8. Luego se usa <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:mrow></m:math> y quedan 6. Después se usa la mitad de 6, es decir 3, y quedan 3. Finalmente se pierden 2 secciones y queda 1. Por lo tanto, no quedan 0 secciones con agua.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Partiendo de 12 secciones, primero se gasta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>×</mo><mn>12</mn><mo>=</mo><mn>4</mn></mrow></math> y quedan 8. Luego se usa <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>×</mo><mn>8</mn><mo>=</mo><mn>2</mn></mrow></math> y quedan 6. Después se usa la mitad de 6, es decir 3, y quedan 3. Finalmente se pierden 2 secciones y queda 1. Por lo tanto, no quedan 0 secciones con agua.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v2-img2.png" alt="Estanque rectangular dividido en 12 secciones horizontales iguales, solo 1 sección sombreada en la parte inferior, representando 1 sección con agua." />
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al inicio hay 12 secciones. Se gasta <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math> y quedan 8. Luego se usa <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:mrow></m:math> y quedan 6. Después se usa la mitad de 6, o sea 3, y quedan 3. Finalmente se pierden 2 secciones, entonces <m:math><m:mrow><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>. Queda 1 de las 12 secciones con agua.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al inicio hay 12 secciones. Se gasta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>×</mo><mn>12</mn><mo>=</mo><mn>4</mn></mrow></math> y quedan 8. Luego se usa <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>×</mo><mn>8</mn><mo>=</mo><mn>2</mn></mrow></math> y quedan 6. Después se usa la mitad de 6, o sea 3, y quedan 3. Finalmente se pierden 2 secciones, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>1</mn></mrow></math>. Queda 1 de las 12 secciones con agua.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v2-img3.png" alt="Estanque rectangular dividido en 12 secciones horizontales iguales, 3 secciones sombreadas contiguas en la parte inferior, representando 3 secciones con agua." />
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Después de gastar <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math> quedan 8 secciones. Luego se usa <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:mrow></m:math> y quedan 6. Después se usa la mitad de 6, así que quedan 3. Pero el enunciado además dice que finalmente se pierde el contenido de 2 secciones más, por lo que <m:math><m:mrow><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>. Por lo tanto, no quedan 3 secciones con agua.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Después de gastar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>×</mo><mn>12</mn><mo>=</mo><mn>4</mn></mrow></math> quedan 8 secciones. Luego se usa <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>×</mo><mn>8</mn><mo>=</mo><mn>2</mn></mrow></math> y quedan 6. Después se usa la mitad de 6, así que quedan 3. Pero el enunciado además dice que finalmente se pierde el contenido de 2 secciones más, por lo que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>1</mn></mrow></math>. Por lo tanto, no quedan 3 secciones con agua.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v2-img4.png" alt="Estanque rectangular dividido en 12 secciones horizontales iguales, 4 secciones sombreadas contiguas en la parte inferior, representando 4 secciones con agua." />
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Las 4 secciones corresponden solo a lo que se gasta al comienzo, porque <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>12</m:mn><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math>. Sin embargo, la pregunta pide cuántas secciones quedan con agua al final. Siguiendo todas las acciones: quedan 8, luego 6, luego 3 y finalmente <m:math><m:mrow><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>. Por lo tanto, no quedan 4 secciones con agua.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Las 4 secciones corresponden solo a lo que se gasta al comienzo, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>×</mo><mn>12</mn><mo>=</mo><mn>4</mn></mrow></math>. Sin embargo, la pregunta pide cuántas secciones quedan con agua al final. Siguiendo todas las acciones: quedan 8, luego 6, luego 3 y finalmente <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>1</mn></mrow></math>. Por lo tanto, no quedan 4 secciones con agua.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -70,30 +70,30 @@
             <p><strong>Paso 2: Gastar un tercio del agua del estanque</strong></p>
             <p>Se gasta:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:mfrac>
-                  <m:mo>×</m:mo>
-                  <m:mn>12</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>4</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>3</mn>
+                  </mfrac>
+                  <mo>×</mo>
+                  <mn>12</mn>
+                  <mo>=</mo>
+                  <mn>4</mn>
+                </mrow>
+              </math>
             </p>
             <p>Quedan:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>8</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12</mn>
+                  <mo>−</mo>
+                  <mn>4</mn>
+                  <mo>=</mo>
+                  <mn>8</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
@@ -101,60 +101,60 @@
             <p>Ahora no se calcula sobre 12, sino sobre las 8 secciones que quedan.</p>
             <p>Se usa:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>4</m:mn>
-                  </m:mfrac>
-                  <m:mo>×</m:mo>
-                  <m:mn>8</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>4</mn>
+                  </mfrac>
+                  <mo>×</mo>
+                  <mn>8</mn>
+                  <mo>=</mo>
+                  <mn>2</mn>
+                </mrow>
+              </math>
             </p>
             <p>Quedan:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>8</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>8</mn>
+                  <mo>−</mo>
+                  <mn>2</mn>
+                  <mo>=</mo>
+                  <mn>6</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Usar la mitad del agua que aún queda</strong></p>
             <p>La mitad de 6 es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>1</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mo>×</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>1</mn>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mo>×</mo>
+                  <mn>6</mn>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces quedan:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>6</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>6</mn>
+                  <mo>−</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
@@ -162,15 +162,15 @@
             <p>Se pierde el contenido de 2 de las 12 secciones iguales del estanque.</p>
             <p>Entonces quedan:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>1</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn>
+                  <mo>−</mo>
+                  <mn>2</mn>
+                  <mo>=</mo>
+                  <mn>1</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

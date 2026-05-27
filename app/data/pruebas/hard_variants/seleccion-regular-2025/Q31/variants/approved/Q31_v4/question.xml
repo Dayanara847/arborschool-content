@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q31_v4" title="Q31_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q31_v4" title="Q31_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,20 +14,20 @@
   <qti-item-body>
     <p>
       Se considera la ecuación siguiente, donde x representa un precio en pesos:
-      <m:math>
-        <m:mrow>
-          <m:mn>2</m:mn><m:mi>x</m:mi>
-          <m:mo>+</m:mo>
-          <m:mn>5</m:mn>
-          <m:mo>(</m:mo>
-          <m:mi>x</m:mi>
-          <m:mo>-</m:mo>
-          <m:mn>400</m:mn>
-          <m:mo>)</m:mo>
-          <m:mo>=</m:mo>
-          <m:mn>37&#160;800</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>2</mn><mi>x</mi>
+          <mo>+</mo>
+          <mn>5</mn>
+          <mo>(</mo>
+          <mi>x</mi>
+          <mo>-</mo>
+          <mn>400</mn>
+          <mo>)</mo>
+          <mo>=</mo>
+          <mn>37&#160;800</mn>
+        </mrow>
+      </math>
     </p>
     <p>
       ¿Cuál de las siguientes situaciones describe correctamente lo que representa la ecuación anterior, si x es el precio, en pesos, de una entrada de platea?
@@ -58,52 +58,52 @@
             <p><strong>Paso 1: Interpretar cada parte de la ecuación</strong></p>
             <p>La ecuación dada es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>(</m:mo>
-                  <m:mi>x</m:mi>
-                  <m:mo>-</m:mo>
-                  <m:mn>400</m:mn>
-                  <m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>37&#160;800</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mi>x</mi>
+                  <mo>+</mo>
+                  <mn>5</mn>
+                  <mo>(</mo>
+                  <mi>x</mi>
+                  <mo>-</mo>
+                  <mn>400</mn>
+                  <mo>)</mo>
+                  <mo>=</mo>
+                  <mn>37&#160;800</mn>
+                </mrow>
+              </math>
             </p>
             <p>Como el enunciado dice que x es el precio de una entrada de platea, entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                </mrow>
+              </math>
               representa el precio de una entrada de platea.
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mi>x</mi>
+                </mrow>
+              </math>
               representa el costo de 2 entradas de platea.
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi><m:mo>-</m:mo><m:mn>400</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi><mo>-</mo><mn>400</mn>
+                </mrow>
+              </math>
               representa el precio de una entrada que cuesta 400 pesos menos que una de platea.
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>400</m:mn><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn><mo>(</mo><mi>x</mi><mo>-</mo><mn>400</mn><mo>)</mo>
+                </mrow>
+              </math>
               representa el costo de 5 entradas con ese precio.
             </p>
           </li>
@@ -118,32 +118,32 @@
             <p><strong>Paso 3: Comparar con las alternativas</strong></p>
             <p><strong>Opción A:</strong> diría que cada entrada de galería cuesta 400 pesos más que una de platea, por lo que correspondería a</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>5</m:mn><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>400</m:mn><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mi>x</mi>
+                  <mo>+</mo>
+                  <mn>5</mn><mo>(</mo><mi>x</mi><mo>+</mo><mn>400</mn><mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>No coincide.</p>
             <p><strong>Opción B:</strong> dice que se compran 2 entradas de platea a x pesos y 5 entradas de galería a</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi><m:mo>-</m:mo><m:mn>400</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi><mo>-</mo><mn>400</mn>
+                </mrow>
+              </math>
             </p>
             <p>pesos cada una, es decir:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>5</m:mn><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>400</m:mn><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn><mi>x</mi>
+                  <mo>+</mo>
+                  <mn>5</mn><mo>(</mo><mi>x</mi><mo>-</mo><mn>400</mn><mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>Sí coincide exactamente con la ecuación dada.</p>
             <p><strong>Opción C:</strong> cambia el significado de x, porque allí x representa el precio de galería y no el de platea. No coincide con el enunciado.</p>

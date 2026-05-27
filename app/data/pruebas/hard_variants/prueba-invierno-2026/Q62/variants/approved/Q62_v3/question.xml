@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q62_v3" title="Q62_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q62_v3" title="Q62_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -16,40 +16,40 @@
     <div>Selecciona una sola alternativa.</div>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mfrac>
-            <m:mn>12</m:mn>
-            <m:mn>60</m:mn>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En Enfermería en jornada vespertina hay 7 personas, no 12. La probabilidad pedida es casos favorables sobre total de personas, es decir <m:math><m:mfrac><m:mn>7</m:mn><m:mn>60</m:mn></m:mfrac></m:math>. El valor <m:math><m:mfrac><m:mn>12</m:mn><m:mn>60</m:mn></m:mfrac></m:math> usa 12 como numerador, pero 12 corresponde al total de postulantes a Enfermería.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>12</mn>
+            <mn>60</mn>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En Enfermería en jornada vespertina hay 7 personas, no 12. La probabilidad pedida es casos favorables sobre total de personas, es decir <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>7</mn><mn>60</mn></mfrac></math>. El valor <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>12</mn><mn>60</mn></mfrac></math> usa 12 como numerador, pero 12 corresponde al total de postulantes a Enfermería.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mfrac>
-            <m:mn>7</m:mn>
-            <m:mn>60</m:mn>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En Enfermería en jornada vespertina postulan 7 personas y el total de postulantes es 60. Entonces la probabilidad es <m:math><m:mfrac><m:mn>7</m:mn><m:mn>60</m:mn></m:mfrac></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>7</mn>
+            <mn>60</mn>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En Enfermería en jornada vespertina postulan 7 personas y el total de postulantes es 60. Entonces la probabilidad es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>7</mn><mn>60</mn></mfrac></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mfrac>
-            <m:mn>7</m:mn>
-            <m:mn>12</m:mn>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El numerador 7 sí corresponde a quienes postulan a Enfermería en jornada vespertina, pero el denominador debe ser el total de personas elegidas al azar, que es 60. Por eso la probabilidad pedida es <m:math><m:mfrac><m:mn>7</m:mn><m:mn>60</m:mn></m:mfrac></m:math>, no <m:math><m:mfrac><m:mn>7</m:mn><m:mn>12</m:mn></m:mfrac></m:math>. El denominador 12 corresponde solo al total de postulantes a Enfermería.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>7</mn>
+            <mn>12</mn>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El numerador 7 sí corresponde a quienes postulan a Enfermería en jornada vespertina, pero el denominador debe ser el total de personas elegidas al azar, que es 60. Por eso la probabilidad pedida es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>7</mn><mn>60</mn></mfrac></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>7</mn><mn>12</mn></mfrac></math>. El denominador 12 corresponde solo al total de postulantes a Enfermería.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mfrac>
-            <m:mn>26</m:mn>
-            <m:mn>60</m:mn>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El numerador 26 no corresponde a quienes postulan a Enfermería en jornada vespertina. Sumando los postulantes en jornada vespertina de todas las carreras se obtiene <m:math><m:mrow><m:mn>6</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>=</m:mo><m:mn>26</m:mn></m:mrow></m:math>, pero la pregunta pide solo Enfermería en jornada vespertina, que son 7 personas. Por eso la probabilidad correcta es <m:math><m:mfrac><m:mn>7</m:mn><m:mn>60</m:mn></m:mfrac></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>26</mn>
+            <mn>60</mn>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El numerador 26 no corresponde a quienes postulan a Enfermería en jornada vespertina. Sumando los postulantes en jornada vespertina de todas las carreras se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>6</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>26</mn></mrow></math>, pero la pregunta pide solo Enfermería en jornada vespertina, que son 7 personas. Por eso la probabilidad correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>7</mn><mn>60</mn></mfrac></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -68,13 +68,13 @@
           <li>
             <p><strong>Paso 3: Aplicar la definición de probabilidad</strong></p>
             <p>La probabilidad se calcula como:</p>
-            <p><m:math><m:mrow><m:mtext>probabilidad</m:mtext><m:mo>=</m:mo><m:mfrac><m:mtext>casos favorables</m:mtext><m:mtext>casos posibles</m:mtext></m:mfrac></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mtext>probabilidad</mtext><mo>=</mo><mfrac><mtext>casos favorables</mtext><mtext>casos posibles</mtext></mfrac></mrow></math></p>
             <p>Reemplazando los valores:</p>
-            <p><m:math><m:mrow><m:mtext>probabilidad</m:mtext><m:mo>=</m:mo><m:mfrac><m:mn>7</m:mn><m:mn>60</m:mn></m:mfrac></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mtext>probabilidad</mtext><mo>=</mo><mfrac><mn>7</mn><mn>60</mn></mfrac></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Concluir</strong></p>
-            <p>La probabilidad de que la persona elegida postule a Enfermería en jornada vespertina es <m:math><m:mfrac><m:mn>7</m:mn><m:mn>60</m:mn></m:mfrac></m:math>.</p>
+            <p>La probabilidad de que la persona elegida postule a Enfermería en jornada vespertina es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>7</mn><mn>60</mn></mfrac></math>.</p>
             <p>Por lo tanto, la alternativa correcta es la <strong>B</strong>.</p>
           </li>
         </ol>

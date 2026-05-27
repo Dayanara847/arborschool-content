@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q64_v8" title="Q64_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q64_v8" title="Q64_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -12,26 +12,26 @@
   <qti-item-body>
     <p>
       En la figura adjunta se representa un trapecio rectángulo girado 90°, de área
-      <m:math>
-        <m:mn>0,55</m:mn>
-        <m:mtext> m</m:mtext>
-        <m:msup>
-          <m:mtext>m</m:mtext>
-          <m:mn>2</m:mn>
-        </m:msup>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>0,55</mn>
+        <mtext> m</mtext>
+        <msup>
+          <mtext>m</mtext>
+          <mn>2</mn>
+        </msup>
+      </math>.
       Las longitudes de sus dos bases se indican en la figura.
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/seleccion-regular-2026/Q64-Q64_v8-img0.png" alt="Dibujo de un trapecio rectángulo girado 90 grados en sentido horario, de modo que sus bases, paralelas entre sí, aparecen como segmentos verticales. La base izquierda mide 0,8 m y la base derecha mide 1,4 m, ambas rotuladas junto a cada segmento vertical. Un ángulo recto está marcado en el vértice inferior izquierdo del trapecio. En el interior de la figura se muestra un texto que indica el área: A = 0,55 m^2. Entre las dos bases verticales, aproximadamente a media altura, se traza un segmento horizontal que une las dos bases y está marcado como la altura del trapecio (distancia perpendicular entre las bases). No se indica numéricamente la longitud de este segmento horizontal de altura." />
     </p>
     <p>
       Las bases del trapecio miden
-      <m:math>
-        <m:mn>1,4</m:mn><m:mtext> m</m:mtext>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>1,4</mn><mtext> m</mtext>
+      </math>
       y
-      <m:math>
-        <m:mn>0,8</m:mn><m:mtext> m</m:mtext>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>0,8</mn><mtext> m</mtext>
+      </math>.
       ¿Cuál de las siguientes afirmaciones sobre la altura del trapecio es correcta?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q54_v15" title="Q54_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q54_v15" title="Q54_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -13,12 +13,12 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>En una encuesta sobre fruta preferida realizada a 40 personas, se sabe que la probabilidad de que una persona escogida al azar tenga como fruta preferida la pera o la naranja es 
-      <m:math>
-        <m:mfrac>
-          <m:mn>3</m:mn>
-          <m:mn>8</m:mn>
-        </m:mfrac>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mn>3</mn>
+          <mn>8</mn>
+        </mfrac>
+      </math>.
     </p>
     <div>Se consideraron solo cuatro frutas en la encuesta: manzana, pera, naranja y plátano. A continuación se presentan posibles resultados de la encuesta.</div>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -39,30 +39,30 @@
             <p><strong>Paso 1: Interpretar la probabilidad dada</strong></p>
             <p>La probabilidad de elegir a una persona que prefiera pera o naranja es</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mn>3</m:mn>
-                  <m:mn>8</m:mn>
-                </m:mfrac>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>3</mn>
+                  <mn>8</mn>
+                </mfrac>
+              </math>.
             </p>
             <p>Como la encuesta fue realizada a 40 personas, la cantidad de personas que deben preferir pera o naranja es:</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mn>3</m:mn>
-                  <m:mn>8</m:mn>
-                </m:mfrac>
-                <m:mo>×</m:mo>
-                <m:mn>40</m:mn>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mn>120</m:mn>
-                  <m:mn>8</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mn>15</m:mn>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>3</mn>
+                  <mn>8</mn>
+                </mfrac>
+                <mo>×</mo>
+                <mn>40</mn>
+                <mo>=</mo>
+                <mfrac>
+                  <mn>120</mn>
+                  <mn>8</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mn>15</mn>
+              </math>.
             </p>
             <p>Entonces, en la opción correcta, pera + naranja debe ser 15 y además el total debe ser 40.</p>
           </li>
@@ -71,122 +71,122 @@
             <p><strong>Opción A</strong></p>
             <p>Total:</p>
             <p>
-              <m:math>
-                <m:mn>14</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>6</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>6</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>14</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>40</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>14</mn>
+                <mo>+</mo>
+                <mn>6</mn>
+                <mo>+</mo>
+                <mn>6</mn>
+                <mo>+</mo>
+                <mn>14</mn>
+                <mo>=</mo>
+                <mn>40</mn>
+              </math>
             </p>
             <p>Pera + naranja:</p>
             <p>
-              <m:math>
-                <m:mn>6</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>6</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>12</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>6</mn>
+                <mo>+</mo>
+                <mn>6</mn>
+                <mo>=</mo>
+                <mn>12</mn>
+              </math>
             </p>
             <p>Como 12 no es 15, esta opción no sirve.</p>
 
             <p><strong>Opción B</strong></p>
             <p>Total:</p>
             <p>
-              <m:math>
-                <m:mn>10</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>5</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>10</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>5</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>30</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>10</mn>
+                <mo>+</mo>
+                <mn>5</mn>
+                <mo>+</mo>
+                <mn>10</mn>
+                <mo>+</mo>
+                <mn>5</mn>
+                <mo>=</mo>
+                <mn>30</mn>
+              </math>
             </p>
             <p>Aunque pera + naranja es</p>
             <p>
-              <m:math>
-                <m:mn>5</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>10</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>15</m:mn>
-              </m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>5</mn>
+                <mo>+</mo>
+                <mn>10</mn>
+                <mo>=</mo>
+                <mn>15</mn>
+              </math>,
             </p>
             <p>el grupo no tiene 40 personas, sino 30. Por eso no puede corresponder a la encuesta.</p>
 
             <p><strong>Opción C</strong></p>
             <p>Total:</p>
             <p>
-              <m:math>
-                <m:mn>10</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>9</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>6</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>15</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>40</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>10</mn>
+                <mo>+</mo>
+                <mn>9</mn>
+                <mo>+</mo>
+                <mn>6</mn>
+                <mo>+</mo>
+                <mn>15</mn>
+                <mo>=</mo>
+                <mn>40</mn>
+              </math>
             </p>
             <p>Pera + naranja:</p>
             <p>
-              <m:math>
-                <m:mn>9</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>6</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>15</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>9</mn>
+                <mo>+</mo>
+                <mn>6</mn>
+                <mo>=</mo>
+                <mn>15</mn>
+              </math>
             </p>
             <p>Entonces la probabilidad es:</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mn>15</m:mn>
-                  <m:mn>40</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mn>3</m:mn>
-                  <m:mn>8</m:mn>
-                </m:mfrac>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>15</mn>
+                  <mn>40</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mfrac>
+                  <mn>3</mn>
+                  <mn>8</mn>
+                </mfrac>
+              </math>.
             </p>
             <p>Esta sí cumple todo.</p>
 
             <p><strong>Opción D</strong></p>
             <p>Total:</p>
             <p>
-              <m:math>
-                <m:mn>5</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>10</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>15</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>10</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>40</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>5</mn>
+                <mo>+</mo>
+                <mn>10</mn>
+                <mo>+</mo>
+                <mn>15</mn>
+                <mo>+</mo>
+                <mn>10</mn>
+                <mo>=</mo>
+                <mn>40</mn>
+              </math>
             </p>
             <p>Pera + naranja:</p>
             <p>
-              <m:math>
-                <m:mn>10</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>15</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>25</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>10</mn>
+                <mo>+</mo>
+                <mn>15</mn>
+                <mo>=</mo>
+                <mn>25</mn>
+              </math>
             </p>
             <p>Como 25 no es 15, esta opción no sirve.</p>
           </li>

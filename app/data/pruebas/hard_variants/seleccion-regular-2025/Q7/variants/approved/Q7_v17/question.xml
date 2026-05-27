@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v17" title="Q7_v17" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v17" title="Q7_v17" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -10,60 +10,60 @@
   <qti-item-body>
     <p>Una persona debe completar una ruta de 30 km en tres días.</p>
     <p>El primer día recorre 
-      <m:math>
-        <m:mfrac>
-          <m:mn>1</m:mn>
-          <m:mn>3</m:mn>
-        </m:mfrac>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mn>1</mn>
+          <mn>3</mn>
+        </mfrac>
+      </math>
       de la ruta, el segundo día recorre 
-      <m:math>
-        <m:mfrac>
-          <m:mn>3</m:mn>
-          <m:mn>5</m:mn>
-        </m:mfrac>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mn>3</mn>
+          <mn>5</mn>
+        </mfrac>
+      </math>
       de lo que le queda por recorrer después del primer día y el tercer día recorre el resto. ¿Qué fracción de la ruta habrá recorrido en total al finalizar el segundo día?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>Selecciona una opción.</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mfrac>
-            <m:mn>14</m:mn>
-            <m:mn>15</m:mn>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Después del primer día ha recorrido <m:math><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac></m:math> de la ruta y queda <m:math><m:mrow><m:mn>1</m:mn><m:mo>−</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow></m:math>. El segundo día recorre <m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>×</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow></m:math> de la ruta total. Entonces al finalizar el segundo día lleva <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>+</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>11</m:mn><m:mn>15</m:mn></m:mfrac></m:mrow></m:math>, no <m:math><m:mfrac><m:mn>14</m:mn><m:mn>15</m:mn></m:mfrac></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>14</mn>
+            <mn>15</mn>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Después del primer día ha recorrido <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>3</mn></mfrac></math> de la ruta y queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow></math>. El segundo día recorre <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>5</mn></mfrac><mo>×</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow></math> de la ruta total. Entonces al finalizar el segundo día lleva <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>+</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mfrac><mn>11</mn><mn>15</mn></mfrac></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>14</mn><mn>15</mn></mfrac></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mfrac>
-            <m:mn>11</m:mn>
-            <m:mn>15</m:mn>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El primer día recorre <m:math><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac></m:math> de la ruta, por lo que queda <m:math><m:mrow><m:mn>1</m:mn><m:mo>−</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow></m:math>. El segundo día recorre <m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>×</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow></m:math> de la ruta total. Entonces al finalizar el segundo día ha recorrido <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>+</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>11</m:mn><m:mn>15</m:mn></m:mfrac></m:mrow></m:math> de la ruta.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>11</mn>
+            <mn>15</mn>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El primer día recorre <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>3</mn></mfrac></math> de la ruta, por lo que queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow></math>. El segundo día recorre <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>5</mn></mfrac><mo>×</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow></math> de la ruta total. Entonces al finalizar el segundo día ha recorrido <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>+</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mfrac><mn>11</mn><mn>15</mn></mfrac></mrow></math> de la ruta.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mfrac>
-            <m:mn>2</m:mn>
-            <m:mn>5</m:mn>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math> corresponde solo a lo recorrido el segundo día, porque <m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>×</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow></m:math>. Pero la pregunta pide el total acumulado al finalizar el segundo día, que es <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>+</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>11</m:mn><m:mn>15</m:mn></m:mfrac></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>2</mn>
+            <mn>5</mn>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math> corresponde solo a lo recorrido el segundo día, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>5</mn></mfrac><mo>×</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow></math>. Pero la pregunta pide el total acumulado al finalizar el segundo día, que es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>+</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mfrac><mn>11</mn><mn>15</mn></mfrac></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mfrac>
-            <m:mn>3</m:mn>
-            <m:mn>5</m:mn>
-          </m:mfrac>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El valor <m:math><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac></m:math> no es la fracción total recorrida al finalizar el segundo día. Después del primer día queda <m:math><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:math>, y el segundo día recorre <m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>×</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow></m:math> de la ruta total. Entonces el acumulado es <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>+</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>11</m:mn><m:mn>15</m:mn></m:mfrac></m:mrow></m:math>, no <m:math><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>3</mn>
+            <mn>5</mn>
+          </mfrac>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El valor <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>5</mn></mfrac></math> no es la fracción total recorrida al finalizar el segundo día. Después del primer día queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>3</mn></mfrac></math>, y el segundo día recorre <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>5</mn></mfrac><mo>×</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow></math> de la ruta total. Entonces el acumulado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>+</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mfrac><mn>11</mn><mn>15</mn></mfrac></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>5</mn></mfrac></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -72,31 +72,31 @@
         <ol>
           <li>
             <p><strong>Paso 1: Determinar lo recorrido el primer día</strong></p>
-            <p>El primer día recorre <m:math><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac></m:math> de la ruta completa.</p>
+            <p>El primer día recorre <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>3</mn></mfrac></math> de la ruta completa.</p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular lo que queda después del primer día</strong></p>
             <p>Como la ruta completa representa 1, queda:</p>
-            <p><m:math><m:mrow><m:mn>1</m:mn><m:mo>−</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac></m:mrow></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular lo recorrido el segundo día</strong></p>
-            <p>El segundo día recorre <m:math><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac></m:math> de lo que quedaba, es decir:</p>
-            <p><m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>×</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>6</m:mn><m:mn>15</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow></m:math>.</p>
-            <p>Entonces el segundo día recorre <m:math><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:math> de la ruta total.</p>
+            <p>El segundo día recorre <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>5</mn></mfrac></math> de lo que quedaba, es decir:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>5</mn></mfrac><mo>×</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mo>=</mo><mfrac><mn>6</mn><mn>15</mn></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow></math>.</p>
+            <p>Entonces el segundo día recorre <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>2</mn><mn>5</mn></mfrac></math> de la ruta total.</p>
           </li>
           <li>
             <p><strong>Paso 4: Sumar lo recorrido en los dos primeros días</strong></p>
             <p>Al finalizar el segundo día, el total recorrido es:</p>
-            <p><m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>+</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>+</mo><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow></math>.</p>
             <p>Buscamos denominador común 15:</p>
-            <p><m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>5</m:mn><m:mn>15</m:mn></m:mfrac><m:mo>,</m:mo><m:mspace/></m:mrow></m:math><m:math><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>6</m:mn><m:mn>15</m:mn></m:mfrac></m:mrow></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mfrac><mn>5</mn><mn>15</mn></mfrac><mo>,</mo><mspace/></mrow></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>=</mo><mfrac><mn>6</mn><mn>15</mn></mfrac></mrow></math>.</p>
             <p>Entonces:</p>
-            <p><m:math><m:mrow><m:mfrac><m:mn>5</m:mn><m:mn>15</m:mn></m:mfrac><m:mo>+</m:mo><m:mfrac><m:mn>6</m:mn><m:mn>15</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>11</m:mn><m:mn>15</m:mn></m:mfrac></m:mrow></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>5</mn><mn>15</mn></mfrac><mo>+</mo><mfrac><mn>6</mn><mn>15</mn></mfrac><mo>=</mo><mfrac><mn>11</mn><mn>15</mn></mfrac></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La fracción de la ruta recorrida en total al finalizar el segundo día es <m:math><m:mfrac><m:mn>11</m:mn><m:mn>15</m:mn></m:mfrac></m:math>. Por lo tanto, la alternativa correcta es la <strong>B</strong>.</p>
+            <p>La fracción de la ruta recorrida en total al finalizar el segundo día es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>11</mn><mn>15</mn></mfrac></math>. Por lo tanto, la alternativa correcta es la <strong>B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

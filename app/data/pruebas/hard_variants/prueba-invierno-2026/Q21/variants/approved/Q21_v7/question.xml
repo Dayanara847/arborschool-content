@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q21_v7" title="Q21_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q21_v7" title="Q21_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -9,48 +9,48 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       Se descompone la potencia 
-      <m:math>
-        <m:msup>
-          <m:mrow>
-            <m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-          <m:mn>4</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mrow>
+            <mo>(</mo><mn>-5</mn><mo>)</mo>
+          </mrow>
+          <mn>4</mn>
+        </msup>
+      </math>
       como producto de dos potencias:
       
-      <m:math>
-        <m:msup>
-          <m:mrow>
-            <m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-          <m:mn>4</m:mn>
-        </m:msup>
-        <m:mo>=</m:mo>
-        <m:msup>
-          <m:mrow>
-            <m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-          <m:mn>2</m:mn>
-        </m:msup>
-        <m:mo>⋅</m:mo>
-        <m:msup>
-          <m:mrow>
-            <m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-          <m:mn>2</m:mn>
-        </m:msup>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mrow>
+            <mo>(</mo><mn>-5</mn><mo>)</mo>
+          </mrow>
+          <mn>4</mn>
+        </msup>
+        <mo>=</mo>
+        <msup>
+          <mrow>
+            <mo>(</mo><mn>-5</mn><mo>)</mo>
+          </mrow>
+          <mn>2</mn>
+        </msup>
+        <mo>⋅</mo>
+        <msup>
+          <mrow>
+            <mo>(</mo><mn>-5</mn><mo>)</mo>
+          </mrow>
+          <mn>2</mn>
+        </msup>
+      </math>.
       
       Se afirma que 
-      <m:math>
-        <m:msup>
-          <m:mrow>
-            <m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo>
-          </m:mrow>
-          <m:mn>4</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mrow>
+            <mo>(</mo><mn>-5</mn><mo>)</mo>
+          </mrow>
+          <mn>4</mn>
+        </msup>
+      </math>
       es un número positivo.
       
       ¿Cuál de las siguientes explicaciones justifica correctamente que el resultado sea positivo?
@@ -58,71 +58,71 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
         Porque cada factor 
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mo>(</mo><mn>-5</mn><mo>)</mo>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+        </math>
         es el producto de dos números negativos, que da un número positivo, y luego el producto de esos dos resultados positivos también es positivo.
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Se tiene <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo></m:mrow><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>25</m:mn></m:math>, que es positivo. Entonces <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo></m:mrow><m:mn>4</m:mn></m:msup><m:mo>=</m:mo><m:mn>25</m:mn><m:mo>⋅</m:mo><m:mn>25</m:mn><m:mo>=</m:mo><m:mn>625</m:mn></m:math>, y como el producto de dos números positivos es positivo, el resultado es positivo.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Se tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>-5</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mo>(</mo><mn>-5</mn><mo>)</mo><mo>⋅</mo><mo>(</mo><mn>-5</mn><mo>)</mo><mo>=</mo><mn>25</mn></math>, que es positivo. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>-5</mn><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mn>25</mn><mo>⋅</mo><mn>25</mn><mo>=</mo><mn>625</mn></math>, y como el producto de dos números positivos es positivo, el resultado es positivo.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
         Porque al multiplicar 
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-          <m:mo>⋅</m:mo>
-          <m:msup>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mo>(</mo><mn>-5</mn><mo>)</mo>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+          <mo>⋅</mo>
+          <msup>
+            <mrow>
+              <mo>(</mo><mn>-5</mn><mo>)</mo>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+        </math>
         se mantiene la base negativa y se suman los exponentes, por lo que el resultado debe ser negativo.
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Aunque <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo></m:mrow><m:mn>2</m:mn></m:msup><m:mo>⋅</m:mo><m:msup><m:mrow><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo></m:mrow><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mrow><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo></m:mrow><m:mn>4</m:mn></m:msup></m:math>, el signo no se decide diciendo que “la base se mantiene negativa”. En realidad, <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo></m:mrow><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>25</m:mn></m:math> y <m:math><m:mn>25</m:mn><m:mo>⋅</m:mo><m:mn>25</m:mn><m:mo>=</m:mo><m:mn>625</m:mn></m:math>, que es positivo.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Aunque <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>-5</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><msup><mrow><mo>(</mo><mn>-5</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo>(</mo><mn>-5</mn><mo>)</mo></mrow><mn>4</mn></msup></math>, el signo no se decide diciendo que “la base se mantiene negativa”. En realidad, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>-5</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>25</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn><mo>⋅</mo><mn>25</mn><mo>=</mo><mn>625</mn></math>, que es positivo.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         Porque 
-        <m:math>
-          <m:mn>-5</m:mn><m:mo>+</m:mo><m:mn>-5</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>-5</mn><mo>+</mo><mn>-5</mn>
+        </math>
         es 
-        <m:math>
-          <m:mn>-10</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>-10</mn>
+        </math>
         y 
-        <m:math>
-          <m:msup>
-            <m:mn>-10</m:mn>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>-10</mn>
+            <mn>2</mn>
+          </msup>
+        </math>
         es positivo, entonces 
-        <m:math>
-          <m:msup>
-            <m:mrow>
-              <m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo>
-            </m:mrow>
-            <m:mn>4</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mrow>
+              <mo>(</mo><mn>-5</mn><mo>)</mo>
+            </mrow>
+            <mn>4</mn>
+          </msup>
+        </math>
         también lo es por la misma razón.
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La explicación usa una suma que no corresponde a una potencia. Se cumple <m:math><m:mn>-5</m:mn><m:mo>+</m:mo><m:mn>-5</m:mn><m:mo>=</m:mo><m:mn>-10</m:mn></m:math> y también <m:math><m:msup><m:mn>-10</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>100</m:mn></m:math>, pero <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo></m:mrow><m:mn>4</m:mn></m:msup><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>625</m:mn></m:math>. El resultado es positivo, pero esa positividad no queda justificada por la suma <m:math><m:mn>-5</m:mn><m:mo>+</m:mo><m:mn>-5</m:mn></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La explicación usa una suma que no corresponde a una potencia. Se cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-5</mn><mo>+</mo><mn>-5</mn><mo>=</mo><mn>-10</mn></math> y también <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>-10</mn><mn>2</mn></msup><mo>=</mo><mn>100</mn></math>, pero <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>-5</mn><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mo>(</mo><mn>-5</mn><mo>)</mo><mo>⋅</mo><mo>(</mo><mn>-5</mn><mo>)</mo><mo>⋅</mo><mo>(</mo><mn>-5</mn><mo>)</mo><mo>⋅</mo><mo>(</mo><mn>-5</mn><mo>)</mo><mo>=</mo><mn>625</mn></math>. El resultado es positivo, pero esa positividad no queda justificada por la suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-5</mn><mo>+</mo><mn>-5</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         Porque cualquier potencia de una base negativa siempre es negativa, sin importar el exponente, y por eso el resultado no puede ser positivo.
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La afirmación “cualquier potencia de una base negativa siempre es negativa” es falsa. Un contraejemplo concreto es <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo></m:mrow><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>25</m:mn></m:math>, que es positivo. En este ejercicio, <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo></m:mrow><m:mn>4</m:mn></m:msup><m:mo>=</m:mo><m:mn>625</m:mn></m:math>, así que el resultado sí es positivo.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La afirmación “cualquier potencia de una base negativa siempre es negativa” es falsa. Un contraejemplo concreto es <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>-5</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>25</mn></math>, que es positivo. En este ejercicio, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>-5</mn><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mn>625</mn></math>, así que el resultado sí es positivo.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -131,29 +131,29 @@
         <ol>
           <li>
             <p><strong>Paso 1: Interpretar la potencia</strong></p>
-            <p>La potencia <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo></m:mrow><m:mn>4</m:mn></m:msup></m:math> significa multiplicar cuatro veces el número <m:math><m:mn>-5</m:mn></m:math>:</p>
-            <p><m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo></m:mrow><m:mn>4</m:mn></m:msup><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo></m:math>.</p>
+            <p>La potencia <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>-5</mn><mo>)</mo></mrow><mn>4</mn></msup></math> significa multiplicar cuatro veces el número <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-5</mn></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>-5</mn><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mo>(</mo><mn>-5</mn><mo>)</mo><mo>⋅</mo><mo>(</mo><mn>-5</mn><mo>)</mo><mo>⋅</mo><mo>(</mo><mn>-5</mn><mo>)</mo><mo>⋅</mo><mo>(</mo><mn>-5</mn><mo>)</mo></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Usar la descomposición dada</strong></p>
             <p>El enunciado la descompone como:</p>
-            <p><m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo></m:mrow><m:mn>4</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mrow><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo></m:mrow><m:mn>2</m:mn></m:msup><m:mo>⋅</m:mo><m:msup><m:mrow><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo></m:mrow><m:mn>2</m:mn></m:msup></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>-5</mn><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><msup><mrow><mo>(</mo><mn>-5</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><msup><mrow><mo>(</mo><mn>-5</mn><mo>)</mo></mrow><mn>2</mn></msup></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular cada factor</strong></p>
             <p>Cada factor es:</p>
-            <p><m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo></m:mrow><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo><m:mo>⋅</m:mo><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>25</m:mn></m:math>.</p>
-            <p>Como el producto de dos números negativos es positivo, cada factor vale <m:math><m:mn>25</m:mn></m:math>, que es positivo.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>-5</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mo>(</mo><mn>-5</mn><mo>)</mo><mo>⋅</mo><mo>(</mo><mn>-5</mn><mo>)</mo><mo>=</mo><mn>25</mn></math>.</p>
+            <p>Como el producto de dos números negativos es positivo, cada factor vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn></math>, que es positivo.</p>
           </li>
           <li>
             <p><strong>Paso 4: Multiplicar los resultados</strong></p>
             <p>Entonces:</p>
-            <p><m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo></m:mrow><m:mn>4</m:mn></m:msup><m:mo>=</m:mo><m:mn>25</m:mn><m:mo>⋅</m:mo><m:mn>25</m:mn><m:mo>=</m:mo><m:mn>625</m:mn></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>-5</mn><mo>)</mo></mrow><mn>4</mn></msup><mo>=</mo><mn>25</mn><mo>⋅</mo><mn>25</mn><mo>=</mo><mn>625</mn></math>.</p>
             <p>Y como el producto de dos números positivos es positivo, el resultado final también es positivo.</p>
           </li>
           <li>
             <p><strong>Paso 5: Comparar con las alternativas</strong></p>
-            <p>La única explicación que justifica correctamente la positividad del resultado es la alternativa A, porque muestra que cada factor <m:math><m:msup><m:mrow><m:mo>(</m:mo><m:mn>-5</m:mn><m:mo>)</m:mo></m:mrow><m:mn>2</m:mn></m:msup></m:math> es positivo y luego el producto de esos dos factores positivos también es positivo.</p>
+            <p>La única explicación que justifica correctamente la positividad del resultado es la alternativa A, porque muestra que cada factor <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mn>-5</mn><mo>)</mo></mrow><mn>2</mn></msup></math> es positivo y luego el producto de esos dos factores positivos también es positivo.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q60_v7" title="Q60_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q60_v7" title="Q60_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -19,48 +19,48 @@
     <p>Considerando que el émbolo está completamente macizo, ¿cuál es el volumen total de material que se necesita para fabricarlo?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mn>600</m:mn>
-          <m:mo>π</m:mo>
-          <m:msup>
-            <m:mtext>cm</m:mtext>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! La altura del cilindro superior es <m:math><m:mn>20</m:mn><m:mo>−</m:mo><m:mn>14</m:mn><m:mo>=</m:mo><m:mn>6</m:mn><m:mtext>&#160;cm</m:mtext></m:math>. Entonces, el volumen del cilindro inferior es <m:math><m:mi>π</m:mi><m:mo>·</m:mo><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>·</m:mo><m:mn>14</m:mn><m:mo>=</m:mo><m:mn>504</m:mn><m:mi>π</m:mi><m:mtext>&#160;cm</m:mtext><m:msup><m:mtext></m:mtext><m:mn>3</m:mn></m:msup></m:math> y el del cilindro superior es <m:math><m:mi>π</m:mi><m:mo>·</m:mo><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>·</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>96</m:mn><m:mi>π</m:mi><m:mtext>&#160;cm</m:mtext><m:msup><m:mtext></m:mtext><m:mn>3</m:mn></m:msup></m:math>. Al sumar, <m:math><m:mn>504</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>96</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>600</m:mn><m:mi>π</m:mi><m:mtext>&#160;cm</m:mtext><m:msup><m:mtext></m:mtext><m:mn>3</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>600</mn>
+          <mo>π</mo>
+          <msup>
+            <mtext>cm</mtext>
+            <mn>3</mn>
+          </msup>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! La altura del cilindro superior es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mo>−</mo><mn>14</mn><mo>=</mo><mn>6</mn><mtext>&#160;cm</mtext></math>. Entonces, el volumen del cilindro inferior es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><mo>·</mo><msup><mn>6</mn><mn>2</mn></msup><mo>·</mo><mn>14</mn><mo>=</mo><mn>504</mn><mi>π</mi><mtext>&#160;cm</mtext><msup><mtext></mtext><mn>3</mn></msup></math> y el del cilindro superior es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><mo>·</mo><msup><mn>4</mn><mn>2</mn></msup><mo>·</mo><mn>6</mn><mo>=</mo><mn>96</mn><mi>π</mi><mtext>&#160;cm</mtext><msup><mtext></mtext><mn>3</mn></msup></math>. Al sumar, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>504</mn><mi>π</mi><mo>+</mo><mn>96</mn><mi>π</mi><mo>=</mo><mn>600</mn><mi>π</mi><mtext>&#160;cm</mtext><msup><mtext></mtext><mn>3</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mn>2400</m:mn>
-          <m:mo>π</m:mo>
-          <m:msup>
-            <m:mtext>cm</m:mtext>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. La altura del cilindro superior es <m:math><m:mn>20</m:mn><m:mo>−</m:mo><m:mn>14</m:mn><m:mo>=</m:mo><m:mn>6</m:mn><m:mtext>&#160;cm</m:mtext></m:math>. El volumen total correcto es <m:math><m:mi>π</m:mi><m:mo>·</m:mo><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>·</m:mo><m:mn>14</m:mn><m:mo>+</m:mo><m:mi>π</m:mi><m:mo>·</m:mo><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>·</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>504</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>96</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>600</m:mn><m:mi>π</m:mi><m:mtext>&#160;cm</m:mtext><m:msup><m:mtext></m:mtext><m:mn>3</m:mn></m:msup></m:math>. Como <m:math><m:mn>2400</m:mn><m:mi>π</m:mi><m:mtext>&#160;cm</m:mtext><m:msup><m:mtext></m:mtext><m:mn>3</m:mn></m:msup><m:mo>≠</m:mo><m:mn>600</m:mn><m:mi>π</m:mi><m:mtext>&#160;cm</m:mtext><m:msup><m:mtext></m:mtext><m:mn>3</m:mn></m:msup></m:math>, esta opción no satisface el problema.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>2400</mn>
+          <mo>π</mo>
+          <msup>
+            <mtext>cm</mtext>
+            <mn>3</mn>
+          </msup>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. La altura del cilindro superior es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mo>−</mo><mn>14</mn><mo>=</mo><mn>6</mn><mtext>&#160;cm</mtext></math>. El volumen total correcto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><mo>·</mo><msup><mn>6</mn><mn>2</mn></msup><mo>·</mo><mn>14</mn><mo>+</mo><mi>π</mi><mo>·</mo><msup><mn>4</mn><mn>2</mn></msup><mo>·</mo><mn>6</mn><mo>=</mo><mn>504</mn><mi>π</mi><mo>+</mo><mn>96</mn><mi>π</mi><mo>=</mo><mn>600</mn><mi>π</mi><mtext>&#160;cm</mtext><msup><mtext></mtext><mn>3</mn></msup></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2400</mn><mi>π</mi><mtext>&#160;cm</mtext><msup><mtext></mtext><mn>3</mn></msup><mo>≠</mo><mn>600</mn><mi>π</mi><mtext>&#160;cm</mtext><msup><mtext></mtext><mn>3</mn></msup></math>, esta opción no satisface el problema.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mn>720</m:mn>
-          <m:mo>π</m:mo>
-          <m:msup>
-            <m:mtext>cm</m:mtext>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El volumen del cilindro inferior es <m:math><m:mi>π</m:mi><m:mo>·</m:mo><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>·</m:mo><m:mn>14</m:mn><m:mo>=</m:mo><m:mn>504</m:mn><m:mi>π</m:mi><m:mtext>&#160;cm</m:mtext><m:msup><m:mtext></m:mtext><m:mn>3</m:mn></m:msup></m:math> y el del cilindro superior es <m:math><m:mi>π</m:mi><m:mo>·</m:mo><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>·</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>96</m:mn><m:mi>π</m:mi><m:mtext>&#160;cm</m:mtext><m:msup><m:mtext></m:mtext><m:mn>3</m:mn></m:msup></m:math>. La suma es <m:math><m:mn>504</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>96</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>600</m:mn><m:mi>π</m:mi><m:mtext>&#160;cm</m:mtext><m:msup><m:mtext></m:mtext><m:mn>3</m:mn></m:msup></m:math>. Como <m:math><m:mn>720</m:mn><m:mi>π</m:mi><m:mtext>&#160;cm</m:mtext><m:msup><m:mtext></m:mtext><m:mn>3</m:mn></m:msup><m:mo>≠</m:mo><m:mn>600</m:mn><m:mi>π</m:mi><m:mtext>&#160;cm</m:mtext><m:msup><m:mtext></m:mtext><m:mn>3</m:mn></m:msup></m:math>, esta opción no corresponde al volumen pedido.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>720</mn>
+          <mo>π</mo>
+          <msup>
+            <mtext>cm</mtext>
+            <mn>3</mn>
+          </msup>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El volumen del cilindro inferior es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><mo>·</mo><msup><mn>6</mn><mn>2</mn></msup><mo>·</mo><mn>14</mn><mo>=</mo><mn>504</mn><mi>π</mi><mtext>&#160;cm</mtext><msup><mtext></mtext><mn>3</mn></msup></math> y el del cilindro superior es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><mo>·</mo><msup><mn>4</mn><mn>2</mn></msup><mo>·</mo><mn>6</mn><mo>=</mo><mn>96</mn><mi>π</mi><mtext>&#160;cm</mtext><msup><mtext></mtext><mn>3</mn></msup></math>. La suma es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>504</mn><mi>π</mi><mo>+</mo><mn>96</mn><mi>π</mi><mo>=</mo><mn>600</mn><mi>π</mi><mtext>&#160;cm</mtext><msup><mtext></mtext><mn>3</mn></msup></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>720</mn><mi>π</mi><mtext>&#160;cm</mtext><msup><mtext></mtext><mn>3</mn></msup><mo>≠</mo><mn>600</mn><mi>π</mi><mtext>&#160;cm</mtext><msup><mtext></mtext><mn>3</mn></msup></math>, esta opción no corresponde al volumen pedido.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mn>728</m:mn>
-          <m:mo>π</m:mo>
-          <m:msup>
-            <m:mtext>cm</m:mtext>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Con los datos del enunciado, la parte inferior tiene radio <m:math><m:mn>6</m:mn><m:mtext>&#160;cm</m:mtext></m:math> y altura <m:math><m:mn>14</m:mn><m:mtext>&#160;cm</m:mtext></m:math>, y la parte superior tiene radio <m:math><m:mn>4</m:mn><m:mtext>&#160;cm</m:mtext></m:math> y altura <m:math><m:mn>6</m:mn><m:mtext>&#160;cm</m:mtext></m:math>. Entonces el volumen total es <m:math><m:mi>π</m:mi><m:mo>·</m:mo><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>·</m:mo><m:mn>14</m:mn><m:mo>+</m:mo><m:mi>π</m:mi><m:mo>·</m:mo><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>·</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>504</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>96</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>600</m:mn><m:mi>π</m:mi><m:mtext>&#160;cm</m:mtext><m:msup><m:mtext></m:mtext><m:mn>3</m:mn></m:msup></m:math>. Como <m:math><m:mn>728</m:mn><m:mi>π</m:mi><m:mtext>&#160;cm</m:mtext><m:msup><m:mtext></m:mtext><m:mn>3</m:mn></m:msup><m:mo>≠</m:mo><m:mn>600</m:mn><m:mi>π</m:mi><m:mtext>&#160;cm</m:mtext><m:msup><m:mtext></m:mtext><m:mn>3</m:mn></m:msup></m:math>, esta opción es incorrecta.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>728</mn>
+          <mo>π</mo>
+          <msup>
+            <mtext>cm</mtext>
+            <mn>3</mn>
+          </msup>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Con los datos del enunciado, la parte inferior tiene radio <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mtext>&#160;cm</mtext></math> y altura <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>14</mn><mtext>&#160;cm</mtext></math>, y la parte superior tiene radio <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mtext>&#160;cm</mtext></math> y altura <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mtext>&#160;cm</mtext></math>. Entonces el volumen total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><mo>·</mo><msup><mn>6</mn><mn>2</mn></msup><mo>·</mo><mn>14</mn><mo>+</mo><mi>π</mi><mo>·</mo><msup><mn>4</mn><mn>2</mn></msup><mo>·</mo><mn>6</mn><mo>=</mo><mn>504</mn><mi>π</mi><mo>+</mo><mn>96</mn><mi>π</mi><mo>=</mo><mn>600</mn><mi>π</mi><mtext>&#160;cm</mtext><msup><mtext></mtext><mn>3</mn></msup></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>728</mn><mi>π</mi><mtext>&#160;cm</mtext><msup><mtext></mtext><mn>3</mn></msup><mo>≠</mo><mn>600</mn><mi>π</mi><mtext>&#160;cm</mtext><msup><mtext></mtext><mn>3</mn></msup></math>, esta opción es incorrecta.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -70,141 +70,141 @@
           <li>
             <p><strong>Identificar las dos partes del sólido</strong></p>
             <p>El émbolo está formado por dos cilindros macizos concéntricos:</p>
-            <p>• Cilindro inferior: diámetro <m:math><m:mn>12</m:mn><m:mtext>&#160;cm</m:mtext></m:math> y altura <m:math><m:mn>14</m:mn><m:mtext>&#160;cm</m:mtext></m:math>.</p>
-            <p>• Cilindro superior: diámetro <m:math><m:mn>8</m:mn><m:mtext>&#160;cm</m:mtext></m:math> y altura que debe obtenerse usando la altura total de <m:math><m:mn>20</m:mn><m:mtext>&#160;cm</m:mtext></m:math>.</p>
+            <p>• Cilindro inferior: diámetro <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn><mtext>&#160;cm</mtext></math> y altura <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>14</mn><mtext>&#160;cm</mtext></math>.</p>
+            <p>• Cilindro superior: diámetro <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mtext>&#160;cm</mtext></math> y altura que debe obtenerse usando la altura total de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mtext>&#160;cm</mtext></math>.</p>
           </li>
           <li>
             <p><strong>Calcular la altura del cilindro superior</strong></p>
-            <p>Como la altura total del émbolo es <m:math><m:mn>20</m:mn><m:mtext>&#160;cm</m:mtext></m:math> y la parte inferior mide <m:math><m:mn>14</m:mn><m:mtext>&#160;cm</m:mtext></m:math>, la altura de la parte superior es:</p>
+            <p>Como la altura total del émbolo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mtext>&#160;cm</mtext></math> y la parte inferior mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>14</mn><mtext>&#160;cm</mtext></math>, la altura de la parte superior es:</p>
             <p>
-              <m:math>
-                <m:mn>20</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>14</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>6</m:mn>
-                <m:mtext>&#160;cm</m:mtext>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>20</mn>
+                <mo>−</mo>
+                <mn>14</mn>
+                <mo>=</mo>
+                <mn>6</mn>
+                <mtext>&#160;cm</mtext>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Calcular el volumen del cilindro inferior</strong></p>
-            <p>La fórmula del volumen de un cilindro es <m:math><m:mi>V</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mi>r</m:mi><m:mn>2</m:mn></m:msup><m:mi>h</m:mi></m:math>.</p>
-            <p>El diámetro es <m:math><m:mn>12</m:mn><m:mtext>&#160;cm</m:mtext></m:math>, por lo tanto el radio es <m:math><m:mn>6</m:mn><m:mtext>&#160;cm</m:mtext></m:math>.</p>
+            <p>La fórmula del volumen de un cilindro es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi></math>.</p>
+            <p>El diámetro es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn><mtext>&#160;cm</mtext></math>, por lo tanto el radio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mtext>&#160;cm</mtext></math>.</p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mi>V</m:mi>
-                <m:mo>=</m:mo>
-                <m:mi>π</m:mi>
-                <m:mo>·</m:mo>
-                <m:msup>
-                  <m:mn>6</m:mn>
-                  <m:mn>2</m:mn>
-                </m:msup>
-                <m:mo>·</m:mo>
-                <m:mn>14</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>V</mi>
+                <mo>=</mo>
+                <mi>π</mi>
+                <mo>·</mo>
+                <msup>
+                  <mn>6</mn>
+                  <mn>2</mn>
+                </msup>
+                <mo>·</mo>
+                <mn>14</mn>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mi>V</m:mi>
-                <m:mo>=</m:mo>
-                <m:mi>π</m:mi>
-                <m:mo>·</m:mo>
-                <m:mn>36</m:mn>
-                <m:mo>·</m:mo>
-                <m:mn>14</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>V</mi>
+                <mo>=</mo>
+                <mi>π</mi>
+                <mo>·</mo>
+                <mn>36</mn>
+                <mo>·</mo>
+                <mn>14</mn>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mi>V</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>504</m:mn>
-                <m:mi>π</m:mi>
-                <m:mtext>&#160;cm</m:mtext>
-                <m:msup>
-                  <m:mtext></m:mtext>
-                  <m:mn>3</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>V</mi>
+                <mo>=</mo>
+                <mn>504</mn>
+                <mi>π</mi>
+                <mtext>&#160;cm</mtext>
+                <msup>
+                  <mtext></mtext>
+                  <mn>3</mn>
+                </msup>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Calcular el volumen del cilindro superior</strong></p>
-            <p>El diámetro es <m:math><m:mn>8</m:mn><m:mtext>&#160;cm</m:mtext></m:math>, por lo tanto el radio es <m:math><m:mn>4</m:mn><m:mtext>&#160;cm</m:mtext></m:math>.</p>
-            <p>La altura calculada es <m:math><m:mn>6</m:mn><m:mtext>&#160;cm</m:mtext></m:math>.</p>
+            <p>El diámetro es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mtext>&#160;cm</mtext></math>, por lo tanto el radio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mtext>&#160;cm</mtext></math>.</p>
+            <p>La altura calculada es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mtext>&#160;cm</mtext></math>.</p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mi>V</m:mi>
-                <m:mo>=</m:mo>
-                <m:mi>π</m:mi>
-                <m:mo>·</m:mo>
-                <m:msup>
-                  <m:mn>4</m:mn>
-                  <m:mn>2</m:mn>
-                </m:msup>
-                <m:mo>·</m:mo>
-                <m:mn>6</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>V</mi>
+                <mo>=</mo>
+                <mi>π</mi>
+                <mo>·</mo>
+                <msup>
+                  <mn>4</mn>
+                  <mn>2</mn>
+                </msup>
+                <mo>·</mo>
+                <mn>6</mn>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mi>V</m:mi>
-                <m:mo>=</m:mo>
-                <m:mi>π</m:mi>
-                <m:mo>·</m:mo>
-                <m:mn>16</m:mn>
-                <m:mo>·</m:mo>
-                <m:mn>6</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>V</mi>
+                <mo>=</mo>
+                <mi>π</mi>
+                <mo>·</mo>
+                <mn>16</mn>
+                <mo>·</mo>
+                <mn>6</mn>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mi>V</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>96</m:mn>
-                <m:mi>π</m:mi>
-                <m:mtext>&#160;cm</m:mtext>
-                <m:msup>
-                  <m:mtext></m:mtext>
-                  <m:mn>3</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>V</mi>
+                <mo>=</mo>
+                <mn>96</mn>
+                <mi>π</mi>
+                <mtext>&#160;cm</mtext>
+                <msup>
+                  <mtext></mtext>
+                  <mn>3</mn>
+                </msup>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Sumar los dos volúmenes</strong></p>
             <p>
-              <m:math>
-                <m:mtext>Volumen total</m:mtext>
-                <m:mo>=</m:mo>
-                <m:mn>504</m:mn>
-                <m:mi>π</m:mi>
-                <m:mo>+</m:mo>
-                <m:mn>96</m:mn>
-                <m:mi>π</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mtext>Volumen total</mtext>
+                <mo>=</mo>
+                <mn>504</mn>
+                <mi>π</mi>
+                <mo>+</mo>
+                <mn>96</mn>
+                <mi>π</mi>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mtext>Volumen total</m:mtext>
-                <m:mo>=</m:mo>
-                <m:mn>600</m:mn>
-                <m:mi>π</m:mi>
-                <m:mtext>&#160;cm</m:mtext>
-                <m:msup>
-                  <m:mtext></m:mtext>
-                  <m:mn>3</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mtext>Volumen total</mtext>
+                <mo>=</mo>
+                <mn>600</mn>
+                <mi>π</mi>
+                <mtext>&#160;cm</mtext>
+                <msup>
+                  <mtext></mtext>
+                  <mn>3</mn>
+                </msup>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El volumen total de material que se necesita para fabricar el émbolo es <m:math><m:mn>600</m:mn><m:mi>π</m:mi><m:mtext>&#160;cm</m:mtext><m:msup><m:mtext></m:mtext><m:mn>3</m:mn></m:msup></m:math>.</p>
+            <p>El volumen total de material que se necesita para fabricar el émbolo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>600</mn><mi>π</mi><mtext>&#160;cm</mtext><msup><mtext></mtext><mn>3</mn></msup></math>.</p>
             <p>Por lo tanto, la alternativa correcta es <strong>A</strong>.</p>
           </li>
         </ol>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v7" title="Q35_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v7" title="Q35_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -16,31 +16,31 @@
     <p>La caja de galletas costó el 40 % del total pagado, mientras que la caja de cereal tenía un descuento de un 10 % sobre su precio original.</p>
     <p>En el siguiente sistema de ecuaciones se modela la situación anterior:</p>
     <p>
-      <m:math>
-        <m:mrow>
-          <m:mfrac>
-            <m:mi>G</m:mi>
-            <m:mn>15&#160;000</m:mn>
-          </m:mfrac>
-          <m:mo>=</m:mo>
-          <m:mfrac>
-            <m:mn>40</m:mn>
-            <m:mn>100</m:mn>
-          </m:mfrac>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mfrac>
+            <mi>G</mi>
+            <mn>15&#160;000</mn>
+          </mfrac>
+          <mo>=</mo>
+          <mfrac>
+            <mn>40</mn>
+            <mn>100</mn>
+          </mfrac>
+        </mrow>
+      </math>
       <br />
-      <m:math>
-        <m:mrow>
-          <m:mn>0,90</m:mn>
-          <m:mo>·</m:mo>
-          <m:mi>C</m:mi>
-          <m:mo>+</m:mo>
-          <m:mi>G</m:mi>
-          <m:mo>=</m:mo>
-          <m:mn>15&#160;000</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>0,90</mn>
+          <mo>·</mo>
+          <mi>C</mi>
+          <mo>+</mo>
+          <mi>G</mi>
+          <mo>=</mo>
+          <mn>15&#160;000</mn>
+        </mrow>
+      </math>
     </p>
     <p>Se indica que G es el precio de la caja de galletas. ¿Qué representa C en el sistema de ecuaciones?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
@@ -57,36 +57,36 @@
             <p><strong>Paso 1: Interpretar la primera ecuación</strong></p>
             <p>La primera ecuación indica que el precio de las galletas corresponde al 40 % del total pagado:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mi>G</m:mi>
-                    <m:mn>15&#160;000</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>40</m:mn>
-                    <m:mn>100</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mi>G</mi>
+                    <mn>15&#160;000</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>40</mn>
+                    <mn>100</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>G</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>40</m:mn>
-                    <m:mn>100</m:mn>
-                  </m:mfrac>
-                  <m:mo>·</m:mo>
-                  <m:mn>15&#160;000</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>6000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>G</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>40</mn>
+                    <mn>100</mn>
+                  </mfrac>
+                  <mo>·</mo>
+                  <mn>15&#160;000</mn>
+                  <mo>=</mo>
+                  <mn>6000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, la caja de galletas costó $6 000.</p>
           </li>
@@ -94,71 +94,71 @@
             <p><strong>Paso 2: Interpretar la segunda ecuación</strong></p>
             <p>La segunda ecuación es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,90</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mi>C</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mi>G</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>15&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,90</mn>
+                  <mo>·</mo>
+                  <mi>C</mi>
+                  <mo>+</mo>
+                  <mi>G</mi>
+                  <mo>=</mo>
+                  <mn>15&#160;000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Como ya sabemos que:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>G</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>6000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>G</mi>
+                  <mo>=</mo>
+                  <mn>6000</mn>
+                </mrow>
+              </math>
             </p>
             <p>reemplazamos:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,90</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mi>C</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>6000</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>15&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,90</mn>
+                  <mo>·</mo>
+                  <mi>C</mi>
+                  <mo>+</mo>
+                  <mn>6000</mn>
+                  <mo>=</mo>
+                  <mn>15&#160;000</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Resolver para C</strong></p>
             <p>Restamos 6 000 en ambos lados:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,90</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mi>C</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>9000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,90</mn>
+                  <mo>·</mo>
+                  <mi>C</mi>
+                  <mo>=</mo>
+                  <mn>9000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Ahora dividimos por 0,90:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>C</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>9000</m:mn>
-                    <m:mn>0,90</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>10&#160;000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>C</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>9000</mn>
+                    <mn>0,90</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>10&#160;000</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

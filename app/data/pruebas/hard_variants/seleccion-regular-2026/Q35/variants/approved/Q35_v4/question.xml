@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v4" title="Q35_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v4" title="Q35_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -15,32 +15,32 @@
     <p>Un estudiante contrata clases particulares de Matemática y de Lenguaje. Cada hora de Matemática cuesta $10 000 y cada hora de Lenguaje, $8000. En un mes paga en total $144 000 y toma 16 horas de clases en total.</p>
     <p>El siguiente sistema de ecuaciones modela la situación anterior:</p>
     <div>
-      <m:math>
-        <m:mtable>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mn>10&#160;000</m:mn><m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mn>8000</m:mn><m:mi>y</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>144&#160;000</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mi>y</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>16</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-        </m:mtable>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mtable>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mn>10&#160;000</mn><mi>x</mi>
+                <mo>+</mo>
+                <mn>8000</mn><mi>y</mi>
+                <mo>=</mo>
+                <mn>144&#160;000</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mi>x</mi>
+                <mo>+</mo>
+                <mi>y</mi>
+                <mo>=</mo>
+                <mn>16</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+        </mtable>
+      </math>
     </div>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>Según este modelo, ¿qué representa la variable <em>x</em>?</qti-prompt>
@@ -59,46 +59,46 @@
           <li>
             <p><strong>Paso 1: Interpretar la primera ecuación</strong></p>
             <p>La ecuación del costo total es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>10&#160;000</m:mn><m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mn>8000</m:mn><m:mi>y</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>144&#160;000</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>10&#160;000</mn><mi>x</mi>
+                <mo>+</mo>
+                <mn>8000</mn><mi>y</mi>
+                <mo>=</mo>
+                <mn>144&#160;000</mn>
+              </mrow>
+            </math>
             <p>El número <strong>10 000</strong> corresponde al costo de una hora de Matemática y el número <strong>8000</strong> corresponde al costo de una hora de Lenguaje.</p>
           </li>
           <li>
             <p><strong>Paso 2: Relacionar cada coeficiente con su variable</strong></p>
             <p>En el término</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>10&#160;000</m:mn><m:mi>x</m:mi>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>10&#160;000</mn><mi>x</mi>
+              </mrow>
+            </math>
             <p>se multiplica el precio por hora de Matemática por una cantidad de horas. Entonces <strong>x</strong> debe representar la cantidad de horas de clases de Matemática.</p>
             <p>De manera análoga, en</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>8000</m:mn><m:mi>y</m:mi>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>8000</mn><mi>y</mi>
+              </mrow>
+            </math>
             <p>la variable <strong>y</strong> representa la cantidad de horas de clases de Lenguaje.</p>
           </li>
           <li>
             <p><strong>Paso 3: Verificar con la segunda ecuación</strong></p>
             <p>La ecuación</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mi>y</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>16</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>x</mi>
+                <mo>+</mo>
+                <mi>y</mi>
+                <mo>=</mo>
+                <mn>16</mn>
+              </mrow>
+            </math>
             <p>indica que la suma de las horas de Matemática y de Lenguaje es 16. Esto confirma que tanto <strong>x</strong> como <strong>y</strong> representan cantidades de horas.</p>
           </li>
           <li>

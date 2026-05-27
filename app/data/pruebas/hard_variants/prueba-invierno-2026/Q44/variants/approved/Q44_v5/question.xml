@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q44_v5" title="Q44_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q44_v5" title="Q44_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,17 +13,17 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>En una pista de atletismo de forma rectangular, la línea interior de carrera mide 
-      <m:math>
-        <m:mn>90</m:mn>
-        <m:mo> </m:mo>
-        <m:mi>m</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>90</mn>
+        <mo> </mo>
+        <mi>m</mi>
+      </math>
       de largo y 
-      <m:math>
-        <m:mn>60</m:mn>
-        <m:mo> </m:mo>
-        <m:mi>m</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>60</mn>
+        <mo> </mo>
+        <mi>m</mi>
+      </math>
       de ancho. Cuatro estudiantes hacen distintas afirmaciones sobre la distancia que se recorre al dar exactamente una vuelta por la línea interior de la pista.
       
       
@@ -48,66 +48,66 @@
           <li>
             <p><strong>Reconocer las medidas del rectángulo</strong></p>
             <p>El largo es 
-              <m:math>
-                <m:mn>90</m:mn>
-                <m:mo> </m:mo>
-                <m:mi>m</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>90</mn>
+                <mo> </mo>
+                <mi>m</mi>
+              </math>
               y el ancho es 
-              <m:math>
-                <m:mn>60</m:mn>
-                <m:mo> </m:mo>
-                <m:mi>m</m:mi>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>60</mn>
+                <mo> </mo>
+                <mi>m</mi>
+              </math>.
             </p>
           </li>
           <li>
             <p><strong>Calcular el perímetro</strong></p>
             <p>Se suman los cuatro lados:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>90</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>60</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>90</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>60</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>300</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>90</mn>
+                  <mo>+</mo>
+                  <mn>60</mn>
+                  <mo>+</mo>
+                  <mn>90</mn>
+                  <mo>+</mo>
+                  <mn>60</mn>
+                  <mo>=</mo>
+                  <mn>300</mn>
+                </mrow>
+              </math>
             </p>
             <p>También se puede usar la fórmula del perímetro del rectángulo:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mo>(</m:mo>
-                  <m:mn>90</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>60</m:mn>
-                  <m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>150</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>300</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn>
+                  <mo>×</mo>
+                  <mo>(</mo>
+                  <mn>90</mn>
+                  <mo>+</mo>
+                  <mn>60</mn>
+                  <mo>)</mo>
+                  <mo>=</mo>
+                  <mn>2</mn>
+                  <mo>×</mo>
+                  <mn>150</mn>
+                  <mo>=</mo>
+                  <mn>300</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Comparar con las alternativas</strong></p>
             <p>La afirmación que coincide con 
-              <m:math>
-                <m:mn>300</m:mn>
-                <m:mo> </m:mo>
-                <m:mi>m</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>300</mn>
+                <mo> </mo>
+                <mi>m</mi>
+              </math>
               es la alternativa B.
             </p>
           </li>

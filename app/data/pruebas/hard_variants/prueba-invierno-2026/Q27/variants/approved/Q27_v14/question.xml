@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v14" title="Q27_v14" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v14" title="Q27_v14" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,44 +13,44 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>El área, en metros cuadrados, de la franja de camino rectangular alrededor de una piscina se puede expresar mediante la función polinómica
-      <m:math>
-        <m:mi>A</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo>
-        <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-        <m:mo>+</m:mo><m:mn>6</m:mn><m:mi>x</m:mi>
-        <m:mo>+</m:mo><m:mn>8</m:mn>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>
+        <msup><mi>x</mi><mn>2</mn></msup>
+        <mo>+</mo><mn>6</mn><mi>x</mi>
+        <mo>+</mo><mn>8</mn>
+      </math>,
       donde x representa el ancho, en metros, del camino medido hacia afuera desde la piscina.
       Se quiere escribir esta área como producto de dos binomios de la forma
-      <m:math>
-        <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>a</m:mi><m:mo>)</m:mo>
-        <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mo>(</mo><mi>x</mi><mo>+</mo><mi>a</mi><mo>)</mo>
+        <mo>(</mo><mi>x</mi><mo>+</mo><mi>b</mi><mo>)</mo>
+      </math>,
       que representan el largo y el ancho efectivos de la franja.
       ¿Cuál de las siguientes parejas (a, b) permite que ese producto represente correctamente A(x) para cualquier valor de x?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>8</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mrow><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow></m:math>, entonces <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>9</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn></m:mrow></m:math>. El término lineal es <m:math><m:mrow><m:mn>9</m:mn><m:mi>x</m:mi></m:mrow></m:math> y no <m:math><m:mrow><m:mn>6</m:mn><m:mi>x</m:mi></m:mrow></m:math>, por lo tanto no representa <m:math><m:mrow><m:mi>A</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo></m:mrow></m:math> para cualquier valor de <m:math><m:mi>x</m:mi></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mn>1</mn><mo>,</mo><mn>8</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>=</mo><mn>1</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>b</mi><mo>=</mo><mn>8</mn></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>9</mn><mi>x</mi><mo>+</mo><mn>8</mn></mrow></math>. El término lineal es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mi>x</mi></mrow></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mi>x</mi></mrow></math>, por lo tanto no representa <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math> para cualquier valor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si <m:math><m:mrow><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math>, entonces <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>6</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn></m:mrow></m:math>, que coincide exactamente con <m:math><m:mrow><m:mi>A</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>=</mo><mn>2</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>b</mi><mo>=</mo><mn>4</mn></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>8</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>8</mn></mrow></math>, que coincide exactamente con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mo>(</m:mo><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mrow><m:mi>a</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>2</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mi>b</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>4</m:mn></m:mrow></m:math>, entonces <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>−</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>−</m:mo><m:mn>6</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn></m:mrow></m:math>. El término lineal es <m:math><m:mrow><m:mo>−</m:mo><m:mn>6</m:mn><m:mi>x</m:mi></m:mrow></m:math> y no <m:math><m:mrow><m:mn>6</m:mn><m:mi>x</m:mi></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mo>−</mo><mn>2</mn><mo>,</mo><mo>−</mo><mn>4</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>=</mo><mo>−</mo><mn>2</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>b</mi><mo>=</mo><mo>−</mo><mn>4</mn></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>8</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>8</mn></mrow></math>. El término lineal es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><mn>6</mn><mi>x</mi></mrow></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mi>x</mi></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mrow><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math>, entonces <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>6</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>9</m:mn></m:mrow></m:math>. El término independiente es <m:math><m:mn>9</m:mn></m:math> y no <m:math><m:mn>8</m:mn></m:math>, por lo tanto no coincide con la función dada.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>=</mo><mn>3</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>b</mi><mo>=</mo><mn>3</mn></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>9</mn></mrow></math>. El término independiente es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>, por lo tanto no coincide con la función dada.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -61,115 +61,115 @@
             <p><strong>Paso 1: Relacionar la forma factorizada con el polinomio dado</strong></p>
             <p>Se busca escribir</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>A</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>6</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>
+                  <msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>8</mn>
+                </mrow>
+              </math>
             </p>
             <p>como</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>a</m:mi><m:mo>)</m:mo>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mi>a</mi><mo>)</mo>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mi>b</mi><mo>)</mo>
+                </mrow>
+              </math>.
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Expandir el producto general</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>a</m:mi><m:mo>)</m:mo>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo><m:mi>b</m:mi><m:mi>x</m:mi>
-                  <m:mo>+</m:mo><m:mi>a</m:mi><m:mi>x</m:mi>
-                  <m:mo>+</m:mo><m:mi>a</m:mi><m:mi>b</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo><m:mo>(</m:mo><m:mi>a</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo><m:mi>x</m:mi>
-                  <m:mo>+</m:mo><m:mi>a</m:mi><m:mi>b</m:mi>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mi>a</mi><mo>)</mo>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mi>b</mi><mo>)</mo>
+                  <mo>=</mo>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                  <mo>+</mo><mi>b</mi><mi>x</mi>
+                  <mo>+</mo><mi>a</mi><mi>x</mi>
+                  <mo>+</mo><mi>a</mi><mi>b</mi>
+                  <mo>=</mo>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                  <mo>+</mo><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo><mi>x</mi>
+                  <mo>+</mo><mi>a</mi><mi>b</mi>
+                </mrow>
+              </math>.
             </p>
             <p>Entonces deben cumplirse simultáneamente estas dos condiciones:</p>
             <p>
-              <m:math>
-                <m:mrow><m:mi>a</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow><mi>a</mi><mo>+</mo><mi>b</mi><mo>=</mo><mn>6</mn></mrow>
+              </math>
               y
-              <m:math>
-                <m:mrow><m:mi>a</m:mi><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow><mi>a</mi><mi>b</mi><mo>=</mo><mn>8</mn></mrow>
+              </math>.
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Probar las alternativas</strong></p>
-            <p><em>Opción A:</em> <m:math><m:mrow><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>, <m:math><m:mrow><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow></m:math>.</p>
+            <p><em>Opción A:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>=</mo><mn>1</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>b</mi><mo>=</mo><mn>8</mn></mrow></math>.</p>
             <p>
-              <m:math>
-                <m:mrow><m:mi>a</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow>
-              </m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow><mi>a</mi><mo>+</mo><mi>b</mi><mo>=</mo><mn>1</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>9</mn></mrow>
+              </math>,
               no sirve.
             </p>
-            <p><em>Opción B:</em> <m:math><m:mrow><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:mrow></m:math>, <m:math><m:mrow><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math>.</p>
+            <p><em>Opción B:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>=</mo><mn>2</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>b</mi><mo>=</mo><mn>4</mn></mrow></math>.</p>
             <p>
-              <m:math>
-                <m:mrow><m:mi>a</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow><mi>a</mi><mo>+</mo><mi>b</mi><mo>=</mo><mn>2</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>6</mn></mrow>
+              </math>
               y
-              <m:math>
-                <m:mrow><m:mi>a</m:mi><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow><mi>a</mi><mi>b</mi><mo>=</mo><mn>2</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>8</mn></mrow>
+              </math>.
               Sí sirve.
             </p>
-            <p><em>Opción C:</em> <m:math><m:mrow><m:mi>a</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>2</m:mn></m:mrow></m:math>, <m:math><m:mrow><m:mi>b</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>4</m:mn></m:mrow></m:math>.</p>
+            <p><em>Opción C:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>=</mo><mo>−</mo><mn>2</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>b</mi><mo>=</mo><mo>−</mo><mn>4</mn></mrow></math>.</p>
             <p>
-              <m:math>
-                <m:mrow><m:mi>a</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mo>−</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>6</m:mn></m:mrow>
-              </m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow><mi>a</mi><mo>+</mo><mi>b</mi><mo>=</mo><mo>−</mo><mn>2</mn><mo>+</mo><mo>−</mo><mn>4</mn><mo>=</mo><mo>−</mo><mn>6</mn></mrow>
+              </math>,
               no sirve.
             </p>
-            <p><em>Opción D:</em> <m:math><m:mrow><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math>, <m:math><m:mrow><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math>.</p>
+            <p><em>Opción D:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>a</mi><mo>=</mo><mn>3</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>b</mi><mo>=</mo><mn>3</mn></mrow></math>.</p>
             <p>
-              <m:math>
-                <m:mrow><m:mi>a</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow>
-              </m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow><mi>a</mi><mo>+</mo><mi>b</mi><mo>=</mo><mn>3</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>6</mn></mrow>
+              </math>,
               pero
-              <m:math>
-                <m:mrow><m:mi>a</m:mi><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow>
-              </m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow><mi>a</mi><mi>b</mi><mo>=</mo><mn>3</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>9</mn></mrow>
+              </math>,
               no sirve.
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Verificación directa de la opción correcta</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo><m:mn>4</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo><m:mn>8</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo><m:mn>6</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo><m:mn>8</m:mn>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo>
+                  <mo>=</mo>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                  <mo>+</mo><mn>4</mn><mi>x</mi>
+                  <mo>+</mo><mn>2</mn><mi>x</mi>
+                  <mo>+</mo><mn>8</mn>
+                  <mo>=</mo>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                  <mo>+</mo><mn>6</mn><mi>x</mi>
+                  <mo>+</mo><mn>8</mn>
+                </mrow>
+              </math>.
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La pareja que representa correctamente el área para cualquier valor de <m:math><m:mi>x</m:mi></m:math> es <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:math>, es decir, la alternativa B.</p>
+            <p>La pareja que representa correctamente el área para cualquier valor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math>, es decir, la alternativa B.</p>
           </li>
         </ol>
       </qti-content-body>

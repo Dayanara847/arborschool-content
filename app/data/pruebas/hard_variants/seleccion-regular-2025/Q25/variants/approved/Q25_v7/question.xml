@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q25_v7" title="Q25_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q25_v7" title="Q25_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,50 +8,50 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En la expresión 
-      <m:math>
-        <m:mn>10</m:mn>
-        <m:mo>-</m:mo>
-        <m:mn>5</m:mn>
-        <m:mo>(</m:mo>
-        <m:mn>2</m:mn>
-        <m:mo>+</m:mo>
-        <m:mi>t</m:mi>
-        <m:mo>)</m:mo>
-      </m:math>, se desea escribir una forma equivalente que no tenga paréntesis. ¿Cuál de las siguientes opciones corresponde a esa forma?</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>10</mn>
+        <mo>-</mo>
+        <mn>5</mn>
+        <mo>(</mo>
+        <mn>2</mn>
+        <mo>+</mo>
+        <mi>t</mi>
+        <mo>)</mo>
+      </math>, se desea escribir una forma equivalente que no tenga paréntesis. ¿Cuál de las siguientes opciones corresponde a esa forma?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mn>5</m:mn>
-          <m:mi>t</m:mi>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al distribuir, <m:math><m:mn>5</m:mn><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>t</m:mi></m:math>, por lo tanto <m:math><m:mn>10</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>-</m:mo><m:mo>(</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>t</m:mi></m:math>. Entonces <m:math><m:mn>5</m:mn><m:mi>t</m:mi></m:math> no es equivalente.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>5</mn>
+          <mi>t</mi>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al distribuir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>(</mo><mn>2</mn><mo>+</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>10</mn><mo>+</mo><mn>5</mn><mi>t</mi></math>, por lo tanto <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn><mo>-</mo><mn>5</mn><mo>(</mo><mn>2</mn><mo>+</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>10</mn><mo>-</mo><mo>(</mo><mn>10</mn><mo>+</mo><mn>5</mn><mi>t</mi><mo>)</mo><mo>=</mo><mo>-</mo><mn>5</mn><mi>t</mi></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mi>t</mi></math> no es equivalente.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mo>-</m:mo>
-          <m:mn>5</m:mn>
-          <m:mi>t</m:mi>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al distribuir, <m:math><m:mn>5</m:mn><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>t</m:mi></m:math>. Entonces <m:math><m:mn>10</m:mn><m:mo>-</m:mo><m:mo>(</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>-</m:mo><m:mn>10</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>t</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>t</m:mi></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>-</mo>
+          <mn>5</mn>
+          <mi>t</mi>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Al distribuir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>(</mo><mn>2</mn><mo>+</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>10</mn><mo>+</mo><mn>5</mn><mi>t</mi></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn><mo>-</mo><mo>(</mo><mn>10</mn><mo>+</mo><mn>5</mn><mi>t</mi><mo>)</mo><mo>=</mo><mn>10</mn><mo>-</mo><mn>10</mn><mo>-</mo><mn>5</mn><mi>t</mi><mo>=</mo><mo>-</mo><mn>5</mn><mi>t</mi></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mo>-</m:mo>
-          <m:mi>t</m:mi>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Al eliminar paréntesis correctamente se obtiene <m:math><m:mn>10</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>-</m:mo><m:mn>10</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>t</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>t</m:mi></m:math>. La opción <m:math><m:mo>-</m:mo><m:mi>t</m:mi></m:math> no coincide con ese resultado.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>-</mo>
+          <mi>t</mi>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Al eliminar paréntesis correctamente se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn><mo>-</mo><mn>5</mn><mo>(</mo><mn>2</mn><mo>+</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>10</mn><mo>-</mo><mn>10</mn><mo>-</mo><mn>5</mn><mi>t</mi><mo>=</mo><mo>-</mo><mn>5</mn><mi>t</mi></math>. La opción <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>-</mo><mi>t</mi></math> no coincide con ese resultado.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mn>20</m:mn>
-          <m:mo>+</m:mo>
-          <m:mn>5</m:mn>
-          <m:mi>t</m:mi>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al distribuir, <m:math><m:mn>10</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>-</m:mo><m:mn>10</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>t</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>t</m:mi></m:math>. Por lo tanto no resulta <m:math><m:mn>20</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>t</m:mi></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>20</mn>
+          <mo>+</mo>
+          <mn>5</mn>
+          <mi>t</mi>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al distribuir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn><mo>-</mo><mn>5</mn><mo>(</mo><mn>2</mn><mo>+</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>10</mn><mo>-</mo><mn>10</mn><mo>-</mo><mn>5</mn><mi>t</mi><mo>=</mo><mo>-</mo><mn>5</mn><mi>t</mi></math>. Por lo tanto no resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mo>+</mo><mn>5</mn><mi>t</mi></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -60,29 +60,29 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar la expresión</strong></p>
-            <p>La expresión dada es <m:math><m:mn>10</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mi>t</m:mi><m:mo>)</m:mo></m:math>.</p>
+            <p>La expresión dada es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn><mo>-</mo><mn>5</mn><mo>(</mo><mn>2</mn><mo>+</mo><mi>t</mi><mo>)</mo></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Distribuir el 5 en el paréntesis</strong></p>
-            <p><m:math><m:mn>5</m:mn><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>×</m:mo><m:mi>t</m:mi><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>t</m:mi></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>(</mo><mn>2</mn><mo>+</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>5</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>5</mn><mo>×</mo><mi>t</mi><mo>=</mo><mn>10</mn><mo>+</mo><mn>5</mn><mi>t</mi></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Sustituir en la expresión original</strong></p>
-            <p><m:math><m:mn>10</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>-</m:mo><m:mo>(</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>t</m:mi><m:mo>)</m:mo></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn><mo>-</mo><mn>5</mn><mo>(</mo><mn>2</mn><mo>+</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>10</mn><mo>-</mo><mo>(</mo><mn>10</mn><mo>+</mo><mn>5</mn><mi>t</mi><mo>)</mo></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Quitar el paréntesis considerando el signo menos</strong></p>
             <p>El signo menos delante del paréntesis cambia el signo de cada término dentro de él:</p>
-            <p><m:math><m:mn>10</m:mn><m:mo>-</m:mo><m:mo>(</m:mo><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>10</m:mn><m:mo>-</m:mo><m:mn>10</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>t</m:mi></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn><mo>-</mo><mo>(</mo><mn>10</mn><mo>+</mo><mn>5</mn><mi>t</mi><mo>)</mo><mo>=</mo><mn>10</mn><mo>-</mo><mn>10</mn><mo>-</mo><mn>5</mn><mi>t</mi></math>.</p>
           </li>
           <li>
             <p><strong>Paso 5: Reducir términos semejantes</strong></p>
-            <p><m:math><m:mn>10</m:mn><m:mo>-</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>0</m:mn></m:math>, entonces</p>
-            <p><m:math><m:mn>10</m:mn><m:mo>-</m:mo><m:mn>10</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>t</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>t</m:mi></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn><mo>-</mo><mn>10</mn><mo>=</mo><mn>0</mn></math>, entonces</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn><mo>-</mo><mn>10</mn><mo>-</mo><mn>5</mn><mi>t</mi><mo>=</mo><mo>-</mo><mn>5</mn><mi>t</mi></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La forma equivalente sin paréntesis es <m:math><m:mo>-</m:mo><m:mn>5</m:mn><m:mi>t</m:mi></m:math>, que corresponde a la alternativa B.</p>
+            <p>La forma equivalente sin paréntesis es <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>-</mo><mn>5</mn><mi>t</mi></math>, que corresponde a la alternativa B.</p>
           </li>
         </ol>
       </qti-content-body>

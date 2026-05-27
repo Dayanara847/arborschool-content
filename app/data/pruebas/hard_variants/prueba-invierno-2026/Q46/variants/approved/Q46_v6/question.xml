@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q46_v6" title="Q46_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q46_v6" title="Q46_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -9,15 +9,15 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       En una situación se aplica el Teorema de Pitágoras y se obtiene la expresión 
-      <m:math>
-        <m:msqrt>
-          <m:mrow>
-            <m:msup><m:mn>5</m:mn><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:msup><m:mn>12</m:mn><m:mn>2</m:mn></m:msup>
-          </m:mrow>
-        </m:msqrt>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msqrt>
+          <mrow>
+            <msup><mn>5</mn><mn>2</mn></msup>
+            <mo>+</mo>
+            <msup><mn>12</mn><mn>2</mn></msup>
+          </mrow>
+        </msqrt>
+      </math>,
       que permite calcular una cierta longitud (en metros).
       <br />
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q46-Q46_v6-img0.png" alt="[Dibujar un triángulo rectángulo visto de lado. El cateto vertical mide 5 m y está rotulado '5 m'. El cateto horizontal mide 12 m y está rotulado '12 m'. La hipotenusa une el extremo superior del cateto vertical con el extremo derecho del cateto horizontal y está destacada como 'longitud a calcular', sin valor numérico. Marcar el ángulo recto entre los catetos. La imagen es solo ilustrativa del uso del Teorema de Pitágoras con catetos 5 y 12.]" />
@@ -54,49 +54,49 @@
             <p><strong>Paso 1: Identificar qué calcula la expresión</strong></p>
             <p>La expresión dada es:</p>
             <p>
-              <m:math>
-                <m:msqrt>
-                  <m:mrow>
-                    <m:msup><m:mn>5</m:mn><m:mn>2</m:mn></m:msup>
-                    <m:mo>+</m:mo>
-                    <m:msup><m:mn>12</m:mn><m:mn>2</m:mn></m:msup>
-                  </m:mrow>
-                </m:msqrt>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msqrt>
+                  <mrow>
+                    <msup><mn>5</mn><mn>2</mn></msup>
+                    <mo>+</mo>
+                    <msup><mn>12</mn><mn>2</mn></msup>
+                  </mrow>
+                </msqrt>
+              </math>
             </p>
             <p>Esta es la forma del Teorema de Pitágoras para calcular la hipotenusa de un triángulo rectángulo cuando los catetos miden 5 m y 12 m.</p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular el valor numérico</strong></p>
             <p>
-              <m:math>
-                <m:msup><m:mn>5</m:mn><m:mn>2</m:mn></m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>25</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup><mn>5</mn><mn>2</mn></msup>
+                <mo>=</mo>
+                <mn>25</mn>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:msup><m:mn>12</m:mn><m:mn>2</m:mn></m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>144</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup><mn>12</mn><mn>2</mn></msup>
+                <mo>=</mo>
+                <mn>144</mn>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mn>25</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>144</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>169</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>25</mn>
+                <mo>+</mo>
+                <mn>144</mn>
+                <mo>=</mo>
+                <mn>169</mn>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:msqrt><m:mn>169</m:mn></m:msqrt>
-                <m:mo>=</m:mo>
-                <m:mn>13</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msqrt><mn>169</mn></msqrt>
+                <mo>=</mo>
+                <mn>13</mn>
+              </math>
             </p>
             <p>Entonces la expresión calcula una longitud de 13 m.</p>
           </li>

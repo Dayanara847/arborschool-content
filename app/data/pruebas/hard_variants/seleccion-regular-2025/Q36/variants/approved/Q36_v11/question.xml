@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q36_v11" title="Q36_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q36_v11" title="Q36_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceD</qti-value>
@@ -15,74 +15,74 @@
     <p>Una persona vende plantas por internet a $3500 cada una. Al comenzar el mes, se propone obtener un ingreso total superior a $500 000 con las ventas.</p>
     <p>Durante los primeros días del mes, ya ha vendido 40 plantas a ese precio.</p>
     <p>Para el resto del mes, planea vender exactamente 60 plantas más, pero aún no ha decidido el nuevo precio por planta. Sea 
-      <m:math>
-        <m:mi>p</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>p</mi>
+      </math>
       el precio, en pesos, que cobrará por cada una de esas 60 plantas. ¿Cuál de las siguientes inecuaciones permite calcular los valores posibles de 
-      <m:math>
-        <m:mi>p</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>p</mi>
+      </math>
       para que el ingreso total del mes sea superior a $500 000?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mn>40</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>3500</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>40</m:mn>
-            <m:mi>p</m:mi>
-            <m:mo>&gt;</m:mo>
-            <m:mn>500&#160;000</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Las primeras ventas aportan <m:math><m:mrow><m:mn>40</m:mn><m:mo>×</m:mo><m:mn>3500</m:mn><m:mo>=</m:mo><m:mn>140&#160;000</m:mn></m:mrow></m:math> pesos. Para el resto del mes se venderán exactamente 60 plantas más, no 40. Por eso el ingreso variable debe ser <m:math><m:mrow><m:mn>60</m:mn><m:mi>p</m:mi></m:mrow></m:math> y no <m:math><m:mrow><m:mn>40</m:mn><m:mi>p</m:mi></m:mrow></m:math>. La inecuación correcta es <m:math><m:mrow><m:mn>140&#160;000</m:mn><m:mo>+</m:mo><m:mn>60</m:mn><m:mi>p</m:mi><m:mo>&gt;</m:mo><m:mn>500&#160;000</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>40</mn>
+            <mo>·</mo>
+            <mn>3500</mn>
+            <mo>+</mo>
+            <mn>40</mn>
+            <mi>p</mi>
+            <mo>&gt;</mo>
+            <mn>500&#160;000</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Las primeras ventas aportan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mo>×</mo><mn>3500</mn><mo>=</mo><mn>140&#160;000</mn></mrow></math> pesos. Para el resto del mes se venderán exactamente 60 plantas más, no 40. Por eso el ingreso variable debe ser <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>60</mn><mi>p</mi></mrow></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mi>p</mi></mrow></math>. La inecuación correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>140&#160;000</mn><mo>+</mo><mn>60</mn><mi>p</mi><mo>&gt;</mo><mn>500&#160;000</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mn>40</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>3500</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>60</m:mn>
-            <m:mi>p</m:mi>
-            <m:mo>&lt;</m:mo>
-            <m:mn>500&#160;000</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión usa bien los ingresos <m:math><m:mrow><m:mn>40</m:mn><m:mo>×</m:mo><m:mn>3500</m:mn><m:mo>=</m:mo><m:mn>140&#160;000</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mn>60</m:mn><m:mi>p</m:mi></m:mrow></m:math>, pero el signo debe representar “superior a $<m:math><m:mn>500&#160;000</m:mn></m:math>”, es decir, mayor que esa cantidad. Por ejemplo, si <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>7000</m:mn></m:mrow></m:math>, el ingreso total es <m:math><m:mrow><m:mn>140&#160;000</m:mn><m:mo>+</m:mo><m:mn>60</m:mn><m:mo>×</m:mo><m:mn>7000</m:mn><m:mo>=</m:mo><m:mn>560&#160;000</m:mn></m:mrow></m:math>, que sí es superior a $<m:math><m:mn>500&#160;000</m:mn></m:math>; por eso debe cumplirse <m:math><m:mrow><m:mn>140&#160;000</m:mn><m:mo>+</m:mo><m:mn>60</m:mn><m:mi>p</m:mi><m:mo>&gt;</m:mo><m:mn>500&#160;000</m:mn></m:mrow></m:math>, no <m:math><m:mrow><m:mn>140&#160;000</m:mn><m:mo>+</m:mo><m:mn>60</m:mn><m:mi>p</m:mi><m:mo>&lt;</m:mo><m:mn>500&#160;000</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>40</mn>
+            <mo>·</mo>
+            <mn>3500</mn>
+            <mo>+</mo>
+            <mn>60</mn>
+            <mi>p</mi>
+            <mo>&lt;</mo>
+            <mn>500&#160;000</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión usa bien los ingresos <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mo>×</mo><mn>3500</mn><mo>=</mo><mn>140&#160;000</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>60</mn><mi>p</mi></mrow></math>, pero el signo debe representar “superior a $<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>500&#160;000</mn></math>”, es decir, mayor que esa cantidad. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>7000</mn></mrow></math>, el ingreso total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>140&#160;000</mn><mo>+</mo><mn>60</mn><mo>×</mo><mn>7000</mn><mo>=</mo><mn>560&#160;000</mn></mrow></math>, que sí es superior a $<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>500&#160;000</mn></math>; por eso debe cumplirse <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>140&#160;000</mn><mo>+</mo><mn>60</mn><mi>p</mi><mo>&gt;</mo><mn>500&#160;000</mn></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>140&#160;000</mn><mo>+</mo><mn>60</mn><mi>p</mi><mo>&lt;</mo><mn>500&#160;000</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>60</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>3500</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>40</m:mn>
-            <m:mi>p</m:mi>
-            <m:mo>&gt;</m:mo>
-            <m:mn>500&#160;000</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Las cantidades quedaron invertidas. Ya se vendieron <m:math><m:mn>40</m:mn></m:math> plantas a <m:math><m:mn>3500</m:mn></m:math> pesos, así que ese ingreso fijo es <m:math><m:mrow><m:mn>40</m:mn><m:mo>×</m:mo><m:mn>3500</m:mn><m:mo>=</m:mo><m:mn>140&#160;000</m:mn></m:mrow></m:math>, no <m:math><m:mrow><m:mn>60</m:mn><m:mo>×</m:mo><m:mn>3500</m:mn><m:mo>=</m:mo><m:mn>210&#160;000</m:mn></m:mrow></m:math>. Además, las plantas que faltan son exactamente <m:math><m:mn>60</m:mn></m:math>, por lo que el nuevo ingreso es <m:math><m:mrow><m:mn>60</m:mn><m:mi>p</m:mi></m:mrow></m:math> y no <m:math><m:mrow><m:mn>40</m:mn><m:mi>p</m:mi></m:mrow></m:math>. La inecuación correcta es <m:math><m:mrow><m:mn>140&#160;000</m:mn><m:mo>+</m:mo><m:mn>60</m:mn><m:mi>p</m:mi><m:mo>&gt;</m:mo><m:mn>500&#160;000</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>60</mn>
+            <mo>·</mo>
+            <mn>3500</mn>
+            <mo>+</mo>
+            <mn>40</mn>
+            <mi>p</mi>
+            <mo>&gt;</mo>
+            <mn>500&#160;000</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Las cantidades quedaron invertidas. Ya se vendieron <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn></math> plantas a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3500</mn></math> pesos, así que ese ingreso fijo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mo>×</mo><mn>3500</mn><mo>=</mo><mn>140&#160;000</mn></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>60</mn><mo>×</mo><mn>3500</mn><mo>=</mo><mn>210&#160;000</mn></mrow></math>. Además, las plantas que faltan son exactamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn></math>, por lo que el nuevo ingreso es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>60</mn><mi>p</mi></mrow></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mi>p</mi></mrow></math>. La inecuación correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>140&#160;000</mn><mo>+</mo><mn>60</mn><mi>p</mi><mo>&gt;</mo><mn>500&#160;000</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>40</m:mn>
-            <m:mo>·</m:mo>
-            <m:mn>3500</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>60</m:mn>
-            <m:mi>p</m:mi>
-            <m:mo>&gt;</m:mo>
-            <m:mn>500&#160;000</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">¡Correcto! Ya se vendieron <m:math><m:mrow><m:mn>40</m:mn><m:mo>×</m:mo><m:mn>3500</m:mn><m:mo>=</m:mo><m:mn>140&#160;000</m:mn></m:mrow></m:math> pesos. Luego se venderán exactamente <m:math><m:mn>60</m:mn></m:math> plantas a <m:math><m:mi>p</m:mi></m:math> pesos cada una, así que ese ingreso es <m:math><m:mrow><m:mn>60</m:mn><m:mi>p</m:mi></m:mrow></m:math>. Como el total debe ser superior a $<m:math><m:mn>500&#160;000</m:mn></m:math>, se obtiene <m:math><m:mrow><m:mn>140&#160;000</m:mn><m:mo>+</m:mo><m:mn>60</m:mn><m:mi>p</m:mi><m:mo>&gt;</m:mo><m:mn>500&#160;000</m:mn></m:mrow></m:math>, que coincide con esta opción.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>40</mn>
+            <mo>·</mo>
+            <mn>3500</mn>
+            <mo>+</mo>
+            <mn>60</mn>
+            <mi>p</mi>
+            <mo>&gt;</mo>
+            <mn>500&#160;000</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">¡Correcto! Ya se vendieron <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mo>×</mo><mn>3500</mn><mo>=</mo><mn>140&#160;000</mn></mrow></math> pesos. Luego se venderán exactamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn></math> plantas a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> pesos cada una, así que ese ingreso es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>60</mn><mi>p</mi></mrow></math>. Como el total debe ser superior a $<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>500&#160;000</mn></math>, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>140&#160;000</mn><mo>+</mo><mn>60</mn><mi>p</mi><mo>&gt;</mo><mn>500&#160;000</mn></mrow></math>, que coincide con esta opción.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -93,76 +93,76 @@
             <p><strong>Identificar los ingresos ya obtenidos</strong></p>
             <p>Durante los primeros días del mes se vendieron 40 plantas a $3500 cada una.</p>
             <p>Entonces, el ingreso ya obtenido es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>40</m:mn>
-                <m:mo>·</m:mo>
-                <m:mn>3500</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>140&#160;000</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>40</mn>
+                <mo>·</mo>
+                <mn>3500</mn>
+                <mo>=</mo>
+                <mn>140&#160;000</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Expresar el ingreso de las plantas restantes</strong></p>
-            <p>Para el resto del mes se venderán exactamente 60 plantas más, a <m:math><m:mi>p</m:mi></m:math> pesos cada una.</p>
+            <p>Para el resto del mes se venderán exactamente 60 plantas más, a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> pesos cada una.</p>
             <p>Por lo tanto, el ingreso de esas 60 plantas es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>60</m:mn>
-                <m:mi>p</m:mi>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>60</mn>
+                <mi>p</mi>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Formar el ingreso total del mes</strong></p>
             <p>El ingreso total corresponde a sumar lo ya vendido y lo que falta por vender:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>40</m:mn>
-                <m:mo>·</m:mo>
-                <m:mn>3500</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>60</m:mn>
-                <m:mi>p</m:mi>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>40</mn>
+                <mo>·</mo>
+                <mn>3500</mn>
+                <mo>+</mo>
+                <mn>60</mn>
+                <mi>p</mi>
+              </mrow>
+            </math>
           </li>
           <li>
-            <p><strong>Traducir la condición “superior a $<m:math><m:mn>500&#160;000</m:mn></m:math>”</strong></p>
-            <p>La expresión “superior a $<m:math><m:mn>500&#160;000</m:mn></m:math>” significa <strong>mayor que</strong> esa cantidad.</p>
+            <p><strong>Traducir la condición “superior a $<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>500&#160;000</mn></math>”</strong></p>
+            <p>La expresión “superior a $<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>500&#160;000</mn></math>” significa <strong>mayor que</strong> esa cantidad.</p>
             <p>Entonces la inecuación es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>40</m:mn>
-                <m:mo>·</m:mo>
-                <m:mn>3500</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>60</m:mn>
-                <m:mi>p</m:mi>
-                <m:mo>&gt;</m:mo>
-                <m:mn>500&#160;000</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>40</mn>
+                <mo>·</mo>
+                <mn>3500</mn>
+                <mo>+</mo>
+                <mn>60</mn>
+                <mi>p</mi>
+                <mo>&gt;</mo>
+                <mn>500&#160;000</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Verificar con el cálculo del ingreso fijo</strong></p>
-            <p>Como <m:math><m:mrow><m:mn>40</m:mn><m:mo>·</m:mo><m:mn>3500</m:mn><m:mo>=</m:mo><m:mn>140&#160;000</m:mn></m:mrow></m:math>, también se puede escribir:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>140&#160;000</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>60</m:mn>
-                <m:mi>p</m:mi>
-                <m:mo>&gt;</m:mo>
-                <m:mn>500&#160;000</m:mn>
-              </m:mrow>
-            </m:math>
+            <p>Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mo>·</mo><mn>3500</mn><mo>=</mo><mn>140&#160;000</mn></mrow></math>, también se puede escribir:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>140&#160;000</mn>
+                <mo>+</mo>
+                <mn>60</mn>
+                <mi>p</mi>
+                <mo>&gt;</mo>
+                <mn>500&#160;000</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
             <p>La alternativa correcta es <strong>ChoiceD</strong>, porque representa exactamente:</p>
-            <p>ingreso ya obtenido <strong>+</strong> ingreso de las 60 plantas restantes <strong>&gt;</strong> $<m:math><m:mn>500&#160;000</m:mn></m:math>.</p>
+            <p>ingreso ya obtenido <strong>+</strong> ingreso de las 60 plantas restantes <strong>&gt;</strong> $<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>500&#160;000</mn></math>.</p>
           </li>
         </ol>
       </qti-content-body>

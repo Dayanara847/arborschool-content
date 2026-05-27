@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q2_v1" title="Suma de enteros en recta numérica" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q2_v1" title="Suma de enteros en recta numérica" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -26,38 +26,38 @@
       </qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mo>-</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mo>-</m:mo><m:mn>4</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta suma representa partir en −3 y desplazarse 4 unidades hacia la izquierda. En efecto, <m:math><m:mrow><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>7</m:mn></m:mrow></m:math>. El resultado es −7, no 1.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>-</mo><mn>3</mn><mo>+</mo><mo>-</mo><mn>4</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta suma representa partir en −3 y desplazarse 4 unidades hacia la izquierda. En efecto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>3</mn><mo>+</mo><mo>-</mo><mn>4</mn><mo>=</mo><mo>-</mo><mn>7</mn></mrow></math>. El resultado es −7, no 1.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mo>-</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>4</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Se parte en −3 y el desplazamiento es de 4 unidades hacia la derecha, por lo que se suma 4. Así, <m:math><m:mrow><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>. Esto coincide exactamente con el recorrido mostrado en la recta numérica.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>-</mo><mn>3</mn><mo>+</mo><mn>4</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Se parte en −3 y el desplazamiento es de 4 unidades hacia la derecha, por lo que se suma 4. Así, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>1</mn></mrow></math>. Esto coincide exactamente con el recorrido mostrado en la recta numérica.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>4</m:mn><m:mo>+</m:mo><m:mo>-</m:mo><m:mn>3</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Aunque <m:math><m:mrow><m:mn>4</m:mn><m:mo>+</m:mo><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>, esta expresión no respeta la condición del enunciado: el primer número debe indicar el punto de partida. Aquí el primer número es 4, pero en la recta el punto de partida es −3.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>4</mn><mo>+</mo><mo>-</mo><mn>3</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Aunque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>+</mo><mo>-</mo><mn>3</mn><mo>=</mo><mn>1</mn></mrow></math>, esta expresión no respeta la condición del enunciado: el primer número debe indicar el punto de partida. Aquí el primer número es 4, pero en la recta el punto de partida es −3.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>1</m:mn><m:mo>+</m:mo><m:mo>-</m:mo><m:mn>4</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta suma representa partir en 1 y desplazarse 4 unidades hacia la izquierda. En efecto, <m:math><m:mrow><m:mn>1</m:mn><m:mo>+</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow></m:math>. El recorrido mostrado en la recta es al revés: parte en −3 y llega a 1.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>1</mn><mo>+</mo><mo>-</mo><mn>4</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta suma representa partir en 1 y desplazarse 4 unidades hacia la izquierda. En efecto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>+</mo><mo>-</mo><mn>4</mn><mo>=</mo><mo>-</mo><mn>3</mn></mrow></math>. El recorrido mostrado en la recta es al revés: parte en −3 y llega a 1.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -66,24 +66,24 @@
         <ol>
           <li>
             <p><strong>Identificar el punto de partida</strong></p>
-            <p>El enunciado dice que el primer número debe indicar el punto de partida. En la recta, el desplazamiento comienza en <m:math><m:mrow><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow></m:math>.</p>
+            <p>El enunciado dice que el primer número debe indicar el punto de partida. En la recta, el desplazamiento comienza en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>3</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Identificar el desplazamiento</strong></p>
-            <p>La flecha termina en <m:math><m:mrow><m:mn>1</m:mn></m:mrow></m:math>. Para pasar de <m:math><m:mrow><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow></m:math> a <m:math><m:mrow><m:mn>1</m:mn></m:mrow></m:math> se avanza 4 unidades hacia la derecha, por lo que el desplazamiento es <m:math><m:mrow><m:mn>4</m:mn></m:mrow></m:math>.</p>
+            <p>La flecha termina en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow></math>. Para pasar de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>3</mn></mrow></math> a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn></mrow></math> se avanza 4 unidades hacia la derecha, por lo que el desplazamiento es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Escribir la suma correspondiente</strong></p>
-            <p>Como el primer número es el punto de partida y el segundo es el desplazamiento, la expresión correcta es <m:math><m:mrow><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>4</m:mn></m:mrow></m:math>.</p>
+            <p>Como el primer número es el punto de partida y el segundo es el desplazamiento, la expresión correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>3</mn><mo>+</mo><mn>4</mn></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Comprobar el resultado</strong></p>
-            <p><m:math><m:mrow><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>1</mn></mrow></math>.</p>
             <p>El resultado coincide con el punto de llegada mostrado en la recta numérica.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La suma que representa el desplazamiento es <m:math><m:mrow><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>4</m:mn></m:mrow></m:math>, que corresponde a la alternativa B.</p>
+            <p>La suma que representa el desplazamiento es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>3</mn><mo>+</mo><mn>4</mn></mrow></math>, que corresponde a la alternativa B.</p>
           </li>
         </ol>
       </qti-content-body>

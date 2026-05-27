@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q26_v4" title="Q26_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q26_v4" title="Q26_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -16,53 +16,53 @@
     <p>¿Cuál de las siguientes expresiones representa el monto recaudado en el estreno, en pesos?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mfrac>
-              <m:mrow><m:mn>3&#160;250&#160;090</m:mn></m:mrow>
-              <m:mrow><m:mn>650</m:mn></m:mrow>
-            </m:mfrac>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión solo calcula <m:math><m:mrow><m:mfrac><m:mrow><m:mn>3&#160;250&#160;090</m:mn></m:mrow><m:mrow><m:mn>650</m:mn></m:mrow></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>650&#160;018</m:mn></m:mrow><m:mrow><m:mn>130</m:mn></m:mrow></m:mfrac><m:mo>=</m:mo><m:mn>5000,138461538</m:mn></m:mrow></m:math>, que no representa el monto total del estreno. Como al estreno asistirán <m:math><m:mrow><m:mn>650</m:mn><m:mo>+</m:mo><m:mn>90</m:mn><m:mo>=</m:mo><m:mn>740</m:mn></m:mrow></m:math> personas y el precio se mantiene constante, el monto debe obtenerse escalando la recaudación habitual: <m:math><m:mrow><m:mfrac><m:mrow><m:mn>740</m:mn></m:mrow><m:mrow><m:mn>650</m:mn></m:mrow></m:mfrac><m:mo>⋅</m:mo><m:mn>3&#160;250&#160;000</m:mn><m:mo>=</m:mo><m:mn>3&#160;700&#160;000</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mfrac>
+              <mrow><mn>3&#160;250&#160;090</mn></mrow>
+              <mrow><mn>650</mn></mrow>
+            </mfrac>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión solo calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>3&#160;250&#160;090</mn></mrow><mrow><mn>650</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>650&#160;018</mn></mrow><mrow><mn>130</mn></mrow></mfrac><mo>=</mo><mn>5000,138461538</mn></mrow></math>, que no representa el monto total del estreno. Como al estreno asistirán <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>650</mn><mo>+</mo><mn>90</mn><mo>=</mo><mn>740</mn></mrow></math> personas y el precio se mantiene constante, el monto debe obtenerse escalando la recaudación habitual: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>740</mn></mrow><mrow><mn>650</mn></mrow></mfrac><mo>⋅</mo><mn>3&#160;250&#160;000</mn><mo>=</mo><mn>3&#160;700&#160;000</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mfrac>
-              <m:mrow><m:mn>740</m:mn></m:mrow>
-              <m:mrow><m:mn>650</m:mn></m:mrow>
-            </m:mfrac>
-            <m:mo>⋅</m:mo>
-            <m:mn>3&#160;250&#160;000</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En el estreno asistirán <m:math><m:mrow><m:mn>650</m:mn><m:mo>+</m:mo><m:mn>90</m:mn><m:mo>=</m:mo><m:mn>740</m:mn></m:mrow></m:math> personas. Como el precio de la entrada se mantiene constante, la recaudación es proporcional a la cantidad de asistentes, por eso se multiplica la recaudación habitual por <m:math><m:mrow><m:mfrac><m:mrow><m:mn>740</m:mn></m:mrow><m:mrow><m:mn>650</m:mn></m:mrow></m:mfrac></m:mrow></m:math>. Así, <m:math><m:mrow><m:mfrac><m:mrow><m:mn>740</m:mn></m:mrow><m:mrow><m:mn>650</m:mn></m:mrow></m:mfrac><m:mo>⋅</m:mo><m:mn>3&#160;250&#160;000</m:mn><m:mo>=</m:mo><m:mn>3&#160;700&#160;000</m:mn></m:mrow></m:math>. Esta expresión representa correctamente el monto recaudado en el estreno.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mfrac>
+              <mrow><mn>740</mn></mrow>
+              <mrow><mn>650</mn></mrow>
+            </mfrac>
+            <mo>⋅</mo>
+            <mn>3&#160;250&#160;000</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En el estreno asistirán <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>650</mn><mo>+</mo><mn>90</mn><mo>=</mo><mn>740</mn></mrow></math> personas. Como el precio de la entrada se mantiene constante, la recaudación es proporcional a la cantidad de asistentes, por eso se multiplica la recaudación habitual por <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>740</mn></mrow><mrow><mn>650</mn></mrow></mfrac></mrow></math>. Así, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>740</mn></mrow><mrow><mn>650</mn></mrow></mfrac><mo>⋅</mo><mn>3&#160;250&#160;000</mn><mo>=</mo><mn>3&#160;700&#160;000</mn></mrow></math>. Esta expresión representa correctamente el monto recaudado en el estreno.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mfrac>
-              <m:mrow><m:mn>3&#160;250&#160;000</m:mn></m:mrow>
-              <m:mrow><m:mn>650</m:mn></m:mrow>
-            </m:mfrac>
-            <m:mo>+</m:mo>
-            <m:mn>90</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión calcula primero el valor de una entrada: <m:math><m:mrow><m:mfrac><m:mrow><m:mn>3&#160;250&#160;000</m:mn></m:mrow><m:mrow><m:mn>650</m:mn></m:mrow></m:mfrac><m:mo>=</m:mo><m:mn>5000</m:mn></m:mrow></m:math>, y luego suma 90: <m:math><m:mrow><m:mn>5000</m:mn><m:mo>+</m:mo><m:mn>90</m:mn><m:mo>=</m:mo><m:mn>5090</m:mn></m:mrow></m:math>. El resultado <m:math><m:mrow><m:mn>5090</m:mn></m:mrow></m:math> no es el monto total recaudado en el estreno. La recaudación correcta es <m:math><m:mrow><m:mn>740</m:mn><m:mo>⋅</m:mo><m:mn>5000</m:mn><m:mo>=</m:mo><m:mn>3&#160;700&#160;000</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mfrac>
+              <mrow><mn>3&#160;250&#160;000</mn></mrow>
+              <mrow><mn>650</mn></mrow>
+            </mfrac>
+            <mo>+</mo>
+            <mn>90</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión calcula primero el valor de una entrada: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>3&#160;250&#160;000</mn></mrow><mrow><mn>650</mn></mrow></mfrac><mo>=</mo><mn>5000</mn></mrow></math>, y luego suma 90: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5000</mn><mo>+</mo><mn>90</mn><mo>=</mo><mn>5090</mn></mrow></math>. El resultado <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5090</mn></mrow></math> no es el monto total recaudado en el estreno. La recaudación correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>740</mn><mo>⋅</mo><mn>5000</mn><mo>=</mo><mn>3&#160;700&#160;000</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>650</m:mn>
-            <m:mo>⋅</m:mo>
-            <m:mn>3&#160;250&#160;000</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>90</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión entrega <m:math><m:mrow><m:mn>650</m:mn><m:mo>⋅</m:mo><m:mn>3&#160;250&#160;000</m:mn><m:mo>+</m:mo><m:mn>90</m:mn><m:mo>=</m:mo><m:mn>2&#160;112&#160;500&#160;090</m:mn></m:mrow></m:math>, porque <m:math><m:mrow><m:mn>650</m:mn><m:mo>⋅</m:mo><m:mn>3&#160;250&#160;000</m:mn><m:mo>=</m:mo><m:mn>2&#160;112&#160;500&#160;000</m:mn></m:mrow></m:math>. Ese número no representa la recaudación del estreno. Como asistirán <m:math><m:mrow><m:mn>740</m:mn></m:mrow></m:math> personas y cada entrada vale <m:math><m:mrow><m:mn>5000</m:mn></m:mrow></m:math>, la recaudación correcta es <m:math><m:mrow><m:mn>740</m:mn><m:mo>⋅</m:mo><m:mn>5000</m:mn><m:mo>=</m:mo><m:mn>3&#160;700&#160;000</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>650</mn>
+            <mo>⋅</mo>
+            <mn>3&#160;250&#160;000</mn>
+            <mo>+</mo>
+            <mn>90</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión entrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>650</mn><mo>⋅</mo><mn>3&#160;250&#160;000</mn><mo>+</mo><mn>90</mn><mo>=</mo><mn>2&#160;112&#160;500&#160;090</mn></mrow></math>, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>650</mn><mo>⋅</mo><mn>3&#160;250&#160;000</mn><mo>=</mo><mn>2&#160;112&#160;500&#160;000</mn></mrow></math>. Ese número no representa la recaudación del estreno. Como asistirán <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>740</mn></mrow></math> personas y cada entrada vale <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5000</mn></mrow></math>, la recaudación correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>740</mn><mo>⋅</mo><mn>5000</mn><mo>=</mo><mn>3&#160;700&#160;000</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -72,29 +72,29 @@
           <li>
             <p><strong>Paso 1: Determinar cuántas personas asistirán al estreno</strong></p>
             <p>En una función habitual asisten 650 personas y en el estreno asistirán 90 personas más.</p>
-            <p><m:math><m:mrow><m:mn>650</m:mn><m:mo>+</m:mo><m:mn>90</m:mn><m:mo>=</m:mo><m:mn>740</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>650</mn><mo>+</mo><mn>90</mn><mo>=</mo><mn>740</mn></mrow></math></p>
             <p>Entonces, en el estreno asistirán 740 personas.</p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular el precio de una entrada</strong></p>
             <p>En una función habitual se recauda $3 250 000 con 650 personas.</p>
-            <p><m:math><m:mrow><m:mfrac><m:mrow><m:mn>3&#160;250&#160;000</m:mn></m:mrow><m:mrow><m:mn>650</m:mn></m:mrow></m:mfrac><m:mo>=</m:mo><m:mn>5000</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>3&#160;250&#160;000</mn></mrow><mrow><mn>650</mn></mrow></mfrac><mo>=</mo><mn>5000</mn></mrow></math></p>
             <p>Cada entrada cuesta $5 000.</p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular la recaudación del estreno</strong></p>
             <p>Como el precio de la entrada se mantiene constante, se multiplica la cantidad de asistentes del estreno por el precio de cada entrada.</p>
-            <p><m:math><m:mrow><m:mn>740</m:mn><m:mo>⋅</m:mo><m:mn>5000</m:mn><m:mo>=</m:mo><m:mn>3&#160;700&#160;000</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>740</mn><mo>⋅</mo><mn>5000</mn><mo>=</mo><mn>3&#160;700&#160;000</mn></mrow></math></p>
             <p>La recaudación del estreno es $3 700 000.</p>
           </li>
           <li>
             <p><strong>Paso 4: Relacionar la recaudación del estreno con la recaudación habitual</strong></p>
             <p>También se puede expresar usando proporcionalidad, porque la recaudación cambia en la misma razón que cambia el número de asistentes:</p>
-            <p><m:math><m:mrow><m:mfrac><m:mrow><m:mn>740</m:mn></m:mrow><m:mrow><m:mn>650</m:mn></m:mrow></m:mfrac><m:mo>⋅</m:mo><m:mn>3&#160;250&#160;000</m:mn><m:mo>=</m:mo><m:mn>3&#160;700&#160;000</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>740</mn></mrow><mrow><mn>650</mn></mrow></mfrac><mo>⋅</mo><mn>3&#160;250&#160;000</mn><mo>=</mo><mn>3&#160;700&#160;000</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La expresión que representa el monto recaudado en el estreno es <m:math><m:mrow><m:mfrac><m:mrow><m:mn>740</m:mn></m:mrow><m:mrow><m:mn>650</m:mn></m:mrow></m:mfrac><m:mo>⋅</m:mo><m:mn>3&#160;250&#160;000</m:mn></m:mrow></m:math>, que corresponde a la alternativa B.</p>
+            <p>La expresión que representa el monto recaudado en el estreno es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>740</mn></mrow><mrow><mn>650</mn></mrow></mfrac><mo>⋅</mo><mn>3&#160;250&#160;000</mn></mrow></math>, que corresponde a la alternativa B.</p>
           </li>
         </ol>
       </qti-content-body>

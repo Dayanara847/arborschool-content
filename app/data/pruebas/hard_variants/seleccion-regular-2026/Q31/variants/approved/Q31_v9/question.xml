@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q31_v9" title="Q31_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q31_v9" title="Q31_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,7 +8,7 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En una rutina de entrenamiento se sabe que al realizar 4 series de cierto ejercicio se queman 180 kilocalorías en total.</p>
-    <p>Para calcular cuántas kilocalorías <m:math><m:mi>C</m:mi></m:math> se queman al hacer <m:math><m:mi>x</m:mi></m:math> series de este ejercicio, se puede utilizar la fórmula <m:math><m:mi>C</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>180</m:mn><m:mo>⁢</m:mo><m:mi>x</m:mi></m:mrow><m:mn>4</m:mn></m:mfrac></m:math>.</p>
+    <p>Para calcular cuántas kilocalorías <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi></math> se queman al hacer <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> series de este ejercicio, se puede utilizar la fórmula <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>=</mo><mfrac><mrow><mn>180</mn><mo>⁢</mo><mi>x</mi></mrow><mn>4</mn></mfrac></math>.</p>
     <p>Antes de comenzar la rutina, una persona ya había quemado 45 kilocalorías caminando. Al finalizar el día, entre lo que caminó y la rutina de este ejercicio, ha quemado en total 315 kilocalorías. 
     
     
@@ -31,26 +31,26 @@
             <p><strong>Paso 1: Determinar cuántas kilocalorías se quemaron en la rutina</strong></p>
             <p>Al finalizar el día se quemaron 315 kilocalorías en total, pero 45 kilocalorías ya se habían quemado caminando.</p>
             <p>Entonces, en la rutina se quemaron:</p>
-            <p><m:math><m:mrow><m:mn>315</m:mn><m:mo>−</m:mo><m:mn>45</m:mn><m:mo>=</m:mo><m:mn>270</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>315</mn><mo>−</mo><mn>45</mn><mo>=</mo><mn>270</mn></mrow></math></p>
             <p>La rutina del ejercicio quemó 270 kilocalorías.</p>
           </li>
           <li>
             <p><strong>Paso 2: Obtener cuántas kilocalorías quema una serie</strong></p>
             <p>La fórmula dada es:</p>
-            <p><m:math><m:mrow><m:mi>C</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>180</m:mn><m:mo>⁢</m:mo><m:mi>x</m:mi></m:mrow><m:mn>4</m:mn></m:mfrac></m:mrow></m:math></p>
-            <p>Como <m:math><m:mrow><m:mn>180</m:mn><m:mo>÷</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>45</m:mn></m:mrow></m:math>, la fórmula se puede escribir como:</p>
-            <p><m:math><m:mrow><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>45</m:mn><m:mi>x</m:mi></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>=</mo><mfrac><mrow><mn>180</mn><mo>⁢</mo><mi>x</mi></mrow><mn>4</mn></mfrac></mrow></math></p>
+            <p>Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>180</mn><mo>÷</mo><mn>4</mn><mo>=</mo><mn>45</mn></mrow></math>, la fórmula se puede escribir como:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>=</mo><mn>45</mn><mi>x</mi></mrow></math></p>
             <p>Eso significa que cada serie quema 45 kilocalorías.</p>
           </li>
           <li>
             <p><strong>Paso 3: Plantear la ecuación con la información de la rutina</strong></p>
             <p>En la rutina se quemaron 270 kilocalorías, por lo tanto:</p>
-            <p><m:math><m:mrow><m:mn>45</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>270</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>45</mn><mi>x</mi><mo>=</mo><mn>270</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Resolver la ecuación</strong></p>
             <p>Dividimos ambos lados por 45:</p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>270</m:mn><m:mn>45</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mfrac><mn>270</mn><mn>45</mn></mfrac><mo>=</mo><mn>6</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

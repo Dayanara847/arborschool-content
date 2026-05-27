@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v3" title="Q15_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v3" title="Q15_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -15,52 +15,52 @@
       <qti-prompt>Elige una alternativa.</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mfrac>
-            <m:msup>
-              <m:mn>5</m:mn>
-              <m:mn>3</m:mn>
-            </m:msup>
-            <m:mn>2</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <msup>
+              <mn>5</mn>
+              <mn>3</mn>
+            </msup>
+            <mn>2</mn>
+          </mfrac>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Primero se debe calcular la mitad de 5, que es 5/2. Después ese resultado se multiplica por sí mismo tres veces seguidas: (5/2)·(5/2)·(5/2) = (5/2)³ = 125/8. En cambio, esta alternativa representa 5³/2 = 125/2, y 125/2 ≠ 125/8.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mn>3</m:mn>
-          <m:mo>·</m:mo>
-          <m:mfrac>
-            <m:mn>5</m:mn>
-            <m:mn>2</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>3</mn>
+          <mo>·</mo>
+          <mfrac>
+            <mn>5</mn>
+            <mn>2</mn>
+          </mfrac>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. La mitad de 5 es 5/2, pero luego el programa pide multiplicar ese resultado por sí mismo tres veces seguidas. Eso da (5/2)·(5/2)·(5/2) = (5/2)³ = 125/8. Esta alternativa representa 3·(5/2) = 15/2, y 15/2 ≠ 125/8.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:msup>
-            <m:mfrac>
-              <m:mn>5</m:mn>
-              <m:mn>2</m:mn>
-            </m:mfrac>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mfrac>
+              <mn>5</mn>
+              <mn>2</mn>
+            </mfrac>
+            <mn>3</mn>
+          </msup>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! La mitad de 5 es 5/2. Luego, multiplicar ese resultado por sí mismo tres veces seguidas da (5/2)·(5/2)·(5/2) = (5/2)³ = 125/8. Esta alternativa representa exactamente esa secuencia.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mfrac>
-            <m:mn>5</m:mn>
-            <m:msup>
-              <m:mn>2</m:mn>
-              <m:mn>3</m:mn>
-            </m:msup>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>5</mn>
+            <msup>
+              <mn>2</mn>
+              <mn>3</mn>
+            </msup>
+          </mfrac>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La mitad de 5 es 5/2 y, al multiplicar ese resultado por sí mismo tres veces seguidas, se obtiene (5/2)³ = 125/8. Esta alternativa representa 5/2³ = 5/8, y 5/8 ≠ 125/8.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -72,98 +72,98 @@
             <p><strong>Paso 1: Reducir 5 a la mitad</strong></p>
             <p>La primera instrucción del programa es tomar el número 5 y dividirlo por 2.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn>
-                  <m:mo>÷</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>5</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn>
+                  <mo>÷</mo>
+                  <mn>2</mn>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>5</mn>
+                    <mn>2</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Multiplicar ese resultado por sí mismo tres veces seguidas</strong></p>
             <p>Eso significa usar como factor tres veces el número obtenido en el paso anterior.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>5</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mo>·</m:mo>
-                  <m:mfrac>
-                    <m:mn>5</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mo>·</m:mo>
-                  <m:mfrac>
-                    <m:mn>5</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:msup>
-                    <m:mfrac>
-                      <m:mn>5</m:mn>
-                      <m:mn>2</m:mn>
-                    </m:mfrac>
-                    <m:mn>3</m:mn>
-                  </m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>5</mn>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mo>·</mo>
+                  <mfrac>
+                    <mn>5</mn>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mo>·</mo>
+                  <mfrac>
+                    <mn>5</mn>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <msup>
+                    <mfrac>
+                      <mn>5</mn>
+                      <mn>2</mn>
+                    </mfrac>
+                    <mn>3</mn>
+                  </msup>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Verificar el valor numérico</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mfrac>
-                      <m:mn>5</m:mn>
-                      <m:mn>2</m:mn>
-                    </m:mfrac>
-                    <m:mn>3</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:msup>
-                      <m:mn>5</m:mn>
-                      <m:mn>3</m:mn>
-                    </m:msup>
-                    <m:msup>
-                      <m:mn>2</m:mn>
-                      <m:mn>3</m:mn>
-                    </m:msup>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>125</m:mn>
-                    <m:mn>8</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mfrac>
+                      <mn>5</mn>
+                      <mn>2</mn>
+                    </mfrac>
+                    <mn>3</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <mfrac>
+                    <msup>
+                      <mn>5</mn>
+                      <mn>3</mn>
+                    </msup>
+                    <msup>
+                      <mn>2</mn>
+                      <mn>3</mn>
+                    </msup>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>125</mn>
+                    <mn>8</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar con las alternativas</strong></p>
-            <p>La expresión correcta debe mostrar que primero se obtiene <m:math><m:mfrac><m:mn>5</m:mn><m:mn>2</m:mn></m:mfrac></m:math> y después ese resultado queda elevado a 3.</p>
+            <p>La expresión correcta debe mostrar que primero se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>5</mn><mn>2</mn></mfrac></math> y después ese resultado queda elevado a 3.</p>
             <p>La única opción que representa eso es:</p>
             <p>
-              <m:math>
-                <m:msup>
-                  <m:mfrac>
-                    <m:mn>5</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mn>3</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mfrac>
+                    <mn>5</mn>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mn>3</mn>
+                </msup>
+              </math>
             </p>
           </li>
           <li>

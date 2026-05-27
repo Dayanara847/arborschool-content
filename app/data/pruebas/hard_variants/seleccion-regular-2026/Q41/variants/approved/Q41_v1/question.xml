@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q41_v1" title="Q41_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q41_v1" title="Q41_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -13,20 +13,20 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>Una terraza tiene forma rectangular y se cubrirá completamente con un piso de cerámica también rectangular. La superficie total del piso es de 
-      <m:math>
-        <m:mn>180</m:mn>
-        <m:mo> </m:mo>
-        <m:msup>
-          <m:mi>m</m:mi>
-          <m:mn>2</m:mn>
-        </m:msup>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>180</mn>
+        <mo> </mo>
+        <msup>
+          <mi>m</mi>
+          <mn>2</mn>
+        </msup>
+      </math>.
       Se sabe que el lado más corto del piso mide 
-      <m:math>
-        <m:mn>6</m:mn>
-        <m:mo> </m:mo>
-        <m:mi>m</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>6</mn>
+        <mo> </mo>
+        <mi>m</mi>
+      </math>
       menos que el lado más largo.
     </p>
     <p>¿Cuál de las siguientes medidas, en metros, podría corresponder aproximadamente al lado más corto del piso?</p>
@@ -45,192 +45,192 @@
         <ol>
           <li>
             <p><strong>Paso 1: Definir los lados del rectángulo</strong></p>
-            <p>Sea <m:math><m:mi>L</m:mi></m:math> la medida del lado más largo, en metros.</p>
+            <p>Sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>L</mi></math> la medida del lado más largo, en metros.</p>
             <p>Como el lado más corto mide 6 m menos, entonces su medida es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>L</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>L</mi>
+                  <mo>−</mo>
+                  <mn>6</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Usar la fórmula del área</strong></p>
             <p>El área de un rectángulo es largo por ancho. Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>L</m:mi>
-                  <m:mo>(</m:mo>
-                  <m:mi>L</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>180</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>L</mi>
+                  <mo>(</mo>
+                  <mi>L</mi>
+                  <mo>−</mo>
+                  <mn>6</mn>
+                  <mo>)</mo>
+                  <mo>=</mo>
+                  <mn>180</mn>
+                </mrow>
+              </math>
             </p>
             <p>Desarrollando:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mi>L</m:mi>
-                    <m:mn>2</m:mn>
-                  </m:msup>
-                  <m:mo>−</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mi>L</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>180</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mi>L</mi>
+                    <mn>2</mn>
+                  </msup>
+                  <mo>−</mo>
+                  <mn>6</mn>
+                  <mi>L</mi>
+                  <mo>=</mo>
+                  <mn>180</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mi>L</m:mi>
-                    <m:mn>2</m:mn>
-                  </m:msup>
-                  <m:mo>−</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mi>L</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mn>180</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mi>L</mi>
+                    <mn>2</mn>
+                  </msup>
+                  <mo>−</mo>
+                  <mn>6</mn>
+                  <mi>L</mi>
+                  <mo>−</mo>
+                  <mn>180</mn>
+                  <mo>=</mo>
+                  <mn>0</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Resolver la ecuación cuadrática</strong></p>
-            <p>Aplicamos la fórmula general con <m:math><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:math>, <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>−6</m:mn></m:math> y <m:math><m:mi>c</m:mi><m:mo>=</m:mo><m:mn>−180</m:mn></m:math>:</p>
+            <p>Aplicamos la fórmula general con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>=</mo><mn>1</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>−6</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>c</mi><mo>=</mo><mn>−180</mn></math>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>L</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>6</m:mn>
-                      <m:mo>±</m:mo>
-                      <m:msqrt>
-                        <m:mrow>
-                          <m:msup>
-                            <m:mn>6</m:mn>
-                            <m:mn>2</m:mn>
-                          </m:msup>
-                          <m:mo>−</m:mo>
-                          <m:mn>4</m:mn>
-                          <m:mo>(</m:mo>
-                          <m:mn>1</m:mn>
-                          <m:mo>)</m:mo>
-                          <m:mo>(</m:mo>
-                          <m:mn>−180</m:mn>
-                          <m:mo>)</m:mo>
-                        </m:mrow>
-                      </m:msqrt>
-                    </m:mrow>
-                    <m:mrow>
-                      <m:mn>2</m:mn>
-                    </m:mrow>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>L</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mn>6</mn>
+                      <mo>±</mo>
+                      <msqrt>
+                        <mrow>
+                          <msup>
+                            <mn>6</mn>
+                            <mn>2</mn>
+                          </msup>
+                          <mo>−</mo>
+                          <mn>4</mn>
+                          <mo>(</mo>
+                          <mn>1</mn>
+                          <mo>)</mo>
+                          <mo>(</mo>
+                          <mn>−180</mn>
+                          <mo>)</mo>
+                        </mrow>
+                      </msqrt>
+                    </mrow>
+                    <mrow>
+                      <mn>2</mn>
+                    </mrow>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>L</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>6</m:mn>
-                      <m:mo>±</m:mo>
-                      <m:msqrt>
-                        <m:mrow>
-                          <m:mn>36</m:mn>
-                          <m:mo>+</m:mo>
-                          <m:mn>720</m:mn>
-                        </m:mrow>
-                      </m:msqrt>
-                    </m:mrow>
-                    <m:mrow>
-                      <m:mn>2</m:mn>
-                    </m:mrow>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>L</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mn>6</mn>
+                      <mo>±</mo>
+                      <msqrt>
+                        <mrow>
+                          <mn>36</mn>
+                          <mo>+</mo>
+                          <mn>720</mn>
+                        </mrow>
+                      </msqrt>
+                    </mrow>
+                    <mrow>
+                      <mn>2</mn>
+                    </mrow>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>L</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>6</m:mn>
-                      <m:mo>±</m:mo>
-                      <m:msqrt>
-                        <m:mn>756</m:mn>
-                      </m:msqrt>
-                    </m:mrow>
-                    <m:mrow>
-                      <m:mn>2</m:mn>
-                    </m:mrow>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>L</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mn>6</mn>
+                      <mo>±</mo>
+                      <msqrt>
+                        <mn>756</mn>
+                      </msqrt>
+                    </mrow>
+                    <mrow>
+                      <mn>2</mn>
+                    </mrow>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Como una longitud debe ser positiva, tomamos la solución positiva:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>L</m:mi>
-                  <m:mo>≈</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>6</m:mn>
-                      <m:mo>+</m:mo>
-                      <m:mn>27,5</m:mn>
-                    </m:mrow>
-                    <m:mrow>
-                      <m:mn>2</m:mn>
-                    </m:mrow>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>33,5</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>16,75</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>L</mi>
+                  <mo>≈</mo>
+                  <mfrac>
+                    <mrow>
+                      <mn>6</mn>
+                      <mo>+</mo>
+                      <mn>27,5</mn>
+                    </mrow>
+                    <mrow>
+                      <mn>2</mn>
+                    </mrow>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>33,5</mn>
+                    <mn>2</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>16,75</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Calcular el lado más corto</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>L</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mo>≈</m:mo>
-                  <m:mn>16,75</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>10,75</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>L</mi>
+                  <mo>−</mo>
+                  <mn>6</mn>
+                  <mo>≈</mo>
+                  <mn>16,75</mn>
+                  <mo>−</mo>
+                  <mn>6</mn>
+                  <mo>=</mo>
+                  <mn>10,75</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, el lado más corto mide aproximadamente 10,75 m.</p>
           </li>

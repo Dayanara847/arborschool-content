@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q55_v4" title="Q55_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q55_v4" title="Q55_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -17,29 +17,29 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mtext>P(contrato indefinido y jornada parcial) = 0,35</m:mtext>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mtext>P(contrato indefinido y jornada parcial) = 0,35</mtext>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El 0,35 corresponde a la probabilidad de jornada parcial entre quienes ya tienen contrato indefinido, no entre todas y todos los trabajadores. La probabilidad pedida es 0,64 × 0,35 = 0,224, por lo que 0,35 no representa el evento conjunto.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mtext>P(contrato indefinido y jornada parcial) = 0,64 ⋅ 0,35</m:mtext>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mtext>P(contrato indefinido y jornada parcial) = 0,64 ⋅ 0,35</mtext>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El 0,64 representa la probabilidad de tener contrato indefinido y el 0,35 representa la probabilidad de tener jornada parcial entre quienes tienen contrato indefinido. Entonces, la probabilidad conjunta es 0,64 × 0,35 = 0,224.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mtext>P(contrato indefinido y jornada parcial) = 0,21 ⋅ 0,35</m:mtext>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mtext>P(contrato indefinido y jornada parcial) = 0,21 ⋅ 0,35</mtext>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El 0,21 corresponde a contrato a plazo fijo, pero el problema pide contrato indefinido. Si se calcula 0,21 × 0,35 = 0,0735, ese valor no representa la probabilidad de tener contrato indefinido y jornada parcial.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mtext>P(contrato indefinido y jornada parcial) = 0,64 + 0,35</m:mtext>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mtext>P(contrato indefinido y jornada parcial) = 0,64 + 0,35</mtext>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La suma 0,64 + 0,35 = 0,99 no corresponde a la probabilidad de que ocurran simultáneamente ambos hechos. Para un evento conjunto en este contexto se multiplica 0,64 por 0,35, obteniendo 0,224.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -51,95 +51,95 @@
             <p><strong>Paso 1: Identificar los datos del enunciado</strong></p>
             <p>La probabilidad de que una persona trabajadora tenga contrato indefinido es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>P</m:mi>
-                  <m:mo>(</m:mo>
-                  <m:mtext>indefinido</m:mtext>
-                  <m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,64</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>P</mi>
+                  <mo>(</mo>
+                  <mtext>indefinido</mtext>
+                  <mo>)</mo>
+                  <mo>=</mo>
+                  <mn>0,64</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entre quienes tienen contrato indefinido, la probabilidad de jornada parcial es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>P</m:mi>
-                  <m:mo>(</m:mo>
-                  <m:mtext>parcial</m:mtext>
-                  <m:mo>|</m:mo>
-                  <m:mtext>indefinido</m:mtext>
-                  <m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,35</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>P</mi>
+                  <mo>(</mo>
+                  <mtext>parcial</mtext>
+                  <mo>|</mo>
+                  <mtext>indefinido</mtext>
+                  <mo>)</mo>
+                  <mo>=</mo>
+                  <mn>0,35</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Reconocer qué probabilidad se pide</strong></p>
             <p>Se pide la probabilidad de que una persona elegida al azar tenga simultáneamente contrato indefinido y jornada parcial.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>P</m:mi>
-                  <m:mo>(</m:mo>
-                  <m:mtext>indefinido y parcial</m:mtext>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>P</mi>
+                  <mo>(</mo>
+                  <mtext>indefinido y parcial</mtext>
+                  <mo>)</mo>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Aplicar la regla del producto</strong></p>
             <p>Como el 35 % está calculado solo dentro del grupo con contrato indefinido, se multiplica:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>P</m:mi>
-                  <m:mo>(</m:mo>
-                  <m:mtext>indefinido y parcial</m:mtext>
-                  <m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mi>P</m:mi>
-                  <m:mo>(</m:mo>
-                  <m:mtext>indefinido</m:mtext>
-                  <m:mo>)</m:mo>
-                  <m:mo>⋅</m:mo>
-                  <m:mi>P</m:mi>
-                  <m:mo>(</m:mo>
-                  <m:mtext>parcial</m:mtext>
-                  <m:mo>|</m:mo>
-                  <m:mtext>indefinido</m:mtext>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>P</mi>
+                  <mo>(</mo>
+                  <mtext>indefinido y parcial</mtext>
+                  <mo>)</mo>
+                  <mo>=</mo>
+                  <mi>P</mi>
+                  <mo>(</mo>
+                  <mtext>indefinido</mtext>
+                  <mo>)</mo>
+                  <mo>⋅</mo>
+                  <mi>P</mi>
+                  <mo>(</mo>
+                  <mtext>parcial</mtext>
+                  <mo>|</mo>
+                  <mtext>indefinido</mtext>
+                  <mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,64</m:mn>
-                  <m:mo>⋅</m:mo>
-                  <m:mn>0,35</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>=</mo>
+                  <mn>0,64</mn>
+                  <mo>⋅</mo>
+                  <mn>0,35</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Calcular</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,64</m:mn>
-                  <m:mo>⋅</m:mo>
-                  <m:mn>0,35</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,224</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,64</mn>
+                  <mo>⋅</mo>
+                  <mn>0,35</mn>
+                  <mo>=</mo>
+                  <mn>0,224</mn>
+                </mrow>
+              </math>
             </p>
             <p>Esto equivale a un 22,4 % del total de trabajadores.</p>
           </li>
@@ -147,18 +147,18 @@
             <p><strong>Conclusión</strong></p>
             <p>La expresión correcta es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>P</m:mi>
-                  <m:mo>(</m:mo>
-                  <m:mtext>contrato indefinido y jornada parcial</m:mtext>
-                  <m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,64</m:mn>
-                  <m:mo>⋅</m:mo>
-                  <m:mn>0,35</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>P</mi>
+                  <mo>(</mo>
+                  <mtext>contrato indefinido y jornada parcial</mtext>
+                  <mo>)</mo>
+                  <mo>=</mo>
+                  <mn>0,64</mn>
+                  <mo>⋅</mo>
+                  <mn>0,35</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, la alternativa correcta es la <strong>B</strong>.</p>
           </li>

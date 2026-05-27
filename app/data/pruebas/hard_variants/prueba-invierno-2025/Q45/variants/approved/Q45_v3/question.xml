@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q45_v3" title="Q45_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q45_v3" title="Q45_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -19,75 +19,75 @@
       
       <qti-simple-choice identifier="ChoiceA">
         Para calcular el volumen total, basta con hallar el volumen de la base multiplicando
-        <m:math>
-          <m:mrow>
-            <m:mi>x</m:mi>
-            <m:mo>·</m:mo>
-            <m:mn>3</m:mn><m:mi>x</m:mi>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn><m:mi>x</m:mi>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>x</mi>
+            <mo>·</mo>
+            <mn>3</mn><mi>x</mi>
+            <mo>·</mo>
+            <mn>2</mn><mi>x</mi>
+          </mrow>
+        </math>
         , porque el respaldo no modifica el volumen de la cama.
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El volumen de la base es x·3x·2x = 6x³, pero el respaldo sí aporta volumen: 2x·x·2x = 4x³. Entonces el volumen total no puede ser solo 6x³, sino 6x³ + 4x³ = 10x³.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         Para calcular el volumen total, se debe hallar por separado el volumen de la base multiplicando
-        <m:math>
-          <m:mrow>
-            <m:mi>x</m:mi>
-            <m:mo>·</m:mo>
-            <m:mn>3</m:mn><m:mi>x</m:mi>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn><m:mi>x</m:mi>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>x</mi>
+            <mo>·</mo>
+            <mn>3</mn><mi>x</mi>
+            <mo>·</mo>
+            <mn>2</mn><mi>x</mi>
+          </mrow>
+        </math>
         y el volumen del respaldo multiplicando
-        <m:math>
-          <m:mrow>
-            <m:mn>2</m:mn><m:mi>x</m:mi>
-            <m:mo>·</m:mo>
-            <m:mi>x</m:mi>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn><m:mi>x</m:mi>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>2</mn><mi>x</mi>
+            <mo>·</mo>
+            <mi>x</mi>
+            <mo>·</mo>
+            <mn>2</mn><mi>x</mi>
+          </mrow>
+        </math>
         , y luego sumar ambos resultados.
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La base tiene volumen x·3x·2x = 6x³ y el respaldo tiene volumen 2x·x·2x = 4x³. Como son dos paralelepípedos unidos, el volumen total se obtiene sumando: 6x³ + 4x³ = 10x³.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         Para calcular el volumen total, se considera la cama como un solo paralelepípedo de 2x cm de alto, 3x cm de ancho y 2x cm de profundidad, y se multiplica
-        <m:math>
-          <m:mrow>
-            <m:mn>2</m:mn><m:mi>x</m:mi>
-            <m:mo>·</m:mo>
-            <m:mn>3</m:mn><m:mi>x</m:mi>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn><m:mi>x</m:mi>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>2</mn><mi>x</mi>
+            <mo>·</mo>
+            <mn>3</mn><mi>x</mi>
+            <mo>·</mo>
+            <mn>2</mn><mi>x</mi>
+          </mrow>
+        </math>
         una única vez.
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Ese producto da 2x·3x·2x = 12x³. Pero, según las medidas del enunciado, la cama está formada por dos cuerpos: la base aporta 6x³ y el respaldo 4x³, de modo que el total es 10x³. Como 12x³ ≠ 10x³, ese procedimiento no describe correctamente el cálculo.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         Para calcular el volumen total, se multiplican todas las medidas de la base y el respaldo juntas, es decir,
-        <m:math>
-          <m:mrow>
-            <m:mi>x</m:mi>
-            <m:mo>·</m:mo>
-            <m:mn>3</m:mn><m:mi>x</m:mi>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn><m:mi>x</m:mi>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn><m:mi>x</m:mi>
-            <m:mo>·</m:mo>
-            <m:mi>x</m:mi>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn><m:mi>x</m:mi>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>x</mi>
+            <mo>·</mo>
+            <mn>3</mn><mi>x</mi>
+            <mo>·</mo>
+            <mn>2</mn><mi>x</mi>
+            <mo>·</mo>
+            <mn>2</mn><mi>x</mi>
+            <mo>·</mo>
+            <mi>x</mi>
+            <mo>·</mo>
+            <mn>2</mn><mi>x</mi>
+          </mrow>
+        </math>
         .
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Multiplicar todas esas medidas juntas produce x·3x·2x·2x·x·2x = 24x⁶. Un volumen debe quedar expresado en unidades cúbicas, por eso aquí corresponde sumar los volúmenes de cada paralelepípedo: 6x³ + 4x³ = 10x³, no 24x⁶.</qti-feedback-inline>
       </qti-simple-choice>

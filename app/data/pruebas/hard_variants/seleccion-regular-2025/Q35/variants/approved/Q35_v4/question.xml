@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v4" title="Q35_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v4" title="Q35_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,29 +13,29 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>La dosis que debe recibir un paciente se relaciona con su peso de la siguiente manera: la dosis en mililitros se obtiene sumando 5 al resultado de dividir por 10 la diferencia entre el peso del paciente, en kilogramos, y 40. Esta regla se puede escribir como:
-    <m:math>
-      <m:mi>D</m:mi>
-      <m:mo>=</m:mo>
-      <m:mn>5</m:mn>
-      <m:mo>+</m:mo>
-      <m:mfrac>
-        <m:mrow>
-          <m:mi>p</m:mi>
-          <m:mo>-</m:mo>
-          <m:mn>40</m:mn>
-        </m:mrow>
-        <m:mn>10</m:mn>
-      </m:mfrac>
-    </m:math>
+    <math xmlns="http://www.w3.org/1998/Math/MathML">
+      <mi>D</mi>
+      <mo>=</mo>
+      <mn>5</mn>
+      <mo>+</mo>
+      <mfrac>
+        <mrow>
+          <mi>p</mi>
+          <mo>-</mo>
+          <mn>40</mn>
+        </mrow>
+        <mn>10</mn>
+      </mfrac>
+    </math>
     donde D es la dosis en mililitros y p es el peso del paciente en kilogramos.</p>
     <p>A un paciente se le indica una dosis de
-    <m:math>
-      <m:mi>D</m:mi>
-      <m:mo>=</m:mo>
-      <m:mn>6</m:mn>
-    </m:math>
+    <math xmlns="http://www.w3.org/1998/Math/MathML">
+      <mi>D</mi>
+      <mo>=</mo>
+      <mn>6</mn>
+    </math>
     mililitros.</p>
-    <p>¿Cuál es el peso <m:math><m:mi>p</m:mi></m:math> del paciente para que corresponda esa dosis?</p>
+    <p>¿Cuál es el peso <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> del paciente para que corresponda esa dosis?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>Elige la alternativa correcta.</qti-prompt>
       
@@ -53,122 +53,122 @@
           <li>
             <p><strong>Paso 1: Escribir la relación dada</strong></p>
             <p>La fórmula del problema es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>D</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>5</m:mn>
-                <m:mo>+</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mi>p</m:mi>
-                    <m:mo>-</m:mo>
-                    <m:mn>40</m:mn>
-                  </m:mrow>
-                  <m:mn>10</m:mn>
-                </m:mfrac>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>D</mi>
+                <mo>=</mo>
+                <mn>5</mn>
+                <mo>+</mo>
+                <mfrac>
+                  <mrow>
+                    <mi>p</mi>
+                    <mo>-</mo>
+                    <mn>40</mn>
+                  </mrow>
+                  <mn>10</mn>
+                </mfrac>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 2: Reemplazar la dosis indicada</strong></p>
-            <p>Como la dosis es 6 mililitros, se reemplaza <m:math><m:mi>D</m:mi></m:math> por 6:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>6</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>5</m:mn>
-                <m:mo>+</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mi>p</m:mi>
-                    <m:mo>-</m:mo>
-                    <m:mn>40</m:mn>
-                  </m:mrow>
-                  <m:mn>10</m:mn>
-                </m:mfrac>
-              </m:mrow>
-            </m:math>
+            <p>Como la dosis es 6 mililitros, se reemplaza <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>D</mi></math> por 6:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>6</mn>
+                <mo>=</mo>
+                <mn>5</mn>
+                <mo>+</mo>
+                <mfrac>
+                  <mrow>
+                    <mi>p</mi>
+                    <mo>-</mo>
+                    <mn>40</mn>
+                  </mrow>
+                  <mn>10</mn>
+                </mfrac>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 3: Restar 5 en ambos lados</strong></p>
             <p>Para aislar la fracción, se resta 5 a ambos lados:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>6</m:mn>
-                <m:mo>-</m:mo>
-                <m:mn>5</m:mn>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mi>p</m:mi>
-                    <m:mo>-</m:mo>
-                    <m:mn>40</m:mn>
-                  </m:mrow>
-                  <m:mn>10</m:mn>
-                </m:mfrac>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>6</mn>
+                <mo>-</mo>
+                <mn>5</mn>
+                <mo>=</mo>
+                <mfrac>
+                  <mrow>
+                    <mi>p</mi>
+                    <mo>-</mo>
+                    <mn>40</mn>
+                  </mrow>
+                  <mn>10</mn>
+                </mfrac>
+              </mrow>
+            </math>
             <p>Entonces:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>1</m:mn>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mi>p</m:mi>
-                    <m:mo>-</m:mo>
-                    <m:mn>40</m:mn>
-                  </m:mrow>
-                  <m:mn>10</m:mn>
-                </m:mfrac>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>1</mn>
+                <mo>=</mo>
+                <mfrac>
+                  <mrow>
+                    <mi>p</mi>
+                    <mo>-</mo>
+                    <mn>40</mn>
+                  </mrow>
+                  <mn>10</mn>
+                </mfrac>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 4: Multiplicar ambos lados por 10</strong></p>
             <p>Así se elimina el denominador:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>10</m:mn>
-                <m:mo>×</m:mo>
-                <m:mn>1</m:mn>
-                <m:mo>=</m:mo>
-                <m:mi>p</m:mi>
-                <m:mo>-</m:mo>
-                <m:mn>40</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>10</mn>
+                <mo>×</mo>
+                <mn>1</mn>
+                <mo>=</mo>
+                <mi>p</mi>
+                <mo>-</mo>
+                <mn>40</mn>
+              </mrow>
+            </math>
             <p>Por lo tanto:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>10</m:mn>
-                <m:mo>=</m:mo>
-                <m:mi>p</m:mi>
-                <m:mo>-</m:mo>
-                <m:mn>40</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>10</mn>
+                <mo>=</mo>
+                <mi>p</mi>
+                <mo>-</mo>
+                <mn>40</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 5: Sumar 40 en ambos lados</strong></p>
-            <m:math>
-              <m:mrow>
-                <m:mn>10</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>40</m:mn>
-                <m:mo>=</m:mo>
-                <m:mi>p</m:mi>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>10</mn>
+                <mo>+</mo>
+                <mn>40</mn>
+                <mo>=</mo>
+                <mi>p</mi>
+              </mrow>
+            </math>
             <p>Entonces:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>p</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>50</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>p</mi>
+                <mo>=</mo>
+                <mn>50</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

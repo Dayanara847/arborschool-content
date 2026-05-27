@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q32_v1_variant" title="Q32_v1_variant" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q32_v1_variant" title="Q32_v1_variant" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -9,11 +9,11 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       La siguiente figura muestra una pared de ladrillos numéricos con dos filas. En la fila superior, de izquierda a derecha, los ladrillos tienen escritos los números 2,
-      <m:math><m:mi>x</m:mi></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>
       y 6. En la fila inferior hay dos ladrillos. En esta pared, cada ladrillo de la fila inferior contiene la suma de los números escritos en los dos ladrillos que tiene inmediatamente encima. El ladrillo inferior que está debajo de los ladrillos
-      <m:math><m:mi>x</m:mi></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>
       y 6 muestra el número
-      <m:math><m:mi>p</m:mi></m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math>.
     </p>
     <p>
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/seleccion-regular-2025/Q32-Q32_v1-img0.png" alt="Dibujo de dos filas de ladrillos rectangulares alineados como una pared. En la fila superior hay tres ladrillos con los números 2, x y 6, en ese orden de izquierda a derecha. En la fila inferior hay dos ladrillos: el ladrillo que está debajo de los ladrillos 2 y x tiene un número cualquiera que no se utiliza en el problema, y el ladrillo que está debajo de los ladrillos x y 6 tiene el símbolo p." />
@@ -27,28 +27,28 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>
         Según la regla descrita, ¿cuál de las siguientes expresiones permite calcular el valor de
-        <m:math><m:mi>x</m:mi></m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>
         en función de
-        <m:math><m:mi>p</m:mi></m:math>?
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math>?
       </qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>2</m:mn></m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El ladrillo con <m:math><m:mi>p</m:mi></m:math> está debajo de <m:math><m:mi>x</m:mi></m:math> y <m:math><m:mn>6</m:mn></m:math>, por lo que cumple <m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>6</m:mn></m:math>. Entonces <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>6</m:mn></m:math>, no <m:math><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>2</m:mn></m:math>. Por ejemplo, si <m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:math>, esta opción da <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>8</m:mn></m:math>, pero entonces <m:math><m:mn>8</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>14</m:mn></m:math> y no <m:math><m:mn>10</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>-</mo><mn>2</mn></math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El ladrillo con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> está debajo de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>, por lo que cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mi>x</mi><mo>+</mo><mn>6</mn></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mi>p</mi><mo>-</mo><mn>6</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>-</mo><mn>2</mn></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mn>10</mn></math>, esta opción da <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>8</mn></math>, pero entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>14</mn></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>6</m:mn></m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El ladrillo inferior con <m:math><m:mi>p</m:mi></m:math> es la suma de los ladrillos superiores <m:math><m:mi>x</m:mi></m:math> y <m:math><m:mn>6</m:mn></m:math>, así que <m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>6</m:mn></m:math>. Restando <m:math><m:mn>6</m:mn></m:math> en ambos lados, se obtiene <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>6</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>-</mo><mn>6</mn></math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El ladrillo inferior con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> es la suma de los ladrillos superiores <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>, así que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mi>x</mi><mo>+</mo><mn>6</mn></math>. Restando <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> en ambos lados, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mi>p</mi><mo>-</mo><mn>6</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math><m:mi>p</m:mi><m:mo>+</m:mo><m:mn>6</m:mn></m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Como el ladrillo con <m:math><m:mi>p</m:mi></m:math> está debajo de <m:math><m:mi>x</m:mi></m:math> y <m:math><m:mn>6</m:mn></m:math>, se cumple <m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>6</m:mn></m:math>. Entonces <m:math><m:mi>x</m:mi></m:math> debe obtenerse restando <m:math><m:mn>6</m:mn></m:math>, no sumando. Por ejemplo, si <m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:math>, esta opción da <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>16</m:mn></m:math>, pero entonces <m:math><m:mn>16</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>22</m:mn></m:math> y no <m:math><m:mn>10</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>+</mo><mn>6</mn></math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Como el ladrillo con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> está debajo de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>, se cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mi>x</mi><mo>+</mo><mn>6</mn></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> debe obtenerse restando <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>, no sumando. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mn>10</mn></math>, esta opción da <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>16</mn></math>, pero entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>16</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>22</mn></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math><m:mn>6</m:mn><m:mo>-</m:mo><m:mi>p</m:mi></m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La relación correcta es <m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>6</m:mn></m:math>, de donde resulta <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>6</m:mn></m:math>. La expresión <m:math><m:mn>6</m:mn><m:mo>-</m:mo><m:mi>p</m:mi></m:math> no sirve en general. Por ejemplo, si <m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:math>, esta opción da <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>-</m:mn><m:mn>4</m:mn></m:math>, pero entonces <m:math><m:mn>-</m:mn><m:mn>4</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>2</m:mn></m:math> y no <m:math><m:mn>10</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mo>-</mo><mi>p</mi></math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La relación correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mi>x</mi><mo>+</mo><mn>6</mn></math>, de donde resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mi>p</mi><mo>-</mo><mn>6</mn></math>. La expresión <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mo>-</mo><mi>p</mi></math> no sirve en general. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mn>10</mn></math>, esta opción da <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>-</mn><mn>4</mn></math>, pero entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>-</mn><mn>4</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>2</mn></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -56,31 +56,31 @@
         <p><strong>Resolución paso a paso</strong></p>
         <ol>
           <li>
-            <p><strong>Paso 1: Identificar qué ladrillos se relacionan con <m:math><m:mi>p</m:mi></m:math></strong></p>
+            <p><strong>Paso 1: Identificar qué ladrillos se relacionan con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math></strong></p>
             <p>El enunciado dice que el ladrillo inferior contiene la suma de los dos ladrillos que tiene inmediatamente encima.</p>
-            <p>El ladrillo con <m:math><m:mi>p</m:mi></m:math> está debajo de los ladrillos <m:math><m:mi>x</m:mi></m:math> y <m:math><m:mn>6</m:mn></m:math>.</p>
+            <p>El ladrillo con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> está debajo de los ladrillos <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Escribir la ecuación que representa la regla</strong></p>
             <p>Como el ladrillo inferior es la suma de los dos superiores, se cumple:</p>
-            <p><m:math><m:mi>p</m:mi><m:mo>=</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>6</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>=</mo><mi>x</mi><mo>+</mo><mn>6</mn></math></p>
           </li>
           <li>
-            <p><strong>Paso 3: Despejar <m:math><m:mi>x</m:mi></m:math></strong></p>
-            <p>Restamos <m:math><m:mn>6</m:mn></m:math> en ambos lados de la ecuación:</p>
-            <p><m:math><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>-</m:mo><m:mn>6</m:mn></m:math></p>
+            <p><strong>Paso 3: Despejar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math></strong></p>
+            <p>Restamos <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> en ambos lados de la ecuación:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>-</mo><mn>6</mn><mo>=</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo>-</mo><mn>6</mn></math></p>
             <p>Entonces:</p>
-            <p><m:math><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mi>x</m:mi></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>-</mo><mn>6</mn><mo>=</mo><mi>x</mi></math></p>
             <p>Equivalentemente:</p>
-            <p><m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>6</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mi>p</mi><mo>-</mo><mn>6</mn></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar con las alternativas</strong></p>
-            <p>La expresión <m:math><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>6</m:mn></m:math> corresponde a la alternativa B.</p>
+            <p>La expresión <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi><mo>-</mo><mn>6</mn></math> corresponde a la alternativa B.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La expresión que permite calcular el valor de <m:math><m:mi>x</m:mi></m:math> en función de <m:math><m:mi>p</m:mi></m:math> es <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>6</m:mn></m:math>. La respuesta correcta es la alternativa B.</p>
+            <p>La expresión que permite calcular el valor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> en función de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mi>p</mi><mo>-</mo><mn>6</mn></math>. La respuesta correcta es la alternativa B.</p>
           </li>
         </ol>
       </qti-content-body>

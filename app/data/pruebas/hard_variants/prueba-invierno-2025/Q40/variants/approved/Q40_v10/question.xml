@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q40_v10" title="Q40_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q40_v10" title="Q40_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -7,39 +7,39 @@
   <qti-outcome-declaration identifier="FEEDBACK" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
-    <p>Dos plataformas de arriendo de películas, CinePlus y PeliMax, cobran en función de la cantidad de películas <m:math><m:mi>n</m:mi></m:math> que un usuario alquila en un mes.</p>
+    <p>Dos plataformas de arriendo de películas, CinePlus y PeliMax, cobran en función de la cantidad de películas <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi></math> que un usuario alquila en un mes.</p>
     <p>Para CinePlus, el costo total, en pesos, se calcula como 
-      <m:math>
-        <m:mi>C</m:mi>
-        <m:mo>=</m:mo>
-        <m:mn>900</m:mn>
-        <m:mo>+</m:mo>
-        <m:mn>300</m:mn>
-        <m:mo>·</m:mo>
-        <m:mi>n</m:mi>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>C</mi>
+        <mo>=</mo>
+        <mn>900</mn>
+        <mo>+</mo>
+        <mn>300</mn>
+        <mo>·</mo>
+        <mi>n</mi>
+      </math>.
     </p>
     <p>Para PeliMax, el costo total, en pesos, se calcula como 
-      <m:math>
-        <m:mi>C</m:mi>
-        <m:mo>=</m:mo>
-        <m:mi>b</m:mi>
-        <m:mo>+</m:mo>
-        <m:mn>250</m:mn>
-        <m:mo>·</m:mo>
-        <m:mi>n</m:mi>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>C</mi>
+        <mo>=</mo>
+        <mi>b</mi>
+        <mo>+</mo>
+        <mn>250</mn>
+        <mo>·</mo>
+        <mi>n</mi>
+      </math>.
     </p>
-    <p>Si un usuario alquila <m:math><m:mn>8</m:mn></m:math> películas en un mes y el costo total es el mismo en ambas plataformas, ¿cuál debe ser el valor de la suscripción de PeliMax, en pesos?</p>
+    <p>Si un usuario alquila <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> películas en un mes y el costo total es el mismo en ambas plataformas, ¿cuál debe ser el valor de la suscripción de PeliMax, en pesos?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-prompt>¿Cuál debe ser el valor de la suscripción de PeliMax?</qti-prompt>
       
-      <qti-simple-choice identifier="ChoiceA">400<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>400</m:mn></m:math>, entonces en PeliMax el costo para <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>8</m:mn></m:math> es <m:math><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>400</m:mn><m:mo>+</m:mo><m:mn>250</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>400</m:mn><m:mo>+</m:mo><m:mn>2&#160;000</m:mn><m:mo>=</m:mo><m:mn>2&#160;400</m:mn></m:math>. Pero en CinePlus el costo es <m:math><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>900</m:mn><m:mo>+</m:mo><m:mn>300</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>900</m:mn><m:mo>+</m:mo><m:mn>2&#160;400</m:mn><m:mo>=</m:mo><m:mn>3&#160;300</m:mn></m:math>. Como <m:math><m:mn>2&#160;400</m:mn><m:mo>≠</m:mo><m:mn>3&#160;300</m:mn></m:math>, esta opción no satisface el problema.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">1300<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En CinePlus, para <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>8</m:mn></m:math>, el costo es <m:math><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>900</m:mn><m:mo>+</m:mo><m:mn>300</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>900</m:mn><m:mo>+</m:mo><m:mn>2&#160;400</m:mn><m:mo>=</m:mo><m:mn>3&#160;300</m:mn></m:math>. Entonces en PeliMax debe cumplirse <m:math><m:mi>b</m:mi><m:mo>+</m:mo><m:mn>250</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>3&#160;300</m:mn></m:math>, es decir, <m:math><m:mi>b</m:mi><m:mo>+</m:mo><m:mn>2&#160;000</m:mn><m:mo>=</m:mo><m:mn>3&#160;300</m:mn></m:math>. Al despejar, <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>3&#160;300</m:mn><m:mo>−</m:mo><m:mn>2&#160;000</m:mn><m:mo>=</m:mo><m:mn>1&#160;300</m:mn></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">400<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>400</mn></math>, entonces en PeliMax el costo para <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>8</mn></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>=</mo><mn>400</mn><mo>+</mo><mn>250</mn><mo>·</mo><mn>8</mn><mo>=</mo><mn>400</mn><mo>+</mo><mn>2&#160;000</mn><mo>=</mo><mn>2&#160;400</mn></math>. Pero en CinePlus el costo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>=</mo><mn>900</mn><mo>+</mo><mn>300</mn><mo>·</mo><mn>8</mn><mo>=</mo><mn>900</mn><mo>+</mo><mn>2&#160;400</mn><mo>=</mo><mn>3&#160;300</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2&#160;400</mn><mo>≠</mo><mn>3&#160;300</mn></math>, esta opción no satisface el problema.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">1300<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En CinePlus, para <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>8</mn></math>, el costo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>=</mo><mn>900</mn><mo>+</mo><mn>300</mn><mo>·</mo><mn>8</mn><mo>=</mo><mn>900</mn><mo>+</mo><mn>2&#160;400</mn><mo>=</mo><mn>3&#160;300</mn></math>. Entonces en PeliMax debe cumplirse <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>+</mo><mn>250</mn><mo>·</mo><mn>8</mn><mo>=</mo><mn>3&#160;300</mn></math>, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>+</mo><mn>2&#160;000</mn><mo>=</mo><mn>3&#160;300</mn></math>. Al despejar, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>3&#160;300</mn><mo>−</mo><mn>2&#160;000</mn><mo>=</mo><mn>1&#160;300</mn></math>.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceC">3300<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>3&#160;300</m:mn></m:math>, entonces en PeliMax el costo para <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>8</m:mn></m:math> es <m:math><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>3&#160;300</m:mn><m:mo>+</m:mo><m:mn>250</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>3&#160;300</m:mn><m:mo>+</m:mo><m:mn>2&#160;000</m:mn><m:mo>=</m:mo><m:mn>5&#160;300</m:mn></m:math>. En CinePlus, para <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>8</m:mn></m:math>, el costo es <m:math><m:mn>3&#160;300</m:mn></m:math>. Como <m:math><m:mn>5&#160;300</m:mn><m:mo>≠</m:mo><m:mn>3&#160;300</m:mn></m:math>, esta opción no cumple la condición de igualdad de costos.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">3300<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>3&#160;300</mn></math>, entonces en PeliMax el costo para <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>8</mn></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>=</mo><mn>3&#160;300</mn><mo>+</mo><mn>250</mn><mo>·</mo><mn>8</mn><mo>=</mo><mn>3&#160;300</mn><mo>+</mo><mn>2&#160;000</mn><mo>=</mo><mn>5&#160;300</mn></math>. En CinePlus, para <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>8</mn></math>, el costo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3&#160;300</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5&#160;300</mn><mo>≠</mo><mn>3&#160;300</mn></math>, esta opción no cumple la condición de igualdad de costos.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">5300<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>5&#160;300</m:mn></m:math>, entonces en PeliMax el costo para <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>8</m:mn></m:math> es <m:math><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>5&#160;300</m:mn><m:mo>+</m:mo><m:mn>250</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>5&#160;300</m:mn><m:mo>+</m:mo><m:mn>2&#160;000</m:mn><m:mo>=</m:mo><m:mn>7&#160;300</m:mn></m:math>. En CinePlus, para <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>8</m:mn></m:math>, el costo es <m:math><m:mn>3&#160;300</m:mn></m:math>. Como <m:math><m:mn>7&#160;300</m:mn><m:mo>≠</m:mo><m:mn>3&#160;300</m:mn></m:math>, esta opción no satisface el problema.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">5300<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>5&#160;300</mn></math>, entonces en PeliMax el costo para <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>8</mn></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>=</mo><mn>5&#160;300</mn><mo>+</mo><mn>250</mn><mo>·</mo><mn>8</mn><mo>=</mo><mn>5&#160;300</mn><mo>+</mo><mn>2&#160;000</mn><mo>=</mo><mn>7&#160;300</mn></math>. En CinePlus, para <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>8</mn></math>, el costo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3&#160;300</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7&#160;300</mn><mo>≠</mo><mn>3&#160;300</mn></math>, esta opción no satisface el problema.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -47,33 +47,33 @@
         <ol>
           <li>
             <p><strong>Paso 1: Calcular el costo en CinePlus para 8 películas</strong></p>
-            <p>La expresión de CinePlus es <m:math><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>900</m:mn><m:mo>+</m:mo><m:mn>300</m:mn><m:mo>·</m:mo><m:mi>n</m:mi></m:math>.</p>
-            <p>Como el usuario alquila <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>8</m:mn></m:math> películas, reemplazamos:</p>
-            <p><m:math><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>900</m:mn><m:mo>+</m:mo><m:mn>300</m:mn><m:mo>·</m:mo><m:mn>8</m:mn></m:math></p>
-            <p><m:math><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>900</m:mn><m:mo>+</m:mo><m:mn>2&#160;400</m:mn></m:math></p>
-            <p><m:math><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>3&#160;300</m:mn></m:math></p>
+            <p>La expresión de CinePlus es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>=</mo><mn>900</mn><mo>+</mo><mn>300</mn><mo>·</mo><mi>n</mi></math>.</p>
+            <p>Como el usuario alquila <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>8</mn></math> películas, reemplazamos:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>=</mo><mn>900</mn><mo>+</mo><mn>300</mn><mo>·</mo><mn>8</mn></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>=</mo><mn>900</mn><mo>+</mo><mn>2&#160;400</mn></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>=</mo><mn>3&#160;300</mn></math></p>
           </li>
           <li>
             <p><strong>Paso 2: Expresar el costo en PeliMax para 8 películas</strong></p>
-            <p>La expresión de PeliMax es <m:math><m:mi>C</m:mi><m:mo>=</m:mo><m:mi>b</m:mi><m:mo>+</m:mo><m:mn>250</m:mn><m:mo>·</m:mo><m:mi>n</m:mi></m:math>.</p>
-            <p>Reemplazando <m:math><m:mi>n</m:mi><m:mo>=</m:mo><m:mn>8</m:mn></m:math>:</p>
-            <p><m:math><m:mi>C</m:mi><m:mo>=</m:mo><m:mi>b</m:mi><m:mo>+</m:mo><m:mn>250</m:mn><m:mo>·</m:mo><m:mn>8</m:mn></m:math></p>
-            <p><m:math><m:mi>C</m:mi><m:mo>=</m:mo><m:mi>b</m:mi><m:mo>+</m:mo><m:mn>2&#160;000</m:mn></m:math></p>
+            <p>La expresión de PeliMax es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>=</mo><mi>b</mi><mo>+</mo><mn>250</mn><mo>·</mo><mi>n</mi></math>.</p>
+            <p>Reemplazando <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>n</mi><mo>=</mo><mn>8</mn></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>=</mo><mi>b</mi><mo>+</mo><mn>250</mn><mo>·</mo><mn>8</mn></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>=</mo><mi>b</mi><mo>+</mo><mn>2&#160;000</mn></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Igualar ambos costos</strong></p>
             <p>El enunciado dice que el costo total es el mismo en ambas plataformas, por lo tanto:</p>
-            <p><m:math><m:mi>b</m:mi><m:mo>+</m:mo><m:mn>2&#160;000</m:mn><m:mo>=</m:mo><m:mn>3&#160;300</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>+</mo><mn>2&#160;000</mn><mo>=</mo><mn>3&#160;300</mn></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Despejar el valor de la suscripción</strong></p>
-            <p>Restamos <m:math><m:mn>2&#160;000</m:mn></m:math> en ambos lados:</p>
-            <p><m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>3&#160;300</m:mn><m:mo>−</m:mo><m:mn>2&#160;000</m:mn></m:math></p>
-            <p><m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>1&#160;300</m:mn></m:math></p>
+            <p>Restamos <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2&#160;000</mn></math> en ambos lados:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>3&#160;300</mn><mo>−</mo><mn>2&#160;000</mn></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mn>1&#160;300</mn></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La suscripción de PeliMax debe ser de <m:math><m:mn>1&#160;300</m:mn></m:math> pesos.</p>
+            <p>La suscripción de PeliMax debe ser de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1&#160;300</mn></math> pesos.</p>
             <p>La alternativa correcta es <strong>B</strong>.</p>
           </li>
         </ol>

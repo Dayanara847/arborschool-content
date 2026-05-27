@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q1_v15" title="Q1_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q1_v15" title="Q1_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,38 +13,38 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>En un informe de cálculo se describe: «Para obtener cierto resultado, se utiliza la operación 5 − (−4)·(−3 − 5). La profesora resalta que primero se debe evaluar el paréntesis, luego la multiplicación y finalmente la resta con 5». ¿Cuál es el valor de la operación 
-      <m:math>
-        <m:mrow>
-          <m:mn>5</m:mn>
-          <m:mo>−</m:mo>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mrow>
-              <m:mo>−</m:mo>
-              <m:mn>4</m:mn>
-            </m:mrow>
-            <m:mo>)</m:mo>
-          </m:mrow>
-          <m:mo>·</m:mo>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mrow>
-              <m:mo>−</m:mo>
-              <m:mn>3</m:mn>
-              <m:mo>−</m:mo>
-              <m:mn>5</m:mn>
-            </m:mrow>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>5</mn>
+          <mo>−</mo>
+          <mrow>
+            <mo>(</mo>
+            <mrow>
+              <mo>−</mo>
+              <mn>4</mn>
+            </mrow>
+            <mo>)</mo>
+          </mrow>
+          <mo>·</mo>
+          <mrow>
+            <mo>(</mo>
+            <mrow>
+              <mo>−</mo>
+              <mn>3</mn>
+              <mo>−</mo>
+              <mn>5</mn>
+            </mrow>
+            <mo>)</mo>
+          </mrow>
+        </mrow>
+      </math>
       ?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
-      <qti-simple-choice identifier="ChoiceA">37<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al evaluar <m:math><m:mrow><m:mo>(</m:mo><m:mrow><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>5</m:mn></m:mrow><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>8</m:mn></m:mrow></m:math>, luego <m:math><m:mrow><m:mrow><m:mo>(</m:mo><m:mrow><m:mo>−</m:mo><m:mn>4</m:mn></m:mrow><m:mo>)</m:mo></m:mrow><m:mo>·</m:mo><m:mrow><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>8</m:mn><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>32</m:mn></m:mrow></m:math> y finalmente <m:math><m:mrow><m:mn>5</m:mn><m:mo>−</m:mo><m:mn>32</m:mn><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>27</m:mn></m:mrow></m:math>. Por lo tanto, el valor no es 37.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">−27<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Primero, <m:math><m:mrow><m:mo>(</m:mo><m:mrow><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>5</m:mn></m:mrow><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>8</m:mn></m:mrow></m:math>. Después, <m:math><m:mrow><m:mrow><m:mo>(</m:mo><m:mrow><m:mo>−</m:mo><m:mn>4</m:mn></m:mrow><m:mo>)</m:mo></m:mrow><m:mo>·</m:mo><m:mrow><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>8</m:mn><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>32</m:mn></m:mrow></m:math>. Finalmente, <m:math><m:mrow><m:mn>5</m:mn><m:mo>−</m:mo><m:mn>32</m:mn><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>27</m:mn></m:mrow></m:math>. Por eso, la respuesta correcta es −27.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">13<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Al evaluar <m:math><m:mrow><m:mo>(</m:mo><m:mrow><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>5</m:mn></m:mrow><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>8</m:mn></m:mrow></m:math>, luego <m:math><m:mrow><m:mrow><m:mo>(</m:mo><m:mrow><m:mo>−</m:mo><m:mn>4</m:mn></m:mrow><m:mo>)</m:mo></m:mrow><m:mo>·</m:mo><m:mrow><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>8</m:mn><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>32</m:mn></m:mrow></m:math> y finalmente <m:math><m:mrow><m:mn>5</m:mn><m:mo>−</m:mo><m:mn>32</m:mn><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>27</m:mn></m:mrow></m:math>. Por lo tanto, el valor no es 13.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">27<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al evaluar <m:math><m:mrow><m:mo>(</m:mo><m:mrow><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>−</m:mo><m:mn>5</m:mn></m:mrow><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>8</m:mn></m:mrow></m:math>, luego <m:math><m:mrow><m:mrow><m:mo>(</m:mo><m:mrow><m:mo>−</m:mo><m:mn>4</m:mn></m:mrow><m:mo>)</m:mo></m:mrow><m:mo>·</m:mo><m:mrow><m:mo>(</m:mo><m:mo>−</m:mo><m:mn>8</m:mn><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mn>32</m:mn></m:mrow></m:math> y finalmente <m:math><m:mrow><m:mn>5</m:mn><m:mo>−</m:mo><m:mn>32</m:mn><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>27</m:mn></m:mrow></m:math>. Por lo tanto, el valor no es 27.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">37<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al evaluar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mrow><mo>−</mo><mn>3</mn><mo>−</mo><mn>5</mn></mrow><mo>)</mo><mo>=</mo><mo>−</mo><mn>8</mn></mrow></math>, luego <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mo>(</mo><mrow><mo>−</mo><mn>4</mn></mrow><mo>)</mo></mrow><mo>·</mo><mrow><mo>(</mo><mo>−</mo><mn>8</mn><mo>)</mo></mrow><mo>=</mo><mn>32</mn></mrow></math> y finalmente <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>−</mo><mn>32</mn><mo>=</mo><mo>−</mo><mn>27</mn></mrow></math>. Por lo tanto, el valor no es 37.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">−27<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Primero, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mrow><mo>−</mo><mn>3</mn><mo>−</mo><mn>5</mn></mrow><mo>)</mo><mo>=</mo><mo>−</mo><mn>8</mn></mrow></math>. Después, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mo>(</mo><mrow><mo>−</mo><mn>4</mn></mrow><mo>)</mo></mrow><mo>·</mo><mrow><mo>(</mo><mo>−</mo><mn>8</mn><mo>)</mo></mrow><mo>=</mo><mn>32</mn></mrow></math>. Finalmente, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>−</mo><mn>32</mn><mo>=</mo><mo>−</mo><mn>27</mn></mrow></math>. Por eso, la respuesta correcta es −27.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">13<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Al evaluar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mrow><mo>−</mo><mn>3</mn><mo>−</mo><mn>5</mn></mrow><mo>)</mo><mo>=</mo><mo>−</mo><mn>8</mn></mrow></math>, luego <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mo>(</mo><mrow><mo>−</mo><mn>4</mn></mrow><mo>)</mo></mrow><mo>·</mo><mrow><mo>(</mo><mo>−</mo><mn>8</mn><mo>)</mo></mrow><mo>=</mo><mn>32</mn></mrow></math> y finalmente <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>−</mo><mn>32</mn><mo>=</mo><mo>−</mo><mn>27</mn></mrow></math>. Por lo tanto, el valor no es 13.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">27<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al evaluar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mrow><mo>−</mo><mn>3</mn><mo>−</mo><mn>5</mn></mrow><mo>)</mo><mo>=</mo><mo>−</mo><mn>8</mn></mrow></math>, luego <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mo>(</mo><mrow><mo>−</mo><mn>4</mn></mrow><mo>)</mo></mrow><mo>·</mo><mrow><mo>(</mo><mo>−</mo><mn>8</mn><mo>)</mo></mrow><mo>=</mo><mn>32</mn></mrow></math> y finalmente <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>−</mo><mn>32</mn><mo>=</mo><mo>−</mo><mn>27</mn></mrow></math>. Por lo tanto, el valor no es 27.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -54,122 +54,122 @@
             <p><strong>Paso 1: Resolver el paréntesis interior</strong></p>
             <p>La operación es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mrow>
-                      <m:mo>−</m:mo>
-                      <m:mn>4</m:mn>
-                    </m:mrow>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>·</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mrow>
-                      <m:mo>−</m:mo>
-                      <m:mn>3</m:mn>
-                      <m:mo>−</m:mo>
-                      <m:mn>5</m:mn>
-                    </m:mrow>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn>
+                  <mo>−</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mrow>
+                      <mo>−</mo>
+                      <mn>4</mn>
+                    </mrow>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>·</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mrow>
+                      <mo>−</mo>
+                      <mn>3</mn>
+                      <mo>−</mo>
+                      <mn>5</mn>
+                    </mrow>
+                    <mo>)</mo>
+                  </mrow>
+                </mrow>
+              </math>
             </p>
             <p>Primero se calcula:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>−</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mo>−</m:mo>
-                  <m:mn>8</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>−</mo>
+                  <mn>3</mn>
+                  <mo>−</mo>
+                  <mn>5</mn>
+                  <mo>=</mo>
+                  <mo>−</mo>
+                  <mn>8</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces la expresión queda:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mrow>
-                      <m:mo>−</m:mo>
-                      <m:mn>4</m:mn>
-                    </m:mrow>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>·</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mo>−</m:mo>
-                    <m:mn>8</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn>
+                  <mo>−</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mrow>
+                      <mo>−</mo>
+                      <mn>4</mn>
+                    </mrow>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>·</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mo>−</mo>
+                    <mn>8</mn>
+                    <mo>)</mo>
+                  </mrow>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Resolver la multiplicación</strong></p>
             <p>Ahora se calcula:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mrow>
-                      <m:mo>−</m:mo>
-                      <m:mn>4</m:mn>
-                    </m:mrow>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>·</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mo>−</m:mo>
-                    <m:mn>8</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mn>32</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mrow>
+                    <mo>(</mo>
+                    <mrow>
+                      <mo>−</mo>
+                      <mn>4</mn>
+                    </mrow>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>·</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mo>−</mo>
+                    <mn>8</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <mn>32</mn>
+                </mrow>
+              </math>
             </p>
             <p>Esto ocurre porque el producto de dos números negativos es positivo.</p>
             <p>La expresión queda:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>32</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn>
+                  <mo>−</mo>
+                  <mn>32</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Resolver la resta final</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>32</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mo>−</m:mo>
-                  <m:mn>27</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn>
+                  <mo>−</mo>
+                  <mn>32</mn>
+                  <mo>=</mo>
+                  <mo>−</mo>
+                  <mn>27</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q63_v1" title="Q63 Variante 1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q63_v1" title="Q63 Variante 1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceD</qti-value>
@@ -13,13 +13,13 @@
     <ul>
       <li>
         Cada persona debe escoger un número entre el 
-        <m:math>
-          <m:mn>2</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>2</mn>
+        </math>
         y el 
-        <m:math>
-          <m:mn>12</m:mn>
-        </m:math>, ambos valores incluidos.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>12</mn>
+        </math>, ambos valores incluidos.
       </li>
       <li>
         Luego lanza los dos dados una vez y calcula la suma de los puntos obtenidos en los dados.
@@ -29,56 +29,56 @@
       </li>
       <li>
         Finalmente, gana el juego la persona que primero consiga 
-        <m:math>
-          <m:mn>20</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>20</mn>
+        </math>
         puntos.
       </li>
     </ul>
     <p>
       Una de las personas está dudando entre elegir los números 
-      <m:math>
-        <m:mn>3</m:mn>
-      </m:math>, 
-      <m:math>
-        <m:mn>4</m:mn>
-      </m:math>, 
-      <m:math>
-        <m:mn>5</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>3</mn>
+      </math>, 
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>4</mn>
+      </math>, 
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>5</mn>
+      </math>
       o 
-      <m:math>
-        <m:mn>6</m:mn>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>6</mn>
+      </math>.
       Usando el listado de todos los resultados posibles al lanzar los dos dados, ¿cuál de esos números debería escoger para tener mayor probabilidad de ganar el juego?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mn>3</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La suma <m:math><m:mn>3</m:mn></m:math> se obtiene solo en <m:math><m:mrow><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math> y <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>, es decir, en <m:math><m:mn>2</m:mn></m:math> de los <m:math><m:mn>36</m:mn></m:math> resultados posibles. Su probabilidad es <m:math><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math>. En cambio, la suma <m:math><m:mn>6</m:mn></m:math> aparece en <m:math><m:mn>5</m:mn></m:math> resultados: <m:math><m:mrow><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math>, <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:math>, <m:math><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow></m:math>, <m:math><m:mrow><m:mo>(</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math> y <m:math><m:mrow><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>, por lo que <m:math><m:mrow><m:mfrac><m:mn>5</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math> es mayor que <m:math><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>3</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> se obtiene solo en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>, es decir, en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> de los <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>36</mn></math> resultados posibles. Su probabilidad es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>2</mn><mn>36</mn></mfrac></mrow></math>. En cambio, la suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> aparece en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> resultados: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>4</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>5</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>, por lo que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>5</mn><mn>36</mn></mfrac></mrow></math> es mayor que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>2</mn><mn>36</mn></mfrac></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mn>4</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. La suma <m:math><m:mn>4</m:mn></m:math> se obtiene en <m:math><m:mrow><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow></m:math>, <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math> y <m:math><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>, o sea, en <m:math><m:mn>3</m:mn></m:math> de los <m:math><m:mn>36</m:mn></m:math> resultados posibles. Su probabilidad es <m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math>. Pero la suma <m:math><m:mn>6</m:mn></m:math> aparece en <m:math><m:mn>5</m:mn></m:math> resultados, así que <m:math><m:mrow><m:mfrac><m:mn>5</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math> es mayor que <m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>4</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. La suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> se obtiene en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>1</mn><mo>,</mo><mn>3</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>, o sea, en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> de los <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>36</mn></math> resultados posibles. Su probabilidad es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>36</mn></mfrac></mrow></math>. Pero la suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> aparece en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> resultados, así que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>5</mn><mn>36</mn></mfrac></mrow></math> es mayor que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>36</mn></mfrac></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mn>5</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La suma <m:math><m:mn>5</m:mn></m:math> se obtiene en <m:math><m:mrow><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:math>, <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow></m:math>, <m:math><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math> y <m:math><m:mrow><m:mo>(</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>, es decir, en <m:math><m:mn>4</m:mn></m:math> de los <m:math><m:mn>36</m:mn></m:math> resultados posibles. Su probabilidad es <m:math><m:mrow><m:mfrac><m:mn>4</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math>. La suma <m:math><m:mn>6</m:mn></m:math> aparece en <m:math><m:mn>5</m:mn></m:math> resultados, por lo que <m:math><m:mrow><m:mfrac><m:mn>5</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math> es mayor que <m:math><m:mrow><m:mfrac><m:mn>4</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>5</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> se obtiene en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>1</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>4</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>, es decir, en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> de los <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>36</mn></math> resultados posibles. Su probabilidad es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>4</mn><mn>36</mn></mfrac></mrow></math>. La suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> aparece en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> resultados, por lo que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>5</mn><mn>36</mn></mfrac></mrow></math> es mayor que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>4</mn><mn>36</mn></mfrac></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mn>6</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">¡Correcto! La suma <m:math><m:mn>6</m:mn></m:math> se obtiene en <m:math><m:mrow><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math>, <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:math>, <m:math><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow></m:math>, <m:math><m:mrow><m:mo>(</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math> y <m:math><m:mrow><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>, o sea, en <m:math><m:mn>5</m:mn></m:math> de los <m:math><m:mn>36</m:mn></m:math> resultados posibles. Entonces su probabilidad es <m:math><m:mrow><m:mfrac><m:mn>5</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math>, que es mayor que <m:math><m:mrow><m:mfrac><m:mn>2</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math>, <m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math> y <m:math><m:mrow><m:mfrac><m:mn>4</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math>. Por eso, entre <m:math><m:mn>3</m:mn></m:math>, <m:math><m:mn>4</m:mn></m:math>, <m:math><m:mn>5</m:mn></m:math> y <m:math><m:mn>6</m:mn></m:math>, conviene escoger <m:math><m:mn>6</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>6</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">¡Correcto! La suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> se obtiene en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>4</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>5</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>, o sea, en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> de los <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>36</mn></math> resultados posibles. Entonces su probabilidad es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>5</mn><mn>36</mn></mfrac></mrow></math>, que es mayor que <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>2</mn><mn>36</mn></mfrac></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>36</mn></mfrac></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>4</mn><mn>36</mn></mfrac></mrow></math>. Por eso, entre <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>, conviene escoger <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -91,26 +91,26 @@
           </li>
           <li>
             <p><strong>Paso 2: Contar los resultados que dan cada suma</strong></p>
-            <p>Como los <m:math><m:mn>36</m:mn></m:math> pares ordenados son igualmente probables, basta contar cuántos dan cada suma.</p>
-            <p>Para obtener <m:math><m:mn>3</m:mn></m:math>: <m:math><m:mrow><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math> y <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Hay <m:math><m:mn>2</m:mn></m:math> resultados.</p>
-            <p>Para obtener <m:math><m:mn>4</m:mn></m:math>: <m:math><m:mrow><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow></m:math>, <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math> y <m:math><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Hay <m:math><m:mn>3</m:mn></m:math> resultados.</p>
-            <p>Para obtener <m:math><m:mn>5</m:mn></m:math>: <m:math><m:mrow><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:math>, <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow></m:math>, <m:math><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math> y <m:math><m:mrow><m:mo>(</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Hay <m:math><m:mn>4</m:mn></m:math> resultados.</p>
-            <p>Para obtener <m:math><m:mn>6</m:mn></m:math>: <m:math><m:mrow><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math>, <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:math>, <m:math><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:mrow></m:math>, <m:math><m:mrow><m:mo>(</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:mrow></m:math> y <m:math><m:mrow><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Hay <m:math><m:mn>5</m:mn></m:math> resultados.</p>
+            <p>Como los <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>36</mn></math> pares ordenados son igualmente probables, basta contar cuántos dan cada suma.</p>
+            <p>Para obtener <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>. Hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> resultados.</p>
+            <p>Para obtener <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>1</mn><mo>,</mo><mn>3</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>. Hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> resultados.</p>
+            <p>Para obtener <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>1</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>4</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>. Hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> resultados.</p>
+            <p>Para obtener <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>4</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>5</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>. Hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> resultados.</p>
           </li>
           <li>
             <p><strong>Paso 3: Escribir las probabilidades</strong></p>
-            <p><m:math><m:mrow><m:mi>P</m:mi><m:mo>(</m:mo><m:mtext>suma </m:mtext><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mi>P</m:mi><m:mo>(</m:mo><m:mtext>suma </m:mtext><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mfrac><m:mn>3</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mi>P</m:mi><m:mo>(</m:mo><m:mtext>suma </m:mtext><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mfrac><m:mn>4</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mi>P</m:mi><m:mo>(</m:mo><m:mtext>suma </m:mtext><m:mn>6</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mfrac><m:mn>5</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi><mo>(</mo><mtext>suma </mtext><mn>3</mn><mo>)</mo><mo>=</mo><mfrac><mn>2</mn><mn>36</mn></mfrac></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi><mo>(</mo><mtext>suma </mtext><mn>4</mn><mo>)</mo><mo>=</mo><mfrac><mn>3</mn><mn>36</mn></mfrac></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi><mo>(</mo><mtext>suma </mtext><mn>5</mn><mo>)</mo><mo>=</mo><mfrac><mn>4</mn><mn>36</mn></mfrac></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi><mo>(</mo><mtext>suma </mtext><mn>6</mn><mo>)</mo><mo>=</mo><mfrac><mn>5</mn><mn>36</mn></mfrac></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar</strong></p>
-            <p>Como <m:math><m:mrow><m:mfrac><m:mn>5</m:mn><m:mn>36</m:mn></m:mfrac><m:mo>&gt;</m:mo><m:mfrac><m:mn>4</m:mn><m:mn>36</m:mn></m:mfrac><m:mo>&gt;</m:mo><m:mfrac><m:mn>3</m:mn><m:mn>36</m:mn></m:mfrac><m:mo>&gt;</m:mo><m:mfrac><m:mn>2</m:mn><m:mn>36</m:mn></m:mfrac></m:mrow></m:math>, la suma más probable entre las opciones dadas es <m:math><m:mn>6</m:mn></m:math>.</p>
+            <p>Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>5</mn><mn>36</mn></mfrac><mo>&gt;</mo><mfrac><mn>4</mn><mn>36</mn></mfrac><mo>&gt;</mo><mfrac><mn>3</mn><mn>36</mn></mfrac><mo>&gt;</mo><mfrac><mn>2</mn><mn>36</mn></mfrac></mrow></math>, la suma más probable entre las opciones dadas es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La persona debería escoger el número <m:math><m:mn>6</m:mn></m:math>, que corresponde a la alternativa D.</p>
+            <p>La persona debería escoger el número <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>, que corresponde a la alternativa D.</p>
           </li>
         </ol>
       </qti-content-body>

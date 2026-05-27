@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q28_v3" title="Q28_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q28_v3" title="Q28_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,7 +13,7 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>Para llenar el estanque de un generador eléctrico, se utiliza una bomba de combustible que suministra bencina a un ritmo constante.</p>
-    <p>Este caudal <m:math><m:mi>q</m:mi></m:math>, medido en litros por minuto (L/min), se modela con la expresión <m:math><m:mi>q</m:mi><m:mo>=</m:mo><m:mfrac><m:mi>V</m:mi><m:mi>t</m:mi></m:mfrac></m:math>, donde <m:math><m:mi>V</m:mi></m:math> es el volumen total de combustible, en litros, y <m:math><m:mi>t</m:mi></m:math> es el tiempo, en minutos, que tarda en suministrarse completamente ese volumen.</p>
+    <p>Este caudal <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>q</mi></math>, medido en litros por minuto (L/min), se modela con la expresión <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>q</mi><mo>=</mo><mfrac><mi>V</mi><mi>t</mi></mfrac></math>, donde <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi></math> es el volumen total de combustible, en litros, y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi></math> es el tiempo, en minutos, que tarda en suministrarse completamente ese volumen.</p>
     <p>En un caso particular, la bomba se ajusta para entregar 20 L de combustible con una rapidez de 40 L/min. 
     ¿Cuántos segundos estará funcionando la bomba hasta entregar ese volumen?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -34,46 +34,46 @@
             <p><strong>Usar la fórmula del caudal</strong></p>
             <p>Según el enunciado,</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>q</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mi>V</m:mi>
-                    <m:mi>t</m:mi>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>q</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mi>V</mi>
+                    <mi>t</mi>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
-            <p>Despejando <m:math><m:mi>t</m:mi></m:math>, resulta:</p>
+            <p>Despejando <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi></math>, resulta:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>t</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mi>V</m:mi>
-                    <m:mi>q</m:mi>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>t</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mi>V</mi>
+                    <mi>q</mi>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Reemplazar los valores</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>t</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>20</m:mn>
-                    <m:mn>40</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>t</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>20</mn>
+                    <mn>40</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>0,5</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, el tiempo es 0,5 minutos.</p>
           </li>
@@ -81,15 +81,15 @@
             <p><strong>Convertir minutos a segundos</strong></p>
             <p>Como 1 minuto = 60 segundos, se tiene:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,5</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>60</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>30</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,5</mn>
+                  <mo>×</mo>
+                  <mn>60</mn>
+                  <mo>=</mo>
+                  <mn>30</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, 0,5 minutos equivalen a 30 segundos.</p>
           </li>

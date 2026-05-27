@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q30_v2" title="Q30_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q30_v2" title="Q30_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -14,30 +14,30 @@
   <qti-item-body>
     <p>
       Dos amigos, Matías y Elisa, compran una caja de 
-      <m:math><m:mn>40</m:mn></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn></math>
       empanadas a un precio total de $
-      <m:math><m:mn>20&#160;000</m:mn></m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn></math>.
       Matías aporta $
-      <m:math><m:mn>15&#160;000</m:mn></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15&#160;000</mn></math>
       y Elisa aporta el resto. Luego venden cada empanada a $
-      <m:math><m:mn>1000</m:mn></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1000</mn></math>
       y deciden repartirse el dinero obtenido de forma proporcional a lo que aportó cada uno.
     </p>
     <p>
       Se proponen los siguientes montos que podría recibir Matías: $
-      <m:math><m:mn>15&#160;000</m:mn></m:math>, $
-      <m:math><m:mn>20&#160;000</m:mn></m:math>, $
-      <m:math><m:mn>30&#160;000</m:mn></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15&#160;000</mn></math>, $
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20&#160;000</mn></math>, $
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30&#160;000</mn></math>
       y $
-      <m:math><m:mn>35&#160;000</m:mn></m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>35&#160;000</mn></math>.
       Si el reparto se hace en forma proporcional al aporte de cada uno, 
       ¿cuál de estos montos es coherente con ese criterio de reparto?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
-      <qti-simple-choice identifier="ChoiceA">$15 000<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El dinero total obtenido por la venta es <m:math><m:mrow><m:mn>40</m:mn><m:mo>×</m:mo><m:mn>1000</m:mn><m:mo>=</m:mo><m:mn>40&#160;000</m:mn></m:mrow></m:math>. Matías aportó <m:math><m:mrow><m:mn>15&#160;000</m:mn><m:mo>/</m:mo><m:mn>20&#160;000</m:mn><m:mo>=</m:mo><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac></m:mrow></m:math> del costo total, por lo que debe recibir <m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>40&#160;000</m:mn><m:mo>=</m:mo><m:mn>30&#160;000</m:mn></m:mrow></m:math>. Por eso, $15 000 no es coherente con el reparto proporcional.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">$20 000<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. El total recaudado al vender las empanadas es <m:math><m:mrow><m:mn>40</m:mn><m:mo>×</m:mo><m:mn>1000</m:mn><m:mo>=</m:mo><m:mn>40&#160;000</m:mn></m:mrow></m:math>. Como Matías aportó <m:math><m:mrow><m:mn>15&#160;000</m:mn><m:mo>/</m:mo><m:mn>20&#160;000</m:mn><m:mo>=</m:mo><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac></m:mrow></m:math> del dinero inicial, su parte debe ser <m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>40&#160;000</m:mn><m:mo>=</m:mo><m:mn>30&#160;000</m:mn></m:mrow></m:math>. Entonces, $20 000 no satisface el criterio de proporcionalidad.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">$30 000<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! El total recaudado es <m:math><m:mrow><m:mn>40</m:mn><m:mo>×</m:mo><m:mn>1000</m:mn><m:mo>=</m:mo><m:mn>40&#160;000</m:mn></m:mrow></m:math>. Matías aportó <m:math><m:mrow><m:mn>15&#160;000</m:mn><m:mo>/</m:mo><m:mn>20&#160;000</m:mn><m:mo>=</m:mo><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac></m:mrow></m:math> del total inicial, así que debe recibir <m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>40&#160;000</m:mn><m:mo>=</m:mo><m:mn>30&#160;000</m:mn></m:mrow></m:math>. Por lo tanto, $30 000 es coherente con un reparto proporcional a su aporte.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">$35 000<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al vender las <m:math><m:mn>40</m:mn></m:math> empanadas a $<m:math><m:mn>1000</m:mn></m:math> cada una, obtienen <m:math><m:mrow><m:mn>40</m:mn><m:mo>×</m:mo><m:mn>1000</m:mn><m:mo>=</m:mo><m:mn>40&#160;000</m:mn></m:mrow></m:math>. Matías aportó <m:math><m:mrow><m:mn>15&#160;000</m:mn><m:mo>/</m:mo><m:mn>20&#160;000</m:mn><m:mo>=</m:mo><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac></m:mrow></m:math> del costo total, así que le corresponde <m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>40&#160;000</m:mn><m:mo>=</m:mo><m:mn>30&#160;000</m:mn></m:mrow></m:math>. Por eso, $35 000 no es coherente con ese criterio de reparto.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">$15 000<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El dinero total obtenido por la venta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mo>×</mo><mn>1000</mn><mo>=</mo><mn>40&#160;000</mn></mrow></math>. Matías aportó <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>15&#160;000</mn><mo>/</mo><mn>20&#160;000</mn><mo>=</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></mrow></math> del costo total, por lo que debe recibir <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>×</mo><mn>40&#160;000</mn><mo>=</mo><mn>30&#160;000</mn></mrow></math>. Por eso, $15 000 no es coherente con el reparto proporcional.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">$20 000<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. El total recaudado al vender las empanadas es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mo>×</mo><mn>1000</mn><mo>=</mo><mn>40&#160;000</mn></mrow></math>. Como Matías aportó <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>15&#160;000</mn><mo>/</mo><mn>20&#160;000</mn><mo>=</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></mrow></math> del dinero inicial, su parte debe ser <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>×</mo><mn>40&#160;000</mn><mo>=</mo><mn>30&#160;000</mn></mrow></math>. Entonces, $20 000 no satisface el criterio de proporcionalidad.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">$30 000<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! El total recaudado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mo>×</mo><mn>1000</mn><mo>=</mo><mn>40&#160;000</mn></mrow></math>. Matías aportó <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>15&#160;000</mn><mo>/</mo><mn>20&#160;000</mn><mo>=</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></mrow></math> del total inicial, así que debe recibir <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>×</mo><mn>40&#160;000</mn><mo>=</mo><mn>30&#160;000</mn></mrow></math>. Por lo tanto, $30 000 es coherente con un reparto proporcional a su aporte.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">$35 000<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al vender las <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn></math> empanadas a $<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1000</mn></math> cada una, obtienen <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mo>×</mo><mn>1000</mn><mo>=</mo><mn>40&#160;000</mn></mrow></math>. Matías aportó <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>15&#160;000</mn><mo>/</mo><mn>20&#160;000</mn><mo>=</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></mrow></math> del costo total, así que le corresponde <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>×</mo><mn>40&#160;000</mn><mo>=</mo><mn>30&#160;000</mn></mrow></math>. Por eso, $35 000 no es coherente con ese criterio de reparto.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -46,25 +46,25 @@
           <li>
             <p><strong>Paso 1: Calcular cuánto aporta Elisa</strong></p>
             <p>El precio total de la caja es $20 000 y Matías aporta $15 000. Entonces Elisa aporta el resto:</p>
-            <p><m:math><m:mrow><m:mn>20&#160;000</m:mn><m:mo>−</m:mo><m:mn>15&#160;000</m:mn><m:mo>=</m:mo><m:mn>5&#160;000</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20&#160;000</mn><mo>−</mo><mn>15&#160;000</mn><mo>=</mo><mn>5&#160;000</mn></mrow></math></p>
             <p>Así, Matías aporta $15 000 y Elisa aporta $5 000.</p>
           </li>
           <li>
             <p><strong>Paso 2: Determinar la proporción del aporte de Matías</strong></p>
             <p>La fracción del total que aportó Matías es:</p>
-            <p><m:math><m:mrow><m:mfrac><m:mn>15&#160;000</m:mn><m:mn>20&#160;000</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>15</m:mn><m:mn>20</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac></m:mrow></m:math></p>
-            <p>Entonces, Matías debe recibir <m:math><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac></m:math> del dinero total obtenido en la venta.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>15&#160;000</mn><mn>20&#160;000</mn></mfrac><mo>=</mo><mfrac><mn>15</mn><mn>20</mn></mfrac><mo>=</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></mrow></math></p>
+            <p>Entonces, Matías debe recibir <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>4</mn></mfrac></math> del dinero total obtenido en la venta.</p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular el dinero total obtenido al vender las empanadas</strong></p>
-            <p>Se venden <m:math><m:mn>40</m:mn></m:math> empanadas a $<m:math><m:mn>1000</m:mn></m:math> cada una:</p>
-            <p><m:math><m:mrow><m:mn>40</m:mn><m:mo>×</m:mo><m:mn>1000</m:mn><m:mo>=</m:mo><m:mn>40&#160;000</m:mn></m:mrow></m:math></p>
+            <p>Se venden <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn></math> empanadas a $<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1000</mn></math> cada una:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mo>×</mo><mn>1000</mn><mo>=</mo><mn>40&#160;000</mn></mrow></math></p>
             <p>El dinero total recaudado es $40 000.</p>
           </li>
           <li>
             <p><strong>Paso 4: Calcular cuánto le corresponde a Matías</strong></p>
-            <p>Como a Matías le corresponde <m:math><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac></m:math> de $40 000, calculamos:</p>
-            <p><m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>40&#160;000</m:mn><m:mo>=</m:mo><m:mn>30&#160;000</m:mn></m:mrow></m:math></p>
+            <p>Como a Matías le corresponde <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>4</mn></mfrac></math> de $40 000, calculamos:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>×</mo><mn>40&#160;000</mn><mo>=</mo><mn>30&#160;000</mn></mrow></math></p>
             <p>Por lo tanto, Matías debe recibir $30 000.</p>
           </li>
           <li>

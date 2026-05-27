@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q55_v2" title="Q55_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q55_v2" title="Q55_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,7 +14,7 @@
   <qti-item-body>
     <p>En un programa municipal de salud se registró a toda la población adulta de la comuna y se elaboró el siguiente esquema de clasificación previsional.</p>
     <p>Primero se registra el tipo de previsión de cada persona (Fonasa, Isapres u otras instituciones). Solo en el caso de quienes tienen Fonasa se determina luego el tramo (A, B, C o D) al que pertenecen.</p>
-    <p>En el esquema se observa que, de las personas inscritas, el <m:math><m:mn>68</m:mn></m:math> % tiene Fonasa, el 22 % Isapres y el 10 % otras previsiones. Además, entre quienes están en Fonasa, el 25 % pertenece al tramo A, el 35 % al tramo B, el 15 % al tramo C y el 25 % al tramo D.</p>
+    <p>En el esquema se observa que, de las personas inscritas, el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>68</mn></math> % tiene Fonasa, el 22 % Isapres y el 10 % otras previsiones. Además, entre quienes están en Fonasa, el 25 % pertenece al tramo A, el 35 % al tramo B, el 15 % al tramo C y el 25 % al tramo D.</p>
     <p>
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/seleccion-regular-2025/Q55-Q55_v2-img0.png" alt="Esquema tipo flujo con dos bloques principales conectados por flechas. En la parte superior hay un rectángulo grande titulado 'Población inscrita en el programa municipal de salud'. Desde él salen tres flechas hacia abajo a tres recuadros alineados que indican: 'Fonasa: 68 %', 'Isapres: 22 %' y 'Otros: 10 %'. Desde el recuadro 'Fonasa: 68 %' sale una flecha hacia la derecha que llega a un segundo bloque titulado 'Distribución de tramos dentro de Fonasa'. En este bloque aparecen cuatro recuadros más pequeños con los textos: 'Tramo A: 25 %', 'Tramo B: 35 %', 'Tramo C: 15 %' y 'Tramo D: 25 %'. No hay otros datos ni porcentajes en el diagrama." />
     </p>
@@ -38,72 +38,72 @@
           <li>
             <p><strong>Paso 2: Expresar los porcentajes como probabilidades</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>P</m:mi>
-                  <m:mo>(</m:mo>
-                  <m:mtext>Fonasa</m:mtext>
-                  <m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,68</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>P</mi>
+                  <mo>(</mo>
+                  <mtext>Fonasa</mtext>
+                  <mo>)</mo>
+                  <mo>=</mo>
+                  <mn>0,68</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>P</m:mi>
-                  <m:mo>(</m:mo>
-                  <m:mtext>tramo A</m:mtext>
-                  <m:mo>|</m:mo>
-                  <m:mtext>Fonasa</m:mtext>
-                  <m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,25</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>P</mi>
+                  <mo>(</mo>
+                  <mtext>tramo A</mtext>
+                  <mo>|</mo>
+                  <mtext>Fonasa</mtext>
+                  <mo>)</mo>
+                  <mo>=</mo>
+                  <mn>0,25</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular la probabilidad pedida</strong></p>
             <p>Como la persona debe pertenecer a Fonasa y además estar en el tramo A, se multiplica:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>P</m:mi>
-                  <m:mo>(</m:mo>
-                  <m:mtext>tramo A de Fonasa</m:mtext>
-                  <m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,68</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>0,25</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>P</mi>
+                  <mo>(</mo>
+                  <mtext>tramo A de Fonasa</mtext>
+                  <mo>)</mo>
+                  <mo>=</mo>
+                  <mn>0,68</mn>
+                  <mo>×</mo>
+                  <mn>0,25</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,68</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>0,25</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,17</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,68</mn>
+                  <mo>×</mo>
+                  <mn>0,25</mn>
+                  <mo>=</mo>
+                  <mn>0,17</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Interpretar el resultado</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,17</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>17</m:mn>
-                  <m:mo>%</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,17</mn>
+                  <mo>=</mo>
+                  <mn>17</mn>
+                  <mo>%</mo>
+                </mrow>
+              </math>
             </p>
             <p>Entonces, la probabilidad de escoger al azar a una persona que esté clasificada en el tramo A de Fonasa es 0,17.</p>
           </li>

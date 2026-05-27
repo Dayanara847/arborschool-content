@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q40_v9" title="Q40_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q40_v9" title="Q40_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -12,33 +12,33 @@
     </qti-default-value>
   </qti-outcome-declaration>
   <qti-item-body>
-    <p>Dos compañías de seguros de auto calculan la prima anual según la cantidad <m:math><m:mi>a</m:mi></m:math> de accidentes declarados en el último año.</p>
+    <p>Dos compañías de seguros de auto calculan la prima anual según la cantidad <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi></math> de accidentes declarados en el último año.</p>
     <p>Para calcular el valor de la prima anual, en pesos, se utilizan las siguientes funciones lineales:</p>
     <p>Seguro X:
-      <m:math>
-        <m:msub><m:mi>P</m:mi><m:mn>1</m:mn></m:msub>
-        <m:mo>(</m:mo><m:mi>a</m:mi><m:mo>)</m:mo>
-        <m:mo>=</m:mo>
-        <m:mn>200&#160;000</m:mn>
-        <m:mo>+</m:mo>
-        <m:mn>30&#160;000</m:mn><m:mi>a</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msub><mi>P</mi><mn>1</mn></msub>
+        <mo>(</mo><mi>a</mi><mo>)</mo>
+        <mo>=</mo>
+        <mn>200&#160;000</mn>
+        <mo>+</mo>
+        <mn>30&#160;000</mn><mi>a</mi>
+      </math>
       <br/>Seguro Y:
-      <m:math>
-        <m:msub><m:mi>P</m:mi><m:mn>2</m:mn></m:msub>
-        <m:mo>(</m:mo><m:mi>a</m:mi><m:mo>)</m:mo>
-        <m:mo>=</m:mo>
-        <m:mi>s</m:mi>
-        <m:mo>+</m:mo>
-        <m:mn>20&#160;000</m:mn><m:mi>a</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msub><mi>P</mi><mn>2</mn></msub>
+        <mo>(</mo><mi>a</mi><mo>)</mo>
+        <mo>=</mo>
+        <mi>s</mi>
+        <mo>+</mo>
+        <mn>20&#160;000</mn><mi>a</mi>
+      </math>
     </p>
-    <p>Se desea que, para un conductor que tuvo 3 accidentes en el último año, el valor de la prima anual sea el mismo en ambas compañías. ¿Cuál debe ser el valor del cargo fijo <m:math><m:mi>s</m:mi></m:math> del Seguro Y para que esto ocurra?</p>
+    <p>Se desea que, para un conductor que tuvo 3 accidentes en el último año, el valor de la prima anual sea el mismo en ambas compañías. ¿Cuál debe ser el valor del cargo fijo <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>s</mi></math> del Seguro Y para que esto ocurra?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
-      <qti-simple-choice identifier="ChoiceA">30 000<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Con 3 accidentes, en el Seguro X se obtiene <m:math><m:msub><m:mi>P</m:mi><m:mn>1</m:mn></m:msub><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>200&#160;000</m:mn><m:mo>+</m:mo><m:mn>30&#160;000</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>200&#160;000</m:mn><m:mo>+</m:mo><m:mn>90&#160;000</m:mn><m:mo>=</m:mo><m:mn>290&#160;000</m:mn></m:math>. Si <m:math><m:mi>s</m:mi><m:mo>=</m:mo><m:mn>30&#160;000</m:mn></m:math>, en el Seguro Y se obtiene <m:math><m:msub><m:mi>P</m:mi><m:mn>2</m:mn></m:msub><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>30&#160;000</m:mn><m:mo>+</m:mo><m:mn>20&#160;000</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>30&#160;000</m:mn><m:mo>+</m:mo><m:mn>60&#160;000</m:mn><m:mo>=</m:mo><m:mn>90&#160;000</m:mn></m:math>. Como <m:math><m:mn>90&#160;000</m:mn><m:mo>≠</m:mo><m:mn>290&#160;000</m:mn></m:math>, esta opción no hace iguales las primas.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">200 000<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Con 3 accidentes, en el Seguro X se obtiene <m:math><m:msub><m:mi>P</m:mi><m:mn>1</m:mn></m:msub><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>200&#160;000</m:mn><m:mo>+</m:mo><m:mn>30&#160;000</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>290&#160;000</m:mn></m:math>. Si <m:math><m:mi>s</m:mi><m:mo>=</m:mo><m:mn>200&#160;000</m:mn></m:math>, en el Seguro Y se obtiene <m:math><m:msub><m:mi>P</m:mi><m:mn>2</m:mn></m:msub><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>200&#160;000</m:mn><m:mo>+</m:mo><m:mn>20&#160;000</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>200&#160;000</m:mn><m:mo>+</m:mo><m:mn>60&#160;000</m:mn><m:mo>=</m:mo><m:mn>260&#160;000</m:mn></m:math>. Como <m:math><m:mn>260&#160;000</m:mn><m:mo>≠</m:mo><m:mn>290&#160;000</m:mn></m:math>, esta opción no cumple la condición del problema.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">230 000<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Con 3 accidentes, en el Seguro X se obtiene <m:math><m:msub><m:mi>P</m:mi><m:mn>1</m:mn></m:msub><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>200&#160;000</m:mn><m:mo>+</m:mo><m:mn>30&#160;000</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>200&#160;000</m:mn><m:mo>+</m:mo><m:mn>90&#160;000</m:mn><m:mo>=</m:mo><m:mn>290&#160;000</m:mn></m:math>. Si <m:math><m:mi>s</m:mi><m:mo>=</m:mo><m:mn>230&#160;000</m:mn></m:math>, en el Seguro Y se obtiene <m:math><m:msub><m:mi>P</m:mi><m:mn>2</m:mn></m:msub><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>230&#160;000</m:mn><m:mo>+</m:mo><m:mn>20&#160;000</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>230&#160;000</m:mn><m:mo>+</m:mo><m:mn>60&#160;000</m:mn><m:mo>=</m:mo><m:mn>290&#160;000</m:mn></m:math>. Como ambas primas valen <m:math><m:mn>290&#160;000</m:mn></m:math>, el cargo fijo debe ser <m:math><m:mn>230&#160;000</m:mn></m:math>.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">290 000<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Con 3 accidentes, en el Seguro X se obtiene <m:math><m:msub><m:mi>P</m:mi><m:mn>1</m:mn></m:msub><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>200&#160;000</m:mn><m:mo>+</m:mo><m:mn>30&#160;000</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>290&#160;000</m:mn></m:math>. Si <m:math><m:mi>s</m:mi><m:mo>=</m:mo><m:mn>290&#160;000</m:mn></m:math>, en el Seguro Y se obtiene <m:math><m:msub><m:mi>P</m:mi><m:mn>2</m:mn></m:msub><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>290&#160;000</m:mn><m:mo>+</m:mo><m:mn>20&#160;000</m:mn><m:mo>·</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>290&#160;000</m:mn><m:mo>+</m:mo><m:mn>60&#160;000</m:mn><m:mo>=</m:mo><m:mn>350&#160;000</m:mn></m:math>. Como <m:math><m:mn>350&#160;000</m:mn><m:mo>≠</m:mo><m:mn>290&#160;000</m:mn></m:math>, esta opción no hace que las primas sean iguales.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">30 000<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Con 3 accidentes, en el Seguro X se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>P</mi><mn>1</mn></msub><mo>(</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>200&#160;000</mn><mo>+</mo><mn>30&#160;000</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>200&#160;000</mn><mo>+</mo><mn>90&#160;000</mn><mo>=</mo><mn>290&#160;000</mn></math>. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>s</mi><mo>=</mo><mn>30&#160;000</mn></math>, en el Seguro Y se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>P</mi><mn>2</mn></msub><mo>(</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>30&#160;000</mn><mo>+</mo><mn>20&#160;000</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>30&#160;000</mn><mo>+</mo><mn>60&#160;000</mn><mo>=</mo><mn>90&#160;000</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>90&#160;000</mn><mo>≠</mo><mn>290&#160;000</mn></math>, esta opción no hace iguales las primas.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">200 000<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Con 3 accidentes, en el Seguro X se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>P</mi><mn>1</mn></msub><mo>(</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>200&#160;000</mn><mo>+</mo><mn>30&#160;000</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>290&#160;000</mn></math>. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>s</mi><mo>=</mo><mn>200&#160;000</mn></math>, en el Seguro Y se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>P</mi><mn>2</mn></msub><mo>(</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>200&#160;000</mn><mo>+</mo><mn>20&#160;000</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>200&#160;000</mn><mo>+</mo><mn>60&#160;000</mn><mo>=</mo><mn>260&#160;000</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>260&#160;000</mn><mo>≠</mo><mn>290&#160;000</mn></math>, esta opción no cumple la condición del problema.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">230 000<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Con 3 accidentes, en el Seguro X se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>P</mi><mn>1</mn></msub><mo>(</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>200&#160;000</mn><mo>+</mo><mn>30&#160;000</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>200&#160;000</mn><mo>+</mo><mn>90&#160;000</mn><mo>=</mo><mn>290&#160;000</mn></math>. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>s</mi><mo>=</mo><mn>230&#160;000</mn></math>, en el Seguro Y se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>P</mi><mn>2</mn></msub><mo>(</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>230&#160;000</mn><mo>+</mo><mn>20&#160;000</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>230&#160;000</mn><mo>+</mo><mn>60&#160;000</mn><mo>=</mo><mn>290&#160;000</mn></math>. Como ambas primas valen <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>290&#160;000</mn></math>, el cargo fijo debe ser <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>230&#160;000</mn></math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">290 000<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Con 3 accidentes, en el Seguro X se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>P</mi><mn>1</mn></msub><mo>(</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>200&#160;000</mn><mo>+</mo><mn>30&#160;000</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>290&#160;000</mn></math>. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>s</mi><mo>=</mo><mn>290&#160;000</mn></math>, en el Seguro Y se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>P</mi><mn>2</mn></msub><mo>(</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>290&#160;000</mn><mo>+</mo><mn>20&#160;000</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>290&#160;000</mn><mo>+</mo><mn>60&#160;000</mn><mo>=</mo><mn>350&#160;000</mn></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>350&#160;000</mn><mo>≠</mo><mn>290&#160;000</mn></math>, esta opción no hace que las primas sean iguales.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -48,33 +48,33 @@
             <p><strong>Paso 1: Evaluar la prima del Seguro X cuando el conductor tuvo 3 accidentes</strong></p>
             <p>La función del Seguro X es:</p>
             <p>
-              <m:math>
-                <m:msub><m:mi>P</m:mi><m:mn>1</m:mn></m:msub>
-                <m:mo>(</m:mo><m:mi>a</m:mi><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mn>200&#160;000</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>30&#160;000</m:mn><m:mi>a</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msub><mi>P</mi><mn>1</mn></msub>
+                <mo>(</mo><mi>a</mi><mo>)</mo>
+                <mo>=</mo>
+                <mn>200&#160;000</mn>
+                <mo>+</mo>
+                <mn>30&#160;000</mn><mi>a</mi>
+              </math>
             </p>
-            <p>Reemplazando <m:math><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>3</m:mn></m:math>:</p>
+            <p>Reemplazando <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>=</mo><mn>3</mn></math>:</p>
             <p>
-              <m:math>
-                <m:msub><m:mi>P</m:mi><m:mn>1</m:mn></m:msub>
-                <m:mo>(</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mn>200&#160;000</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>30&#160;000</m:mn>
-                <m:mo>×</m:mo>
-                <m:mn>3</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>200&#160;000</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>90&#160;000</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>290&#160;000</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msub><mi>P</mi><mn>1</mn></msub>
+                <mo>(</mo><mn>3</mn><mo>)</mo>
+                <mo>=</mo>
+                <mn>200&#160;000</mn>
+                <mo>+</mo>
+                <mn>30&#160;000</mn>
+                <mo>×</mo>
+                <mn>3</mn>
+                <mo>=</mo>
+                <mn>200&#160;000</mn>
+                <mo>+</mo>
+                <mn>90&#160;000</mn>
+                <mo>=</mo>
+                <mn>290&#160;000</mn>
+              </math>
             </p>
             <p>Entonces, la prima anual en el Seguro X debe ser 290 000 pesos.</p>
           </li>
@@ -82,69 +82,69 @@
             <p><strong>Paso 2: Expresar la prima del Seguro Y para 3 accidentes</strong></p>
             <p>La función del Seguro Y es:</p>
             <p>
-              <m:math>
-                <m:msub><m:mi>P</m:mi><m:mn>2</m:mn></m:msub>
-                <m:mo>(</m:mo><m:mi>a</m:mi><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mi>s</m:mi>
-                <m:mo>+</m:mo>
-                <m:mn>20&#160;000</m:mn><m:mi>a</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msub><mi>P</mi><mn>2</mn></msub>
+                <mo>(</mo><mi>a</mi><mo>)</mo>
+                <mo>=</mo>
+                <mi>s</mi>
+                <mo>+</mo>
+                <mn>20&#160;000</mn><mi>a</mi>
+              </math>
             </p>
-            <p>Reemplazando <m:math><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>3</m:mn></m:math>:</p>
+            <p>Reemplazando <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>=</mo><mn>3</mn></math>:</p>
             <p>
-              <m:math>
-                <m:msub><m:mi>P</m:mi><m:mn>2</m:mn></m:msub>
-                <m:mo>(</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mi>s</m:mi>
-                <m:mo>+</m:mo>
-                <m:mn>20&#160;000</m:mn>
-                <m:mo>×</m:mo>
-                <m:mn>3</m:mn>
-                <m:mo>=</m:mo>
-                <m:mi>s</m:mi>
-                <m:mo>+</m:mo>
-                <m:mn>60&#160;000</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msub><mi>P</mi><mn>2</mn></msub>
+                <mo>(</mo><mn>3</mn><mo>)</mo>
+                <mo>=</mo>
+                <mi>s</mi>
+                <mo>+</mo>
+                <mn>20&#160;000</mn>
+                <mo>×</mo>
+                <mn>3</mn>
+                <mo>=</mo>
+                <mi>s</mi>
+                <mo>+</mo>
+                <mn>60&#160;000</mn>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Igualar ambas primas</strong></p>
-            <p>El problema pide que ambas compañías cobren lo mismo cuando <m:math><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>3</m:mn></m:math>. Por lo tanto:</p>
+            <p>El problema pide que ambas compañías cobren lo mismo cuando <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>=</mo><mn>3</mn></math>. Por lo tanto:</p>
             <p>
-              <m:math>
-                <m:msub><m:mi>P</m:mi><m:mn>1</m:mn></m:msub>
-                <m:mo>(</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:msub><m:mi>P</m:mi><m:mn>2</m:mn></m:msub>
-                <m:mo>(</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msub><mi>P</mi><mn>1</mn></msub>
+                <mo>(</mo><mn>3</mn><mo>)</mo>
+                <mo>=</mo>
+                <msub><mi>P</mi><mn>2</mn></msub>
+                <mo>(</mo><mn>3</mn><mo>)</mo>
+              </math>
             </p>
             <p>Como ya calculamos esos valores, se obtiene:</p>
             <p>
-              <m:math>
-                <m:mn>290&#160;000</m:mn>
-                <m:mo>=</m:mo>
-                <m:mi>s</m:mi>
-                <m:mo>+</m:mo>
-                <m:mn>60&#160;000</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>290&#160;000</mn>
+                <mo>=</mo>
+                <mi>s</mi>
+                <mo>+</mo>
+                <mn>60&#160;000</mn>
+              </math>
             </p>
           </li>
           <li>
-            <p><strong>Paso 4: Despejar el valor de <m:math><m:mi>s</m:mi></m:math></strong></p>
+            <p><strong>Paso 4: Despejar el valor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>s</mi></math></strong></p>
             <p>Restamos 60 000 en ambos lados de la igualdad:</p>
             <p>
-              <m:math>
-                <m:mi>s</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>290&#160;000</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>60&#160;000</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>230&#160;000</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>s</mi>
+                <mo>=</mo>
+                <mn>290&#160;000</mn>
+                <mo>−</mo>
+                <mn>60&#160;000</mn>
+                <mo>=</mo>
+                <mn>230&#160;000</mn>
+              </math>
             </p>
           </li>
           <li>

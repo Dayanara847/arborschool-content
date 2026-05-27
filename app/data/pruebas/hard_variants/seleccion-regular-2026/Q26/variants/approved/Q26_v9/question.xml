@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q26_v9" title="Q26_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q26_v9" title="Q26_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -15,224 +15,224 @@
     <p>El precio final al consumidor de cierto producto, al comprar x unidades, se modela en función de la cantidad de unidades x, en pesos.</p>
     <div>
       <p>Precio final con impuesto:
-        <m:math>
-          <m:msub><m:mi>P</m:mi><m:mi>f</m:mi></m:msub>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-          <m:mo>=</m:mo>
-          <m:mn>2300</m:mn><m:mi>x</m:mi>
-          <m:mo>+</m:mo>
-          <m:mn>120&#160;000</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msub><mi>P</mi><mi>f</mi></msub>
+          <mo>(</mo><mi>x</mi><mo>)</mo>
+          <mo>=</mo>
+          <mn>2300</mn><mi>x</mi>
+          <mo>+</mo>
+          <mn>120&#160;000</mn>
+        </math>
       </p>
       <p>Precio antes de impuestos:
-        <m:math>
-          <m:msub><m:mi>P</m:mi><m:mi>b</m:mi></m:msub>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-          <m:mo>=</m:mo>
-          <m:mn>1800</m:mn><m:mi>x</m:mi>
-          <m:mo>+</m:mo>
-          <m:mn>90&#160;000</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msub><mi>P</mi><mi>b</mi></msub>
+          <mo>(</mo><mi>x</mi><mo>)</mo>
+          <mo>=</mo>
+          <mn>1800</mn><mi>x</mi>
+          <mo>+</mo>
+          <mn>90&#160;000</mn>
+        </math>
       </p>
       <p>Para cada valor de x, se cumple la relación
-        <m:math>
-          <m:msub><m:mi>P</m:mi><m:mi>f</m:mi></m:msub>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-          <m:mo>=</m:mo>
-          <m:msub><m:mi>P</m:mi><m:mi>b</m:mi></m:msub>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-          <m:mo>+</m:mo>
-          <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-        </m:math>,
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msub><mi>P</mi><mi>f</mi></msub>
+          <mo>(</mo><mi>x</mi><mo>)</mo>
+          <mo>=</mo>
+          <msub><mi>P</mi><mi>b</mi></msub>
+          <mo>(</mo><mi>x</mi><mo>)</mo>
+          <mo>+</mo>
+          <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+        </math>,
         donde
-        <m:math>
-          <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+        </math>
         representa el impuesto total al comprar x unidades.
       </p>
     </div>
     <p>¿Cuál de las siguientes expresiones puede representar el impuesto total
-      <m:math>
-        <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-      </m:math>, en pesos, al comprar x unidades?</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+      </math>, en pesos, al comprar x unidades?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-          <m:mo>=</m:mo>
-          <m:mn>4100</m:mn><m:mi>x</m:mi>
-          <m:mo>+</m:mo>
-          <m:mn>210&#160;000</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+          <mo>=</mo>
+          <mn>4100</mn><mi>x</mi>
+          <mo>+</mo>
+          <mn>210&#160;000</mn>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El impuesto total debe ser la diferencia entre el precio final y el precio antes de impuestos:
-          <m:math>
-            <m:mn>2300</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>120&#160;000</m:mn>
-            <m:mo>−</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>1800</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>90&#160;000</m:mn>
-            <m:mo>)</m:mo>
-            <m:mo>=</m:mo>
-            <m:mn>500</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>30&#160;000</m:mn>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>2300</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>120&#160;000</mn>
+            <mo>−</mo>
+            <mo>(</mo>
+            <mn>1800</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>90&#160;000</mn>
+            <mo>)</mo>
+            <mo>=</mo>
+            <mn>500</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>30&#160;000</mn>
+          </math>.
           Esta opción propone
-          <m:math>
-            <m:mn>4100</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>210&#160;000</m:mn>
-          </m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>4100</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>210&#160;000</mn>
+          </math>,
           que no coincide. Por ejemplo, si
-          <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>0</m:mn></m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>0</mn></math>,
           aquí se obtiene
-          <m:math><m:mn>210&#160;000</m:mn></m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>210&#160;000</mn></math>,
           pero el impuesto correcto es
-          <m:math>
-            <m:mn>120&#160;000</m:mn>
-            <m:mo>−</m:mo>
-            <m:mn>90&#160;000</m:mn>
-            <m:mo>=</m:mo>
-            <m:mn>30&#160;000</m:mn>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>120&#160;000</mn>
+            <mo>−</mo>
+            <mn>90&#160;000</mn>
+            <mo>=</mo>
+            <mn>30&#160;000</mn>
+          </math>.
         </qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-          <m:mo>=</m:mo>
-          <m:mn>500</m:mn><m:mi>x</m:mi>
-          <m:mo>+</m:mo>
-          <m:mn>30&#160;000</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+          <mo>=</mo>
+          <mn>500</mn><mi>x</mi>
+          <mo>+</mo>
+          <mn>30&#160;000</mn>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Como
-          <m:math>
-            <m:msub><m:mi>P</m:mi><m:mi>f</m:mi></m:msub>
-            <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-            <m:mo>=</m:mo>
-            <m:msub><m:mi>P</m:mi><m:mi>b</m:mi></m:msub>
-            <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-            <m:mo>+</m:mo>
-            <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-          </m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <msub><mi>P</mi><mi>f</mi></msub>
+            <mo>(</mo><mi>x</mi><mo>)</mo>
+            <mo>=</mo>
+            <msub><mi>P</mi><mi>b</mi></msub>
+            <mo>(</mo><mi>x</mi><mo>)</mo>
+            <mo>+</mo>
+            <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+          </math>,
           entonces
-          <m:math>
-            <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-            <m:mo>=</m:mo>
-            <m:msub><m:mi>P</m:mi><m:mi>f</m:mi></m:msub>
-            <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-            <m:mo>−</m:mo>
-            <m:msub><m:mi>P</m:mi><m:mi>b</m:mi></m:msub>
-            <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-            <m:mo>=</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>2300</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>120&#160;000</m:mn>
-            <m:mo>)</m:mo>
-            <m:mo>−</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>1800</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>90&#160;000</m:mn>
-            <m:mo>)</m:mo>
-            <m:mo>=</m:mo>
-            <m:mn>500</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>30&#160;000</m:mn>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+            <mo>=</mo>
+            <msub><mi>P</mi><mi>f</mi></msub>
+            <mo>(</mo><mi>x</mi><mo>)</mo>
+            <mo>−</mo>
+            <msub><mi>P</mi><mi>b</mi></msub>
+            <mo>(</mo><mi>x</mi><mo>)</mo>
+            <mo>=</mo>
+            <mo>(</mo>
+            <mn>2300</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>120&#160;000</mn>
+            <mo>)</mo>
+            <mo>−</mo>
+            <mo>(</mo>
+            <mn>1800</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>90&#160;000</mn>
+            <mo>)</mo>
+            <mo>=</mo>
+            <mn>500</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>30&#160;000</mn>
+          </math>.
           Esta expresión coincide exactamente con la opción.
         </qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-          <m:mo>=</m:mo>
-          <m:mo>-</m:mo><m:mn>500</m:mn><m:mi>x</m:mi>
-          <m:mo>-</m:mo>
-          <m:mn>30&#160;000</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+          <mo>=</mo>
+          <mo>-</mo><mn>500</mn><mi>x</mi>
+          <mo>-</mo>
+          <mn>30&#160;000</mn>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El impuesto total se calcula restando el precio antes de impuestos al precio final:
-          <m:math>
-            <m:mo>(</m:mo>
-            <m:mn>2300</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>120&#160;000</m:mn>
-            <m:mo>)</m:mo>
-            <m:mo>−</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>1800</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>90&#160;000</m:mn>
-            <m:mo>)</m:mo>
-            <m:mo>=</m:mo>
-            <m:mn>500</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>30&#160;000</m:mn>
-          </m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mo>(</mo>
+            <mn>2300</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>120&#160;000</mn>
+            <mo>)</mo>
+            <mo>−</mo>
+            <mo>(</mo>
+            <mn>1800</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>90&#160;000</mn>
+            <mo>)</mo>
+            <mo>=</mo>
+            <mn>500</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>30&#160;000</mn>
+          </math>,
           no
-          <m:math>
-            <m:mo>−</m:mo><m:mn>500</m:mn><m:mi>x</m:mi>
-            <m:mo>−</m:mo>
-            <m:mn>30&#160;000</m:mn>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mo>−</mo><mn>500</mn><mi>x</mi>
+            <mo>−</mo>
+            <mn>30&#160;000</mn>
+          </math>.
           Por ejemplo, si
-          <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>0</m:mn></m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>0</mn></math>,
           esta opción da
-          <m:math><m:mo>−</m:mo><m:mn>30&#160;000</m:mn></m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>−</mo><mn>30&#160;000</mn></math>,
           pero el impuesto correcto es
-          <m:math><m:mn>30&#160;000</m:mn></m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30&#160;000</mn></math>.
         </qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-          <m:mo>=</m:mo>
-          <m:mn>500</m:mn><m:mi>x</m:mi>
-          <m:mo>+</m:mo>
-          <m:mn>210&#160;000</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+          <mo>=</mo>
+          <mn>500</mn><mi>x</mi>
+          <mo>+</mo>
+          <mn>210&#160;000</mn>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al restar las funciones se obtiene
-          <m:math>
-            <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-            <m:mo>=</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>2300</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>120&#160;000</m:mn>
-            <m:mo>)</m:mo>
-            <m:mo>−</m:mo>
-            <m:mo>(</m:mo>
-            <m:mn>1800</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>90&#160;000</m:mn>
-            <m:mo>)</m:mo>
-            <m:mo>=</m:mo>
-            <m:mn>500</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo>
-            <m:mn>30&#160;000</m:mn>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+            <mo>=</mo>
+            <mo>(</mo>
+            <mn>2300</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>120&#160;000</mn>
+            <mo>)</mo>
+            <mo>−</mo>
+            <mo>(</mo>
+            <mn>1800</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>90&#160;000</mn>
+            <mo>)</mo>
+            <mo>=</mo>
+            <mn>500</mn><mi>x</mi>
+            <mo>+</mo>
+            <mn>30&#160;000</mn>
+          </math>.
           En esta opción el término independiente es
-          <m:math><m:mn>210&#160;000</m:mn></m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>210&#160;000</mn></math>,
           pero debe ser
-          <m:math><m:mn>30&#160;000</m:mn></m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30&#160;000</mn></math>,
           porque
-          <m:math>
-            <m:mn>120&#160;000</m:mn>
-            <m:mo>−</m:mo>
-            <m:mn>90&#160;000</m:mn>
-            <m:mo>=</m:mo>
-            <m:mn>30&#160;000</m:mn>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>120&#160;000</mn>
+            <mo>−</mo>
+            <mn>90&#160;000</mn>
+            <mo>=</mo>
+            <mn>30&#160;000</mn>
+          </math>.
           Por ejemplo, si
-          <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>0</m:mn></m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>0</mn></math>,
           esta opción entrega
-          <m:math><m:mn>210&#160;000</m:mn></m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>210&#160;000</mn></math>
           y el impuesto correcto es
-          <m:math><m:mn>30&#160;000</m:mn></m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30&#160;000</mn></math>.
         </qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -242,108 +242,108 @@
         <ol>
           <li>
             <p><strong>Paso 1: Usar la relación dada en el enunciado</strong></p>
-            <p>Se cumple, para cada valor de <m:math><m:mi>x</m:mi></m:math>:</p>
+            <p>Se cumple, para cada valor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>:</p>
             <p>
-              <m:math>
-                <m:msub><m:mi>P</m:mi><m:mi>f</m:mi></m:msub>
-                <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:msub><m:mi>P</m:mi><m:mi>b</m:mi></m:msub>
-                <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                <m:mo>+</m:mo>
-                <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msub><mi>P</mi><mi>f</mi></msub>
+                <mo>(</mo><mi>x</mi><mo>)</mo>
+                <mo>=</mo>
+                <msub><mi>P</mi><mi>b</mi></msub>
+                <mo>(</mo><mi>x</mi><mo>)</mo>
+                <mo>+</mo>
+                <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+              </math>
             </p>
             <p>Entonces, despejando:</p>
             <p>
-              <m:math>
-                <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:msub><m:mi>P</m:mi><m:mi>f</m:mi></m:msub>
-                <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                <m:mo>−</m:mo>
-                <m:msub><m:mi>P</m:mi><m:mi>b</m:mi></m:msub>
-                <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+                <mo>=</mo>
+                <msub><mi>P</mi><mi>f</mi></msub>
+                <mo>(</mo><mi>x</mi><mo>)</mo>
+                <mo>−</mo>
+                <msub><mi>P</mi><mi>b</mi></msub>
+                <mo>(</mo><mi>x</mi><mo>)</mo>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Reemplazar las expresiones dadas</strong></p>
             <p>
-              <m:math>
-                <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mo>(</m:mo>
-                <m:mn>2300</m:mn><m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mn>120&#160;000</m:mn>
-                <m:mo>)</m:mo>
-                <m:mo>−</m:mo>
-                <m:mo>(</m:mo>
-                <m:mn>1800</m:mn><m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mn>90&#160;000</m:mn>
-                <m:mo>)</m:mo>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+                <mo>=</mo>
+                <mo>(</mo>
+                <mn>2300</mn><mi>x</mi>
+                <mo>+</mo>
+                <mn>120&#160;000</mn>
+                <mo>)</mo>
+                <mo>−</mo>
+                <mo>(</mo>
+                <mn>1800</mn><mi>x</mi>
+                <mo>+</mo>
+                <mn>90&#160;000</mn>
+                <mo>)</mo>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Restar término a término</strong></p>
-            <p>Coeficientes de <m:math><m:mi>x</m:mi></m:math>:</p>
+            <p>Coeficientes de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>:</p>
             <p>
-              <m:math>
-                <m:mn>2300</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>1800</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>500</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>2300</mn>
+                <mo>−</mo>
+                <mn>1800</mn>
+                <mo>=</mo>
+                <mn>500</mn>
+              </math>
             </p>
             <p>Términos independientes:</p>
             <p>
-              <m:math>
-                <m:mn>120&#160;000</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>90&#160;000</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>30&#160;000</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>120&#160;000</mn>
+                <mo>−</mo>
+                <mn>90&#160;000</mn>
+                <mo>=</mo>
+                <mn>30&#160;000</mn>
+              </math>
             </p>
             <p>Por lo tanto:</p>
             <p>
-              <m:math>
-                <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mn>500</m:mn><m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mn>30&#160;000</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+                <mo>=</mo>
+                <mn>500</mn><mi>x</mi>
+                <mo>+</mo>
+                <mn>30&#160;000</mn>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar con las alternativas</strong></p>
             <p>La única opción que coincide exactamente con
-              <m:math>
-                <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mn>500</m:mn><m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mn>30&#160;000</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+                <mo>=</mo>
+                <mn>500</mn><mi>x</mi>
+                <mo>+</mo>
+                <mn>30&#160;000</mn>
+              </math>
               es la alternativa B.
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La expresión que representa el impuesto total al comprar <m:math><m:mi>x</m:mi></m:math> unidades es:</p>
+            <p>La expresión que representa el impuesto total al comprar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> unidades es:</p>
             <p>
-              <m:math>
-                <m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mn>500</m:mn><m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mn>30&#160;000</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>T</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+                <mo>=</mo>
+                <mn>500</mn><mi>x</mi>
+                <mo>+</mo>
+                <mn>30&#160;000</mn>
+              </math>
             </p>
             <p>Respuesta correcta: <strong>ChoiceB</strong>.</p>
           </li>

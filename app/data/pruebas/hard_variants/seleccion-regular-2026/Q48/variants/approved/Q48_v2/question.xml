@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q48_v2" title="Q48_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q48_v2" title="Q48_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -17,36 +17,36 @@
     </p>
     <p>
       Para calcular cuántas kilocalorías <em>K</em> se ingieren al consumir este tipo de galletas, se puede utilizar la fórmula
-      <m:math>
-        <m:mi>K</m:mi>
-        <m:mo>=</m:mo>
-        <m:mfrac>
-          <m:mrow>
-            <m:mn>220</m:mn>
-            <m:mi>x</m:mi>
-          </m:mrow>
-          <m:mn>4</m:mn>
-        </m:mfrac>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>K</mi>
+        <mo>=</mo>
+        <mfrac>
+          <mrow>
+            <mn>220</mn>
+            <mi>x</mi>
+          </mrow>
+          <mn>4</mn>
+        </mfrac>
+      </math>,
       donde <em>x</em> es la cantidad de galletas consumidas.
     </p>
     <p>
       Una persona consumió una cierta cantidad de estas galletas junto a un vaso de jugo que contiene 110 kilocalorías, ingiriendo en total 550 kilocalorías. Un estudiante intentó determinar cuántas galletas comió esta persona y siguió los siguientes pasos:
       <br />
       (1) Planteó la ecuación
-      <m:math>
-        <m:mfrac>
-          <m:mrow>
-            <m:mn>220</m:mn>
-            <m:mi>x</m:mi>
-          </m:mrow>
-          <m:mn>4</m:mn>
-        </m:mfrac>
-        <m:mo>+</m:mo>
-        <m:mn>110</m:mn>
-        <m:mo>=</m:mo>
-        <m:mn>550</m:mn>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mrow>
+            <mn>220</mn>
+            <mi>x</mi>
+          </mrow>
+          <mn>4</mn>
+        </mfrac>
+        <mo>+</mo>
+        <mn>110</mn>
+        <mo>=</mo>
+        <mn>550</mn>
+      </math>.
       <br />
       (2) Simplificó a: 220x + 110 = 550.
       <br />
@@ -70,56 +70,56 @@
             <p><strong>Paso 1: Expresar las kilocalorías de las galletas</strong></p>
             <p>Si 4 galletas contienen 220 kilocalorías, entonces <em>x</em> galletas contienen:</p>
             <p>
-              <m:math>
-                <m:mi>K</m:mi>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mn>220</m:mn>
-                    <m:mi>x</m:mi>
-                  </m:mrow>
-                  <m:mn>4</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>K</mi>
+                <mo>=</mo>
+                <mfrac>
+                  <mrow>
+                    <mn>220</mn>
+                    <mi>x</mi>
+                  </mrow>
+                  <mn>4</mn>
+                </mfrac>
+              </math>
             </p>
             <p>Esto también se puede escribir como:</p>
             <p>
-              <m:math>
-                <m:mi>K</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>55</m:mn>
-                <m:mi>x</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>K</mi>
+                <mo>=</mo>
+                <mn>55</mn>
+                <mi>x</mi>
+              </math>
             </p>
             <p>porque</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mn>220</m:mn>
-                  <m:mn>4</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mn>55</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>220</mn>
+                  <mn>4</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mn>55</mn>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Plantear la ecuación del total consumido</strong></p>
             <p>La persona consumió galletas y además un jugo de 110 kilocalorías, para un total de 550 kilocalorías. Entonces:</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mn>220</m:mn>
-                    <m:mi>x</m:mi>
-                  </m:mrow>
-                  <m:mn>4</m:mn>
-                </m:mfrac>
-                <m:mo>+</m:mo>
-                <m:mn>110</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>550</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mrow>
+                    <mn>220</mn>
+                    <mi>x</mi>
+                  </mrow>
+                  <mn>4</mn>
+                </mfrac>
+                <mo>+</mo>
+                <mn>110</mn>
+                <mo>=</mo>
+                <mn>550</mn>
+              </math>
             </p>
             <p>El paso (1) del estudiante es correcto.</p>
           </li>
@@ -127,29 +127,29 @@
             <p><strong>Paso 3: Simplificar correctamente</strong></p>
             <p>Se debe simplificar</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mn>220</m:mn>
-                    <m:mi>x</m:mi>
-                  </m:mrow>
-                  <m:mn>4</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mn>55</m:mn>
-                <m:mi>x</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mrow>
+                    <mn>220</mn>
+                    <mi>x</mi>
+                  </mrow>
+                  <mn>4</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mn>55</mn>
+                <mi>x</mi>
+              </math>
             </p>
             <p>por lo tanto la ecuación correcta es:</p>
             <p>
-              <m:math>
-                <m:mn>55</m:mn>
-                <m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mn>110</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>550</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>55</mn>
+                <mi>x</mi>
+                <mo>+</mo>
+                <mn>110</mn>
+                <mo>=</mo>
+                <mn>550</mn>
+              </math>
             </p>
             <p>Aquí se ve que el error del estudiante está en el paso (2), porque escribió 220x + 110 = 550 en lugar de 55x + 110 = 550.</p>
           </li>
@@ -157,57 +157,57 @@
             <p><strong>Paso 4: Resolver la ecuación correcta</strong></p>
             <p>Restamos 110 en ambos lados:</p>
             <p>
-              <m:math>
-                <m:mn>55</m:mn>
-                <m:mi>x</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>440</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>55</mn>
+                <mi>x</mi>
+                <mo>=</mo>
+                <mn>440</mn>
+              </math>
             </p>
             <p>Ahora dividimos por 55:</p>
             <p>
-              <m:math>
-                <m:mi>x</m:mi>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mn>440</m:mn>
-                  <m:mn>55</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mn>8</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>x</mi>
+                <mo>=</mo>
+                <mfrac>
+                  <mn>440</mn>
+                  <mn>55</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mn>8</mn>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 5: Verificar el resultado</strong></p>
             <p>Si la persona comió 8 galletas, entonces las kilocalorías de las galletas son:</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mn>220</m:mn>
-                    <m:mn>8</m:mn>
-                  </m:mrow>
-                  <m:mn>4</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mn>1760</m:mn>
-                  <m:mn>4</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mn>440</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mrow>
+                    <mn>220</mn>
+                    <mn>8</mn>
+                  </mrow>
+                  <mn>4</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mfrac>
+                  <mn>1760</mn>
+                  <mn>4</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mn>440</mn>
+              </math>
             </p>
             <p>Sumando el jugo:</p>
             <p>
-              <m:math>
-                <m:mn>440</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>110</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>550</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>440</mn>
+                <mo>+</mo>
+                <mn>110</mn>
+                <mo>=</mo>
+                <mn>550</mn>
+              </math>
             </p>
             <p>La verificación es correcta.</p>
           </li>

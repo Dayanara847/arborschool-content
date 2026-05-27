@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q13_v11" title="Q13_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q13_v11" title="Q13_v11" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,7 +14,7 @@
   <qti-item-body>
     <p>Algunas calculadoras tienen botones que permiten marcar uno, dos o tres ceros a la vez, como [0], [00] y [000].</p>
     <p>Por ejemplo, para marcar el número 1000, basta con presionar una vez [1] y una vez [000].</p>
-    <p>Ahora, un estudiante usa la calculadora para marcar potencias de 10. Afirma que, si presiona la siguiente secuencia de teclas, obtiene el número <m:math><m:msup><m:mn>10</m:mn><m:mn>10</m:mn></m:msup></m:math>: [1], [000], [000], [00], [00]. Sabemos que esta afirmación es correcta.</p>
+    <p>Ahora, un estudiante usa la calculadora para marcar potencias de 10. Afirma que, si presiona la siguiente secuencia de teclas, obtiene el número <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>10</mn></msup></math>: [1], [000], [000], [00], [00]. Sabemos que esta afirmación es correcta.</p>
     <p>Con los mismos botones [0], [00] y [000], se proponen otras secuencias para obtener un número equivalente al anterior (mismo total de ceros). ¿Cuál de las siguientes secuencias de teclas lo logra?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>Selecciona una alternativa.</qti-prompt>
@@ -29,34 +29,34 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar cuántos ceros debe tener el número buscado</strong></p>
-            <p>Se indica que la secuencia [1], [000], [000], [00], [00] forma <m:math><m:msup><m:mn>10</m:mn><m:mn>10</m:mn></m:msup></m:math>.</p>
+            <p>Se indica que la secuencia [1], [000], [000], [00], [00] forma <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>10</mn></msup></math>.</p>
             <p>Contemos los ceros de esa secuencia:</p>
-            <p><m:math><m:mrow><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>10</mn></mrow></math></p>
             <p>Entonces, cualquier secuencia equivalente debe escribir un 1 seguido de 10 ceros.</p>
           </li>
           <li>
             <p><strong>Paso 2: Revisar la alternativa A</strong></p>
             <p>La secuencia es [000], [00], [00], [0], [0].</p>
-            <p><m:math><m:mrow><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow></m:math></p>
-            <p>Forma <m:math><m:msup><m:mn>10</m:mn><m:mn>9</m:mn></m:msup></m:math>, no <m:math><m:msup><m:mn>10</m:mn><m:mn>10</m:mn></m:msup></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>9</mn></mrow></math></p>
+            <p>Forma <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>9</mn></msup></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>10</mn></msup></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Revisar la alternativa B</strong></p>
             <p>La secuencia es [000], [000], [0], [0], [0], [0].</p>
-            <p><m:math><m:mrow><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math></p>
-            <p>Forma un 1 seguido de 10 ceros, es decir, <m:math><m:msup><m:mn>10</m:mn><m:mn>10</m:mn></m:msup></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>10</mn></mrow></math></p>
+            <p>Forma un 1 seguido de 10 ceros, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>10</mn></msup></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Revisar la alternativa C</strong></p>
             <p>La secuencia es [000], [000], [000], [0], [0].</p>
-            <p><m:math><m:mrow><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>11</m:mn></m:mrow></m:math></p>
-            <p>Forma <m:math><m:msup><m:mn>10</m:mn><m:mn>11</m:mn></m:msup></m:math>, así que no es equivalente.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>11</mn></mrow></math></p>
+            <p>Forma <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>11</mn></msup></math>, así que no es equivalente.</p>
           </li>
           <li>
             <p><strong>Paso 5: Revisar la alternativa D</strong></p>
             <p>La secuencia es [000], [000], [000], [000].</p>
-            <p><m:math><m:mrow><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math></p>
-            <p>Forma <m:math><m:msup><m:mn>10</m:mn><m:mn>12</m:mn></m:msup></m:math>, así que tampoco es equivalente.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>12</mn></mrow></math></p>
+            <p>Forma <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>12</mn></msup></math>, así que tampoco es equivalente.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

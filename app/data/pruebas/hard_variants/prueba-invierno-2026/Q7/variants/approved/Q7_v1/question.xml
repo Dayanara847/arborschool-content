@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v1" title="Q7_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v1" title="Q7_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -10,20 +10,20 @@
     <p>En una estantería hay 12 libros. La persona realiza lo siguiente:</p>
     <ul>
       <li>Aparta 
-        <m:math>
-          <m:mfrac>
-            <m:mn>1</m:mn>
-            <m:mn>4</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>1</mn>
+            <mn>4</mn>
+          </mfrac>
+        </math>
         del total de libros para una exposición (dejan de estar disponibles en la estantería).</li>
       <li>De los libros que quedan en la estantería, presta 
-        <m:math>
-          <m:mfrac>
-            <m:mn>1</m:mn>
-            <m:mn>3</m:mn>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac>
+            <mn>1</mn>
+            <mn>3</mn>
+          </mfrac>
+        </math>
         a un estudiante.</li>
       <li>De los que todavía quedan en la estantería, guarda la mitad en una caja, por lo que ya no quedan en la estantería.</li>
       <li>Al trasladar la caja, se daña 1 libro y se bota, sin volver a la estantería.</li>
@@ -33,21 +33,21 @@
       
       <qti-simple-choice identifier="ChoiceA">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v1-img0.png" alt="Opción A: estantería con 12 espacios de libros, todos vacíos o en gris, representando 0 libros disponibles en la estantería." />
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al inicio hay <m:math><m:mn>12</m:mn></m:math> libros. Se aparta <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math> de <m:math><m:mn>12</m:mn></m:math>, es decir, <m:math><m:mrow><m:mn>12</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math>, y quedan <m:math><m:mrow><m:mn>12</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow></m:math>. Luego se presta <m:math><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac></m:math> de <m:math><m:mn>9</m:mn></m:math>, o sea <m:math><m:mrow><m:mn>9</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math>, y quedan <m:math><m:mrow><m:mn>9</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>. Después guarda la mitad en una caja: <m:math><m:mrow><m:mn>6</m:mn><m:mo>÷</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math>, así que en la estantería siguen quedando <m:math><m:mn>3</m:mn></m:math> libros. El libro dañado estaba en la caja, no en la estantería, por eso <m:math><m:mn>0</m:mn></m:math> no puede ser correcto.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al inicio hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math> libros. Se aparta <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math> de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math>, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>×</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mn>3</mn></mrow></math>, y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>9</mn></mrow></math>. Luego se presta <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>3</mn></mfrac></math> de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math>, o sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>×</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mn>3</mn></mrow></math>, y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>6</mn></mrow></math>. Después guarda la mitad en una caja: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>÷</mo><mn>2</mn><mo>=</mo><mn>3</mn></mrow></math>, así que en la estantería siguen quedando <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> libros. El libro dañado estaba en la caja, no en la estantería, por eso <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> no puede ser correcto.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v1-img1.png" alt="Opción B: estantería con 12 espacios de libros, en la que solo 2 libros coloreados aparecen a la izquierda y los demás espacios están grises, representando 2 libros disponibles en la estantería." />
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Después de apartar <m:math><m:mrow><m:mn>12</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math> libros, quedan <m:math><m:mrow><m:mn>12</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow></m:math>. Luego presta <m:math><m:mrow><m:mn>9</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math> libros y quedan <m:math><m:mrow><m:mn>9</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>. De esos <m:math><m:mn>6</m:mn></m:math>, guarda la mitad en una caja, así que salen <m:math><m:mrow><m:mn>6</m:mn><m:mo>÷</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math> y en la estantería permanecen <m:math><m:mn>3</m:mn></m:math>. El libro que se daña no vuelve a la estantería porque estaba en la caja, así que la cantidad en la estantería no baja a <m:math><m:mn>2</m:mn></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Después de apartar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>×</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mn>3</mn></mrow></math> libros, quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>9</mn></mrow></math>. Luego presta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>×</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mn>3</mn></mrow></math> libros y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>6</mn></mrow></math>. De esos <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>, guarda la mitad en una caja, así que salen <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>÷</mo><mn>2</mn><mo>=</mo><mn>3</mn></mrow></math> y en la estantería permanecen <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>. El libro que se daña no vuelve a la estantería porque estaba en la caja, así que la cantidad en la estantería no baja a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v1-img2.png" alt="Opción C: estantería con 12 espacios de libros, en la que 3 libros coloreados aparecen contiguos a la izquierda y los demás espacios están grises, representando 3 libros disponibles en la estantería." />
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Se aparta <m:math><m:mrow><m:mn>12</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math> libros y quedan <m:math><m:mrow><m:mn>12</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow></m:math>. Luego se presta <m:math><m:mrow><m:mn>9</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math> y quedan <m:math><m:mrow><m:mn>9</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>. Después guarda en una caja la mitad de esos <m:math><m:mn>6</m:mn></m:math>, es decir <m:math><m:mrow><m:mn>6</m:mn><m:mo>÷</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math>, por lo que en la estantería quedan <m:math><m:mn>3</m:mn></m:math> libros. El libro dañado estaba en la caja, así que no cambia la cantidad disponible en la estantería.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Se aparta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>×</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mn>3</mn></mrow></math> libros y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>9</mn></mrow></math>. Luego se presta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>×</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mn>3</mn></mrow></math> y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>6</mn></mrow></math>. Después guarda en una caja la mitad de esos <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>, es decir <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>÷</mo><mn>2</mn><mo>=</mo><mn>3</mn></mrow></math>, por lo que en la estantería quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> libros. El libro dañado estaba en la caja, así que no cambia la cantidad disponible en la estantería.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2026/Q7-Q7_v1-img3.png" alt="Opción D: estantería con 12 espacios de libros, en la que 4 libros coloreados aparecen contiguos a la izquierda y los demás espacios están grises, representando 4 libros disponibles en la estantería." />
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Después de apartar <m:math><m:mrow><m:mn>12</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math> libros, quedan <m:math><m:mrow><m:mn>12</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow></m:math>. Luego presta <m:math><m:mrow><m:mn>9</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math> y quedan <m:math><m:mrow><m:mn>9</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>. De esos <m:math><m:mn>6</m:mn></m:math>, guarda la mitad en una caja, por lo que salen <m:math><m:mrow><m:mn>6</m:mn><m:mo>÷</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math> y quedan <m:math><m:mn>3</m:mn></m:math> en la estantería. Entonces <m:math><m:mn>4</m:mn></m:math> no satisface el problema.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Después de apartar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>×</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mn>3</mn></mrow></math> libros, quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>9</mn></mrow></math>. Luego presta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>×</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mn>3</mn></mrow></math> y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>6</mn></mrow></math>. De esos <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>, guarda la mitad en una caja, por lo que salen <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>÷</mo><mn>2</mn><mo>=</mo><mn>3</mn></mrow></math> y quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> en la estantería. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> no satisface el problema.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -57,25 +57,25 @@
           <li>
             <p><strong>Paso 1: Calcular cuántos libros se apartan para la exposición</strong></p>
             <p>Al inicio hay 12 libros.</p>
-            <p>Se aparta <m:math><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac></m:math> del total:</p>
-            <p><m:math><m:mrow><m:mn>12</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math></p>
+            <p>Se aparta <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>4</mn></mfrac></math> del total:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>×</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mn>3</mn></mrow></math></p>
             <p>Entonces quedan en la estantería:</p>
-            <p><m:math><m:mrow><m:mn>12</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>9</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular cuántos libros se prestan</strong></p>
             <p>Ahora hay 9 libros en la estantería.</p>
-            <p>Se presta <m:math><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac></m:math> de los que quedan:</p>
-            <p><m:math><m:mrow><m:mn>9</m:mn><m:mo>×</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math></p>
+            <p>Se presta <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>3</mn></mfrac></math> de los que quedan:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>×</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mn>3</mn></mrow></math></p>
             <p>Entonces quedan en la estantería:</p>
-            <p><m:math><m:mrow><m:mn>9</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>6</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Guardar la mitad en una caja</strong></p>
             <p>De los 6 libros que quedan en la estantería, guarda la mitad en una caja:</p>
-            <p><m:math><m:mrow><m:mn>6</m:mn><m:mo>÷</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>÷</mo><mn>2</mn><mo>=</mo><mn>3</mn></mrow></math></p>
             <p>Esos 3 libros salen de la estantería, así que en la estantería quedan:</p>
-            <p><m:math><m:mrow><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>3</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Analizar el libro dañado</strong></p>
@@ -84,7 +84,7 @@
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>En la estantería disponibles para ser leídos quedan <m:math><m:mn>3</m:mn></m:math> libros.</p>
+            <p>En la estantería disponibles para ser leídos quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> libros.</p>
             <p>La alternativa correcta es la <strong>C</strong>.</p>
           </li>
         </ol>

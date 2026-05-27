@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v15" title="Q15_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v15" title="Q15_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -15,18 +15,18 @@
     <p>En una aplicación de recompensas se muestra el siguiente "programa de puntos".</p>
     <p>El programa toma tus 4 puntos actuales y aplica la operación siguiente sobre ellos:</p>
     <p>
-      <m:math>
-        <m:msup>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>4</m:mn>
-            <m:mo>−</m:mo>
-            <m:mn>1</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-          <m:mn>3</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mrow>
+            <mo>(</mo>
+            <mn>4</mn>
+            <mo>−</mo>
+            <mn>1</mn>
+            <mo>)</mo>
+          </mrow>
+          <mn>3</mn>
+        </msup>
+      </math>
     </p>
     <p>
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/seleccion-regular-2026/Q15-Q15_v15-img0.png" alt="Pantalla de una aplicación llamada Programa de puntos. En la parte superior se lee Puntos actuales: 4. Debajo aparece un recuadro que muestra la operación (4−1)³ escrita claramente, indicando que se aplica esa operación a los 4 puntos actuales. No se muestran otros números ni información adicional." />
@@ -49,64 +49,64 @@
             <p><strong>Paso 1: Leer la expresión completa</strong></p>
             <p>La operación mostrada es:</p>
             <p>
-              <m:math>
-                <m:msup>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>4</m:mn>
-                    <m:mo>−</m:mo>
-                    <m:mn>1</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mn>3</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>4</mn>
+                    <mo>−</mo>
+                    <mn>1</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mn>3</mn>
+                </msup>
+              </math>
             </p>
             <p>Los paréntesis indican que primero se realiza la resta.</p>
           </li>
           <li>
             <p><strong>Paso 2: Resolver lo que está dentro del paréntesis</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>4</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>1</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>4</mn>
+                  <mo>−</mo>
+                  <mn>1</mn>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces la expresión queda:</p>
             <p>
-              <m:math>
-                <m:msup>
-                  <m:mn>3</m:mn>
-                  <m:mn>3</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mn>3</mn>
+                  <mn>3</mn>
+                </msup>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Interpretar el exponente 3</strong></p>
             <p>Elevar al cubo significa multiplicar el mismo número por sí mismo tres veces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mn>3</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>27</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mn>3</mn>
+                    <mn>3</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                  <mo>×</mo>
+                  <mn>3</mn>
+                  <mo>×</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mn>27</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

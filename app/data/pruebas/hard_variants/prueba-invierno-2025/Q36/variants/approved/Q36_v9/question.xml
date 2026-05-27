@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q36_v9" title="Q36_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q36_v9" title="Q36_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -14,29 +14,29 @@
   <qti-item-body>
     <p>Considera el siguiente sistema de ecuaciones:</p>
     <div>
-      <m:math>
-        <m:mtable>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-          <m:mtr>
-            <m:mtd>
-              <m:mrow>
-                <m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>12</m:mn>
-              </m:mrow>
-            </m:mtd>
-          </m:mtr>
-        </m:mtable>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mtable>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mn>2</mn><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>6</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+          <mtr>
+            <mtd>
+              <mrow>
+                <mn>4</mn><mi>x</mi><mo>+</mo><mn>3</mn><mi>y</mi><mo>=</mo><mn>12</mn>
+              </mrow>
+            </mtd>
+          </mtr>
+        </mtable>
+      </math>
       <p>Un estudiante intenta resolver este sistema mediante el método de sustitución y escribe los siguientes pasos:</p>
-      <p>(1) De la primera ecuación se despeja <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mi>x</m:mi></m:math>.</p>
-      <p>(2) Se sustituye en la segunda ecuación: <m:math><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>(</m:mo><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>12</m:mn></m:math>.</p>
-      <p>(3) Se desarrolla: <m:math><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>18</m:mn><m:mo>−</m:mo><m:mn>6</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>12</m:mn></m:math>, por lo tanto <m:math><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>18</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:math>.</p>
-      <p>(4) Se resuelve la ecuación anterior: <m:math><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>−6</m:mn></m:math>, entonces <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>−3</m:mn></m:math>, y al reemplazar en <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mi>x</m:mi></m:math> se obtiene <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>12</m:mn></m:math>.</p>
+      <p>(1) De la primera ecuación se despeja <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>6</mn><mo>−</mo><mn>2</mn><mi>x</mi></math>.</p>
+      <p>(2) Se sustituye en la segunda ecuación: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo>(</mo><mn>6</mn><mo>−</mo><mn>2</mn><mi>x</mi><mo>)</mo><mo>=</mo><mn>12</mn></math>.</p>
+      <p>(3) Se desarrolla: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mi>x</mi><mo>+</mo><mn>18</mn><mo>−</mo><mn>6</mn><mi>x</mi><mo>=</mo><mn>12</mn></math>, por lo tanto <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mi>x</mi><mo>+</mo><mn>18</mn><mo>=</mo><mn>12</mn></math>.</p>
+      <p>(4) Se resuelve la ecuación anterior: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mi>x</mi><mo>=</mo><mn>−6</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>−3</mn></math>, y al reemplazar en <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>6</mn><mo>−</mo><mn>2</mn><mi>x</mi></math> se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>12</mn></math>.</p>
       <p>¿En cuál de los pasos anteriores se comete el primer error?</p>
     </div>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -68,100 +68,100 @@
           <li>
             <p><strong>Despejar una variable en una de las ecuaciones</strong></p>
             <p>Desde la primera ecuación:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6</m:mn>
-              </m:mrow>
-            </m:math>
-            <p>Restando <m:math><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow></m:math> en ambos lados:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>2</mn><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>6</mn>
+              </mrow>
+            </math>
+            <p>Restando <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>x</mi></mrow></math> en ambos lados:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>y</mi><mo>=</mo><mn>6</mn><mo>−</mo><mn>2</mn><mi>x</mi>
+              </mrow>
+            </math>
             <p>Por eso, el paso 1 es correcto.</p>
           </li>
           <li>
             <p><strong>Sustituir en la segunda ecuación</strong></p>
             <p>La segunda ecuación es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>12</m:mn>
-              </m:mrow>
-            </m:math>
-            <p>Reemplazando <m:math><m:mrow><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow></m:math>:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>(</m:mo><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>12</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>4</mn><mi>x</mi><mo>+</mo><mn>3</mn><mi>y</mi><mo>=</mo><mn>12</mn>
+              </mrow>
+            </math>
+            <p>Reemplazando <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi><mo>=</mo><mn>6</mn><mo>−</mo><mn>2</mn><mi>x</mi></mrow></math>:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>4</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo>(</mo><mn>6</mn><mo>−</mo><mn>2</mn><mi>x</mi><mo>)</mo><mo>=</mo><mn>12</mn>
+              </mrow>
+            </math>
             <p>Por eso, el paso 2 también es correcto.</p>
           </li>
           <li>
             <p><strong>Desarrollar y reducir términos semejantes</strong></p>
-            <p>Distribuyendo el <m:math><m:mn>3</m:mn></m:math>:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>18</m:mn><m:mo>−</m:mo><m:mn>6</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>12</m:mn>
-              </m:mrow>
-            </m:math>
-            <p>Ahora se reducen los términos con <m:math><m:mi>x</m:mi></m:math>:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>4</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>6</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>2</m:mn><m:mi>x</m:mi>
-              </m:mrow>
-            </m:math>
+            <p>Distribuyendo el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>4</mn><mi>x</mi><mo>+</mo><mn>18</mn><mo>−</mo><mn>6</mn><mi>x</mi><mo>=</mo><mn>12</mn>
+              </mrow>
+            </math>
+            <p>Ahora se reducen los términos con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>4</mn><mi>x</mi><mo>−</mo><mn>6</mn><mi>x</mi><mo>=</mo><mo>−</mo><mn>2</mn><mi>x</mi>
+              </mrow>
+            </math>
             <p>Entonces debe quedar:</p>
-            <m:math>
-              <m:mrow>
-                <m:mo>−</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>18</m:mn><m:mo>=</m:mo><m:mn>12</m:mn>
-              </m:mrow>
-            </m:math>
-            <p>El estudiante escribió <m:math><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>18</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math>, cambiando el signo. Aquí está el primer error.</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mo>−</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>18</mn><mo>=</mo><mn>12</mn>
+              </mrow>
+            </math>
+            <p>El estudiante escribió <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>18</mn><mo>=</mo><mn>12</mn></mrow></math>, cambiando el signo. Aquí está el primer error.</p>
           </li>
           <li>
             <p><strong>Resolver correctamente la ecuación</strong></p>
             <p>Desde</p>
-            <m:math>
-              <m:mrow>
-                <m:mo>−</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>18</m:mn><m:mo>=</m:mo><m:mn>12</m:mn>
-              </m:mrow>
-            </m:math>
-            <p>restamos <m:math><m:mn>18</m:mn></m:math> en ambos lados:</p>
-            <m:math>
-              <m:mrow>
-                <m:mo>−</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>6</m:mn>
-              </m:mrow>
-            </m:math>
-            <p>Dividiendo por <m:math><m:mrow><m:mo>−</m:mo><m:mn>2</m:mn></m:mrow></m:math>:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>x</m:mi><m:mo>=</m:mo><m:mn>3</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mo>−</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>18</mn><mo>=</mo><mn>12</mn>
+              </mrow>
+            </math>
+            <p>restamos <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn></math> en ambos lados:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mo>−</mo><mn>2</mn><mi>x</mi><mo>=</mo><mo>−</mo><mn>6</mn>
+              </mrow>
+            </math>
+            <p>Dividiendo por <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><mn>2</mn></mrow></math>:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>x</mi><mo>=</mo><mn>3</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Encontrar el valor de y</strong></p>
-            <p>Sustituyendo <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>3</m:mn></m:mrow></m:math> en <m:math><m:mrow><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow></m:math>:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>2</m:mn><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>)</m:mo>
-              </m:mrow>
-            </m:math>
-            <m:math>
-              <m:mrow>
-                <m:mi>y</m:mi><m:mo>=</m:mo><m:mn>6</m:mn><m:mo>−</m:mo><m:mn>6</m:mn>
-              </m:mrow>
-            </m:math>
-            <m:math>
-              <m:mrow>
-                <m:mi>y</m:mi><m:mo>=</m:mo><m:mn>0</m:mn>
-              </m:mrow>
-            </m:math>
+            <p>Sustituyendo <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow></math> en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi><mo>=</mo><mn>6</mn><mo>−</mo><mn>2</mn><mi>x</mi></mrow></math>:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>y</mi><mo>=</mo><mn>6</mn><mo>−</mo><mn>2</mn><mo>(</mo><mn>3</mn><mo>)</mo>
+              </mrow>
+            </math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>y</mi><mo>=</mo><mn>6</mn><mo>−</mo><mn>6</mn>
+              </mrow>
+            </math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>y</mi><mo>=</mo><mn>0</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>Los pasos 1 y 2 son correctos. El primer error ocurre en el paso 3, porque <m:math><m:mrow><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>−</m:mo><m:mn>6</m:mn><m:mi>x</m:mi></m:mrow></m:math> es <m:math><m:mrow><m:mo>−</m:mo><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow></m:math> y no <m:math><m:mrow><m:mn>2</m:mn><m:mi>x</m:mi></m:mrow></m:math>. Por lo tanto, la respuesta correcta es la alternativa C.</p>
+            <p>Los pasos 1 y 2 son correctos. El primer error ocurre en el paso 3, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mi>x</mi><mo>−</mo><mn>6</mn><mi>x</mi></mrow></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><mn>2</mn><mi>x</mi></mrow></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>x</mi></mrow></math>. Por lo tanto, la respuesta correcta es la alternativa C.</p>
           </li>
         </ol>
       </qti-content-body>

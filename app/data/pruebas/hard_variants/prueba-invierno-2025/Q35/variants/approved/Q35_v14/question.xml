@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v14" title="Q35_v14" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q35_v14" title="Q35_v14" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -13,21 +13,21 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>El rendimiento de un vehículo se calcula como la razón entre los kilómetros recorridos y la cantidad de litros de bencina consumidos para recorrerlos, y se expresa en kilómetros por litro 
-      <m:math>
-        <m:mtext>km/L</m:mtext>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mtext>km/L</mtext>
+      </math>.
     </p>
-    <p>En el siguiente gráfico se representa la cantidad de kilómetros recorridos por cuatro vehículos C, A, B y D en función de la cantidad de litros de bencina que consumen para recorrerlos.<m:math>
-        <m:mtext>km/L</m:mtext>
-      </m:math>.
+    <p>En el siguiente gráfico se representa la cantidad de kilómetros recorridos por cuatro vehículos C, A, B y D en función de la cantidad de litros de bencina que consumen para recorrerlos.<math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mtext>km/L</mtext>
+      </math>.
     </p>
     <p>
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/prueba-invierno-2025/Q35-Q35_v14-img0.png" alt="Plano cartesiano con el eje horizontal etiquetado 'Litros de bencina (L)' y el eje vertical 'Kilómetros recorridos (km)'. Desde el origen parten cuatro rectas crecientes que representan a los vehículos C, A, B y D. La recta C es la más inclinada de todas. La recta A tiene una pendiente menor que C, la recta B tiene una pendiente menor que A, y la recta D es la de menor pendiente. Todas las rectas cruzan una misma vertical para una cantidad fija de litros, de modo que la recta más inclinada también alcanza más kilómetros para la misma cantidad de litros consumidos." />
     </p>
     <p>¿Cuál de estos vehículos tiene mayor rendimiento (en kilómetros por litro 
-      <m:math>
-        <m:mtext>km/L</m:mtext>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mtext>km/L</mtext>
+      </math>
       )?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
@@ -47,25 +47,25 @@
             <p><strong>Paso 1: Identificar qué representa el rendimiento</strong></p>
             <p>El problema define el rendimiento como la razón entre kilómetros recorridos y litros consumidos.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mtext>rendimiento</m:mtext>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mtext>kilómetros recorridos</m:mtext>
-                    </m:mrow>
-                    <m:mrow>
-                      <m:mtext>litros consumidos</m:mtext>
-                    </m:mrow>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mtext>rendimiento</mtext>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mtext>kilómetros recorridos</mtext>
+                    </mrow>
+                    <mrow>
+                      <mtext>litros consumidos</mtext>
+                    </mrow>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Su unidad es 
-              <m:math>
-                <m:mtext>km/L</m:mtext>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mtext>km/L</mtext>
+              </math>.
             </p>
           </li>
           <li>
@@ -83,9 +83,9 @@
             <p><strong>Opción A:</strong> es falsa, porque la recta menos inclinada representa menor rendimiento.</p>
             <p><strong>Opción B:</strong> es falsa, porque A no supera a C para la misma cantidad de litros.</p>
             <p><strong>Opción C:</strong> es verdadera, porque la recta de C es la más inclinada y representa la mayor razón 
-              <m:math>
-                <m:mtext>km/L</m:mtext>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mtext>km/L</mtext>
+              </math>.
             </p>
             <p><strong>Opción D:</strong> es falsa, porque pasar por el origen no implica tener la misma pendiente.</p>
           </li>

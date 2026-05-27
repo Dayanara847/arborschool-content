@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q19_v2" title="Q19_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q19_v2" title="Q19_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -9,32 +9,32 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration>
   <qti-item-body>
     <p>En un cálculo se obtuvo que la expresión
-      <m:math>
-        <m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup>
-        <m:mo>+</m:mo>
-        <m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup><mn>1</mn><mn>0</mn></msup>
+        <mo>+</mo>
+        <msup><mn>2</mn><mn>3</mn></msup>
+      </math>
       es igual a 9. ¿Cuál de las siguientes justificaciones <strong>NO</strong> es adecuada para explicar por qué ese resultado es correcto?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        Se usa que <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup></m:math> vale 1 porque toda potencia con base distinta de 0 y exponente 0 es igual a 1, y que <m:math><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup></m:math> es el producto <m:math><m:mn>2</m:mn><m:mo>⋅</m:mo><m:mn>2</m:mn><m:mo>⋅</m:mo><m:mn>2</m:mn></m:math>, que vale 8; por eso la suma es 1 + 8 = 9.
-      <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta justificación sí es adecuada, porque <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>1</m:mn></m:math> y <m:math><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>⋅</m:mo><m:mn>2</m:mn><m:mo>⋅</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:math>; por tanto, <m:math><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:math>. Como el enunciado pide la justificación que NO es adecuada, esta alternativa no puede ser la respuesta.</qti-feedback-inline>
+        Se usa que <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup></math> vale 1 porque toda potencia con base distinta de 0 y exponente 0 es igual a 1, y que <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>3</mn></msup></math> es el producto <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>2</mn></math>, que vale 8; por eso la suma es 1 + 8 = 9.
+      <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta justificación sí es adecuada, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup><mo>=</mo><mn>1</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>2</mn><mo>=</mo><mn>8</mn></math>; por tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>9</mn></math>. Como el enunciado pide la justificación que NO es adecuada, esta alternativa no puede ser la respuesta.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
-        En <m:math><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup></m:math> el exponente 3 indica que el factor 2 se repite tres veces en una multiplicación, obteniendo 8, y <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup></m:math> se define igual a 1 para que se conserven las reglas de las potencias; de este modo, 1 + 8 = 9.
-      <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta justificación también es adecuada. En efecto, <m:math><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>⋅</m:mo><m:mn>2</m:mn><m:mo>⋅</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:math> y, para base distinta de 0, <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>1</m:mn></m:math>. Entonces <m:math><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:math>. Como la explicación es válida, esta alternativa no responde a lo pedido.</qti-feedback-inline>
+        En <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>3</mn></msup></math> el exponente 3 indica que el factor 2 se repite tres veces en una multiplicación, obteniendo 8, y <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup></math> se define igual a 1 para que se conserven las reglas de las potencias; de este modo, 1 + 8 = 9.
+      <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Esta justificación también es adecuada. En efecto, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>2</mn><mo>=</mo><mn>8</mn></math> y, para base distinta de 0, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup><mo>=</mo><mn>1</mn></math>. Entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>9</mn></math>. Como la explicación es válida, esta alternativa no responde a lo pedido.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        Se tiene que <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup></m:math> = 1 porque cualquier número multiplicado por 0 da 1, y además <m:math><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup></m:math> = <m:math><m:mn>2</m:mn><m:mo>⋅</m:mo><m:mn>2</m:mn><m:mo>⋅</m:mo><m:mn>2</m:mn></m:math> = 8; como 1 + 8 = 9, la igualdad es cierta.
-      <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Esta es la justificación que NO es adecuada. La afirmación “cualquier número multiplicado por 0 da 1” es falsa. Un contraejemplo concreto es <m:math><m:mn>5</m:mn><m:mo>⋅</m:mo><m:mn>0</m:mn><m:mo>=</m:mo><m:mn>0</m:mn></m:math>, no <m:math><m:mn>1</m:mn></m:math>. Aunque es cierto que <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>1</m:mn></m:math> y <m:math><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:mn>8</m:mn></m:math>, la razón entregada para explicar <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>1</m:mn></m:math> no es válida.</qti-feedback-inline>
+        Se tiene que <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup></math> = 1 porque cualquier número multiplicado por 0 da 1, y además <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>3</mn></msup></math> = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>2</mn></math> = 8; como 1 + 8 = 9, la igualdad es cierta.
+      <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! Esta es la justificación que NO es adecuada. La afirmación “cualquier número multiplicado por 0 da 1” es falsa. Un contraejemplo concreto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>⋅</mo><mn>0</mn><mo>=</mo><mn>0</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>. Aunque es cierto que <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup><mo>=</mo><mn>1</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>8</mn></math>, la razón entregada para explicar <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup><mo>=</mo><mn>1</mn></math> no es válida.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        Como <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup></m:math> es una potencia con base 1 y exponente 0, su valor es 1, y <m:math><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup></m:math> representa el producto de tres factores iguales a 2, es decir, 8; por lo tanto, al sumar se obtiene 9.
-      <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta justificación sí es adecuada, porque <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>1</m:mn></m:math> y <m:math><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>⋅</m:mo><m:mn>2</m:mn><m:mo>⋅</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:math>. Al sumar, <m:math><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:math>. Por eso, esta alternativa no es la que pide el enunciado.</qti-feedback-inline>
+        Como <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup></math> es una potencia con base 1 y exponente 0, su valor es 1, y <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>3</mn></msup></math> representa el producto de tres factores iguales a 2, es decir, 8; por lo tanto, al sumar se obtiene 9.
+      <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta justificación sí es adecuada, porque <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup><mo>=</mo><mn>1</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>2</mn><mo>=</mo><mn>8</mn></math>. Al sumar, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>9</mn></math>. Por eso, esta alternativa no es la que pide el enunciado.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -43,10 +43,10 @@
         <ol>
           <li>
             <p><strong>Paso 1: Evaluar la expresión dada</strong></p>
-            <p>La expresión es <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup></m:math>.</p>
-            <p>Como toda potencia de base distinta de 0 y exponente 0 vale 1, se tiene <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>1</m:mn></m:math>.</p>
-            <p>Además, <m:math><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>⋅</m:mo><m:mn>2</m:mn><m:mo>⋅</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:math>.</p>
-            <p>Entonces, <m:math><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:math>.</p>
+            <p>La expresión es <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup><mo>+</mo><msup><mn>2</mn><mn>3</mn></msup></math>.</p>
+            <p>Como toda potencia de base distinta de 0 y exponente 0 vale 1, se tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup><mo>=</mo><mn>1</mn></math>.</p>
+            <p>Además, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>2</mn><mo>=</mo><mn>8</mn></math>.</p>
+            <p>Entonces, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>9</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Interpretar qué pide el enunciado</strong></p>
@@ -55,12 +55,12 @@
           <li>
             <p><strong>Paso 3: Revisar las justificaciones válidas</strong></p>
             <p>Las alternativas A, B y D usan ideas correctas:</p>
-            <p><m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>1</m:mn></m:math> y <m:math><m:msup><m:mn>2</m:mn><m:mn>3</m:mn></m:msup><m:mo>=</m:mo><m:mn>8</m:mn></m:math>, por lo que en todas ellas se concluye correctamente que <m:math><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>9</m:mn></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup><mo>=</mo><mn>1</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>8</mn></math>, por lo que en todas ellas se concluye correctamente que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>9</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Detectar la justificación no adecuada</strong></p>
-            <p>La alternativa C afirma que <m:math><m:msup><m:mn>1</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>1</m:mn></m:math> porque “cualquier número multiplicado por 0 da 1”. Esa afirmación es falsa.</p>
-            <p>Un contraejemplo concreto es <m:math><m:mn>5</m:mn><m:mo>⋅</m:mo><m:mn>0</m:mn><m:mo>=</m:mo><m:mn>0</m:mn></m:math>.</p>
+            <p>La alternativa C afirma que <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1</mn><mn>0</mn></msup><mo>=</mo><mn>1</mn></math> porque “cualquier número multiplicado por 0 da 1”. Esa afirmación es falsa.</p>
+            <p>Un contraejemplo concreto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>⋅</mo><mn>0</mn><mo>=</mo><mn>0</mn></math>.</p>
             <p>Por lo tanto, aunque el valor final 9 sea correcto, la explicación dada en C no es una justificación válida.</p>
           </li>
           <li>

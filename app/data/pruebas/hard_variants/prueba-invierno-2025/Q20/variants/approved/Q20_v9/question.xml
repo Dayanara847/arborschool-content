@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q20_v9" title="Q20_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q20_v9" title="Q20_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -12,76 +12,76 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>¿Cuál de las siguientes expresiones representa correctamente la situación descrita?</qti-prompt>
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mn>4</m:mn><m:mo>⋅</m:mo>
-            <m:msup><m:mn>10</m:mn><m:mn>4</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>8</m:mn><m:mo>⋅</m:mo>
-            <m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>3</m:mn><m:mo>⋅</m:mo>
-            <m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>5</m:mn><m:mo>⋅</m:mo>
-            <m:msup><m:mn>10</m:mn><m:mn>0</m:mn></m:msup>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión representa <m:math><m:mrow><m:mn>4</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>4</m:mn></m:msup><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>40&#160;000</m:mn><m:mo>+</m:mo><m:mn>800</m:mn><m:mo>+</m:mo><m:mn>30</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>40&#160;835</m:mn></m:mrow></m:math>. Como <m:math><m:mrow><m:mn>40&#160;835</m:mn><m:mo>&lt;</m:mo><m:mn>50&#160;000</m:mn></m:mrow></m:math>, no es un número mayor que 50 000 y menor que 60 000.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>4</mn><mo>⋅</mo>
+            <msup><mn>10</mn><mn>4</mn></msup>
+            <mo>+</mo>
+            <mn>8</mn><mo>⋅</mo>
+            <msup><mn>10</mn><mn>2</mn></msup>
+            <mo>+</mo>
+            <mn>3</mn><mo>⋅</mo>
+            <msup><mn>10</mn><mn>1</mn></msup>
+            <mo>+</mo>
+            <mn>5</mn><mo>⋅</mo>
+            <msup><mn>10</mn><mn>0</mn></msup>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión representa <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>⋅</mo><msup><mn>10</mn><mn>4</mn></msup><mo>+</mo><mn>8</mn><mo>⋅</mo><msup><mn>10</mn><mn>2</mn></msup><mo>+</mo><mn>3</mn><mo>⋅</mo><msup><mn>10</mn><mn>1</mn></msup><mo>+</mo><mn>5</mn><mo>⋅</mo><msup><mn>10</mn><mn>0</mn></msup><mo>=</mo><mn>40&#160;000</mn><mo>+</mo><mn>800</mn><mo>+</mo><mn>30</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>40&#160;835</mn></mrow></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40&#160;835</mn><mo>&lt;</mo><mn>50&#160;000</mn></mrow></math>, no es un número mayor que 50 000 y menor que 60 000.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mn>5</m:mn><m:mo>⋅</m:mo>
-            <m:msup><m:mn>10</m:mn><m:mn>4</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>7</m:mn><m:mo>⋅</m:mo>
-            <m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>9</m:mn><m:mo>⋅</m:mo>
-            <m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>1</m:mn><m:mo>⋅</m:mo>
-            <m:msup><m:mn>10</m:mn><m:mn>0</m:mn></m:msup>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta expresión representa <m:math><m:mrow><m:mn>5</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>4</m:mn></m:msup><m:mo>+</m:mo><m:mn>7</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>9</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>0</m:mn></m:msup><m:mo>=</m:mo><m:mn>50&#160;000</m:mn><m:mo>+</m:mo><m:mn>700</m:mn><m:mo>+</m:mo><m:mn>90</m:mn><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>=</m:mo><m:mn>50&#160;791</m:mn></m:mrow></m:math>. Como <m:math><m:mrow><m:mn>50&#160;000</m:mn><m:mo>&lt;</m:mo><m:mn>50&#160;791</m:mn><m:mo>&lt;</m:mo><m:mn>60&#160;000</m:mn></m:mrow></m:math>, sí cumple la condición pedida.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>5</mn><mo>⋅</mo>
+            <msup><mn>10</mn><mn>4</mn></msup>
+            <mo>+</mo>
+            <mn>7</mn><mo>⋅</mo>
+            <msup><mn>10</mn><mn>2</mn></msup>
+            <mo>+</mo>
+            <mn>9</mn><mo>⋅</mo>
+            <msup><mn>10</mn><mn>1</mn></msup>
+            <mo>+</mo>
+            <mn>1</mn><mo>⋅</mo>
+            <msup><mn>10</mn><mn>0</mn></msup>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Esta expresión representa <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>⋅</mo><msup><mn>10</mn><mn>4</mn></msup><mo>+</mo><mn>7</mn><mo>⋅</mo><msup><mn>10</mn><mn>2</mn></msup><mo>+</mo><mn>9</mn><mo>⋅</mo><msup><mn>10</mn><mn>1</mn></msup><mo>+</mo><mn>1</mn><mo>⋅</mo><msup><mn>10</mn><mn>0</mn></msup><mo>=</mo><mn>50&#160;000</mn><mo>+</mo><mn>700</mn><mo>+</mo><mn>90</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>50&#160;791</mn></mrow></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>50&#160;000</mn><mo>&lt;</mo><mn>50&#160;791</mn><mo>&lt;</mo><mn>60&#160;000</mn></mrow></math>, sí cumple la condición pedida.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mn>6</m:mn><m:mo>⋅</m:mo>
-            <m:msup><m:mn>10</m:mn><m:mn>4</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>1</m:mn><m:mo>⋅</m:mo>
-            <m:msup><m:mn>10</m:mn><m:mn>3</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>2</m:mn><m:mo>⋅</m:mo>
-            <m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>4</m:mn><m:mo>⋅</m:mo>
-            <m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión representa <m:math><m:mrow><m:mn>6</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>4</m:mn></m:msup><m:mo>+</m:mo><m:mn>1</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>3</m:mn></m:msup><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup><m:mo>=</m:mo><m:mn>60&#160;000</m:mn><m:mo>+</m:mo><m:mn>1000</m:mn><m:mo>+</m:mo><m:mn>200</m:mn><m:mo>+</m:mo><m:mn>40</m:mn><m:mo>=</m:mo><m:mn>61&#160;240</m:mn></m:mrow></m:math>. Como <m:math><m:mrow><m:mn>61&#160;240</m:mn><m:mo>&gt;</m:mo><m:mn>60&#160;000</m:mn></m:mrow></m:math>, no es menor que 60 000.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>6</mn><mo>⋅</mo>
+            <msup><mn>10</mn><mn>4</mn></msup>
+            <mo>+</mo>
+            <mn>1</mn><mo>⋅</mo>
+            <msup><mn>10</mn><mn>3</mn></msup>
+            <mo>+</mo>
+            <mn>2</mn><mo>⋅</mo>
+            <msup><mn>10</mn><mn>2</mn></msup>
+            <mo>+</mo>
+            <mn>4</mn><mo>⋅</mo>
+            <msup><mn>10</mn><mn>1</mn></msup>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión representa <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>⋅</mo><msup><mn>10</mn><mn>4</mn></msup><mo>+</mo><mn>1</mn><mo>⋅</mo><msup><mn>10</mn><mn>3</mn></msup><mo>+</mo><mn>2</mn><mo>⋅</mo><msup><mn>10</mn><mn>2</mn></msup><mo>+</mo><mn>4</mn><mo>⋅</mo><msup><mn>10</mn><mn>1</mn></msup><mo>=</mo><mn>60&#160;000</mn><mo>+</mo><mn>1000</mn><mo>+</mo><mn>200</mn><mo>+</mo><mn>40</mn><mo>=</mo><mn>61&#160;240</mn></mrow></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>61&#160;240</mn><mo>&gt;</mo><mn>60&#160;000</mn></mrow></math>, no es menor que 60 000.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mn>1</m:mn><m:mo>⋅</m:mo>
-            <m:msup><m:mn>10</m:mn><m:mn>5</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>2</m:mn><m:mo>⋅</m:mo>
-            <m:msup><m:mn>10</m:mn><m:mn>3</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>3</m:mn><m:mo>⋅</m:mo>
-            <m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup>
-            <m:mo>+</m:mo>
-            <m:mn>4</m:mn><m:mo>⋅</m:mo>
-            <m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión representa <m:math><m:mrow><m:mn>1</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>5</m:mn></m:msup><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>3</m:mn></m:msup><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup><m:mo>=</m:mo><m:mn>100&#160;000</m:mn><m:mo>+</m:mo><m:mn>2000</m:mn><m:mo>+</m:mo><m:mn>300</m:mn><m:mo>+</m:mo><m:mn>40</m:mn><m:mo>=</m:mo><m:mn>102&#160;340</m:mn></m:mrow></m:math>. Como <m:math><m:mrow><m:mn>102&#160;340</m:mn><m:mo>&gt;</m:mo><m:mn>60&#160;000</m:mn></m:mrow></m:math>, no cumple la condición pedida.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>1</mn><mo>⋅</mo>
+            <msup><mn>10</mn><mn>5</mn></msup>
+            <mo>+</mo>
+            <mn>2</mn><mo>⋅</mo>
+            <msup><mn>10</mn><mn>3</mn></msup>
+            <mo>+</mo>
+            <mn>3</mn><mo>⋅</mo>
+            <msup><mn>10</mn><mn>2</mn></msup>
+            <mo>+</mo>
+            <mn>4</mn><mo>⋅</mo>
+            <msup><mn>10</mn><mn>1</mn></msup>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta expresión representa <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>⋅</mo><msup><mn>10</mn><mn>5</mn></msup><mo>+</mo><mn>2</mn><mo>⋅</mo><msup><mn>10</mn><mn>3</mn></msup><mo>+</mo><mn>3</mn><mo>⋅</mo><msup><mn>10</mn><mn>2</mn></msup><mo>+</mo><mn>4</mn><mo>⋅</mo><msup><mn>10</mn><mn>1</mn></msup><mo>=</mo><mn>100&#160;000</mn><mo>+</mo><mn>2000</mn><mo>+</mo><mn>300</mn><mo>+</mo><mn>40</mn><mo>=</mo><mn>102&#160;340</mn></mrow></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>102&#160;340</mn><mo>&gt;</mo><mn>60&#160;000</mn></mrow></math>, no cumple la condición pedida.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="FB_NoResponse" outcome-identifier="FEEDBACK" show-hide="show">
@@ -97,69 +97,69 @@
             <p><strong>Paso 1: Identificar la condición del problema</strong></p>
             <p>Se busca una expresión que represente un número <strong>mayor que 50 000</strong> y <strong>menor que 60 000</strong>.</p>
             <p>Eso significa que el número debe cumplir simultáneamente:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>50&#160;000</m:mn><m:mo>&lt;</m:mo><m:mi>N</m:mi><m:mo>&lt;</m:mo><m:mn>60&#160;000</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>50&#160;000</mn><mo>&lt;</mo><mi>N</mi><mo>&lt;</mo><mn>60&#160;000</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 2: Calcular el valor de cada opción</strong></p>
             <p><em>Opción A:</em></p>
-            <m:math>
-              <m:mrow>
-                <m:mn>4</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>4</m:mn></m:msup>
-                <m:mo>+</m:mo><m:mn>8</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup>
-                <m:mo>+</m:mo><m:mn>3</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup>
-                <m:mo>+</m:mo><m:mn>5</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>0</m:mn></m:msup>
-                <m:mo>=</m:mo><m:mn>40&#160;000</m:mn><m:mo>+</m:mo><m:mn>800</m:mn><m:mo>+</m:mo><m:mn>30</m:mn><m:mo>+</m:mo><m:mn>5</m:mn>
-                <m:mo>=</m:mo><m:mn>40&#160;835</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>4</mn><mo>⋅</mo><msup><mn>10</mn><mn>4</mn></msup>
+                <mo>+</mo><mn>8</mn><mo>⋅</mo><msup><mn>10</mn><mn>2</mn></msup>
+                <mo>+</mo><mn>3</mn><mo>⋅</mo><msup><mn>10</mn><mn>1</mn></msup>
+                <mo>+</mo><mn>5</mn><mo>⋅</mo><msup><mn>10</mn><mn>0</mn></msup>
+                <mo>=</mo><mn>40&#160;000</mn><mo>+</mo><mn>800</mn><mo>+</mo><mn>30</mn><mo>+</mo><mn>5</mn>
+                <mo>=</mo><mn>40&#160;835</mn>
+              </mrow>
+            </math>
             <p><em>Opción B:</em></p>
-            <m:math>
-              <m:mrow>
-                <m:mn>5</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>4</m:mn></m:msup>
-                <m:mo>+</m:mo><m:mn>7</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup>
-                <m:mo>+</m:mo><m:mn>9</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup>
-                <m:mo>+</m:mo><m:mn>1</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>0</m:mn></m:msup>
-                <m:mo>=</m:mo><m:mn>50&#160;000</m:mn><m:mo>+</m:mo><m:mn>700</m:mn><m:mo>+</m:mo><m:mn>90</m:mn><m:mo>+</m:mo><m:mn>1</m:mn>
-                <m:mo>=</m:mo><m:mn>50&#160;791</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>5</mn><mo>⋅</mo><msup><mn>10</mn><mn>4</mn></msup>
+                <mo>+</mo><mn>7</mn><mo>⋅</mo><msup><mn>10</mn><mn>2</mn></msup>
+                <mo>+</mo><mn>9</mn><mo>⋅</mo><msup><mn>10</mn><mn>1</mn></msup>
+                <mo>+</mo><mn>1</mn><mo>⋅</mo><msup><mn>10</mn><mn>0</mn></msup>
+                <mo>=</mo><mn>50&#160;000</mn><mo>+</mo><mn>700</mn><mo>+</mo><mn>90</mn><mo>+</mo><mn>1</mn>
+                <mo>=</mo><mn>50&#160;791</mn>
+              </mrow>
+            </math>
             <p><em>Opción C:</em></p>
-            <m:math>
-              <m:mrow>
-                <m:mn>6</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>4</m:mn></m:msup>
-                <m:mo>+</m:mo><m:mn>1</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>3</m:mn></m:msup>
-                <m:mo>+</m:mo><m:mn>2</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup>
-                <m:mo>+</m:mo><m:mn>4</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup>
-                <m:mo>=</m:mo><m:mn>60&#160;000</m:mn><m:mo>+</m:mo><m:mn>1000</m:mn><m:mo>+</m:mo><m:mn>200</m:mn><m:mo>+</m:mo><m:mn>40</m:mn>
-                <m:mo>=</m:mo><m:mn>61&#160;240</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>6</mn><mo>⋅</mo><msup><mn>10</mn><mn>4</mn></msup>
+                <mo>+</mo><mn>1</mn><mo>⋅</mo><msup><mn>10</mn><mn>3</mn></msup>
+                <mo>+</mo><mn>2</mn><mo>⋅</mo><msup><mn>10</mn><mn>2</mn></msup>
+                <mo>+</mo><mn>4</mn><mo>⋅</mo><msup><mn>10</mn><mn>1</mn></msup>
+                <mo>=</mo><mn>60&#160;000</mn><mo>+</mo><mn>1000</mn><mo>+</mo><mn>200</mn><mo>+</mo><mn>40</mn>
+                <mo>=</mo><mn>61&#160;240</mn>
+              </mrow>
+            </math>
             <p><em>Opción D:</em></p>
-            <m:math>
-              <m:mrow>
-                <m:mn>1</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>5</m:mn></m:msup>
-                <m:mo>+</m:mo><m:mn>2</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>3</m:mn></m:msup>
-                <m:mo>+</m:mo><m:mn>3</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>2</m:mn></m:msup>
-                <m:mo>+</m:mo><m:mn>4</m:mn><m:mo>⋅</m:mo><m:msup><m:mn>10</m:mn><m:mn>1</m:mn></m:msup>
-                <m:mo>=</m:mo><m:mn>100&#160;000</m:mn><m:mo>+</m:mo><m:mn>2000</m:mn><m:mo>+</m:mo><m:mn>300</m:mn><m:mo>+</m:mo><m:mn>40</m:mn>
-                <m:mo>=</m:mo><m:mn>102&#160;340</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>1</mn><mo>⋅</mo><msup><mn>10</mn><mn>5</mn></msup>
+                <mo>+</mo><mn>2</mn><mo>⋅</mo><msup><mn>10</mn><mn>3</mn></msup>
+                <mo>+</mo><mn>3</mn><mo>⋅</mo><msup><mn>10</mn><mn>2</mn></msup>
+                <mo>+</mo><mn>4</mn><mo>⋅</mo><msup><mn>10</mn><mn>1</mn></msup>
+                <mo>=</mo><mn>100&#160;000</mn><mo>+</mo><mn>2000</mn><mo>+</mo><mn>300</mn><mo>+</mo><mn>40</mn>
+                <mo>=</mo><mn>102&#160;340</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 3: Comparar cada resultado con el intervalo pedido</strong></p>
-            <p>Opción A: <m:math><m:mrow><m:mn>40&#160;835</m:mn><m:mo>&lt;</m:mo><m:mn>50&#160;000</m:mn></m:mrow></m:math>. No sirve.</p>
-            <p>Opción B: <m:math><m:mrow><m:mn>50&#160;000</m:mn><m:mo>&lt;</m:mo><m:mn>50&#160;791</m:mn><m:mo>&lt;</m:mo><m:mn>60&#160;000</m:mn></m:mrow></m:math>. Sí sirve.</p>
-            <p>Opción C: <m:math><m:mrow><m:mn>61&#160;240</m:mn><m:mo>&gt;</m:mo><m:mn>60&#160;000</m:mn></m:mrow></m:math>. No sirve.</p>
-            <p>Opción D: <m:math><m:mrow><m:mn>102&#160;340</m:mn><m:mo>&gt;</m:mo><m:mn>60&#160;000</m:mn></m:mrow></m:math>. No sirve.</p>
+            <p>Opción A: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40&#160;835</mn><mo>&lt;</mo><mn>50&#160;000</mn></mrow></math>. No sirve.</p>
+            <p>Opción B: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>50&#160;000</mn><mo>&lt;</mo><mn>50&#160;791</mn><mo>&lt;</mo><mn>60&#160;000</mn></mrow></math>. Sí sirve.</p>
+            <p>Opción C: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>61&#160;240</mn><mo>&gt;</mo><mn>60&#160;000</mn></mrow></math>. No sirve.</p>
+            <p>Opción D: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>102&#160;340</mn><mo>&gt;</mo><mn>60&#160;000</mn></mrow></math>. No sirve.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La única expresión que representa un número mayor que 50 000 y menor que 60 000 es la <strong>opción B</strong>, porque su valor es <m:math><m:mrow><m:mn>50&#160;791</m:mn></m:mrow></m:math>.</p>
+            <p>La única expresión que representa un número mayor que 50 000 y menor que 60 000 es la <strong>opción B</strong>, porque su valor es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>50&#160;791</mn></mrow></math>.</p>
           </li>
         </ol>
       </qti-content-body>

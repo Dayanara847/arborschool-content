@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q57_v6" title="Q57_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q57_v6" title="Q57_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -18,13 +18,13 @@
         en un sistema de ejes cartesianos, el tiempo (en minutos) se representa en el eje
         horizontal y la cantidad de agua (en litros) en el eje vertical. La gráfica es una
         recta descendente que corta al eje vertical en el punto
-        <m:math>
-          <m:mo>(</m:mo><m:mn>0</m:mn><m:mo>;</m:mo><m:mn>450</m:mn><m:mo>)</m:mo>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mn>0</mn><mo>;</mo><mn>450</mn><mo>)</mo>
+        </math>
         y pasa por el punto
-        <m:math>
-          <m:mo>(</m:mo><m:mn>30</m:mn><m:mo>;</m:mo><m:mn>300</m:mn><m:mo>)</m:mo>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mo>(</mo><mn>30</mn><mo>;</mo><mn>300</mn><mo>)</mo>
+        </math>.
         
         Si x representa los minutos transcurridos desde que se abre la llave, ¿cuál de las
         siguientes funciones corresponde a la gráfica descrita y modela la cantidad de agua
@@ -32,37 +32,37 @@
       </qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mi>u</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-          <m:mo>=</m:mo>
-          <m:mn>5</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>450</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>u</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+          <mo>=</mo>
+          <mn>5</mn><mi>x</mi><mo>+</mo><mn>450</mn>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esta función tiene pendiente positiva, por lo que representa una recta ascendente, y el enunciado describe una recta descendente. Además, al considerar 30 minutos, esta opción entrega 600 litros y el punto dado es 300 litros.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mi>v</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-          <m:mo>=</m:mo>
-          <m:mo>-</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>450</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>v</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+          <mo>=</mo>
+          <mo>-</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>450</mn>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La recta corta al eje vertical en 450 y, desde 450 litros hasta 300 litros en 30 minutos, disminuye 150 litros, es decir, 5 litros por minuto. Por eso la función debe ser descendente con término independiente 450 y razón de cambio menos 5.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mi>w</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-          <m:mo>=</m:mo>
-          <m:mo>-</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>300</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>w</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+          <mo>=</mo>
+          <mo>-</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>300</mn>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta función corta al eje vertical en 300, pero la gráfica descrita corta al eje vertical en 450. Además, al considerar 30 minutos, esta opción entrega 150 litros y el punto dado es 300 litros.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mi>z</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-          <m:mo>=</m:mo>
-          <m:mo>-</m:mo><m:mn>15</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>450</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>z</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+          <mo>=</mo>
+          <mo>-</mo><mn>15</mn><mi>x</mi><mo>+</mo><mn>450</mn>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Aunque esta función corta al eje vertical en 450, disminuye 15 litros por minuto y no 5 litros por minuto. Al considerar 30 minutos, esta opción entrega 0 litros, pero el punto dado indica 300 litros.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -73,140 +73,140 @@
           <li>
             <p><strong>Paso 1: Identificar la forma de la función lineal</strong></p>
             <p>Una recta se puede modelar como:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>y</m:mi>
-                <m:mo>=</m:mo>
-                <m:mi>m</m:mi>
-                <m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mi>b</m:mi>
-              </m:mrow>
-            </m:math>
-            <p>El valor <m:math><m:mrow><m:mi>b</m:mi></m:mrow></m:math> es la intersección con el eje vertical. Como la gráfica corta al eje vertical en <m:math><m:mrow><m:mo>(</m:mo><m:mn>0</m:mn><m:mo>;</m:mo><m:mn>450</m:mn><m:mo>)</m:mo></m:mrow></m:math>, se tiene:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>b</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>450</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>y</mi>
+                <mo>=</mo>
+                <mi>m</mi>
+                <mi>x</mi>
+                <mo>+</mo>
+                <mi>b</mi>
+              </mrow>
+            </math>
+            <p>El valor <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>b</mi></mrow></math> es la intersección con el eje vertical. Como la gráfica corta al eje vertical en <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>0</mn><mo>;</mo><mn>450</mn><mo>)</mo></mrow></math>, se tiene:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>b</mi>
+                <mo>=</mo>
+                <mn>450</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 2: Calcular la pendiente</strong></p>
-            <p>La recta pasa por los puntos <m:math><m:mrow><m:mo>(</m:mo><m:mn>0</m:mn><m:mo>;</m:mo><m:mn>450</m:mn><m:mo>)</m:mo></m:mrow></m:math> y <m:math><m:mrow><m:mo>(</m:mo><m:mn>30</m:mn><m:mo>;</m:mo><m:mn>300</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Entonces:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>m</m:mi>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mn>300</m:mn>
-                    <m:mo>−</m:mo>
-                    <m:mn>450</m:mn>
-                  </m:mrow>
-                  <m:mrow>
-                    <m:mn>30</m:mn>
-                    <m:mo>−</m:mo>
-                    <m:mn>0</m:mn>
-                  </m:mrow>
-                </m:mfrac>
-              </m:mrow>
-            </m:math>
+            <p>La recta pasa por los puntos <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>0</mn><mo>;</mo><mn>450</mn><mo>)</mo></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>30</mn><mo>;</mo><mn>300</mn><mo>)</mo></mrow></math>. Entonces:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>m</mi>
+                <mo>=</mo>
+                <mfrac>
+                  <mrow>
+                    <mn>300</mn>
+                    <mo>−</mo>
+                    <mn>450</mn>
+                  </mrow>
+                  <mrow>
+                    <mn>30</mn>
+                    <mo>−</mo>
+                    <mn>0</mn>
+                  </mrow>
+                </mfrac>
+              </mrow>
+            </math>
             <p>Calculamos numerador y denominador:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>300</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>450</m:mn>
-                <m:mo>=</m:mo>
-                <m:mo>−</m:mo>
-                <m:mn>150</m:mn>
-              </m:mrow>
-            </m:math>
-            <m:math>
-              <m:mrow>
-                <m:mn>30</m:mn>
-                <m:mo>−</m:mo>
-                <m:mn>0</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>30</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>300</mn>
+                <mo>−</mo>
+                <mn>450</mn>
+                <mo>=</mo>
+                <mo>−</mo>
+                <mn>150</mn>
+              </mrow>
+            </math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>30</mn>
+                <mo>−</mo>
+                <mn>0</mn>
+                <mo>=</mo>
+                <mn>30</mn>
+              </mrow>
+            </math>
             <p>Por tanto:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>m</m:mi>
-                <m:mo>=</m:mo>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mo>−</m:mo>
-                    <m:mn>150</m:mn>
-                  </m:mrow>
-                  <m:mn>30</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mo>−</m:mo>
-                <m:mn>5</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>m</mi>
+                <mo>=</mo>
+                <mfrac>
+                  <mrow>
+                    <mo>−</mo>
+                    <mn>150</mn>
+                  </mrow>
+                  <mn>30</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mo>−</mo>
+                <mn>5</mn>
+              </mrow>
+            </math>
             <p>La pendiente es negativa, lo que coincide con que la recta es descendente.</p>
           </li>
           <li>
             <p><strong>Paso 3: Escribir la función</strong></p>
-            <p>Sustituyendo <m:math><m:mrow><m:mi>m</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>5</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:mi>b</m:mi><m:mo>=</m:mo><m:mn>450</m:mn></m:mrow></m:math> en la forma general:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>y</m:mi>
-                <m:mo>=</m:mo>
-                <m:mo>−</m:mo>
-                <m:mn>5</m:mn>
-                <m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mn>450</m:mn>
-              </m:mrow>
-            </m:math>
+            <p>Sustituyendo <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>m</mi><mo>=</mo><mo>−</mo><mn>5</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>b</mi><mo>=</mo><mn>450</mn></mrow></math> en la forma general:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>y</mi>
+                <mo>=</mo>
+                <mo>−</mo>
+                <mn>5</mn>
+                <mi>x</mi>
+                <mo>+</mo>
+                <mn>450</mn>
+              </mrow>
+            </math>
           </li>
           <li>
             <p><strong>Paso 4: Verificar con el punto dado</strong></p>
-            <p>Si <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>30</m:mn></m:mrow></m:math>, entonces:</p>
-            <m:math>
-              <m:mrow>
-                <m:mo>−</m:mo>
-                <m:mn>5</m:mn>
-                <m:mo>(</m:mo>
-                <m:mn>30</m:mn>
-                <m:mo>)</m:mo>
-                <m:mo>+</m:mo>
-                <m:mn>450</m:mn>
-                <m:mo>=</m:mo>
-                <m:mo>−</m:mo>
-                <m:mn>150</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>450</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>300</m:mn>
-              </m:mrow>
-            </m:math>
-            <p>La función sí pasa por el punto <m:math><m:mrow><m:mo>(</m:mo><m:mn>30</m:mn><m:mo>;</m:mo><m:mn>300</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</p>
+            <p>Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>30</mn></mrow></math>, entonces:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mo>−</mo>
+                <mn>5</mn>
+                <mo>(</mo>
+                <mn>30</mn>
+                <mo>)</mo>
+                <mo>+</mo>
+                <mn>450</mn>
+                <mo>=</mo>
+                <mo>−</mo>
+                <mn>150</mn>
+                <mo>+</mo>
+                <mn>450</mn>
+                <mo>=</mo>
+                <mn>300</mn>
+              </mrow>
+            </math>
+            <p>La función sí pasa por el punto <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>30</mn><mo>;</mo><mn>300</mn><mo>)</mo></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
             <p>La función que modela la situación es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>v</m:mi>
-                <m:mo>(</m:mo>
-                <m:mi>x</m:mi>
-                <m:mo>)</m:mo>
-                <m:mo>=</m:mo>
-                <m:mo>−</m:mo>
-                <m:mn>5</m:mn>
-                <m:mi>x</m:mi>
-                <m:mo>+</m:mo>
-                <m:mn>450</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>v</mi>
+                <mo>(</mo>
+                <mi>x</mi>
+                <mo>)</mo>
+                <mo>=</mo>
+                <mo>−</mo>
+                <mn>5</mn>
+                <mi>x</mi>
+                <mo>+</mo>
+                <mn>450</mn>
+              </mrow>
+            </math>
             <p>Por lo tanto, la alternativa correcta es <strong>ChoiceB</strong>.</p>
           </li>
         </ol>

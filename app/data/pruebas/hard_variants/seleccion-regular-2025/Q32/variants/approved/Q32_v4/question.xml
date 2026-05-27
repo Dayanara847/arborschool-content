@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q32_v4" title="Q32_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q32_v4" title="Q32_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -12,42 +12,42 @@
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/seleccion-regular-2025/Q32-Q32_v4-img0.png" alt="Dibuja tres casillas rectangulares alineadas horizontalmente en la fila superior con los números 3, x y 8, en ese orden. Debajo, centrada entre la primera y la segunda casilla superiores, dibuja una casilla en la fila inferior con el número 19. Debajo, centrada entre la segunda y la tercera casilla superiores, dibuja otra casilla en la fila inferior con la letra p. Indica visualmente, por medio de líneas o flechas, que la casilla con 19 es la suma de 3 y x, y que la casilla con p es la suma de x y 8." />
     </p>
     <p>Por ejemplo, si en las casillas superiores se escriben los números 2 y 5, en la casilla inferior correspondiente se escribe su suma,
-      <m:math>
-        <m:mn>2</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>7</m:mn>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>2</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>7</mn>
+      </math>.
     </p>
     <p>En el esquema dado, ¿cuál de las siguientes expresiones representa a
-      <m:math><m:mi>x</m:mi></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>
       en términos de
-      <m:math><m:mi>p</m:mi></m:math>?
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math>?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mi>p</m:mi><m:mo>-</m:mo><m:mn>11</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Del esquema se obtiene <m:math><m:mrow><m:mn>3</m:mn><m:mo>+</m:mo><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>19</m:mn></m:mrow></m:math>, por lo tanto <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>16</m:mn></m:mrow></m:math>. Luego <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>16</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>24</m:mn></m:mrow></m:math>. Esta opción da <m:math><m:mrow><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>11</m:mn><m:mo>=</m:mo><m:mn>24</m:mn><m:mo>-</m:mo><m:mn>11</m:mn><m:mo>=</m:mo><m:mn>13</m:mn></m:mrow></m:math>, y <m:math><m:mrow><m:mn>13</m:mn><m:mo>≠</m:mo><m:mn>16</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>p</mi><mo>-</mo><mn>11</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Del esquema se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>+</mo><mi>x</mi><mo>=</mo><mn>19</mn></mrow></math>, por lo tanto <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>16</mn></mrow></math>. Luego <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo>=</mo><mn>16</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>24</mn></mrow></math>. Esta opción da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>-</mo><mn>11</mn><mo>=</mo><mn>24</mn><mo>-</mo><mn>11</mn><mo>=</mo><mn>13</mn></mrow></math>, y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>13</mn><mo>≠</mo><mn>16</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mi>p</m:mi><m:mo>-</m:mo><m:mn>8</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En el esquema, la casilla con <m:math><m:mi>p</m:mi></m:math> corresponde a la suma de <m:math><m:mi>x</m:mi></m:math> y <m:math><m:mn>8</m:mn></m:math>, es decir, <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn></m:mrow></m:math>. Restando <m:math><m:mn>8</m:mn></m:math> en ambos lados, resulta <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>p</mi><mo>-</mo><mn>8</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En el esquema, la casilla con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> corresponde a la suma de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mi>x</mi><mo>+</mo><mn>8</mn></mrow></math>. Restando <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> en ambos lados, resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mi>p</mi><mo>-</mo><mn>8</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mi>p</m:mi><m:mo>+</m:mo><m:mn>8</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Del esquema se obtiene <m:math><m:mrow><m:mn>3</m:mn><m:mo>+</m:mo><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>19</m:mn></m:mrow></m:math>, por lo tanto <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>16</m:mn></m:mrow></m:math>. Luego <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>24</m:mn></m:mrow></m:math>. Esta opción da <m:math><m:mrow><m:mi>p</m:mi><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>24</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>32</m:mn></m:mrow></m:math>, y <m:math><m:mrow><m:mn>32</m:mn><m:mo>≠</m:mo><m:mn>16</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>p</mi><mo>+</mo><mn>8</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Del esquema se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>+</mo><mi>x</mi><mo>=</mo><mn>19</mn></mrow></math>, por lo tanto <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>16</mn></mrow></math>. Luego <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo>=</mo><mn>24</mn></mrow></math>. Esta opción da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>+</mo><mn>8</mn><mo>=</mo><mn>24</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>32</mn></mrow></math>, y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>32</mn><mo>≠</mo><mn>16</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mi>p</m:mi><m:mo>+</m:mo><m:mn>11</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Del esquema se obtiene <m:math><m:mrow><m:mn>3</m:mn><m:mo>+</m:mo><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>19</m:mn></m:mrow></m:math>, por lo tanto <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>16</m:mn></m:mrow></m:math>. Luego <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>24</m:mn></m:mrow></m:math>. Esta opción da <m:math><m:mrow><m:mi>p</m:mi><m:mo>+</m:mo><m:mn>11</m:mn><m:mo>=</m:mo><m:mn>24</m:mn><m:mo>+</m:mo><m:mn>11</m:mn><m:mo>=</m:mo><m:mn>35</m:mn></m:mrow></m:math>, y <m:math><m:mrow><m:mn>35</m:mn><m:mo>≠</m:mo><m:mn>16</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>p</mi><mo>+</mo><mn>11</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Del esquema se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>+</mo><mi>x</mi><mo>=</mo><mn>19</mn></mrow></math>, por lo tanto <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>16</mn></mrow></math>. Luego <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo>=</mo><mn>24</mn></mrow></math>. Esta opción da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>+</mo><mn>11</mn><mo>=</mo><mn>24</mn><mo>+</mo><mn>11</mn><mo>=</mo><mn>35</mn></mrow></math>, y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>35</mn><mo>≠</mo><mn>16</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -56,33 +56,33 @@
         <ol>
           <li>
             <p><strong>Paso 1: Traducir la información del esquema</strong></p>
-            <p>La casilla con 19 es la suma de 3 y <m:math><m:mi>x</m:mi></m:math>, entonces:</p>
-            <p><m:math><m:mrow><m:mn>3</m:mn><m:mo>+</m:mo><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>19</m:mn></m:mrow></m:math></p>
-            <p>La casilla con <m:math><m:mi>p</m:mi></m:math> es la suma de <m:math><m:mi>x</m:mi></m:math> y 8, entonces:</p>
-            <p><m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn></m:mrow></m:math></p>
+            <p>La casilla con 19 es la suma de 3 y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, entonces:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>+</mo><mi>x</mi><mo>=</mo><mn>19</mn></mrow></math></p>
+            <p>La casilla con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> es la suma de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> y 8, entonces:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mi>x</mi><mo>+</mo><mn>8</mn></mrow></math></p>
           </li>
           <li>
-            <p><strong>Paso 2: Despejar <m:math><m:mi>x</m:mi></m:math> en función de <m:math><m:mi>p</m:mi></m:math></strong></p>
+            <p><strong>Paso 2: Despejar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> en función de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math></strong></p>
             <p>Partimos de:</p>
-            <p><m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mi>x</mi><mo>+</mo><mn>8</mn></mrow></math></p>
             <p>Restamos 8 en ambos lados:</p>
-            <p><m:math><m:mrow><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mi>x</m:mi></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>-</mo><mn>8</mn><mo>=</mo><mi>x</mi></mrow></math></p>
             <p>Equivalente a:</p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mi>p</mi><mo>-</mo><mn>8</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Verificar con el otro dato del esquema</strong></p>
-            <p>De <m:math><m:mrow><m:mn>3</m:mn><m:mo>+</m:mo><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>19</m:mn></m:mrow></m:math>, se obtiene:</p>
-            <p><m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>19</m:mn><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>=</m:mo><m:mn>16</m:mn></m:mrow></m:math></p>
+            <p>De <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>+</mo><mi>x</mi><mo>=</mo><mn>19</mn></mrow></math>, se obtiene:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mn>19</mn><mo>-</mo><mn>3</mn><mo>=</mo><mn>16</mn></mrow></math></p>
             <p>Entonces:</p>
-            <p><m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>16</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>24</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>16</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>24</mn></mrow></math></p>
             <p>Ahora comprobamos la expresión hallada:</p>
-            <p><m:math><m:mrow><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>24</m:mn><m:mo>-</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>16</m:mn></m:mrow></m:math></p>
-            <p>Coincide con el valor de <m:math><m:mi>x</m:mi></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>-</mo><mn>8</mn><mo>=</mo><mn>24</mn><mo>-</mo><mn>8</mn><mo>=</mo><mn>16</mn></mrow></math></p>
+            <p>Coincide con el valor de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La expresión que representa a <m:math><m:mi>x</m:mi></m:math> en términos de <m:math><m:mi>p</m:mi></m:math> es <m:math><m:mrow><m:mi>p</m:mi><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow></m:math>. La alternativa correcta es la <strong>B</strong>.</p>
+            <p>La expresión que representa a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> en términos de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>-</mo><mn>8</mn></mrow></math>. La alternativa correcta es la <strong>B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

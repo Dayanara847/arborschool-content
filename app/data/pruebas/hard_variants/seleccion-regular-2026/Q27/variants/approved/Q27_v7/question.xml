@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v7" title="Q27_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v7" title="Q27_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,77 +8,77 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En un paseo peatonal se colocará una cinta luminosa alrededor de un cantero de forma rectangular. Un técnico ya calculó el perímetro del cantero y lo expresó como 
-      <m:math>
-        <m:mrow>
-          <m:mo>(</m:mo>
-          <m:mo>-</m:mo><m:mn>4</m:mn><m:mi>x</m:mi>
-          <m:mo>+</m:mo><m:mn>5</m:mn>
-          <m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo>
+          <mo>-</mo><mn>4</mn><mi>x</mi>
+          <mo>+</mo><mn>5</mn>
+          <mo>)</mo>
+        </mrow>
+      </math>
       metros (por ejemplo, considerando una orientación que hace que el coeficiente de x sea negativo), y se cuenta con una cinta total de
-      <m:math>
-        <m:mrow>
-          <m:mo>(</m:mo>
-          <m:mn>16</m:mn><m:mi>x</m:mi>
-          <m:mo>-</m:mo><m:mn>3</m:mn>
-          <m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo>
+          <mn>16</mn><mi>x</mi>
+          <mo>-</mo><mn>3</mn>
+          <mo>)</mo>
+        </mrow>
+      </math>
       metros.
       <br />
       ¿Cuál de las siguientes expresiones simplificadas representa la longitud de cinta que quedará sin usar?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>12</m:mn><m:mi>x</m:mi>
-            <m:mo>-</m:mo><m:mn>8</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>12</mn><mi>x</mi>
+            <mo>-</mo><mn>8</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
         metros
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La cinta que queda sin usar se obtiene restando la cinta usada al total: <m:math><m:mrow><m:mo>(</m:mo><m:mn>16</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>-</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Al quitar paréntesis, <m:math><m:mrow><m:mn>16</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>5</m:mn></m:mrow></m:math>, que se simplifica a <m:math><m:mrow><m:mn>20</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow></m:math>. Por lo tanto, <m:math><m:mrow><m:mn>12</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow></m:math> no representa la longitud que sobra.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La cinta que queda sin usar se obtiene restando la cinta usada al total: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>16</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo><mo>-</mo><mo>(</mo><mo>-</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo></mrow></math>. Al quitar paréntesis, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>+</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>5</mn></mrow></math>, que se simplifica a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mi>x</mi><mo>-</mo><mn>8</mn></mrow></math>. Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mi>x</mi><mo>-</mo><mn>8</mn></mrow></math> no representa la longitud que sobra.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>20</m:mn><m:mi>x</m:mi>
-            <m:mo>-</m:mo><m:mn>8</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>20</mn><mi>x</mi>
+            <mo>-</mo><mn>8</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
         metros
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La longitud de cinta que quedará sin usar es la cinta total menos el perímetro del cantero: <m:math><m:mrow><m:mo>(</m:mo><m:mn>16</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>-</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Al restar el segundo paréntesis cambian los signos: <m:math><m:mrow><m:mn>16</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>5</m:mn></m:mrow></m:math>. Luego, <m:math><m:mrow><m:mn>16</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>20</m:mn><m:mi>x</m:mi></m:mrow></m:math> y <m:math><m:mrow><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow></m:math>. Así se obtiene <m:math><m:mrow><m:mn>20</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow></m:math> metros.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La longitud de cinta que quedará sin usar es la cinta total menos el perímetro del cantero: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>16</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo><mo>-</mo><mo>(</mo><mo>-</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo></mrow></math>. Al restar el segundo paréntesis cambian los signos: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>+</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>5</mn></mrow></math>. Luego, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><mi>x</mi><mo>+</mo><mn>4</mn><mi>x</mi><mo>=</mo><mn>20</mn><mi>x</mi></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>3</mn><mo>-</mo><mn>5</mn><mo>=</mo><mo>-</mo><mn>8</mn></mrow></math>. Así se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mi>x</mi><mo>-</mo><mn>8</mn></mrow></math> metros.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>20</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo><m:mn>2</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>20</mn><mi>x</mi>
+            <mo>+</mo><mn>2</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
         metros
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La expresión buscada es la diferencia entre la cinta total y el perímetro: <m:math><m:mrow><m:mo>(</m:mo><m:mn>16</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>-</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Esto da <m:math><m:mrow><m:mn>16</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>20</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow></m:math>. Como el término independiente correcto es <m:math><m:mrow><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow></m:math> y no <m:math><m:mrow><m:mo>+</m:mo><m:mn>2</m:mn></m:mrow></m:math>, la opción <m:math><m:mrow><m:mn>20</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn></m:mrow></m:math> no satisface el problema.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La expresión buscada es la diferencia entre la cinta total y el perímetro: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>16</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo><mo>-</mo><mo>(</mo><mo>-</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo></mrow></math>. Esto da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>+</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>5</mn><mo>=</mo><mn>20</mn><mi>x</mi><mo>-</mo><mn>8</mn></mrow></math>. Como el término independiente correcto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>8</mn></mrow></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>+</mo><mn>2</mn></mrow></math>, la opción <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mi>x</mi><mo>+</mo><mn>2</mn></mrow></math> no satisface el problema.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>12</m:mn><m:mi>x</m:mi>
-            <m:mo>+</m:mo><m:mn>2</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>12</mn><mi>x</mi>
+            <mo>+</mo><mn>2</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
         metros
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Para saber cuánto sobra, se calcula <m:math><m:mrow><m:mo>(</m:mo><m:mn>16</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>-</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Al desarrollar, resulta <m:math><m:mrow><m:mn>16</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>20</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow></m:math>. Esta expresión no coincide con <m:math><m:mrow><m:mn>12</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn></m:mrow></m:math>, así que esa alternativa no representa la longitud de cinta sin usar.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Para saber cuánto sobra, se calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>16</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>)</mo><mo>-</mo><mo>(</mo><mo>-</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo></mrow></math>. Al desarrollar, resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><mi>x</mi><mo>-</mo><mn>3</mn><mo>+</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>5</mn><mo>=</mo><mn>20</mn><mi>x</mi><mo>-</mo><mn>8</mn></mrow></math>. Esta expresión no coincide con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mi>x</mi><mo>+</mo><mn>2</mn></mrow></math>, así que esa alternativa no representa la longitud de cinta sin usar.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -90,82 +90,82 @@
             <p>La longitud de cinta que quedará sin usar corresponde a la cinta total menos la cinta que se ocupará alrededor del cantero.</p>
             <p>Entonces se debe calcular:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mn>16</m:mn><m:mi>x</m:mi>
-                  <m:mo>-</m:mo><m:mn>3</m:mn>
-                  <m:mo>)</m:mo>
-                  <m:mo>-</m:mo>
-                  <m:mo>(</m:mo>
-                  <m:mo>-</m:mo><m:mn>4</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo><m:mn>5</m:mn>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo>
+                  <mn>16</mn><mi>x</mi>
+                  <mo>-</mo><mn>3</mn>
+                  <mo>)</mo>
+                  <mo>-</mo>
+                  <mo>(</mo>
+                  <mo>-</mo><mn>4</mn><mi>x</mi>
+                  <mo>+</mo><mn>5</mn>
+                  <mo>)</mo>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Restar correctamente las expresiones algebraicas</strong></p>
             <p>Al restar un paréntesis, cambian los signos de todos sus términos:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mn>16</m:mn><m:mi>x</m:mi>
-                  <m:mo>-</m:mo><m:mn>3</m:mn>
-                  <m:mo>)</m:mo>
-                  <m:mo>-</m:mo>
-                  <m:mo>(</m:mo>
-                  <m:mo>-</m:mo><m:mn>4</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo><m:mn>5</m:mn>
-                  <m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>16</m:mn><m:mi>x</m:mi>
-                  <m:mo>-</m:mo><m:mn>3</m:mn>
-                  <m:mo>+</m:mo><m:mn>4</m:mn><m:mi>x</m:mi>
-                  <m:mo>-</m:mo><m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo>
+                  <mn>16</mn><mi>x</mi>
+                  <mo>-</mo><mn>3</mn>
+                  <mo>)</mo>
+                  <mo>-</mo>
+                  <mo>(</mo>
+                  <mo>-</mo><mn>4</mn><mi>x</mi>
+                  <mo>+</mo><mn>5</mn>
+                  <mo>)</mo>
+                  <mo>=</mo>
+                  <mn>16</mn><mi>x</mi>
+                  <mo>-</mo><mn>3</mn>
+                  <mo>+</mo><mn>4</mn><mi>x</mi>
+                  <mo>-</mo><mn>5</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Reducir términos semejantes</strong></p>
-            <p>Se suman los términos con <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math> y luego los términos numéricos:</p>
+            <p>Se suman los términos con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math> y luego los términos numéricos:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>16</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>4</m:mn><m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>20</m:mn><m:mi>x</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>16</mn><mi>x</mi>
+                  <mo>+</mo>
+                  <mn>4</mn><mi>x</mi>
+                  <mo>=</mo>
+                  <mn>20</mn><mi>x</mi>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>-</m:mo><m:mn>3</m:mn>
-                  <m:mo>-</m:mo><m:mn>5</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mo>-</m:mo><m:mn>8</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>-</mo><mn>3</mn>
+                  <mo>-</mo><mn>5</mn>
+                  <mo>=</mo>
+                  <mo>-</mo><mn>8</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Escribir la expresión simplificada</strong></p>
             <p>Por lo tanto, la longitud de cinta que quedará sin usar es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mn>20</m:mn><m:mi>x</m:mi>
-                  <m:mo>-</m:mo><m:mn>8</m:mn>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo>
+                  <mn>20</mn><mi>x</mi>
+                  <mo>-</mo><mn>8</mn>
+                  <mo>)</mo>
+                </mrow>
+              </math>
               metros
             </p>
           </li>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q51_v1" title="Q51_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q51_v1" title="Q51_v1" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -16,54 +16,54 @@
       <qti-prompt>En el plano cartesiano se muestran dos triángulos congruentes: el triángulo original está en el segundo cuadrante y uno de sus vértices es A(-4, 5); el triángulo trasladado está en el cuarto cuadrante y el vértice correspondiente es A'(3, -1). ¿Cuál es el vector de traslación que lleva el triángulo original al triángulo trasladado?</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math display="inline">
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mo>-</m:mo><m:mn>7</m:mn>
-            <m:mo>,</m:mo>
-            <m:mo>-</m:mo><m:mn>6</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El vector de traslación se obtiene restando coordenadas correspondientes: <m:math display="inline"><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>-</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>1</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>7</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>6</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Por lo tanto, <m:math display="inline"><m:mrow><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>7</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>6</m:mn><m:mo>)</m:mo></m:mrow></m:math> no lleva <m:math display="inline"><m:mrow><m:mi>A</m:mi><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math> a <m:math display="inline"><m:mrow><m:mi>A</m:mi><m:mo>&apos;</m:mo><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline">
+          <mrow>
+            <mo>(</mo>
+            <mo>-</mo><mn>7</mn>
+            <mo>,</mo>
+            <mo>-</mo><mn>6</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El vector de traslación se obtiene restando coordenadas correspondientes: <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>(</mo><mn>3</mn><mo>-</mo><mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo><mo>,</mo><mo>-</mo><mn>1</mn><mo>-</mo><mn>5</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>7</mn><mo>,</mo><mo>-</mo><mn>6</mn><mo>)</mo></mrow></math>. Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>(</mo><mo>-</mo><mn>7</mn><mo>,</mo><mo>-</mo><mn>6</mn><mo>)</mo></mrow></math> no lleva <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>(</mo><mo>-</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math> a <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>&apos;</mo><mo>(</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>1</mn><mo>)</mo></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math display="inline">
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>7</m:mn>
-            <m:mo>,</m:mo>
-            <m:mo>-</m:mo><m:mn>6</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El vector de traslación desde <m:math display="inline"><m:mrow><m:mi>A</m:mi><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math> hasta <m:math display="inline"><m:mrow><m:mi>A</m:mi><m:mo>&apos;</m:mo><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math> es <m:math display="inline"><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>-</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>1</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>7</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>6</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Esto significa 7 unidades a la derecha y 6 unidades hacia abajo.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline">
+          <mrow>
+            <mo>(</mo>
+            <mn>7</mn>
+            <mo>,</mo>
+            <mo>-</mo><mn>6</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El vector de traslación desde <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>(</mo><mo>-</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math> hasta <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>&apos;</mo><mo>(</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>1</mn><mo>)</mo></mrow></math> es <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>(</mo><mn>3</mn><mo>-</mo><mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo><mo>,</mo><mo>-</mo><mn>1</mn><mo>-</mo><mn>5</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>7</mn><mo>,</mo><mo>-</mo><mn>6</mn><mo>)</mo></mrow></math>. Esto significa 7 unidades a la derecha y 6 unidades hacia abajo.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math display="inline">
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>7</m:mn>
-            <m:mo>,</m:mo>
-            <m:mn>6</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El cambio en la coordenada <m:math display="inline"><m:mrow><m:mi>y</m:mi></m:mrow></m:math> es <m:math display="inline"><m:mrow><m:mo>-</m:mo><m:mn>1</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>6</m:mn></m:mrow></m:math>, no <m:math display="inline"><m:mrow><m:mn>6</m:mn></m:mrow></m:math>. Entonces el vector correcto es <m:math display="inline"><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>-</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>1</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>7</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>6</m:mn><m:mo>)</m:mo></m:mrow></m:math>, no <m:math display="inline"><m:mrow><m:mo>(</m:mo><m:mn>7</m:mn><m:mo>,</m:mo><m:mn>6</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline">
+          <mrow>
+            <mo>(</mo>
+            <mn>7</mn>
+            <mo>,</mo>
+            <mn>6</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El cambio en la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>y</mi></mrow></math> es <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>-</mo><mn>1</mn><mo>-</mo><mn>5</mn><mo>=</mo><mo>-</mo><mn>6</mn></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>6</mn></mrow></math>. Entonces el vector correcto es <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>(</mo><mn>3</mn><mo>-</mo><mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo><mo>,</mo><mo>-</mo><mn>1</mn><mo>-</mo><mn>5</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>7</mn><mo>,</mo><mo>-</mo><mn>6</mn><mo>)</mo></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>(</mo><mn>7</mn><mo>,</mo><mn>6</mn><mo>)</mo></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math display="inline">
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>6</m:mn>
-            <m:mo>,</m:mo>
-            <m:mo>-</m:mo><m:mn>7</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al comparar coordenadas correspondientes, el cambio horizontal es <m:math display="inline"><m:mrow><m:mn>3</m:mn><m:mo>-</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>7</m:mn></m:mrow></m:math> y el cambio vertical es <m:math display="inline"><m:mrow><m:mo>-</m:mo><m:mn>1</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>6</m:mn></m:mrow></m:math>. Por eso el vector es <m:math display="inline"><m:mrow><m:mo>(</m:mo><m:mn>7</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>6</m:mn><m:mo>)</m:mo></m:mrow></m:math>. La opción <m:math display="inline"><m:mrow><m:mo>(</m:mo><m:mn>6</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>7</m:mn><m:mo>)</m:mo></m:mrow></m:math> intercambia esos valores.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline">
+          <mrow>
+            <mo>(</mo>
+            <mn>6</mn>
+            <mo>,</mo>
+            <mo>-</mo><mn>7</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Al comparar coordenadas correspondientes, el cambio horizontal es <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>3</mn><mo>-</mo><mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo><mo>=</mo><mn>7</mn></mrow></math> y el cambio vertical es <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>-</mo><mn>1</mn><mo>-</mo><mn>5</mn><mo>=</mo><mo>-</mo><mn>6</mn></mrow></math>. Por eso el vector es <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>(</mo><mn>7</mn><mo>,</mo><mo>-</mo><mn>6</mn><mo>)</mo></mrow></math>. La opción <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>(</mo><mn>6</mn><mo>,</mo><mo>-</mo><mn>7</mn><mo>)</mo></mrow></math> intercambia esos valores.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -72,24 +72,24 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar el punto original y su imagen</strong></p>
-            <p>El vértice del triángulo original es <m:math display="inline"><m:mrow><m:mi>A</m:mi><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math> y el vértice correspondiente del triángulo trasladado es <m:math display="inline"><m:mrow><m:mi>A</m:mi><m:mo>&apos;</m:mo><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</p>
+            <p>El vértice del triángulo original es <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>(</mo><mo>-</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math> y el vértice correspondiente del triángulo trasladado es <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>&apos;</mo><mo>(</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>1</mn><mo>)</mo></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular el cambio en la coordenada x</strong></p>
-            <p>Se resta la coordenada <m:math display="inline"><m:mrow><m:mi>x</m:mi></m:mrow></m:math> final menos la inicial:</p>
-            <p><m:math display="inline"><m:mrow><m:mn>3</m:mn><m:mo>-</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>7</m:mn></m:mrow></m:math></p>
+            <p>Se resta la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>x</mi></mrow></math> final menos la inicial:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>3</mn><mo>-</mo><mo>(</mo><mo>-</mo><mn>4</mn><mo>)</mo><mo>=</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>7</mn></mrow></math></p>
             <p>Esto significa 7 unidades hacia la derecha.</p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular el cambio en la coordenada y</strong></p>
-            <p>Se resta la coordenada <m:math display="inline"><m:mrow><m:mi>y</m:mi></m:mrow></m:math> final menos la inicial:</p>
-            <p><m:math display="inline"><m:mrow><m:mo>-</m:mo><m:mn>1</m:mn><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>6</m:mn></m:mrow></m:math></p>
+            <p>Se resta la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>y</mi></mrow></math> final menos la inicial:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>-</mo><mn>1</mn><mo>-</mo><mn>5</mn><mo>=</mo><mo>-</mo><mn>6</mn></mrow></math></p>
             <p>Esto significa 6 unidades hacia abajo.</p>
           </li>
           <li>
             <p><strong>Paso 4: Escribir el vector de traslación</strong></p>
             <p>El vector queda:</p>
-            <p><m:math display="inline"><m:mrow><m:mo>(</m:mo><m:mn>7</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>6</m:mn><m:mo>)</m:mo></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>(</mo><mn>7</mn><mo>,</mo><mo>-</mo><mn>6</mn><mo>)</mo></mrow></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

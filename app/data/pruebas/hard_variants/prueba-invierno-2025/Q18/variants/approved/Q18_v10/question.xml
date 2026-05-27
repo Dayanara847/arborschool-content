@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v10" title="Q18_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v10" title="Q18_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,20 +14,20 @@
   <qti-item-body>
     <p>
       En un banco, un capital se incrementa un 5 % cada mes. Después de 3 meses, se indica que el saldo es igual al capital inicial multiplicado por la potencia 
-      <m:math>
-        <m:msup>
-          <m:mn>1,05</m:mn>
-          <m:mn>3</m:mn>
-        </m:msup>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mn>1,05</mn>
+          <mn>3</mn>
+        </msup>
+      </math>.
       
       ¿Cuál de las siguientes explicaciones justifica correctamente el uso de la potencia 
-      <m:math>
-        <m:msup>
-          <m:mn>1,05</m:mn>
-          <m:mn>3</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mn>1,05</mn>
+          <mn>3</mn>
+        </msup>
+      </math>
       para describir tres aumentos sucesivos de 5 %?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
@@ -38,15 +38,15 @@
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         Porque cada mes el saldo se multiplica por 
-        <m:math>
-          <m:mn>1,05</m:mn>
-        </m:math>, y tres aumentos sucesivos de 5 % equivalen a multiplicar tres veces por ese mismo factor, es decir, por 
-        <m:math>
-          <m:msup>
-            <m:mn>1,05</m:mn>
-            <m:mn>3</m:mn>
-          </m:msup>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>1,05</mn>
+        </math>, y tres aumentos sucesivos de 5 % equivalen a multiplicar tres veces por ese mismo factor, es decir, por 
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup>
+            <mn>1,05</mn>
+            <mn>3</mn>
+          </msup>
+        </math>.
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Un aumento de 5 % equivale a multiplicar por 1,05. Entonces, en 3 meses seguidos se multiplica por 1,05 × 1,05 × 1,05, que es exactamente 1,05^3.</qti-feedback-inline>
       </qti-simple-choice>
       
@@ -66,110 +66,110 @@
         <ol>
           <li>
             <p><strong>Paso 1: Interpretar un aumento de 5 %</strong></p>
-            <p>Si un capital inicial es <m:math><m:mi>C</m:mi></m:math>, entonces aumentar 5 % significa sumar <m:math><m:mrow><m:mn>0,05</m:mn><m:mi>C</m:mi></m:mrow></m:math>. Por lo tanto, el nuevo saldo es:</p>
+            <p>Si un capital inicial es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi></math>, entonces aumentar 5 % significa sumar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,05</mn><mi>C</mi></mrow></math>. Por lo tanto, el nuevo saldo es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>C</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>0,05</m:mn>
-                  <m:mi>C</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>1</m:mn>
-                    <m:mo>+</m:mo>
-                    <m:mn>0,05</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mi>C</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>1,05</m:mn>
-                  <m:mi>C</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>C</mi>
+                  <mo>+</mo>
+                  <mn>0,05</mn>
+                  <mi>C</mi>
+                  <mo>=</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>1</mn>
+                    <mo>+</mo>
+                    <mn>0,05</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mi>C</mi>
+                  <mo>=</mo>
+                  <mn>1,05</mn>
+                  <mi>C</mi>
+                </mrow>
+              </math>
             </p>
-            <p>Así, cada mes el capital se multiplica por <m:math><m:mn>1,05</m:mn></m:math>.</p>
+            <p>Así, cada mes el capital se multiplica por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,05</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Aplicar tres aumentos sucesivos</strong></p>
             <p>Después del primer mes, el saldo es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1,05</m:mn>
-                  <m:mi>C</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1,05</mn>
+                  <mi>C</mi>
+                </mrow>
+              </math>
             </p>
-            <p>Después del segundo mes, se vuelve a multiplicar por <m:math><m:mn>1,05</m:mn></m:math>:</p>
+            <p>Después del segundo mes, se vuelve a multiplicar por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,05</mn></math>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1,05</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>1,05</m:mn>
-                    <m:mi>C</m:mi>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:msup>
-                    <m:mn>1,05</m:mn>
-                    <m:mn>2</m:mn>
-                  </m:msup>
-                  <m:mi>C</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1,05</mn>
+                  <mo>×</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>1,05</mn>
+                    <mi>C</mi>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <msup>
+                    <mn>1,05</mn>
+                    <mn>2</mn>
+                  </msup>
+                  <mi>C</mi>
+                </mrow>
+              </math>
             </p>
-            <p>Después del tercer mes, nuevamente se multiplica por <m:math><m:mn>1,05</m:mn></m:math>:</p>
+            <p>Después del tercer mes, nuevamente se multiplica por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,05</mn></math>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1,05</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:msup>
-                      <m:mn>1,05</m:mn>
-                      <m:mn>2</m:mn>
-                    </m:msup>
-                    <m:mi>C</m:mi>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:msup>
-                    <m:mn>1,05</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:msup>
-                  <m:mi>C</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1,05</mn>
+                  <mo>×</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <msup>
+                      <mn>1,05</mn>
+                      <mn>2</mn>
+                    </msup>
+                    <mi>C</mi>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <msup>
+                    <mn>1,05</mn>
+                    <mn>3</mn>
+                  </msup>
+                  <mi>C</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Verificar por qué no basta sumar 5 % + 5 % + 5 %</strong></p>
-            <p>Si se sumaran directamente los porcentajes, se obtendría 15 %, lo que corresponde al factor <m:math><m:mn>1,15</m:mn></m:math>.</p>
+            <p>Si se sumaran directamente los porcentajes, se obtendría 15 %, lo que corresponde al factor <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,15</mn></math>.</p>
             <p>Pero el factor real de tres aumentos sucesivos es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1,05</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>1,05</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>1,05</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>1,157625</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1,05</mn>
+                  <mo>×</mo>
+                  <mn>1,05</mn>
+                  <mo>×</mo>
+                  <mn>1,05</mn>
+                  <mo>=</mo>
+                  <mn>1,157625</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Como <m:math><m:mn>1,157625</m:mn></m:math> es distinto de <m:math><m:mn>1,15</m:mn></m:math>, no corresponde describir la situación como un solo aumento de 15 %.</p>
+            <p>Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,157625</mn></math> es distinto de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,15</mn></math>, no corresponde describir la situación como un solo aumento de 15 %.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La explicación correcta es que cada mes el saldo se multiplica por <m:math><m:mn>1,05</m:mn></m:math>, y tres aumentos sucesivos equivalen a multiplicar tres veces por ese mismo factor, es decir, por <m:math><m:msup><m:mn>1,05</m:mn><m:mn>3</m:mn></m:msup></m:math>.</p>
+            <p>La explicación correcta es que cada mes el saldo se multiplica por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1,05</mn></math>, y tres aumentos sucesivos equivalen a multiplicar tres veces por ese mismo factor, es decir, por <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1,05</mn><mn>3</mn></msup></math>.</p>
             <p>Por lo tanto, la alternativa correcta es <strong>B</strong>.</p>
           </li>
         </ol>

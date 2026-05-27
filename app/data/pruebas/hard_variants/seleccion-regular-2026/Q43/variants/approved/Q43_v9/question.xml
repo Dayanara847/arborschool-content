@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q43_v9" title="Q43_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q43_v9" title="Q43_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,42 +14,42 @@
   <qti-item-body>
     <p>
       La altura h, en metros, que alcanza un ascensor que parte del reposo está dada por
-      <m:math>
-        <m:mi>h</m:mi><m:mo>(</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo>
-        <m:mi>a</m:mi><m:mo>·</m:mo>
-        <m:mfrac>
-          <m:msup><m:mi>t</m:mi><m:mn>2</m:mn></m:msup>
-          <m:mn>2</m:mn>
-        </m:mfrac>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>h</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo>
+        <mi>a</mi><mo>·</mo>
+        <mfrac>
+          <msup><mi>t</mi><mn>2</mn></msup>
+          <mn>2</mn>
+        </mfrac>
+      </math>,
       donde t es el tiempo transcurrido, en segundos, y a es la aceleración del ascensor, en
-      <m:math>
-        <m:mo>(</m:mo><m:mi>m</m:mi><m:mo>/</m:mo><m:msup><m:mi>s</m:mi><m:mn>2</m:mn></m:msup><m:mo>)</m:mo>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mo>(</mo><mi>m</mi><mo>/</mo><msup><mi>s</mi><mn>2</mn></msup><mo>)</mo>
+      </math>.
     </p>
     <p>
       Si el ascensor acelera a
-      <m:math><m:mn>4</m:mn><m:mo> </m:mo><m:mo>(</m:mo><m:mi>m</m:mi><m:mo>/</m:mo><m:msup><m:mi>s</m:mi><m:mn>2</m:mn></m:msup><m:mo>)</m:mo></m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mo> </mo><mo>(</mo><mi>m</mi><mo>/</mo><msup><mi>s</mi><mn>2</mn></msup><mo>)</mo></math>,
       ¿durante cuántos segundos ha estado en movimiento cuando ha subido
-      <m:math><m:mn>32</m:mn></m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>32</mn></math>
       metros, según este modelo?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math><m:mn>2</m:mn></m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>t</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:math>, entonces <m:math><m:mi>h</m:mi><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mfrac><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mfrac><m:mn>4</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>8</m:mn></m:math> metros, y no <m:math><m:mn>32</m:mn></m:math> metros.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi><mo>=</mo><mn>2</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi><mo>(</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>4</mn><mo>·</mo><mfrac><msup><mn>2</mn><mn>2</mn></msup><mn>2</mn></mfrac><mo>=</mo><mn>4</mn><mo>·</mo><mfrac><mn>4</mn><mn>2</mn></mfrac><mo>=</mo><mn>8</mn></math> metros, y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>32</mn></math> metros.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math><m:mn>4</m:mn></m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si <m:math><m:mi>t</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:math>, entonces <m:math><m:mi>h</m:mi><m:mo>(</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mfrac><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mfrac><m:mn>16</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>32</m:mn></m:math> metros.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi><mo>=</mo><mn>4</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi><mo>(</mo><mn>4</mn><mo>)</mo><mo>=</mo><mn>4</mn><mo>·</mo><mfrac><msup><mn>4</mn><mn>2</mn></msup><mn>2</mn></mfrac><mo>=</mo><mn>4</mn><mo>·</mo><mfrac><mn>16</mn><mn>2</mn></mfrac><mo>=</mo><mn>4</mn><mo>·</mo><mn>8</mn><mo>=</mo><mn>32</mn></math> metros.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math><m:msqrt><m:mn>8</m:mn></m:msqrt></m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>t</m:mi><m:mo>=</m:mo><m:msqrt><m:mn>8</m:mn></m:msqrt></m:math>, entonces <m:math><m:msup><m:mi>t</m:mi><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>8</m:mn></m:math>. Por lo tanto, <m:math><m:mi>h</m:mi><m:mo>(</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mfrac><m:mn>8</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>16</m:mn></m:math> metros, y no <m:math><m:mn>32</m:mn></m:math> metros.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><msqrt><mn>8</mn></msqrt></math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi><mo>=</mo><msqrt><mn>8</mn></msqrt></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>t</mi><mn>2</mn></msup><mo>=</mo><mn>8</mn></math>. Por lo tanto, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>4</mn><mo>·</mo><mfrac><mn>8</mn><mn>2</mn></mfrac><mo>=</mo><mn>4</mn><mo>·</mo><mn>4</mn><mo>=</mo><mn>16</mn></math> metros, y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>32</mn></math> metros.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math><m:mn>8</m:mn></m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>t</m:mi><m:mo>=</m:mo><m:mn>8</m:mn></m:math>, entonces <m:math><m:mi>h</m:mi><m:mo>(</m:mo><m:mn>8</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mfrac><m:msup><m:mn>8</m:mn><m:mn>2</m:mn></m:msup><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mfrac><m:mn>64</m:mn><m:mn>2</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>4</m:mn><m:mo>·</m:mo><m:mn>32</m:mn><m:mo>=</m:mo><m:mn>128</m:mn></m:math> metros, y no <m:math><m:mn>32</m:mn></m:math> metros.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi><mo>=</mo><mn>8</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi><mo>(</mo><mn>8</mn><mo>)</mo><mo>=</mo><mn>4</mn><mo>·</mo><mfrac><msup><mn>8</mn><mn>2</mn></msup><mn>2</mn></mfrac><mo>=</mo><mn>4</mn><mo>·</mo><mfrac><mn>64</mn><mn>2</mn></mfrac><mo>=</mo><mn>4</mn><mo>·</mo><mn>32</mn><mo>=</mo><mn>128</mn></math> metros, y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>32</mn></math> metros.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -60,67 +60,67 @@
             <p><strong>Paso 1: Reemplazar la aceleración en la fórmula</strong></p>
             <p>La altura está dada por:</p>
             <p>
-              <m:math>
-                <m:mi>h</m:mi><m:mo>(</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo>
-                <m:mi>a</m:mi><m:mo>·</m:mo>
-                <m:mfrac>
-                  <m:msup><m:mi>t</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>h</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo>
+                <mi>a</mi><mo>·</mo>
+                <mfrac>
+                  <msup><mi>t</mi><mn>2</mn></msup>
+                  <mn>2</mn>
+                </mfrac>
+              </math>
             </p>
-            <p>Como la aceleración es <m:math><m:mn>4</m:mn></m:math>, se obtiene:</p>
+            <p>Como la aceleración es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>, se obtiene:</p>
             <p>
-              <m:math>
-                <m:mi>h</m:mi><m:mo>(</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo>
-                <m:mn>4</m:mn><m:mo>·</m:mo>
-                <m:mfrac>
-                  <m:msup><m:mi>t</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mn>2</m:mn><m:msup><m:mi>t</m:mi><m:mn>2</m:mn></m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>h</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo>
+                <mn>4</mn><mo>·</mo>
+                <mfrac>
+                  <msup><mi>t</mi><mn>2</mn></msup>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mn>2</mn><msup><mi>t</mi><mn>2</mn></msup>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Igualar la altura a 32 metros</strong></p>
-            <p>Según el problema, el ascensor ha subido <m:math><m:mn>32</m:mn></m:math> metros. Entonces:</p>
+            <p>Según el problema, el ascensor ha subido <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>32</mn></math> metros. Entonces:</p>
             <p>
-              <m:math>
-                <m:mn>32</m:mn><m:mo>=</m:mo><m:mn>2</m:mn><m:msup><m:mi>t</m:mi><m:mn>2</m:mn></m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>32</mn><mo>=</mo><mn>2</mn><msup><mi>t</mi><mn>2</mn></msup>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Despejar</strong></p>
-            <p>Dividimos ambos lados por <m:math><m:mn>2</m:mn></m:math>:</p>
+            <p>Dividimos ambos lados por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>:</p>
             <p>
-              <m:math>
-                <m:mfrac><m:mn>32</m:mn><m:mn>2</m:mn></m:mfrac>
-                <m:mo>=</m:mo>
-                <m:msup><m:mi>t</m:mi><m:mn>2</m:mn></m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac><mn>32</mn><mn>2</mn></mfrac>
+                <mo>=</mo>
+                <msup><mi>t</mi><mn>2</mn></msup>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mn>16</m:mn><m:mo>=</m:mo><m:msup><m:mi>t</m:mi><m:mn>2</m:mn></m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>16</mn><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Obtener el tiempo</strong></p>
             <p>Tomamos raíz cuadrada en ambos lados:</p>
             <p>
-              <m:math>
-                <m:mi>t</m:mi><m:mo>=</m:mo><m:msqrt><m:mn>16</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>4</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>t</mi><mo>=</mo><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>4</mn>
+              </math>
             </p>
-            <p>Se usa <m:math><m:mi>t</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:math> porque el tiempo transcurrido no puede ser negativo.</p>
+            <p>Se usa <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi><mo>=</mo><mn>4</mn></math> porque el tiempo transcurrido no puede ser negativo.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El ascensor ha estado en movimiento durante <m:math><m:mn>4</m:mn></m:math> segundos.</p>
+            <p>El ascensor ha estado en movimiento durante <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> segundos.</p>
           </li>
         </ol>
       </qti-content-body>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v13" title="Q15_v13" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v13" title="Q15_v13" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -9,18 +9,18 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>Considera la siguiente expresión numérica:</p>
     <p>
-      <m:math>
-        <m:msup>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>9</m:mn>
-            <m:mo>−</m:mo>
-            <m:mn>4</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-          <m:mn>3</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mrow>
+            <mo>(</mo>
+            <mn>9</mn>
+            <mo>−</mo>
+            <mn>4</mn>
+            <mo>)</mo>
+          </mrow>
+          <mn>3</mn>
+        </msup>
+      </math>
     </p>
     <p>Esta expresión describe una secuencia de operaciones sobre el número 9. ¿Cuál de los siguientes enunciados corresponde exactamente a esta expresión?</p>
     <p>
@@ -43,59 +43,59 @@
             <p><strong>Paso 1: Identificar la operación dentro del paréntesis</strong></p>
             <p>La expresión es:</p>
             <p>
-              <m:math>
-                <m:msup>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>9</m:mn>
-                    <m:mo>−</m:mo>
-                    <m:mn>4</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mn>3</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>9</mn>
+                    <mo>−</mo>
+                    <mn>4</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mn>3</mn>
+                </msup>
+              </math>
             </p>
             <p>Primero se resuelve lo que está dentro del paréntesis:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>9</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>9</mn>
+                  <mo>−</mo>
+                  <mn>4</mn>
+                  <mo>=</mo>
+                  <mn>5</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces la expresión queda como:</p>
             <p>
-              <m:math>
-                <m:msup>
-                  <m:mn>5</m:mn>
-                  <m:mn>3</m:mn>
-                </m:msup>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msup>
+                  <mn>5</mn>
+                  <mn>3</mn>
+                </msup>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Interpretar el exponente 3</strong></p>
             <p>Elevar un número a 3 significa multiplicarlo por sí mismo tres veces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mn>5</m:mn>
-                    <m:mn>3</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mn>5</mn>
+                    <mn>3</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <mn>5</mn>
+                  <mo>×</mo>
+                  <mn>5</mn>
+                  <mo>×</mo>
+                  <mn>5</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

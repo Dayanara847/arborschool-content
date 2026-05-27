@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q46_v9" title="Q46_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q46_v9" title="Q46_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -15,47 +15,47 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>Si se quiere calcular la altura de la torre, en metros, ¿cuál de las siguientes expresiones se debe utilizar?</qti-prompt>
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:msqrt>
-            <m:mrow>
-              <m:msup><m:mn>50</m:mn><m:mn>2</m:mn></m:msup>
-              <m:mo>-</m:mo>
-              <m:msup><m:mn>40</m:mn><m:mn>2</m:mn></m:msup>
-            </m:mrow>
-          </m:msqrt>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! La torre, el suelo y el cable forman un triángulo rectángulo donde el cable es la hipotenusa de <m:math><m:mrow><m:mn>50</m:mn><m:mtext> m</m:mtext></m:mrow></m:math> y la base horizontal mide <m:math><m:mrow><m:mn>40</m:mn><m:mtext> m</m:mtext></m:mrow></m:math>. Por Pitágoras, si <m:math><m:mi>h</m:mi></m:math> es la altura, entonces <m:math><m:mrow><m:msup><m:mi>h</m:mi><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mn>50</m:mn><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:msup><m:mn>40</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:math>, y por eso <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:msqrt><m:mrow><m:msup><m:mn>50</m:mn><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:msup><m:mn>40</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:msqrt></m:mrow></m:math>. Además, <m:math><m:mrow><m:msup><m:mn>50</m:mn><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:msup><m:mn>40</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>2&#160;500</m:mn><m:mo>-</m:mo><m:mn>1&#160;600</m:mn><m:mo>=</m:mo><m:mn>900</m:mn></m:mrow></m:math> y <m:math><m:mrow><m:msqrt><m:mn>900</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>30</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msqrt>
+            <mrow>
+              <msup><mn>50</mn><mn>2</mn></msup>
+              <mo>-</mo>
+              <msup><mn>40</mn><mn>2</mn></msup>
+            </mrow>
+          </msqrt>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! La torre, el suelo y el cable forman un triángulo rectángulo donde el cable es la hipotenusa de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>50</mn><mtext> m</mtext></mrow></math> y la base horizontal mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mtext> m</mtext></mrow></math>. Por Pitágoras, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi></math> es la altura, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>h</mi><mn>2</mn></msup><mo>=</mo><msup><mn>50</mn><mn>2</mn></msup><mo>-</mo><msup><mn>40</mn><mn>2</mn></msup></mrow></math>, y por eso <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>h</mi><mo>=</mo><msqrt><mrow><msup><mn>50</mn><mn>2</mn></msup><mo>-</mo><msup><mn>40</mn><mn>2</mn></msup></mrow></msqrt></mrow></math>. Además, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>50</mn><mn>2</mn></msup><mo>-</mo><msup><mn>40</mn><mn>2</mn></msup><mo>=</mo><mn>2&#160;500</mn><mo>-</mo><mn>1&#160;600</mn><mo>=</mo><mn>900</mn></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mn>900</mn></msqrt><mo>=</mo><mn>30</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:msup><m:mn>50</m:mn><m:mn>2</m:mn></m:msup>
-          <m:mo>-</m:mo>
-          <m:msup><m:mn>40</m:mn><m:mn>2</m:mn></m:msup>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. La expresión <m:math><m:mrow><m:msup><m:mn>50</m:mn><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:msup><m:mn>40</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:math> calcula <m:math><m:mrow><m:mn>2&#160;500</m:mn><m:mo>-</m:mo><m:mn>1&#160;600</m:mn><m:mo>=</m:mo><m:mn>900</m:mn></m:mrow></m:math>, que corresponde a <m:math><m:msup><m:mi>h</m:mi><m:mn>2</m:mn></m:msup></m:math>, no a la altura <m:math><m:mi>h</m:mi></m:math>. Como se pide la altura en metros, la expresión correcta debe ser <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:msqrt><m:mrow><m:mn>900</m:mn></m:mrow></m:msqrt><m:mo>=</m:mo><m:mn>30</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup><mn>50</mn><mn>2</mn></msup>
+          <mo>-</mo>
+          <msup><mn>40</mn><mn>2</mn></msup>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. La expresión <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>50</mn><mn>2</mn></msup><mo>-</mo><msup><mn>40</mn><mn>2</mn></msup></mrow></math> calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2&#160;500</mn><mo>-</mo><mn>1&#160;600</mn><mo>=</mo><mn>900</mn></mrow></math>, que corresponde a <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>h</mi><mn>2</mn></msup></math>, no a la altura <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi></math>. Como se pide la altura en metros, la expresión correcta debe ser <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>h</mi><mo>=</mo><msqrt><mrow><mn>900</mn></mrow></msqrt><mo>=</mo><mn>30</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:msqrt>
-            <m:mrow>
-              <m:msup><m:mn>50</m:mn><m:mn>2</m:mn></m:msup>
-              <m:mo>+</m:mo>
-              <m:msup><m:mn>40</m:mn><m:mn>2</m:mn></m:msup>
-            </m:mrow>
-          </m:msqrt>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. En un triángulo rectángulo se cumple <m:math><m:mrow><m:msup><m:mrow><m:mtext>hipotenusa</m:mtext></m:mrow><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mrow><m:mtext>cateto</m:mtext></m:mrow><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mrow><m:mtext>cateto</m:mtext></m:mrow><m:mn>2</m:mn></m:msup></m:mrow></m:math>. Aquí la hipotenusa es <m:math><m:mn>50</m:mn></m:math>, así que la altura debe obtenerse despejando: <m:math><m:mrow><m:msup><m:mi>h</m:mi><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mn>50</m:mn><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:msup><m:mn>40</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:math>. Si se usa suma dentro de la raíz, resulta <m:math><m:mrow><m:msqrt><m:mrow><m:mn>2&#160;500</m:mn><m:mo>+</m:mo><m:mn>1&#160;600</m:mn></m:mrow></m:msqrt><m:mo>=</m:mo><m:msqrt><m:mn>4&#160;100</m:mn></m:msqrt></m:mrow></m:math>, que es mayor que <m:math><m:mn>50</m:mn></m:math>, y una altura no puede ser mayor que la hipotenusa del mismo triángulo.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msqrt>
+            <mrow>
+              <msup><mn>50</mn><mn>2</mn></msup>
+              <mo>+</mo>
+              <msup><mn>40</mn><mn>2</mn></msup>
+            </mrow>
+          </msqrt>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. En un triángulo rectángulo se cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mtext>hipotenusa</mtext></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mtext>cateto</mtext></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mtext>cateto</mtext></mrow><mn>2</mn></msup></mrow></math>. Aquí la hipotenusa es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math>, así que la altura debe obtenerse despejando: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>h</mi><mn>2</mn></msup><mo>=</mo><msup><mn>50</mn><mn>2</mn></msup><mo>-</mo><msup><mn>40</mn><mn>2</mn></msup></mrow></math>. Si se usa suma dentro de la raíz, resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mrow><mn>2&#160;500</mn><mo>+</mo><mn>1&#160;600</mn></mrow></msqrt><mo>=</mo><msqrt><mn>4&#160;100</mn></msqrt></mrow></math>, que es mayor que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math>, y una altura no puede ser mayor que la hipotenusa del mismo triángulo.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:msup><m:mn>50</m:mn><m:mn>2</m:mn></m:msup>
-          <m:mo>+</m:mo>
-          <m:msup><m:mn>40</m:mn><m:mn>2</m:mn></m:msup>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La expresión <m:math><m:mrow><m:msup><m:mn>50</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>40</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:math> da <m:math><m:mrow><m:mn>2&#160;500</m:mn><m:mo>+</m:mo><m:mn>1&#160;600</m:mn><m:mo>=</m:mo><m:mn>4&#160;100</m:mn></m:mrow></m:math>, pero ese valor no representa la altura en metros ni su cuadrado según el triángulo dado. La relación correcta es <m:math><m:mrow><m:msup><m:mi>h</m:mi><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mn>50</m:mn><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:msup><m:mn>40</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:math>, por lo que la expresión para la altura es <m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:msqrt><m:mrow><m:msup><m:mn>50</m:mn><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:msup><m:mn>40</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:msqrt></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msup><mn>50</mn><mn>2</mn></msup>
+          <mo>+</mo>
+          <msup><mn>40</mn><mn>2</mn></msup>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La expresión <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>50</mn><mn>2</mn></msup><mo>+</mo><msup><mn>40</mn><mn>2</mn></msup></mrow></math> da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2&#160;500</mn><mo>+</mo><mn>1&#160;600</mn><mo>=</mo><mn>4&#160;100</mn></mrow></math>, pero ese valor no representa la altura en metros ni su cuadrado según el triángulo dado. La relación correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>h</mi><mn>2</mn></msup><mo>=</mo><msup><mn>50</mn><mn>2</mn></msup><mo>-</mo><msup><mn>40</mn><mn>2</mn></msup></mrow></math>, por lo que la expresión para la altura es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>h</mi><mo>=</mo><msqrt><mrow><msup><mn>50</mn><mn>2</mn></msup><mo>-</mo><msup><mn>40</mn><mn>2</mn></msup></mrow></msqrt></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -69,31 +69,31 @@
           <li>
             <p><strong>Paso 2: Reconocer qué lado es cada uno</strong></p>
             <p>La altura de la torre es un cateto.</p>
-            <p>La distancia horizontal desde la base hasta el anclaje, <m:math><m:mrow><m:mn>40</m:mn><m:mtext> m</m:mtext></m:mrow></m:math>, es el otro cateto.</p>
-            <p>El cable, <m:math><m:mrow><m:mn>50</m:mn><m:mtext> m</m:mtext></m:mrow></m:math>, es la hipotenusa.</p>
+            <p>La distancia horizontal desde la base hasta el anclaje, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mtext> m</mtext></mrow></math>, es el otro cateto.</p>
+            <p>El cable, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>50</mn><mtext> m</mtext></mrow></math>, es la hipotenusa.</p>
           </li>
           <li>
             <p><strong>Paso 3: Aplicar el teorema de Pitágoras</strong></p>
-            <p>Si <m:math><m:mi>h</m:mi></m:math> representa la altura, entonces:</p>
-            <p><m:math><m:mrow><m:msup><m:mi>h</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>40</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mn>50</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:math></p>
+            <p>Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi></math> representa la altura, entonces:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>h</mi><mn>2</mn></msup><mo>+</mo><msup><mn>40</mn><mn>2</mn></msup><mo>=</mo><msup><mn>50</mn><mn>2</mn></msup></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Despejar la altura</strong></p>
-            <p>Restamos <m:math><m:msup><m:mn>40</m:mn><m:mn>2</m:mn></m:msup></m:math> en ambos lados:</p>
-            <p><m:math><m:mrow><m:msup><m:mi>h</m:mi><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:msup><m:mn>50</m:mn><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:msup><m:mn>40</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:math></p>
+            <p>Restamos <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>40</mn><mn>2</mn></msup></math> en ambos lados:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>h</mi><mn>2</mn></msup><mo>=</mo><msup><mn>50</mn><mn>2</mn></msup><mo>-</mo><msup><mn>40</mn><mn>2</mn></msup></mrow></math></p>
             <p>Ahora sacamos raíz cuadrada:</p>
-            <p><m:math><m:mrow><m:mi>h</m:mi><m:mo>=</m:mo><m:msqrt><m:mrow><m:msup><m:mn>50</m:mn><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:msup><m:mn>40</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:msqrt></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>h</mi><mo>=</mo><msqrt><mrow><msup><mn>50</mn><mn>2</mn></msup><mo>-</mo><msup><mn>40</mn><mn>2</mn></msup></mrow></msqrt></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 5: Verificar con el cálculo numérico</strong></p>
-            <p><m:math><m:mrow><m:msup><m:mn>50</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>2&#160;500</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:msup><m:mn>40</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>1&#160;600</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mn>2&#160;500</m:mn><m:mo>-</m:mo><m:mn>1&#160;600</m:mn><m:mo>=</m:mo><m:mn>900</m:mn></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:msqrt><m:mn>900</m:mn></m:msqrt><m:mo>=</m:mo><m:mn>30</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>50</mn><mn>2</mn></msup><mo>=</mo><mn>2&#160;500</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>40</mn><mn>2</mn></msup><mo>=</mo><mn>1&#160;600</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2&#160;500</mn><mo>-</mo><mn>1&#160;600</mn><mo>=</mo><mn>900</mn></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mn>900</mn></msqrt><mo>=</mo><mn>30</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La expresión que se debe utilizar es <m:math><m:mrow><m:msqrt><m:mrow><m:msup><m:mn>50</m:mn><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:msup><m:mn>40</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:msqrt></m:mrow></m:math>, que corresponde a la alternativa A.</p>
+            <p>La expresión que se debe utilizar es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mrow><msup><mn>50</mn><mn>2</mn></msup><mo>-</mo><msup><mn>40</mn><mn>2</mn></msup></mrow></msqrt></mrow></math>, que corresponde a la alternativa A.</p>
           </li>
         </ol>
       </qti-content-body>

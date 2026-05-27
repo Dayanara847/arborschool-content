@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v12" title="Q27_v12" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v12" title="Q27_v12" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -16,102 +16,102 @@
     <p>
       En una bodega escolar se venden cajas de lápices. En la etiqueta de una de las cajas se muestra el siguiente registro de contenido: "Contenido: 2 cajas contienen 36 lápices".
       Si un colegio compra c cajas de este tipo, ¿cuál de las siguientes expresiones representa el número total de lápices 
-      <m:math>
-        <m:mi>L</m:mi><m:mo>(</m:mo><m:mi>c</m:mi><m:mo>)</m:mo>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>L</mi><mo>(</mo><mi>c</mi><mo>)</mo>
+      </math>
       ?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mi>L</m:mi><m:mo>(</m:mo><m:mi>c</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>18</m:mn><m:mi>c</m:mi>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>L</mi><mo>(</mo><mi>c</mi><mo>)</mo><mo>=</mo><mn>18</mn><mi>c</mi>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">
           ¡Correcto! Si 2 cajas contienen 36 lápices, entonces 1 caja contiene 18 lápices. Por lo tanto, c cajas contienen 
-          <m:math>
-            <m:mn>18</m:mn><m:mi>c</m:mi>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>18</mn><mi>c</mi>
+          </math>
           lápices, así que la expresión correcta es 
-          <m:math>
-            <m:mi>L</m:mi><m:mo>(</m:mo><m:mi>c</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>18</m:mn><m:mi>c</m:mi>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mi>L</mi><mo>(</mo><mi>c</mi><mo>)</mo><mo>=</mo><mn>18</mn><mi>c</mi>
+          </math>.
         </qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mi>L</m:mi><m:mo>(</m:mo><m:mi>c</m:mi><m:mo>)</m:mo><m:mo>=</m:mo>
-          <m:mfrac>
-            <m:mn>1</m:mn>
-            <m:mn>18</m:mn>
-          </m:mfrac>
-          <m:mi>c</m:mi>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>L</mi><mo>(</mo><mi>c</mi><mo>)</mo><mo>=</mo>
+          <mfrac>
+            <mn>1</mn>
+            <mn>18</mn>
+          </mfrac>
+          <mi>c</mi>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">
           Incorrecto. Del dato 2 cajas = 36 lápices se obtiene que 1 caja = 18 lápices. Entonces, para c cajas el total debe aumentar multiplicando por 18, no por 
-          <m:math>
-            <m:mfrac>
-              <m:mn>1</m:mn>
-              <m:mn>18</m:mn>
-            </m:mfrac>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mfrac>
+              <mn>1</mn>
+              <mn>18</mn>
+            </mfrac>
+          </math>.
           Por ejemplo, si 
-          <m:math>
-            <m:mi>c</m:mi><m:mo>=</m:mo><m:mn>2</m:mn>
-          </m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mi>c</mi><mo>=</mo><mn>2</mn>
+          </math>,
           esta opción da
-          <m:math>
-            <m:mfrac>
-              <m:mn>1</m:mn>
-              <m:mn>18</m:mn>
-            </m:mfrac>
-            <m:mo>·</m:mo>
-            <m:mn>2</m:mn>
-            <m:mo>=</m:mo>
-            <m:mfrac>
-              <m:mn>2</m:mn>
-              <m:mn>18</m:mn>
-            </m:mfrac>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mfrac>
+              <mn>1</mn>
+              <mn>18</mn>
+            </mfrac>
+            <mo>·</mo>
+            <mn>2</mn>
+            <mo>=</mo>
+            <mfrac>
+              <mn>2</mn>
+              <mn>18</mn>
+            </mfrac>
+          </math>
           lápices, pero el enunciado indica 36 lápices.
         </qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mi>L</m:mi><m:mo>(</m:mo><m:mi>c</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>c</m:mi><m:mo>+</m:mo><m:mn>18</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>L</mi><mo>(</mo><mi>c</mi><mo>)</mo><mo>=</mo><mi>c</mi><mo>+</mo><mn>18</mn>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">
           Incorrecto. El número total de lápices debe ser proporcional a la cantidad de cajas. Como 1 caja contiene 18 lápices, c cajas contienen 
-          <m:math>
-            <m:mn>18</m:mn><m:mi>c</m:mi>
-          </m:math>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>18</mn><mi>c</mi>
+          </math>
           lápices. Por ejemplo, si 
-          <m:math>
-            <m:mi>c</m:mi><m:mo>=</m:mo><m:mn>2</m:mn>
-          </m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mi>c</mi><mo>=</mo><mn>2</mn>
+          </math>,
           esta opción da 
-          <m:math>
-            <m:mn>2</m:mn><m:mo>+</m:mo><m:mn>18</m:mn><m:mo>=</m:mo><m:mn>20</m:mn>
-          </m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>2</mn><mo>+</mo><mn>18</mn><mo>=</mo><mn>20</mn>
+          </math>,
           pero el enunciado indica que 2 cajas contienen 36 lápices.
         </qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mi>L</m:mi><m:mo>(</m:mo><m:mi>c</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>c</m:mi><m:mo>-</m:mo><m:mn>18</m:mn>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>L</mi><mo>(</mo><mi>c</mi><mo>)</mo><mo>=</mo><mi>c</mi><mo>-</mo><mn>18</mn>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">
           Incorrecto. Si 2 cajas contienen 36 lápices, entonces cada caja contiene 18 lápices y el total para c cajas es 
-          <m:math>
-            <m:mn>18</m:mn><m:mi>c</m:mi>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>18</mn><mi>c</mi>
+          </math>.
           Esta opción no representa ese total. Por ejemplo, si 
-          <m:math>
-            <m:mi>c</m:mi><m:mo>=</m:mo><m:mn>2</m:mn>
-          </m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mi>c</mi><mo>=</mo><mn>2</mn>
+          </math>,
           esta opción da 
-          <m:math>
-            <m:mn>2</m:mn><m:mo>-</m:mo><m:mn>18</m:mn><m:mo>=</m:mo><m:mn>-16</m:mn>
-          </m:math>,
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>2</mn><mo>-</mo><mn>18</mn><mo>=</mo><mn>-16</mn>
+          </math>,
           pero el enunciado indica 36 lápices.
         </qti-feedback-inline>
       </qti-simple-choice>
@@ -133,14 +133,14 @@
             <p><strong>Paso 2: Calcular cuántos lápices tiene 1 caja</strong></p>
             <p>Si 2 cajas contienen 36 lápices, entonces 1 caja contiene la mitad:</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mn>36</m:mn>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mn>18</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>36</mn>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mn>18</mn>
+              </math>
             </p>
             <p>Entonces, cada caja contiene 18 lápices.</p>
           </li>
@@ -148,29 +148,29 @@
             <p><strong>Paso 3: Expresar el total para c cajas</strong></p>
             <p>Si una caja tiene 18 lápices, entonces c cajas tienen:</p>
             <p>
-              <m:math>
-                <m:mn>18</m:mn><m:mi>c</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>18</mn><mi>c</mi>
+              </math>
             </p>
             <p>Por lo tanto, la función es:</p>
             <p>
-              <m:math>
-                <m:mi>L</m:mi><m:mo>(</m:mo><m:mi>c</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>18</m:mn><m:mi>c</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>L</mi><mo>(</mo><mi>c</mi><mo>)</mo><mo>=</mo><mn>18</mn><mi>c</mi>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar con el dato original</strong></p>
             <p>Si 
-              <m:math>
-                <m:mi>c</m:mi><m:mo>=</m:mo><m:mn>2</m:mn>
-              </m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>c</mi><mo>=</mo><mn>2</mn>
+              </math>,
               entonces:
             </p>
             <p>
-              <m:math>
-                <m:mi>L</m:mi><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>18</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>36</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>L</mi><mo>(</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>18</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>36</mn>
+              </math>
             </p>
             <p>Coincide exactamente con la información de la etiqueta.</p>
           </li>
@@ -178,9 +178,9 @@
             <p><strong>Conclusión</strong></p>
             <p>La expresión correcta es la alternativa A:</p>
             <p>
-              <m:math>
-                <m:mi>L</m:mi><m:mo>(</m:mo><m:mi>c</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>18</m:mn><m:mi>c</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>L</mi><mo>(</mo><mi>c</mi><mo>)</mo><mo>=</mo><mn>18</mn><mi>c</mi>
+              </math>
             </p>
           </li>
         </ol>

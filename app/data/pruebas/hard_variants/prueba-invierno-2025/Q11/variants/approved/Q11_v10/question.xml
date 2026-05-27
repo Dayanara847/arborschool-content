@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q11_v10" title="Q11_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q11_v10" title="Q11_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,21 +14,21 @@
   <qti-item-body>
     <p>Para estimar el consumo de datos de una aplicación de video en un teléfono, se sabe que la aplicación consume 85 megabytes (MB) por cada minuto de video. Esto significa que, para obtener los datos consumidos en MB, se multiplica 85 por el número de minutos vistos.</p>
     <div>
-      <m:math>
-        <m:mi>D</m:mi>
-        <m:mo>=</m:mo>
-        <m:mn>85</m:mn>
-        <m:mo>·</m:mo>
-        <m:mi>t</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>D</mi>
+        <mo>=</mo>
+        <mn>85</mn>
+        <mo>·</mo>
+        <mi>t</mi>
+      </math>
     </div>
-    <p>En esta fórmula, <m:math><m:mi>t</m:mi></m:math> representa el tiempo en minutos y D el consumo de datos en megabytes.</p>
-    <p>Además, se sabe que <m:math><m:mn>1</m:mn><m:mi>GB</m:mi><m:mo>=</m:mo><m:mn>1000</m:mn><m:mi>MB</m:mi></m:math>. Si una persona mira videos en esta aplicación durante <m:math><m:mn>56</m:mn></m:math> minutos, ¿cuántos gigabytes de datos consume aproximadamente?</p>
+    <p>En esta fórmula, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi></math> representa el tiempo en minutos y D el consumo de datos en megabytes.</p>
+    <p>Además, se sabe que <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mi>GB</mi><mo>=</mo><mn>1000</mn><mi>MB</mi></math>. Si una persona mira videos en esta aplicación durante <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>56</mn></math> minutos, ¿cuántos gigabytes de datos consume aproximadamente?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
-      <qti-simple-choice identifier="ChoiceA">47,6 gigabytes<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Primero se calcula el consumo en megabytes: <m:math><m:mrow><m:mi>D</m:mi><m:mo>=</m:mo><m:mn>85</m:mn><m:mo>·</m:mo><m:mn>56</m:mn><m:mo>=</m:mo><m:mn>4760</m:mn><m:mi>MB</m:mi></m:mrow></m:math>. Luego se convierte a gigabytes usando <m:math><m:mrow><m:mn>1000</m:mn><m:mi>MB</m:mi><m:mo>=</m:mo><m:mn>1</m:mn><m:mi>GB</m:mi></m:mrow></m:math>: <m:math><m:mrow><m:mn>4760</m:mn><m:mi>MB</m:mi><m:mo>=</m:mo><m:mn>4,76</m:mn><m:mi>GB</m:mi></m:mrow></m:math>. Por lo tanto, 47,6 gigabytes no corresponde al problema.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">4,76 gigabytes<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El consumo es <m:math><m:mrow><m:mi>D</m:mi><m:mo>=</m:mo><m:mn>85</m:mn><m:mo>·</m:mo><m:mn>56</m:mn><m:mo>=</m:mo><m:mn>4760</m:mn><m:mi>MB</m:mi></m:mrow></m:math>. Como <m:math><m:mrow><m:mn>1000</m:mn><m:mi>MB</m:mi><m:mo>=</m:mo><m:mn>1</m:mn><m:mi>GB</m:mi></m:mrow></m:math>, entonces <m:math><m:mrow><m:mn>4760</m:mn><m:mi>MB</m:mi><m:mo>=</m:mo><m:mn>4,76</m:mn><m:mi>GB</m:mi></m:mrow></m:math>. Por eso la respuesta correcta es 4,76 gigabytes.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">4760 gigabytes<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Al multiplicar <m:math><m:mrow><m:mn>85</m:mn><m:mo>·</m:mo><m:mn>56</m:mn></m:mrow></m:math> se obtiene <m:math><m:mrow><m:mn>4760</m:mn></m:mrow></m:math>, pero ese resultado está en megabytes: <m:math><m:mrow><m:mi>D</m:mi><m:mo>=</m:mo><m:mn>4760</m:mn><m:mi>MB</m:mi></m:mrow></m:math>. Luego, al convertir a gigabytes, <m:math><m:mrow><m:mn>4760</m:mn><m:mi>MB</m:mi><m:mo>=</m:mo><m:mn>4,76</m:mn><m:mi>GB</m:mi></m:mrow></m:math>. Por lo tanto, 4760 gigabytes no satisface el enunciado.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceD">4 760 000 gigabytes<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El consumo en megabytes es <m:math><m:mrow><m:mn>85</m:mn><m:mo>·</m:mo><m:mn>56</m:mn><m:mo>=</m:mo><m:mn>4760</m:mn><m:mi>MB</m:mi></m:mrow></m:math>. Como <m:math><m:mrow><m:mn>1000</m:mn><m:mi>MB</m:mi><m:mo>=</m:mo><m:mn>1</m:mn><m:mi>GB</m:mi></m:mrow></m:math>, se divide por <m:math><m:mrow><m:mn>1000</m:mn></m:mrow></m:math> y resulta <m:math><m:mrow><m:mn>4,76</m:mn><m:mi>GB</m:mi></m:mrow></m:math>. Por lo tanto, 4 760 000 gigabytes no corresponde al consumo pedido.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">47,6 gigabytes<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Primero se calcula el consumo en megabytes: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>D</mi><mo>=</mo><mn>85</mn><mo>·</mo><mn>56</mn><mo>=</mo><mn>4760</mn><mi>MB</mi></mrow></math>. Luego se convierte a gigabytes usando <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mi>MB</mi><mo>=</mo><mn>1</mn><mi>GB</mi></mrow></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4760</mn><mi>MB</mi><mo>=</mo><mn>4,76</mn><mi>GB</mi></mrow></math>. Por lo tanto, 47,6 gigabytes no corresponde al problema.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">4,76 gigabytes<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El consumo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>D</mi><mo>=</mo><mn>85</mn><mo>·</mo><mn>56</mn><mo>=</mo><mn>4760</mn><mi>MB</mi></mrow></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mi>MB</mi><mo>=</mo><mn>1</mn><mi>GB</mi></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4760</mn><mi>MB</mi><mo>=</mo><mn>4,76</mn><mi>GB</mi></mrow></math>. Por eso la respuesta correcta es 4,76 gigabytes.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">4760 gigabytes<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Al multiplicar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>85</mn><mo>·</mo><mn>56</mn></mrow></math> se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4760</mn></mrow></math>, pero ese resultado está en megabytes: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>D</mi><mo>=</mo><mn>4760</mn><mi>MB</mi></mrow></math>. Luego, al convertir a gigabytes, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4760</mn><mi>MB</mi><mo>=</mo><mn>4,76</mn><mi>GB</mi></mrow></math>. Por lo tanto, 4760 gigabytes no satisface el enunciado.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">4 760 000 gigabytes<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. El consumo en megabytes es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>85</mn><mo>·</mo><mn>56</mn><mo>=</mo><mn>4760</mn><mi>MB</mi></mrow></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mi>MB</mi><mo>=</mo><mn>1</mn><mi>GB</mi></mrow></math>, se divide por <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn></mrow></math> y resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4,76</mn><mi>GB</mi></mrow></math>. Por lo tanto, 4 760 000 gigabytes no corresponde al consumo pedido.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -37,26 +37,26 @@
           <li>
             <p><strong>Paso 1: Identificar la fórmula</strong></p>
             <p>El problema indica que el consumo de datos en megabytes se calcula con:</p>
-            <p><m:math><m:mrow><m:mi>D</m:mi><m:mo>=</m:mo><m:mn>85</m:mn><m:mo>·</m:mo><m:mi>t</m:mi></m:mrow></m:math></p>
-            <p>Aquí <m:math><m:mi>t</m:mi></m:math> es el tiempo en minutos.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>D</mi><mo>=</mo><mn>85</mn><mo>·</mo><mi>t</mi></mrow></math></p>
+            <p>Aquí <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi></math> es el tiempo en minutos.</p>
           </li>
           <li>
             <p><strong>Paso 2: Reemplazar el tiempo por 56 minutos</strong></p>
-            <p>Como la persona mira videos durante 56 minutos, se reemplaza <m:math><m:mi>t</m:mi></m:math> por <m:math><m:mn>56</m:mn></m:math>:</p>
-            <p><m:math><m:mrow><m:mi>D</m:mi><m:mo>=</m:mo><m:mn>85</m:mn><m:mo>·</m:mo><m:mn>56</m:mn></m:mrow></m:math></p>
+            <p>Como la persona mira videos durante 56 minutos, se reemplaza <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi></math> por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>56</mn></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>D</mi><mo>=</mo><mn>85</mn><mo>·</mo><mn>56</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular el consumo en megabytes</strong></p>
-            <p><m:math><m:mrow><m:mn>85</m:mn><m:mo>·</m:mo><m:mn>56</m:mn><m:mo>=</m:mo><m:mn>4760</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>85</mn><mo>·</mo><mn>56</mn><mo>=</mo><mn>4760</mn></mrow></math></p>
             <p>Entonces, el consumo es:</p>
-            <p><m:math><m:mrow><m:mi>D</m:mi><m:mo>=</m:mo><m:mn>4760</m:mn><m:mi>MB</m:mi></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>D</mi><mo>=</mo><mn>4760</mn><mi>MB</mi></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 4: Convertir de megabytes a gigabytes</strong></p>
             <p>El enunciado dice que:</p>
-            <p><m:math><m:mrow><m:mn>1</m:mn><m:mi>GB</m:mi><m:mo>=</m:mo><m:mn>1000</m:mn><m:mi>MB</m:mi></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mi>GB</mi><mo>=</mo><mn>1000</mn><mi>MB</mi></mrow></math></p>
             <p>Por lo tanto, para pasar de MB a GB se divide por 1000:</p>
-            <p><m:math><m:mrow><m:mn>4760</m:mn><m:mi>MB</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>4760</m:mn><m:mn>1000</m:mn></m:mfrac><m:mi>GB</m:mi><m:mo>=</m:mo><m:mn>4,76</m:mn><m:mi>GB</m:mi></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4760</mn><mi>MB</mi><mo>=</mo><mfrac><mn>4760</mn><mn>1000</mn></mfrac><mi>GB</mi><mo>=</mo><mn>4,76</mn><mi>GB</mi></mrow></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

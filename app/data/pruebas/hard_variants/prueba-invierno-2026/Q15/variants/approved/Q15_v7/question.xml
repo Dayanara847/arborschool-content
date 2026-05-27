@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v7" title="Q15_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v7" title="Q15_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,9 +8,9 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En un supermercado, se sabe que el 
-      <m:math><m:mn>35</m:mn><m:mo>%</m:mo></m:math> 
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>35</mn><mo>%</mo></math> 
       de los clientes no usa la tarjeta de fidelización. De los clientes que sí la usan, el 
-      <m:math><m:mn>60</m:mn><m:mo>%</m:mo></m:math> 
+      <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn><mo>%</mo></math> 
       paga sus compras con una aplicación móvil.
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
@@ -31,39 +31,39 @@
         <ol>
           <li>
             <p><strong>Paso 1: Determinar qué porcentaje sí usa la tarjeta de fidelización</strong></p>
-            <p>El enunciado dice que el <m:math><m:mn>35</m:mn><m:mo>%</m:mo></m:math> de los clientes no la usa.</p>
+            <p>El enunciado dice que el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>35</mn><mo>%</mo></math> de los clientes no la usa.</p>
             <p>Entonces, el porcentaje que sí la usa es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>100</m:mn><m:mo>%</m:mo><m:mo>−</m:mo><m:mn>35</m:mn><m:mo>%</m:mo><m:mo>=</m:mo><m:mn>65</m:mn><m:mo>%</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>100</mn><mo>%</mo><mo>−</mo><mn>35</mn><mo>%</mo><mo>=</mo><mn>65</mn><mo>%</mo>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Identificar el porcentaje que paga con aplicación móvil dentro de ese grupo</strong></p>
-            <p>De los clientes que sí usan la tarjeta, el <m:math><m:mn>60</m:mn><m:mo>%</m:mo></m:math> paga con aplicación móvil.</p>
-            <p>Eso significa que debemos calcular el <m:math><m:mn>60</m:mn><m:mo>%</m:mo></m:math> de <m:math><m:mn>65</m:mn><m:mo>%</m:mo></m:math>.</p>
+            <p>De los clientes que sí usan la tarjeta, el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn><mo>%</mo></math> paga con aplicación móvil.</p>
+            <p>Eso significa que debemos calcular el <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn><mo>%</mo></math> de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>65</mn><mo>%</mo></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Multiplicar los porcentajes</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>65</m:mn><m:mo>%</m:mo><m:mo>×</m:mo><m:mn>60</m:mn><m:mo>%</m:mo><m:mo>=</m:mo><m:mn>39</m:mn><m:mo>%</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>65</mn><mo>%</mo><mo>×</mo><mn>60</mn><mo>%</mo><mo>=</mo><mn>39</mn><mo>%</mo>
+                </mrow>
+              </math>
             </p>
             <p>También se puede verificar en forma decimal:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,65</m:mn><m:mo>×</m:mo><m:mn>0,60</m:mn><m:mo>=</m:mo><m:mn>0,39</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,65</mn><mo>×</mo><mn>0,60</mn><mo>=</mo><mn>0,39</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Y <m:math><m:mn>0,39</m:mn></m:math> corresponde a <m:math><m:mn>39</m:mn><m:mo>%</m:mo></m:math>.</p>
+            <p>Y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,39</mn></math> corresponde a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>39</mn><mo>%</mo></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar con las alternativas</strong></p>

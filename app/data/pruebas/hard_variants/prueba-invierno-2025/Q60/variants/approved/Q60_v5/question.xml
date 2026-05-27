@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q60_v5" title="Q60_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q60_v5" title="Q60_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -13,25 +13,25 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>En un grupo de datos, la desviación de un dato se calcula como 
-      <m:math>
-        <m:mrow>
-          <m:mi>x</m:mi>
-          <m:mo>-</m:mo>
-          <m:mi>p</m:mi>
-        </m:mrow>
-      </m:math>, donde x es el dato y p es el promedio de los datos del grupo.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mi>x</mi>
+          <mo>-</mo>
+          <mi>p</mi>
+        </mrow>
+      </math>, donde x es el dato y p es el promedio de los datos del grupo.
     </p>
     <p>Considera los siguientes tiempos de reacción (en segundos): 
-      <m:math>
-        <m:mrow>
-          <m:mtext>0,500; 0,505; 0,521; 0,537 y 0,537</m:mtext>
-        </m:mrow>
-      </m:math>. El promedio de estos cinco tiempos es 
-      <m:math>
-        <m:mrow>
-          <m:mtext>0,520</m:mtext>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mtext>0,500; 0,505; 0,521; 0,537 y 0,537</mtext>
+        </mrow>
+      </math>. El promedio de estos cinco tiempos es 
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mtext>0,520</mtext>
+        </mrow>
+      </math>.
       Si a cada uno de estos cinco tiempos se le calcula su desviación respecto de este promedio, 
       ¿cuál es la mediana de esas cinco desviaciones?
     </p>
@@ -53,59 +53,59 @@
             <p><strong>Paso 1: Calcular cada desviación</strong></p>
             <p>La desviación se obtiene restando al dato el promedio 0,520.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,500</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>0,520</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>−0,020</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,500</mn>
+                  <mo>−</mo>
+                  <mn>0,520</mn>
+                  <mo>=</mo>
+                  <mn>−0,020</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,505</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>0,520</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>−0,015</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,505</mn>
+                  <mo>−</mo>
+                  <mn>0,520</mn>
+                  <mo>=</mo>
+                  <mn>−0,015</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,521</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>0,520</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,001</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,521</mn>
+                  <mo>−</mo>
+                  <mn>0,520</mn>
+                  <mo>=</mo>
+                  <mn>0,001</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,537</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>0,520</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,017</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,537</mn>
+                  <mo>−</mo>
+                  <mn>0,520</mn>
+                  <mo>=</mo>
+                  <mn>0,017</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,537</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>0,520</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,017</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,537</mn>
+                  <mo>−</mo>
+                  <mn>0,520</mn>
+                  <mo>=</mo>
+                  <mn>0,017</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

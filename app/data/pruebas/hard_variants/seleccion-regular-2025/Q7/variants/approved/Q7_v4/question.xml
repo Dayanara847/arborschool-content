@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v4" title="Q7_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q7_v4" title="Q7_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,27 +13,27 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>Un estanque contiene 30 litros de agua al inicio del vaciado, que se realiza en 3 días. Al final del tercer día el estanque quedó vacío, porque ese día se retiró toda el agua que todavía quedaba. Luego se explica que el primer día se retiró 
-      <m:math>
-        <m:mfrac>
-          <m:mrow>
-            <m:mn>1</m:mn>
-          </m:mrow>
-          <m:mrow>
-            <m:mn>3</m:mn>
-          </m:mrow>
-        </m:mfrac>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mrow>
+            <mn>1</mn>
+          </mrow>
+          <mrow>
+            <mn>3</mn>
+          </mrow>
+        </mfrac>
+      </math>
       del agua inicial y que el segundo día se extrajo 
-      <m:math>
-        <m:mfrac>
-          <m:mrow>
-            <m:mn>3</m:mn>
-          </m:mrow>
-          <m:mrow>
-            <m:mn>5</m:mn>
-          </m:mrow>
-        </m:mfrac>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mfrac>
+          <mrow>
+            <mn>3</mn>
+          </mrow>
+          <mrow>
+            <mn>5</mn>
+          </mrow>
+        </mfrac>
+      </math>
       del agua que quedaba después del primer día.
     </p>
     <p>
@@ -42,12 +42,12 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>Selecciona una alternativa.</qti-prompt>
       
-      <qti-simple-choice identifier="ChoiceA">18<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El primer día se retira <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>30</m:mn><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math> litros, por lo que quedan <m:math><m:mrow><m:mn>30</m:mn><m:mo>−</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:mrow></m:math> litros. El segundo día se retira <m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math> litros, no 18.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">12<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El primer día se retira <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>30</m:mn><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math> litros, entonces quedan <m:math><m:mrow><m:mn>30</m:mn><m:mo>−</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:mrow></m:math> litros. El segundo día se extrae <m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math> litros.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">18<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El primer día se retira <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>×</mo><mn>30</mn><mo>=</mo><mn>10</mn></mrow></math> litros, por lo que quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>30</mn><mo>−</mo><mn>10</mn><mo>=</mo><mn>20</mn></mrow></math> litros. El segundo día se retira <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>5</mn></mfrac><mo>×</mo><mn>20</mn><mo>=</mo><mn>12</mn></mrow></math> litros, no 18.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">12<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El primer día se retira <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>×</mo><mn>30</mn><mo>=</mo><mn>10</mn></mrow></math> litros, entonces quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>30</mn><mo>−</mo><mn>10</mn><mo>=</mo><mn>20</mn></mrow></math> litros. El segundo día se extrae <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>5</mn></mfrac><mo>×</mo><mn>20</mn><mo>=</mo><mn>12</mn></mrow></math> litros.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceC">10<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El primer día se retira <m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>30</m:mn><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math> litros, así que después del primer día quedan <m:math><m:mrow><m:mn>20</m:mn></m:mrow></m:math> litros. El segundo día corresponde retirar <m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math> litros, no 10.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">10<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El primer día se retira <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>×</mo><mn>30</mn><mo>=</mo><mn>10</mn></mrow></math> litros, así que después del primer día quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn></mrow></math> litros. El segundo día corresponde retirar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>5</mn></mfrac><mo>×</mo><mn>20</mn><mo>=</mo><mn>12</mn></mrow></math> litros, no 10.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">8<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Después del primer día quedan <m:math><m:mrow><m:mn>30</m:mn><m:mo>−</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>30</m:mn><m:mo>=</m:mo><m:mn>30</m:mn><m:mo>−</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:mrow></m:math> litros. El segundo día se retira <m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math> litros, no 8.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">8<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Después del primer día quedan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>30</mn><mo>−</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>×</mo><mn>30</mn><mo>=</mo><mn>30</mn><mo>−</mo><mn>10</mn><mo>=</mo><mn>20</mn></mrow></math> litros. El segundo día se retira <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>5</mn></mfrac><mo>×</mo><mn>20</mn><mo>=</mo><mn>12</mn></mrow></math> litros, no 8.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -56,20 +56,20 @@
           <li>
             <p><strong>Paso 1: Calcular lo retirado el primer día</strong></p>
             <p>El estanque tenía 30 litros al inicio.</p>
-            <p>El primer día se retiró <m:math><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac></m:math> del agua inicial:</p>
-            <p><m:math><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>3</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>30</m:mn><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math></p>
+            <p>El primer día se retiró <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>3</mn></mfrac></math> del agua inicial:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>×</mo><mn>30</mn><mo>=</mo><mn>10</mn></mrow></math></p>
             <p>Entonces, el primer día se retiraron 10 litros.</p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular cuánta agua quedó después del primer día</strong></p>
             <p>Al agua inicial se le restan los 10 litros retirados:</p>
-            <p><m:math><m:mrow><m:mn>30</m:mn><m:mo>−</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>20</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>30</mn><mo>−</mo><mn>10</mn><mo>=</mo><mn>20</mn></mrow></math></p>
             <p>Después del primer día quedaron 20 litros.</p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular lo retirado el segundo día</strong></p>
-            <p>El segundo día se extrajo <m:math><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac></m:math> de lo que quedaba después del primer día, es decir, de 20 litros:</p>
-            <p><m:math><m:mrow><m:mfrac><m:mn>3</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>×</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>20</m:mn></m:mrow><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mn>60</m:mn><m:mn>5</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math></p>
+            <p>El segundo día se extrajo <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>3</mn><mn>5</mn></mfrac></math> de lo que quedaba después del primer día, es decir, de 20 litros:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mn>3</mn><mn>5</mn></mfrac><mo>×</mo><mn>20</mn><mo>=</mo><mfrac><mrow><mn>3</mn><mo>×</mo><mn>20</mn></mrow><mn>5</mn></mfrac><mo>=</mo><mfrac><mn>60</mn><mn>5</mn></mfrac><mo>=</mo><mn>12</mn></mrow></math></p>
             <p>Por lo tanto, el segundo día se retiraron 12 litros.</p>
           </li>
           <li>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q36_v14" title="Q36_v14" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q36_v14" title="Q36_v14" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,39 +14,39 @@
     <p>La persona encargada de verificar las ventas desea determinar cuántas novelas se vendieron. Para ello realiza el siguiente procedimiento, en el que comete un error.</p>
     <div>
       <p>Paso 1: Representa con la letra x la cantidad de novelas vendidas y con la letra y la cantidad de cómics. Luego establece la ecuación 
-        <m:math>
-          <m:mi>x</m:mi>
-          <m:mo>+</m:mo>
-          <m:mi>y</m:mi>
-          <m:mo>=</m:mo>
-          <m:mn>90</m:mn>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>x</mi>
+          <mo>+</mo>
+          <mi>y</mi>
+          <mo>=</mo>
+          <mn>90</mn>
+        </math>.
       </p>
     </div>
     <p>Paso 2: Considera que los $860 000 incluyen también el valor de las bolsas, por lo que primero calcula 
-      <m:math>
-        <m:mn>860&#160;000</m:mn>
-        <m:mo>−</m:mo>
-        <m:mn>50</m:mn>
-        <m:mo>·</m:mo>
-        <m:mn>1&#160;000</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>860&#160;000</mn>
+        <mo>−</mo>
+        <mn>50</mn>
+        <mo>·</mo>
+        <mn>1&#160;000</mn>
+      </math>
       para obtener lo recaudado solo por la venta de libros y luego plantea la ecuación de dinero 
-      <m:math>
-        <m:mn>12&#160;000</m:mn>
-        <m:mi>x</m:mi>
-        <m:mo>+</m:mo>
-        <m:mn>8&#160;000</m:mn>
-        <m:mi>y</m:mi>
-        <m:mo>=</m:mo>
-        <m:mn>810&#160;000</m:mn>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>12&#160;000</mn>
+        <mi>x</mi>
+        <mo>+</mo>
+        <mn>8&#160;000</mn>
+        <mi>y</mi>
+        <mo>=</mo>
+        <mn>810&#160;000</mn>
+      </math>.
     </p>
     <div>
       <p>Paso 3: Resuelve el sistema formado por las dos ecuaciones anteriores utilizando procedimientos algebraicos y obtiene un valor para 
-        <m:math>
-          <m:mi>x</m:mi>
-        </m:math>.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>x</mi>
+        </math>.
       </p>
     </div>
     <p>Paso 4: Interpreta el valor obtenido para x y concluye que esa es la cantidad de novelas vendidas en el día.</p>
@@ -54,12 +54,12 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-prompt>Seleccione una alternativa.</qti-prompt>
       
-      <qti-simple-choice identifier="ChoiceA">En el Paso 1<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El Paso 1 sí representa correctamente la información “se vendieron 90 libros en total”, mediante <m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>90</m:mn></m:math>. Si <m:math><m:mi>x</m:mi></m:math> es la cantidad de novelas y <m:math><m:mi>y</m:mi></m:math> la de cómics, entonces la suma de ambas cantidades debe ser 90.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceB">En el Paso 2<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El error está en el Paso 2, porque el enunciado dice que se recaudaron $860 000 exclusivamente por la venta de libros. Por eso no corresponde restar el valor de las 50 bolsas. Al hacer <m:math><m:mn>860&#160;000</m:mn><m:mo>−</m:mo><m:mn>50</m:mn><m:mo>·</m:mo><m:mn>1&#160;000</m:mn><m:mo>=</m:mo><m:mn>810&#160;000</m:mn></m:math> se cambia indebidamente la recaudación real de libros. La ecuación correcta del dinero debía ser <m:math><m:mn>12&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8&#160;000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>860&#160;000</m:mn></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">En el Paso 1<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El Paso 1 sí representa correctamente la información “se vendieron 90 libros en total”, mediante <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>90</mn></math>. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> es la cantidad de novelas y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> la de cómics, entonces la suma de ambas cantidades debe ser 90.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">En el Paso 2<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El error está en el Paso 2, porque el enunciado dice que se recaudaron $860 000 exclusivamente por la venta de libros. Por eso no corresponde restar el valor de las 50 bolsas. Al hacer <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>860&#160;000</mn><mo>−</mo><mn>50</mn><mo>·</mo><mn>1&#160;000</mn><mo>=</mo><mn>810&#160;000</mn></math> se cambia indebidamente la recaudación real de libros. La ecuación correcta del dinero debía ser <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12&#160;000</mn><mi>x</mi><mo>+</mo><mn>8&#160;000</mn><mi>y</mi><mo>=</mo><mn>860&#160;000</mn></math>.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceC">En el Paso 3<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si se usan las ecuaciones planteadas en los pasos anteriores, el procedimiento algebraico del Paso 3 puede realizarse correctamente. Desde <m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>90</m:mn></m:math> se obtiene <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>90</m:mn><m:mo>−</m:mo><m:mi>x</m:mi></m:math>. Al reemplazar en <m:math><m:mn>12&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8&#160;000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>810&#160;000</m:mn></m:math>, resulta <m:math><m:mn>12&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8&#160;000</m:mn><m:mo>(</m:mo><m:mn>90</m:mn><m:mo>−</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>810&#160;000</m:mn></m:math>, y de allí <m:math><m:mn>4&#160;000</m:mn><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>90&#160;000</m:mn></m:math>, por lo que <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>22,5</m:mn></m:math>. El primer error ocurrió antes, en la ecuación del dinero del Paso 2.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">En el Paso 3<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si se usan las ecuaciones planteadas en los pasos anteriores, el procedimiento algebraico del Paso 3 puede realizarse correctamente. Desde <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>90</mn></math> se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>90</mn><mo>−</mo><mi>x</mi></math>. Al reemplazar en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12&#160;000</mn><mi>x</mi><mo>+</mo><mn>8&#160;000</mn><mi>y</mi><mo>=</mo><mn>810&#160;000</mn></math>, resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12&#160;000</mn><mi>x</mi><mo>+</mo><mn>8&#160;000</mn><mo>(</mo><mn>90</mn><mo>−</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>810&#160;000</mn></math>, y de allí <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4&#160;000</mn><mi>x</mi><mo>=</mo><mn>90&#160;000</mn></math>, por lo que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>22,5</mn></math>. El primer error ocurrió antes, en la ecuación del dinero del Paso 2.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">En el Paso 4<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. En el Paso 4 se interpreta el valor obtenido, pero el problema aparece antes. Con las ecuaciones usadas en los pasos 1 y 2 se obtiene <m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>22,5</m:mn></m:math>, valor que no puede representar una cantidad de novelas. Esa contradicción se origina porque en el Paso 2 se cambió indebidamente la recaudación de libros desde $860 000 a $810 000, aun cuando el enunciado indica que los $860 000 ya corresponden exclusivamente a libros.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">En el Paso 4<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. En el Paso 4 se interpreta el valor obtenido, pero el problema aparece antes. Con las ecuaciones usadas en los pasos 1 y 2 se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>22,5</mn></math>, valor que no puede representar una cantidad de novelas. Esa contradicción se origina porque en el Paso 2 se cambió indebidamente la recaudación de libros desde $860 000 a $810 000, aun cuando el enunciado indica que los $860 000 ya corresponden exclusivamente a libros.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -67,12 +67,12 @@
         <ol>
           <li>
             <p><strong>Identificar las variables</strong></p>
-            <p>Sea <m:math><m:mi>x</m:mi></m:math> la cantidad de novelas vendidas y sea <m:math><m:mi>y</m:mi></m:math> la cantidad de cómics vendidos.</p>
+            <p>Sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> la cantidad de novelas vendidas y sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> la cantidad de cómics vendidos.</p>
           </li>
           <li>
             <p><strong>Plantear la ecuación por cantidad total de libros</strong></p>
             <p>Como se vendieron 90 libros en total, se cumple:</p>
-            <p><m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>90</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>90</mn></math></p>
             <p>Por lo tanto, el Paso 1 está bien planteado.</p>
           </li>
           <li>
@@ -80,33 +80,33 @@
             <p>El enunciado dice que el stand recaudó $860 000 exclusivamente por la venta de libros.</p>
             <p>Eso significa que los $860 000 ya no incluyen el dinero de las bolsas.</p>
             <p>Entonces no corresponde hacer la resta:</p>
-            <p><m:math><m:mn>860&#160;000</m:mn><m:mo>−</m:mo><m:mn>50</m:mn><m:mo>·</m:mo><m:mn>1&#160;000</m:mn><m:mo>=</m:mo><m:mn>810&#160;000</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>860&#160;000</mn><mo>−</mo><mn>50</mn><mo>·</mo><mn>1&#160;000</mn><mo>=</mo><mn>810&#160;000</mn></math></p>
             <p>Esa resta usa una interpretación incorrecta del enunciado.</p>
           </li>
           <li>
             <p><strong>Plantear la ecuación correcta del dinero</strong></p>
             <p>Cada novela aporta $12 000 y cada cómic aporta $8 000. Como los $860 000 corresponden solo a libros, la ecuación correcta es:</p>
-            <p><m:math><m:mn>12&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8&#160;000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>860&#160;000</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12&#160;000</mn><mi>x</mi><mo>+</mo><mn>8&#160;000</mn><mi>y</mi><mo>=</mo><mn>860&#160;000</mn></math></p>
           </li>
           <li>
             <p><strong>Resolver el sistema correcto</strong></p>
             <p>El sistema es:</p>
-            <p><m:math><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>90</m:mn></m:math></p>
-            <p><m:math><m:mn>12&#160;000</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8&#160;000</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>860&#160;000</m:mn></m:math></p>
-            <p>Dividimos la segunda ecuación por <m:math><m:mn>4&#160;000</m:mn></m:math>:</p>
-            <p><m:math><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>215</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>90</mn></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12&#160;000</mn><mi>x</mi><mo>+</mo><mn>8&#160;000</mn><mi>y</mi><mo>=</mo><mn>860&#160;000</mn></math></p>
+            <p>Dividimos la segunda ecuación por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4&#160;000</mn></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo>=</mo><mn>215</mn></math></p>
             <p>Multiplicamos la primera ecuación por 2:</p>
-            <p><m:math><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>180</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo>=</mo><mn>180</mn></math></p>
             <p>Restamos ambas ecuaciones:</p>
-            <p><m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mi>y</m:mi><m:mo>)</m:mo><m:mo>−</m:mo><m:mo>(</m:mo><m:mn>2</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mi>y</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>215</m:mn><m:mo>−</m:mo><m:mn>180</m:mn></m:math></p>
-            <p><m:math><m:mi>x</m:mi><m:mo>=</m:mo><m:mn>35</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo>)</mo><mo>−</mo><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo>)</mo><mo>=</mo><mn>215</mn><mo>−</mo><mn>180</mn></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>=</mo><mn>35</mn></math></p>
           </li>
           <li>
             <p><strong>Interpretar el resultado</strong></p>
             <p>Se vendieron 35 novelas.</p>
-            <p>Además, como <m:math><m:mi>y</m:mi><m:mo>=</m:mo><m:mn>90</m:mn><m:mo>−</m:mo><m:mn>35</m:mn><m:mo>=</m:mo><m:mn>55</m:mn></m:math>, se vendieron 55 cómics.</p>
+            <p>Además, como <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>=</mo><mn>90</mn><mo>−</mo><mn>35</mn><mo>=</mo><mn>55</mn></math>, se vendieron 55 cómics.</p>
             <p>Verificación del dinero:</p>
-            <p><m:math><m:mn>12&#160;000</m:mn><m:mo>·</m:mo><m:mn>35</m:mn><m:mo>+</m:mo><m:mn>8&#160;000</m:mn><m:mo>·</m:mo><m:mn>55</m:mn><m:mo>=</m:mo><m:mn>420&#160;000</m:mn><m:mo>+</m:mo><m:mn>440&#160;000</m:mn><m:mo>=</m:mo><m:mn>860&#160;000</m:mn></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12&#160;000</mn><mo>·</mo><mn>35</mn><mo>+</mo><mn>8&#160;000</mn><mo>·</mo><mn>55</mn><mo>=</mo><mn>420&#160;000</mn><mo>+</mo><mn>440&#160;000</mn><mo>=</mo><mn>860&#160;000</mn></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>

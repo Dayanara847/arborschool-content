@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v4" title="Q27_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q27_v4" title="Q27_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -13,32 +13,32 @@
   </qti-outcome-declaration>
   <qti-item-body>
     <p>Se define la expresión algebraica 
-      <m:math>
-        <m:mi>P</m:mi>
-        <m:mo>-</m:mo>
-        <m:mn>18</m:mn>
-        <m:mo>·</m:mo>
-        <m:mi>M</m:mi>
-      </m:math>, donde 
-      <m:math>
-        <m:mi>P</m:mi>
-      </m:math> representa el dinero en pesos que lleva una persona y 
-      <m:math>
-        <m:mi>M</m:mi>
-      </m:math> el precio en pesos de cada entrada para un concierto. Se sabe que el dinero 
-      <m:math>
-        <m:mi>P</m:mi>
-      </m:math> alcanza para pagar exactamente 18 entradas.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>P</mi>
+        <mo>-</mo>
+        <mn>18</mn>
+        <mo>·</mo>
+        <mi>M</mi>
+      </math>, donde 
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>P</mi>
+      </math> representa el dinero en pesos que lleva una persona y 
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>M</mi>
+      </math> el precio en pesos de cada entrada para un concierto. Se sabe que el dinero 
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>P</mi>
+      </math> alcanza para pagar exactamente 18 entradas.
     </p>
     <p>
       ¿Qué representa la expresión 
-      <m:math>
-        <m:mi>P</m:mi>
-        <m:mo>-</m:mo>
-        <m:mn>18</m:mn>
-        <m:mo>·</m:mo>
-        <m:mi>M</m:mi>
-      </m:math> en esta situación?
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>P</mi>
+        <mo>-</mo>
+        <mn>18</mn>
+        <mo>·</mo>
+        <mi>M</mi>
+      </math> en esta situación?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">El total que la persona paga por las 18 entradas.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El total que la persona paga por 18 entradas es 18·M. En cambio, la expresión dada es P − 18·M, es decir, el dinero inicial menos lo pagado por las 18 entradas. Como además P alcanza exactamente para 18 entradas, se cumple P = 18·M y entonces P − 18·M = 0.</qti-feedback-inline></qti-simple-choice>
@@ -53,15 +53,15 @@
           <li>
             <p><strong>Paso 1: Interpretar cada símbolo</strong></p>
             <p>
-              <m:math>
-                <m:mi>P</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>P</mi>
+              </math>
               representa el dinero que lleva la persona, en pesos.
             </p>
             <p>
-              <m:math>
-                <m:mi>M</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>M</mi>
+              </math>
               representa el precio de una entrada, en pesos.
             </p>
           </li>
@@ -69,11 +69,11 @@
             <p><strong>Paso 2: Interpretar el producto</strong></p>
             <p>
               El valor
-              <m:math>
-                <m:mn>18</m:mn>
-                <m:mo>·</m:mo>
-                <m:mi>M</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>18</mn>
+                <mo>·</mo>
+                <mi>M</mi>
+              </math>
               representa el costo total de 18 entradas.
             </p>
           </li>
@@ -81,13 +81,13 @@
             <p><strong>Paso 3: Interpretar la resta</strong></p>
             <p>
               La expresión
-              <m:math>
-                <m:mi>P</m:mi>
-                <m:mo>-</m:mo>
-                <m:mn>18</m:mn>
-                <m:mo>·</m:mo>
-                <m:mi>M</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>P</mi>
+                <mo>-</mo>
+                <mn>18</mn>
+                <mo>·</mo>
+                <mi>M</mi>
+              </math>
               significa dinero inicial menos dinero gastado en 18 entradas.
             </p>
             <p>
@@ -98,54 +98,54 @@
             <p><strong>Paso 4: Usar la información del enunciado</strong></p>
             <p>
               El enunciado dice que el dinero
-              <m:math>
-                <m:mi>P</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>P</mi>
+              </math>
               alcanza para pagar exactamente 18 entradas. Eso significa:
             </p>
             <p>
-              <m:math>
-                <m:mi>P</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>18</m:mn>
-                <m:mo>·</m:mo>
-                <m:mi>M</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>P</mi>
+                <mo>=</mo>
+                <mn>18</mn>
+                <mo>·</mo>
+                <mi>M</mi>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 5: Sustituir en la expresión</strong></p>
             <p>
               Reemplazando
-              <m:math>
-                <m:mi>P</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>P</mi>
+              </math>
               por
-              <m:math>
-                <m:mn>18</m:mn>
-                <m:mo>·</m:mo>
-                <m:mi>M</m:mi>
-              </m:math>,
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>18</mn>
+                <mo>·</mo>
+                <mi>M</mi>
+              </math>,
               se obtiene:
             </p>
             <p>
-              <m:math>
-                <m:mi>P</m:mi>
-                <m:mo>-</m:mo>
-                <m:mn>18</m:mn>
-                <m:mo>·</m:mo>
-                <m:mi>M</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>18</m:mn>
-                <m:mo>·</m:mo>
-                <m:mi>M</m:mi>
-                <m:mo>-</m:mo>
-                <m:mn>18</m:mn>
-                <m:mo>·</m:mo>
-                <m:mi>M</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>0</m:mn>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>P</mi>
+                <mo>-</mo>
+                <mn>18</mn>
+                <mo>·</mo>
+                <mi>M</mi>
+                <mo>=</mo>
+                <mn>18</mn>
+                <mo>·</mo>
+                <mi>M</mi>
+                <mo>-</mo>
+                <mn>18</mn>
+                <mo>·</mo>
+                <mi>M</mi>
+                <mo>=</mo>
+                <mn>0</mn>
+              </math>
             </p>
           </li>
           <li>

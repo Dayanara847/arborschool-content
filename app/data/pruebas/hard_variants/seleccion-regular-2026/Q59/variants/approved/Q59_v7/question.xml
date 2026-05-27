@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q59_v7" title="Q59_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q59_v7" title="Q59_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -7,20 +7,20 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       Una piscina tendrá forma rectangular y se revestirá en su fondo. Se sabe que el área del fondo será de 
-      <m:math>
-        <m:mn>96</m:mn>
-        <m:mo> </m:mo>
-        <m:msup>
-          <m:mi>m</m:mi>
-          <m:mn>2</m:mn>
-        </m:msup>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>96</mn>
+        <mo> </mo>
+        <msup>
+          <mi>m</mi>
+          <mn>2</mn>
+        </msup>
+      </math>
       y que el ancho medirá 
-      <m:math>
-        <m:mn>4</m:mn>
-        <m:mo> </m:mo>
-        <m:mi>m</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>4</mn>
+        <mo> </mo>
+        <mi>m</mi>
+      </math>
       menos que el largo.
     </p>
     <p>
@@ -32,58 +32,58 @@
       <qti-prompt>Selecciona la expresión que representa correctamente la medida del largo.</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:msqrt>
-              <m:mn>96</m:mn>
-            </m:msqrt>
-            <m:mo>+</m:mo>
-            <m:mn>4</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <msqrt>
+              <mn>96</mn>
+            </msqrt>
+            <mo>+</mo>
+            <mn>4</mn>
+          </mrow>
+        </math>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mn>2</m:mn>
-            <m:mo>+</m:mo>
-            <m:msqrt>
-              <m:mrow>
-                <m:mn>96</m:mn>
-                <m:mo>+</m:mo>
-                <m:mn>4</m:mn>
-              </m:mrow>
-            </m:msqrt>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mn>2</mn>
+            <mo>+</mo>
+            <msqrt>
+              <mrow>
+                <mn>96</mn>
+                <mo>+</mo>
+                <mn>4</mn>
+              </mrow>
+            </msqrt>
+          </mrow>
+        </math>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:msqrt>
-              <m:mn>96</m:mn>
-            </m:msqrt>
-            <m:mo>+</m:mo>
-            <m:mn>2</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <msqrt>
+              <mn>96</mn>
+            </msqrt>
+            <mo>+</mo>
+            <mn>2</mn>
+          </mrow>
+        </math>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:msqrt>
-              <m:mrow>
-                <m:mn>96</m:mn>
-                <m:mo>-</m:mo>
-                <m:mn>4</m:mn>
-              </m:mrow>
-            </m:msqrt>
-            <m:mo>+</m:mo>
-            <m:mn>2</m:mn>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <msqrt>
+              <mrow>
+                <mn>96</mn>
+                <mo>-</mo>
+                <mn>4</mn>
+              </mrow>
+            </msqrt>
+            <mo>+</mo>
+            <mn>2</mn>
+          </mrow>
+        </math>
       </qti-simple-choice>
     </qti-choice-interaction>
   </qti-item-body>

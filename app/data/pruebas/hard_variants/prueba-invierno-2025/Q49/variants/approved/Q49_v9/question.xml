@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q49_v9" title="Q49_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q49_v9" title="Q49_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -11,64 +11,64 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
         
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>32</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>16</m:mn>
-            <m:msqrt>
-              <m:mn>2</m:mn>
-            </m:msqrt>
-            <m:mo>)</m:mo>
-            <m:mi>cm</m:mi>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>32</mn>
+            <mo>+</mo>
+            <mn>16</mn>
+            <msqrt>
+              <mn>2</mn>
+            </msqrt>
+            <mo>)</mo>
+            <mi>cm</mi>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. La mitad del área del rectángulo es 64 cm², así que si los catetos del triángulo rectángulo isósceles miden a, se cumple a × a ÷ 2 = 64, es decir, a² = 128 y a = 8√2. Entonces el perímetro es 16√2 + 16 cm, no 32 + 16√2 cm.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>16</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>16</m:mn>
-            <m:msqrt>
-              <m:mn>2</m:mn>
-            </m:msqrt>
-            <m:mo>)</m:mo>
-            <m:mi>cm</m:mi>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>16</mn>
+            <mo>+</mo>
+            <mn>16</mn>
+            <msqrt>
+              <mn>2</mn>
+            </msqrt>
+            <mo>)</mo>
+            <mi>cm</mi>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El área del rectángulo es 8 × 16 = 128 cm² y su mitad es 64 cm². Si los catetos iguales del triángulo miden a, entonces a² ÷ 2 = 64, por lo que a² = 128 y a = 8√2. La hipotenusa vale 8√2 × √2 = 16. Así, el perímetro es 8√2 + 8√2 + 16 = 16 + 16√2 cm.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>16</m:mn>
-            <m:mo>+</m:mo>
-            <m:mn>8</m:mn>
-            <m:msqrt>
-              <m:mn>2</m:mn>
-            </m:msqrt>
-            <m:mo>)</m:mo>
-            <m:mi>cm</m:mi>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>16</mn>
+            <mo>+</mo>
+            <mn>8</mn>
+            <msqrt>
+              <mn>2</mn>
+            </msqrt>
+            <mo>)</mo>
+            <mi>cm</mi>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La mitad del área del rectángulo es 64 cm². En un triángulo rectángulo isósceles con catetos iguales a, se cumple a² ÷ 2 = 64, de donde a² = 128 y a = 8√2. Eso significa que cada cateto mide 8√2, no 4√2. La hipotenusa es 16, por lo tanto el perímetro correcto es 16 + 16√2 cm, no 16 + 8√2 cm.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
         
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>48</m:mn>
-            <m:mo>)</m:mo>
-            <m:mi>cm</m:mi>
-          </m:mrow>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>48</mn>
+            <mo>)</mo>
+            <mi>cm</mi>
+          </mrow>
+        </math>
         <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. La mitad del área del rectángulo es 64 cm². Si los catetos iguales del triángulo miden a, entonces a² ÷ 2 = 64, así que a² = 128 y a = 8√2. La hipotenusa vale 16. El perímetro es 16 + 16√2 cm. Como √2 no es igual a 2, ese perímetro no es 48 cm.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
@@ -79,140 +79,140 @@
           <li>
             <p><strong>Calcular el área del rectángulo</strong></p>
             <p>El rectángulo mide 8 cm por 16 cm, entonces su área es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>8</m:mn>
-                <m:mo>×</m:mo>
-                <m:mn>16</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>128</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>8</mn>
+                <mo>×</mo>
+                <mn>16</mn>
+                <mo>=</mo>
+                <mn>128</mn>
+              </mrow>
+            </math>
             <p>Por lo tanto, el área del rectángulo es 128 cm².</p>
           </li>
           <li>
             <p><strong>Calcular el área del triángulo</strong></p>
             <p>El triángulo tiene un área exactamente igual a la mitad del área del rectángulo:</p>
-            <m:math>
-              <m:mrow>
-                <m:mn>128</m:mn>
-                <m:mo>÷</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>64</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mn>128</mn>
+                <mo>÷</mo>
+                <mn>2</mn>
+                <mo>=</mo>
+                <mn>64</mn>
+              </mrow>
+            </math>
             <p>Entonces, el área del triángulo es 64 cm².</p>
           </li>
           <li>
             <p><strong>Plantear el área del triángulo rectángulo isósceles</strong></p>
-            <p>Como es rectángulo isósceles, sus dos catetos son iguales. Si cada cateto mide <m:math><m:mi>a</m:mi></m:math>, su área es:</p>
-            <m:math>
-              <m:mrow>
-                <m:mfrac>
-                  <m:mrow>
-                    <m:mi>a</m:mi>
-                    <m:mo>×</m:mo>
-                    <m:mi>a</m:mi>
-                  </m:mrow>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-                <m:mo>=</m:mo>
-                <m:mn>64</m:mn>
-              </m:mrow>
-            </m:math>
+            <p>Como es rectángulo isósceles, sus dos catetos son iguales. Si cada cateto mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi></math>, su área es:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mfrac>
+                  <mrow>
+                    <mi>a</mi>
+                    <mo>×</mo>
+                    <mi>a</mi>
+                  </mrow>
+                  <mn>2</mn>
+                </mfrac>
+                <mo>=</mo>
+                <mn>64</mn>
+              </mrow>
+            </math>
             <p>Multiplicando ambos lados por 2:</p>
-            <m:math>
-              <m:mrow>
-                <m:msup>
-                  <m:mi>a</m:mi>
-                  <m:mn>2</m:mn>
-                </m:msup>
-                <m:mo>=</m:mo>
-                <m:mn>128</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <msup>
+                  <mi>a</mi>
+                  <mn>2</mn>
+                </msup>
+                <mo>=</mo>
+                <mn>128</mn>
+              </mrow>
+            </math>
             <p>Entonces:</p>
-            <m:math>
-              <m:mrow>
-                <m:mi>a</m:mi>
-                <m:mo>=</m:mo>
-                <m:msqrt>
-                  <m:mn>128</m:mn>
-                </m:msqrt>
-                <m:mo>=</m:mo>
-                <m:msqrt>
-                  <m:mrow>
-                    <m:mn>64</m:mn>
-                    <m:mo>×</m:mo>
-                    <m:mn>2</m:mn>
-                  </m:mrow>
-                </m:msqrt>
-                <m:mo>=</m:mo>
-                <m:mn>8</m:mn>
-                <m:msqrt>
-                  <m:mn>2</m:mn>
-                </m:msqrt>
-              </m:mrow>
-            </m:math>
-            <p>Cada cateto mide <m:math><m:mrow><m:mn>8</m:mn><m:msqrt><m:mn>2</m:mn></m:msqrt></m:mrow></m:math> cm.</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mi>a</mi>
+                <mo>=</mo>
+                <msqrt>
+                  <mn>128</mn>
+                </msqrt>
+                <mo>=</mo>
+                <msqrt>
+                  <mrow>
+                    <mn>64</mn>
+                    <mo>×</mo>
+                    <mn>2</mn>
+                  </mrow>
+                </msqrt>
+                <mo>=</mo>
+                <mn>8</mn>
+                <msqrt>
+                  <mn>2</mn>
+                </msqrt>
+              </mrow>
+            </math>
+            <p>Cada cateto mide <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><msqrt><mn>2</mn></msqrt></mrow></math> cm.</p>
           </li>
           <li>
             <p><strong>Calcular la hipotenusa</strong></p>
-            <p>En un triángulo rectángulo isósceles, la hipotenusa es el cateto multiplicado por <m:math><m:msqrt><m:mn>2</m:mn></m:msqrt></m:math>:</p>
-            <m:math>
-              <m:mrow>
-                <m:mrow>
-                  <m:mn>8</m:mn>
-                  <m:msqrt>
-                    <m:mn>2</m:mn>
-                  </m:msqrt>
-                </m:mrow>
-                <m:mo>×</m:mo>
-                <m:msqrt>
-                  <m:mn>2</m:mn>
-                </m:msqrt>
-                <m:mo>=</m:mo>
-                <m:mn>8</m:mn>
-                <m:mo>×</m:mo>
-                <m:mn>2</m:mn>
-                <m:mo>=</m:mo>
-                <m:mn>16</m:mn>
-              </m:mrow>
-            </m:math>
+            <p>En un triángulo rectángulo isósceles, la hipotenusa es el cateto multiplicado por <math xmlns="http://www.w3.org/1998/Math/MathML"><msqrt><mn>2</mn></msqrt></math>:</p>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mrow>
+                  <mn>8</mn>
+                  <msqrt>
+                    <mn>2</mn>
+                  </msqrt>
+                </mrow>
+                <mo>×</mo>
+                <msqrt>
+                  <mn>2</mn>
+                </msqrt>
+                <mo>=</mo>
+                <mn>8</mn>
+                <mo>×</mo>
+                <mn>2</mn>
+                <mo>=</mo>
+                <mn>16</mn>
+              </mrow>
+            </math>
             <p>La hipotenusa mide 16 cm.</p>
           </li>
           <li>
             <p><strong>Calcular el perímetro</strong></p>
             <p>Sumamos los tres lados:</p>
-            <m:math>
-              <m:mrow>
-                <m:mrow>
-                  <m:mn>8</m:mn>
-                  <m:msqrt>
-                    <m:mn>2</m:mn>
-                  </m:msqrt>
-                </m:mrow>
-                <m:mo>+</m:mo>
-                <m:mrow>
-                  <m:mn>8</m:mn>
-                  <m:msqrt>
-                    <m:mn>2</m:mn>
-                  </m:msqrt>
-                </m:mrow>
-                <m:mo>+</m:mo>
-                <m:mn>16</m:mn>
-                <m:mo>=</m:mo>
-                <m:mrow>
-                  <m:mn>16</m:mn>
-                  <m:msqrt>
-                    <m:mn>2</m:mn>
-                  </m:msqrt>
-                </m:mrow>
-                <m:mo>+</m:mo>
-                <m:mn>16</m:mn>
-              </m:mrow>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mrow>
+                <mrow>
+                  <mn>8</mn>
+                  <msqrt>
+                    <mn>2</mn>
+                  </msqrt>
+                </mrow>
+                <mo>+</mo>
+                <mrow>
+                  <mn>8</mn>
+                  <msqrt>
+                    <mn>2</mn>
+                  </msqrt>
+                </mrow>
+                <mo>+</mo>
+                <mn>16</mn>
+                <mo>=</mo>
+                <mrow>
+                  <mn>16</mn>
+                  <msqrt>
+                    <mn>2</mn>
+                  </msqrt>
+                </mrow>
+                <mo>+</mo>
+                <mn>16</mn>
+              </mrow>
+            </math>
             <p>Por lo tanto, el perímetro del triángulo es <strong>16 + 16√2 cm</strong>.</p>
           </li>
           <li>

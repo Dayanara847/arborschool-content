@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q33_v6" title="Q33_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q33_v6" title="Q33_v6" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -6,7 +6,7 @@
   </qti-response-declaration>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En un partido de básquetbol, un jugador puede anotar desde diferentes posiciones: algunos lanzamientos valen dos puntos y otros, tres puntos.</p>
-    <p>La cantidad de puntos que obtiene el jugador en cierto momento del partido se modela con la ecuación <m:math><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>16</m:mn><m:mo>=</m:mo><m:mn>49</m:mn></m:math>, donde <mi>x</mi> representa una cantidad de lanzamientos de tres puntos. ¿Cuál de las siguientes descripciones es coherente con esta ecuación?</p>
+    <p>La cantidad de puntos que obtiene el jugador en cierto momento del partido se modela con la ecuación <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn><mi>x</mi><mo>+</mo><mn>16</mn><mo>=</mo><mn>49</mn></math>, donde <mi>x</mi> representa una cantidad de lanzamientos de tres puntos. ¿Cuál de las siguientes descripciones es coherente con esta ecuación?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">En un partido, un jugador anota 16 lanzamientos de dos puntos y x lanzamientos de tres puntos, y con eso llega a un total de 49 puntos.</qti-simple-choice>

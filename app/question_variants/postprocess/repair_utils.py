@@ -5,6 +5,8 @@ from __future__ import annotations
 import re
 import xml.etree.ElementTree as ET
 
+from app.utils.mathml_normalization import normalize_mathml_namespace_prefixes
+
 NS = {"qti": "http://www.imsglobal.org/xsd/imsqtiasi_v3p0"}
 QTI_NS = "http://www.imsglobal.org/xsd/imsqtiasi_v3p0"
 MATHML_NS = "http://www.w3.org/1998/Math/MathML"
@@ -117,7 +119,9 @@ def clone_element(element: ET.Element) -> ET.Element:
 
 
 def serialize_xml(element: ET.Element) -> str:
-    return ET.tostring(element, encoding="unicode")
+    return normalize_mathml_namespace_prefixes(
+        ET.tostring(element, encoding="unicode"),
+    )
 
 
 def canonicalize_qti_markup(qti_xml: str) -> str:

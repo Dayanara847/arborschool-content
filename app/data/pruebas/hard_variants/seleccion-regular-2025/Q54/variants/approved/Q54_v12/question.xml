@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q54_v12" title="Q54_v12" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q54_v12" title="Q54_v12" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -12,7 +12,7 @@
     </qti-default-value>
   </qti-outcome-declaration>
   <qti-item-body>
-    <p>En una encuesta se preguntó a los estudiantes de dos cursos, A y B, cuál es su asignatura preferida. En cada curso hay <m:math><m:mn>30</m:mn></m:math> estudiantes.</p>
+    <p>En una encuesta se preguntó a los estudiantes de dos cursos, A y B, cuál es su asignatura preferida. En cada curso hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> estudiantes.</p>
     <div>
       Curso A: 10 estudiantes prefieren Matemáticas, 4 Lenguaje, 5 Ciencias y 11 Historia.<br />
       Curso B: 7 estudiantes prefieren Matemáticas, 9 Lenguaje, 8 Ciencias y 6 Historia.<br />
@@ -21,12 +21,12 @@
     </div>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
-      <qti-simple-choice identifier="ChoiceA">En el curso A<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En el curso A, los que prefieren Matemáticas o Ciencias son <m:math><m:mrow><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>15</m:mn></m:mrow></m:math>, por lo que la probabilidad es <m:math><m:mfrac><m:mn>15</m:mn><m:mn>30</m:mn></m:mfrac></m:math>. Pero en el curso B también son <m:math><m:mrow><m:mn>7</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>15</m:mn></m:mrow></m:math>, así que su probabilidad también es <m:math><m:mfrac><m:mn>15</m:mn><m:mn>30</m:mn></m:mfrac></m:math>. No es mayor en A.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">En el curso A<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. En el curso A, los que prefieren Matemáticas o Ciencias son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>15</mn></mrow></math>, por lo que la probabilidad es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>15</mn><mn>30</mn></mfrac></math>. Pero en el curso B también son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>15</mn></mrow></math>, así que su probabilidad también es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>15</mn><mn>30</mn></mfrac></math>. No es mayor en A.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceB">En el curso B<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. En el curso B, los que prefieren Matemáticas o Ciencias son <m:math><m:mrow><m:mn>7</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>15</m:mn></m:mrow></m:math>, por lo que la probabilidad es <m:math><m:mfrac><m:mn>15</m:mn><m:mn>30</m:mn></m:mfrac></m:math>. Pero en el curso A también son <m:math><m:mrow><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>15</m:mn></m:mrow></m:math>, así que su probabilidad también es <m:math><m:mfrac><m:mn>15</m:mn><m:mn>30</m:mn></m:mfrac></m:math>. No es mayor en B.</qti-feedback-inline></qti-simple-choice>
-      <qti-simple-choice identifier="ChoiceC">En ambos cursos es la misma<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! En el curso A, Matemáticas o Ciencias corresponde a <m:math><m:mrow><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>15</m:mn></m:mrow></m:math> estudiantes de <m:math><m:mn>30</m:mn></m:math>, es decir, <m:math><m:mfrac><m:mn>15</m:mn><m:mn>30</m:mn></m:mfrac></m:math>. En el curso B, Matemáticas o Ciencias corresponde a <m:math><m:mrow><m:mn>7</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>15</m:mn></m:mrow></m:math> estudiantes de <m:math><m:mn>30</m:mn></m:math>, es decir, <m:math><m:mfrac><m:mn>15</m:mn><m:mn>30</m:mn></m:mfrac></m:math>. Como ambas probabilidades son iguales, la respuesta correcta es que en ambos cursos es la misma.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">En el curso B<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. En el curso B, los que prefieren Matemáticas o Ciencias son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>15</mn></mrow></math>, por lo que la probabilidad es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>15</mn><mn>30</mn></mfrac></math>. Pero en el curso A también son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>15</mn></mrow></math>, así que su probabilidad también es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>15</mn><mn>30</mn></mfrac></math>. No es mayor en B.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">En ambos cursos es la misma<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">¡Correcto! En el curso A, Matemáticas o Ciencias corresponde a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>15</mn></mrow></math> estudiantes de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math>, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>15</mn><mn>30</mn></mfrac></math>. En el curso B, Matemáticas o Ciencias corresponde a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>15</mn></mrow></math> estudiantes de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math>, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>15</mn><mn>30</mn></mfrac></math>. Como ambas probabilidades son iguales, la respuesta correcta es que en ambos cursos es la misma.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">No se puede determinar con los datos entregados<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Sí se puede determinar con los datos entregados, porque en ambos cursos se conoce cuántos estudiantes prefieren Matemáticas y cuántos prefieren Ciencias, y además se sabe que cada curso tiene <m:math><m:mn>30</m:mn></m:math> estudiantes. En A: <m:math><m:mrow><m:mn>10</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>15</m:mn></m:mrow></m:math>, entonces la probabilidad es <m:math><m:mfrac><m:mn>15</m:mn><m:mn>30</m:mn></m:mfrac></m:math>. En B: <m:math><m:mrow><m:mn>7</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>15</m:mn></m:mrow></m:math>, entonces la probabilidad también es <m:math><m:mfrac><m:mn>15</m:mn><m:mn>30</m:mn></m:mfrac></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">No se puede determinar con los datos entregados<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Sí se puede determinar con los datos entregados, porque en ambos cursos se conoce cuántos estudiantes prefieren Matemáticas y cuántos prefieren Ciencias, y además se sabe que cada curso tiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> estudiantes. En A: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>15</mn></mrow></math>, entonces la probabilidad es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>15</mn><mn>30</mn></mfrac></math>. En B: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>15</mn></mrow></math>, entonces la probabilidad también es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>15</mn><mn>30</mn></mfrac></math>.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -41,15 +41,15 @@
             <p><strong>Paso 2: Calcular los casos favorables en el curso A</strong></p>
             <p>En el curso A prefieren Matemáticas 10 estudiantes y Ciencias 5 estudiantes.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>10</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>15</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>10</mn>
+                  <mo>+</mo>
+                  <mn>5</mn>
+                  <mo>=</mo>
+                  <mn>15</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, en el curso A hay 15 casos favorables.</p>
           </li>
@@ -57,36 +57,36 @@
             <p><strong>Paso 3: Calcular la probabilidad en el curso A</strong></p>
             <p>Como en el curso A hay 30 estudiantes en total, la probabilidad es:</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mn>15</m:mn>
-                  <m:mn>30</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>15</mn>
+                  <mn>30</mn>
+                </mfrac>
+              </math>
             </p>
             <p>Esta fracción se puede simplificar a:</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mn>1</m:mn>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>1</mn>
+                  <mn>2</mn>
+                </mfrac>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Calcular los casos favorables en el curso B</strong></p>
             <p>En el curso B prefieren Matemáticas 7 estudiantes y Ciencias 8 estudiantes.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>7</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>8</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>15</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>7</mn>
+                  <mo>+</mo>
+                  <mn>8</mn>
+                  <mo>=</mo>
+                  <mn>15</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, en el curso B también hay 15 casos favorables.</p>
           </li>
@@ -94,42 +94,42 @@
             <p><strong>Paso 5: Calcular la probabilidad en el curso B</strong></p>
             <p>Como en el curso B hay 30 estudiantes en total, la probabilidad es:</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mn>15</m:mn>
-                  <m:mn>30</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>15</mn>
+                  <mn>30</mn>
+                </mfrac>
+              </math>
             </p>
             <p>Esta fracción también se simplifica a:</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mn>1</m:mn>
-                  <m:mn>2</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>1</mn>
+                  <mn>2</mn>
+                </mfrac>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 6: Comparar ambas probabilidades</strong></p>
             <p>Curso A:</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mn>15</m:mn>
-                  <m:mn>30</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>15</mn>
+                  <mn>30</mn>
+                </mfrac>
+              </math>
             </p>
             <p>Curso B:</p>
             <p>
-              <m:math>
-                <m:mfrac>
-                  <m:mn>15</m:mn>
-                  <m:mn>30</m:mn>
-                </m:mfrac>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mfrac>
+                  <mn>15</mn>
+                  <mn>30</mn>
+                </mfrac>
+              </math>
             </p>
             <p>Como ambas son iguales, ninguna es mayor que la otra.</p>
           </li>

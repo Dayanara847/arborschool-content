@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q40_v15" title="Q40_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q40_v15" title="Q40_v15" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceC</qti-value>
@@ -15,24 +15,24 @@
     <p>Dos plataformas de streaming, A y B, cobran por ver una película en función del tiempo t, en minutos, que dura la reproducción.</p>
     <p>Se sabe que, al ver una película de 100 minutos, ambas plataformas cobran exactamente 2500 pesos en total.</p>
     <p>En la Plataforma A, el costo en pesos para ver t minutos se calcula con la expresión 
-      <m:math>
-        <m:mrow>
-          <m:mn>2000</m:mn>
-          <m:mo>+</m:mo>
-          <m:mn>5</m:mn>
-          <m:mi>t</m:mi>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>2000</mn>
+          <mo>+</mo>
+          <mn>5</mn>
+          <mi>t</mi>
+        </mrow>
+      </math>.
     </p>
     <p>En la Plataforma B, el costo en pesos para ver t minutos se calcula con la expresión 
-      <m:math>
-        <m:mrow>
-          <m:mn>1500</m:mn>
-          <m:mo>+</m:mo>
-          <m:mi>r</m:mi>
-          <m:mi>t</m:mi>
-        </m:mrow>
-      </m:math>, donde r representa el costo, en pesos, por cada minuto visto. ¿Cuál es el valor de r?</p>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>1500</mn>
+          <mo>+</mo>
+          <mi>r</mi>
+          <mi>t</mi>
+        </mrow>
+      </math>, donde r representa el costo, en pesos, por cada minuto visto. ¿Cuál es el valor de r?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">5 pesos por minuto<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si r = 5, entonces en la Plataforma B el costo por 100 minutos sería 1500 + 5·100 = 1500 + 500 = 2000 pesos, pero el enunciado dice que por 100 minutos cobra exactamente 2500 pesos.</qti-feedback-inline></qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">25 pesos por minuto<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Si r = 25, entonces en la Plataforma B el costo por 100 minutos sería 1500 + 25·100 = 1500 + 2500 = 4000 pesos, y no 2500 pesos.</qti-feedback-inline></qti-simple-choice>
@@ -51,21 +51,21 @@
             <p><strong>Paso 2: Verificar el costo de la Plataforma A para 100 minutos</strong></p>
             <p>En la Plataforma A, el costo es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2000</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>100</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>2000</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>500</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>2500</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2000</mn>
+                  <mo>+</mo>
+                  <mn>5</mn>
+                  <mo>×</mo>
+                  <mn>100</mn>
+                  <mo>=</mo>
+                  <mn>2000</mn>
+                  <mo>+</mo>
+                  <mn>500</mn>
+                  <mo>=</mo>
+                  <mn>2500</mn>
+                </mrow>
+              </math>
             </p>
             <p>Esto confirma que el dato del problema es consistente.</p>
           </li>
@@ -73,86 +73,86 @@
             <p><strong>Paso 3: Plantear la ecuación para la Plataforma B</strong></p>
             <p>En la Plataforma B, el costo es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1500</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mi>r</m:mi>
-                  <m:mi>t</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1500</mn>
+                  <mo>+</mo>
+                  <mi>r</mi>
+                  <mi>t</mi>
+                </mrow>
+              </math>
             </p>
             <p>Como la película dura 100 minutos, reemplazamos 
-              <m:math>
-                <m:mi>t</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>t</mi>
+              </math>
               por 
-              <m:math>
-                <m:mn>100</m:mn>
-              </m:math>:
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>100</mn>
+              </math>:
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1500</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mi>r</m:mi>
-                  <m:mo>×</m:mo>
-                  <m:mn>100</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>2500</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1500</mn>
+                  <mo>+</mo>
+                  <mi>r</mi>
+                  <mo>×</mo>
+                  <mn>100</mn>
+                  <mo>=</mo>
+                  <mn>2500</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Resolver la ecuación</strong></p>
             <p>Restamos 1500 en ambos lados:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>r</m:mi>
-                  <m:mo>×</m:mo>
-                  <m:mn>100</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>2500</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>1500</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>r</mi>
+                  <mo>×</mo>
+                  <mn>100</mn>
+                  <mo>=</mo>
+                  <mn>2500</mn>
+                  <mo>−</mo>
+                  <mn>1500</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>100</m:mn>
-                  <m:mi>r</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>1000</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>100</mn>
+                  <mi>r</mi>
+                  <mo>=</mo>
+                  <mn>1000</mn>
+                </mrow>
+              </math>
             </p>
             <p>Ahora dividimos ambos lados por 100:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>r</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>1000</m:mn>
-                    <m:mn>100</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>10</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>r</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>1000</mn>
+                    <mn>100</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>10</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
             <p>El valor de 
-              <m:math>
-                <m:mi>r</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>r</mi>
+              </math>
               es 10 pesos por minuto, por lo tanto la alternativa correcta es la C.
             </p>
           </li>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q65_v2" title="Q65_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q65_v2" title="Q65_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,11 +8,11 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>
         En un juego de azar se lanzan simultáneamente cuatro monedas idénticas. El puntaje obtenido en cada lanzamiento se calcula con la expresión
-        <m:math>
-          <m:mi>P</m:mi><m:mo>=</m:mo><m:mi>c</m:mi><m:mo>-</m:mo><m:mn>2</m:mn><m:mi>s</m:mi>
-        </m:math>,
-        donde <m:math><m:mi>c</m:mi></m:math> representa la cantidad de caras obtenidas y
-        <m:math><m:mi>s</m:mi></m:math> la cantidad de sellos.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>P</mi><mo>=</mo><mi>c</mi><mo>-</mo><mn>2</mn><mi>s</mi>
+        </math>,
+        donde <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>c</mi></math> representa la cantidad de caras obtenidas y
+        <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>s</mi></math> la cantidad de sellos.
         
         Se sabe que, al lanzar cuatro monedas, hay 1 resultado posible con 0 caras, 4 resultados con 1 cara, 6 resultados con 2 caras, 4 resultados con 3 caras y 1 resultado con 4 caras (en total, 16 resultados igualmente probables).
         
@@ -21,29 +21,29 @@
       
       <qti-simple-choice identifier="ChoiceA">
         La probabilidad de obtener un puntaje negativo es
-        <m:math>
-          <m:mfrac><m:mn>5</m:mn><m:mn>16</m:mn></m:mfrac>
-        </m:math>, porque solo los resultados con 0 o 1 cara producen puntaje negativo.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>5</mn><mn>16</mn></mfrac>
+        </math>, porque solo los resultados con 0 o 1 cara producen puntaje negativo.
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         La probabilidad de obtener un puntaje negativo es
-        <m:math>
-          <m:mfrac><m:mn>11</m:mn><m:mn>16</m:mn></m:mfrac>
-        </m:math>, porque los resultados con 0, 1 o 2 caras producen puntaje negativo y suman 11 resultados de un total de 16.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>11</mn><mn>16</mn></mfrac>
+        </math>, porque los resultados con 0, 1 o 2 caras producen puntaje negativo y suman 11 resultados de un total de 16.
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         La probabilidad de obtener un puntaje negativo es
-        <m:math>
-          <m:mfrac><m:mn>3</m:mn><m:mn>8</m:mn></m:mfrac>
-        </m:math>, ya que hay 6 resultados con puntaje negativo de un total de 16.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>3</mn><mn>8</mn></mfrac>
+        </math>, ya que hay 6 resultados con puntaje negativo de un total de 16.
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         La probabilidad de obtener un puntaje negativo es
-        <m:math>
-          <m:mfrac><m:mn>1</m:mn><m:mn>4</m:mn></m:mfrac>
-        </m:math>, porque solo los resultados con exactamente 1 cara producen puntaje negativo.
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mfrac><mn>1</mn><mn>4</mn></mfrac>
+        </math>, porque solo los resultados con exactamente 1 cara producen puntaje negativo.
       </qti-simple-choice>
     </qti-choice-interaction>
   </qti-item-body>

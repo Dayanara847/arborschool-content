@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q52_v10" title="Q52_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q52_v10" title="Q52_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -9,92 +9,92 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       Considera el punto 
-      <m:math>
-        <m:mi>C</m:mi>
-        <m:mo>(</m:mo>
-        <m:mn>1</m:mn>
-        <m:mo>,</m:mo>
-        <m:mo>-</m:mo><m:mn>2</m:mn>
-        <m:mo>)</m:mo>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>C</mi>
+        <mo>(</mo>
+        <mn>1</mn>
+        <mo>,</mo>
+        <mo>-</mo><mn>2</mn>
+        <mo>)</mo>
+      </math>
       correspondiente a un vértice de un cuadrilátero dibujado en un plano cartesiano, el cual será trasladado según el vector 
-      <m:math>
-        <m:mi>v</m:mi>
-        <m:mo>=</m:mo>
-        <m:mo>(</m:mo>
-        <m:mn>3</m:mn>
-        <m:mo>,</m:mo>
-        <m:mo>-</m:mo><m:mn>2</m:mn>
-        <m:mo>)</m:mo>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>v</mi>
+        <mo>=</mo>
+        <mo>(</mo>
+        <mn>3</mn>
+        <mo>,</mo>
+        <mo>-</mo><mn>2</mn>
+        <mo>)</mo>
+      </math>
       . En lugar de calcular la imagen del punto, se quiere describir la traslación mediante una regla de la forma 
-      <m:math>
-        <m:mi>T</m:mi>
-        <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>T</mi>
+        <mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo>
+      </math>
       . ¿Cuál de las siguientes reglas de traslación 
-      <m:math>
-        <m:mi>T</m:mi>
-        <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>T</mi>
+        <mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo>
+      </math>
       representa correctamente el mismo desplazamiento que define el vector dado?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>Selecciona una opción.</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mi>T</m:mi>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo>
-          <m:mo>=</m:mo>
-          <m:mo>(</m:mo>
-          <m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn>
-          <m:mo>,</m:mo>
-          <m:mi>y</m:mi><m:mo>+</m:mo><m:mn>2</m:mn>
-          <m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El vector de traslación dado es <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math>, por lo que la regla debe sumar <m:math><m:mn>3</m:mn></m:math> a la coordenada <m:math><m:mi>x</m:mi></m:math> y sumar <m:math><m:mo>-</m:mo><m:mn>2</m:mn></m:math> a la coordenada <m:math><m:mi>y</m:mi></m:math>. Esta opción hace lo contrario: <m:math><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>3</m:mn></m:math> y <m:math><m:mi>y</m:mi><m:mo>+</m:mo><m:mn>2</m:mn></m:math>. Por ejemplo, aplicada al punto <m:math><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math> entrega <m:math><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>-</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>0</m:mn><m:mo>)</m:mo></m:math>, mientras que el desplazamiento correcto debe dar <m:math><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>T</mi>
+          <mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo>
+          <mo>=</mo>
+          <mo>(</mo>
+          <mi>x</mi><mo>-</mo><mn>3</mn>
+          <mo>,</mo>
+          <mi>y</mi><mo>+</mo><mn>2</mn>
+          <mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El vector de traslación dado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>)</mo></math>, por lo que la regla debe sumar <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> a la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> y sumar <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>-</mo><mn>2</mn></math> a la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math>. Esta opción hace lo contrario: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>-</mo><mn>3</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi><mo>+</mo><mn>2</mn></math>. Por ejemplo, aplicada al punto <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>1</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>)</mo></math> entrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>1</mn><mo>-</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>)</mo><mo>=</mo><mo>(</mo><mo>-</mo><mn>2</mn><mo>,</mo><mn>0</mn><mo>)</mo></math>, mientras que el desplazamiento correcto debe dar <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>1</mn><mo>+</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>-</mo><mn>2</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>4</mn><mo>,</mo><mo>-</mo><mn>4</mn><mo>)</mo></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mi>T</m:mi>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo>
-          <m:mo>=</m:mo>
-          <m:mo>(</m:mo>
-          <m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn>
-          <m:mo>,</m:mo>
-          <m:mi>y</m:mi><m:mo>-</m:mo><m:mn>2</m:mn>
-          <m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Un vector de traslación <m:math><m:mo>(</m:mo><m:mi>a</m:mi><m:mo>,</m:mo><m:mi>b</m:mi><m:mo>)</m:mo></m:math> se representa con la regla <m:math><m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>a</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo></m:math>. Como aquí <m:math><m:mi>v</m:mi><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math>, resulta <m:math><m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math>. Además, al aplicarla al punto <m:math><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math> se obtiene <m:math><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:math>, que corresponde exactamente al desplazamiento indicado.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>T</mi>
+          <mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo>
+          <mo>=</mo>
+          <mo>(</mo>
+          <mi>x</mi><mo>+</mo><mn>3</mn>
+          <mo>,</mo>
+          <mi>y</mi><mo>-</mo><mn>2</mn>
+          <mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Un vector de traslación <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo>)</mo></math> se representa con la regla <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo><mo>=</mo><mo>(</mo><mi>x</mi><mo>+</mo><mi>a</mi><mo>,</mo><mi>y</mi><mo>+</mo><mi>b</mi><mo>)</mo></math>. Como aquí <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>v</mi><mo>=</mo><mo>(</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>)</mo></math>, resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo><mo>=</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>,</mo><mi>y</mi><mo>-</mo><mn>2</mn><mo>)</mo></math>. Además, al aplicarla al punto <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>1</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>)</mo></math> se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>1</mn><mo>+</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>-</mo><mn>2</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>4</mn><mo>,</mo><mo>-</mo><mn>4</mn><mo>)</mo></math>, que corresponde exactamente al desplazamiento indicado.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mi>T</m:mi>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo>
-          <m:mo>=</m:mo>
-          <m:mo>(</m:mo>
-          <m:mi>x</m:mi><m:mo>+</m:mo><m:mn>2</m:mn>
-          <m:mo>,</m:mo>
-          <m:mi>y</m:mi><m:mo>+</m:mo><m:mn>3</m:mn>
-          <m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta regla representa el vector <m:math><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>3</m:mn><m:mo>)</m:mo></m:math>, porque suma <m:math><m:mn>2</m:mn></m:math> a <m:math><m:mi>x</m:mi></m:math> y suma <m:math><m:mn>3</m:mn></m:math> a <m:math><m:mi>y</m:mi></m:math>. Pero el enunciado pide el vector <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math>. Por ejemplo, aplicada al punto <m:math><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math> da <m:math><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:math>, y no <m:math><m:mo>(</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:math>, que es la imagen correcta bajo el vector dado.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>T</mi>
+          <mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo>
+          <mo>=</mo>
+          <mo>(</mo>
+          <mi>x</mi><mo>+</mo><mn>2</mn>
+          <mo>,</mo>
+          <mi>y</mi><mo>+</mo><mn>3</mn>
+          <mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esta regla representa el vector <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>)</mo></math>, porque suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> y suma <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math>. Pero el enunciado pide el vector <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>)</mo></math>. Por ejemplo, aplicada al punto <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>1</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>)</mo></math> da <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>)</mo></math>, y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>4</mn><mo>,</mo><mo>-</mo><mn>4</mn><mo>)</mo></math>, que es la imagen correcta bajo el vector dado.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mi>T</m:mi>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo>
-          <m:mo>=</m:mo>
-          <m:mo>(</m:mo>
-          <m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn>
-          <m:mo>,</m:mo>
-          <m:mi>y</m:mi>
-          <m:mo>)</m:mo>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta regla solo traslada <m:math><m:mn>3</m:mn></m:math> unidades en la coordenada <m:math><m:mi>x</m:mi></m:math> y deja fija la coordenada <m:math><m:mi>y</m:mi></m:math>, por lo que representa el vector <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>0</m:mn><m:mo>)</m:mo></m:math>. El vector pedido es <m:math><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math>, así que también debe restar <m:math><m:mn>2</m:mn></m:math> a la coordenada <m:math><m:mi>y</m:mi></m:math>. Por ejemplo, esta opción lleva <m:math><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math> a <m:math><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math>, pero la imagen correcta es <m:math><m:mo>(</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>T</mi>
+          <mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo>
+          <mo>=</mo>
+          <mo>(</mo>
+          <mi>x</mi><mo>+</mo><mn>3</mn>
+          <mo>,</mo>
+          <mi>y</mi>
+          <mo>)</mo>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esta regla solo traslada <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> unidades en la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> y deja fija la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math>, por lo que representa el vector <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>0</mn><mo>)</mo></math>. El vector pedido es <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>)</mo></math>, así que también debe restar <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> a la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math>. Por ejemplo, esta opción lleva <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>1</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>)</mo></math> a <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>1</mn><mo>+</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>4</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>)</mo></math>, pero la imagen correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>4</mn><mo>,</mo><mo>-</mo><mn>4</mn><mo>)</mo></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -103,33 +103,33 @@
         <ol>
           <li>
             <p><strong>Paso 1: Identificar qué significa el vector de traslación</strong></p>
-            <p>El vector dado es <m:math><m:mi>v</m:mi><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math>.</p>
-            <p>Esto significa que cada punto del plano se mueve <m:math><m:mn>3</m:mn></m:math> unidades en la dirección horizontal y <m:math><m:mo>-</m:mo><m:mn>2</m:mn></m:math> unidades en la dirección vertical.</p>
-            <p>Por tanto, la coordenada <m:math><m:mi>x</m:mi></m:math> debe aumentar en <m:math><m:mn>3</m:mn></m:math> y la coordenada <m:math><m:mi>y</m:mi></m:math> debe disminuir en <m:math><m:mn>2</m:mn></m:math>.</p>
+            <p>El vector dado es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>v</mi><mo>=</mo><mo>(</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>)</mo></math>.</p>
+            <p>Esto significa que cada punto del plano se mueve <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> unidades en la dirección horizontal y <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>-</mo><mn>2</mn></math> unidades en la dirección vertical.</p>
+            <p>Por tanto, la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> debe aumentar en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> y la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math> debe disminuir en <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Escribir la regla general de una traslación</strong></p>
-            <p>Si una traslación está dada por el vector <m:math><m:mo>(</m:mo><m:mi>a</m:mi><m:mo>,</m:mo><m:mi>b</m:mi><m:mo>)</m:mo></m:math>, entonces su regla es</p>
-            <p><m:math><m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>a</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>+</m:mo><m:mi>b</m:mi><m:mo>)</m:mo></m:math>.</p>
+            <p>Si una traslación está dada por el vector <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo>)</mo></math>, entonces su regla es</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo><mo>=</mo><mo>(</mo><mi>x</mi><mo>+</mo><mi>a</mi><mo>,</mo><mi>y</mi><mo>+</mo><mi>b</mi><mo>)</mo></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Reemplazar los valores del vector</strong></p>
-            <p>Aquí <m:math><m:mi>a</m:mi><m:mo>=</m:mo><m:mn>3</m:mn></m:math> y <m:math><m:mi>b</m:mi><m:mo>=</m:mo><m:mo>-</m:mo><m:mn>2</m:mn></m:math>.</p>
+            <p>Aquí <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>a</mi><mo>=</mo><mn>3</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>b</mi><mo>=</mo><mo>-</mo><mn>2</mn></math>.</p>
             <p>Entonces:</p>
-            <p><m:math><m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>+</m:mo><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>)</m:mo></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo><mo>=</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>,</mo><mi>y</mi><mo>+</mo><mo>(</mo><mo>-</mo><mn>2</mn><mo>)</mo><mo>)</mo></math></p>
             <p>es decir,</p>
-            <p><m:math><m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo><mo>=</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>,</mo><mi>y</mi><mo>-</mo><mn>2</mn><mo>)</mo></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar con el punto dado</strong></p>
-            <p>Si se aplica la regla al punto <m:math><m:mi>C</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math>, se obtiene:</p>
-            <p><m:math><m:mi>T</m:mi><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math></p>
-            <p><m:math><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>4</m:mn><m:mo>,</m:mo><m:mo>-</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:math>.</p>
+            <p>Si se aplica la regla al punto <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi><mo>(</mo><mn>1</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>)</mo></math>, se obtiene:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>(</mo><mn>1</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>1</mn><mo>+</mo><mn>3</mn><mo>,</mo><mo>-</mo><mn>2</mn><mo>-</mo><mn>2</mn><mo>)</mo></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo><mo>(</mo><mn>4</mn><mo>,</mo><mo>-</mo><mn>4</mn><mo>)</mo></math>.</p>
             <p>Esto confirma que la regla usa exactamente el mismo desplazamiento del vector dado.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La regla correcta es <m:math><m:mi>T</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mi>y</m:mi><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo></m:math>, que corresponde a la <strong>opción B</strong>.</p>
+            <p>La regla correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo><mo>=</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>,</mo><mi>y</mi><mo>-</mo><mn>2</mn><mo>)</mo></math>, que corresponde a la <strong>opción B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

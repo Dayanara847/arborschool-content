@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q13_v7" title="Q13_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q13_v7" title="Q13_v7" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -18,33 +18,33 @@
       <img src="https://paes-question-images.s3.us-east-1.amazonaws.com/images/hard-variants/seleccion-regular-2026/Q13-Q13_v7-img1.png" alt="Secuencia de teclas en la aplicación: primero se presiona la tecla [1] y luego la tecla [0000], lo que produce en la pantalla el número 10 000." />
     </p>
     <p>
-      Se desea escribir el número <m:math><m:msup><m:mn>10</m:mn><m:mn>10</m:mn></m:msup></m:math> en esta aplicación, presionando primero la tecla [1] y luego solo combinaciones de las teclas [00] y [0000].
+      Se desea escribir el número <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>10</mn></msup></math> en esta aplicación, presionando primero la tecla [1] y luego solo combinaciones de las teclas [00] y [0000].
     </p>
     <p>
-      Considere que <m:math><m:msup><m:mn>10</m:mn><m:mn>10</m:mn></m:msup></m:math> corresponde al número 1 seguido de 10 ceros.
+      Considere que <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>10</mn></msup></math> corresponde al número 1 seguido de 10 ceros.
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>
-        ¿Cuál de las siguientes acciones permite marcar el número <m:math><m:msup><m:mn>10</m:mn><m:mn>10</m:mn></m:msup></m:math> en esta aplicación?
+        ¿Cuál de las siguientes acciones permite marcar el número <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>10</mn></msup></math> en esta aplicación?
       </qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
         Presionar una vez [1] y tres veces [0000].
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Tres veces la tecla [0000] agregan <m:math><m:mrow><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math> ceros. Entonces se escribe un 1 seguido de 12 ceros, es decir, <m:math><m:msup><m:mn>10</m:mn><m:mn>12</m:mn></m:msup></m:math>, que no es <m:math><m:msup><m:mn>10</m:mn><m:mn>10</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Tres veces la tecla [0000] agregan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>12</mn></mrow></math> ceros. Entonces se escribe un 1 seguido de 12 ceros, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>12</mn></msup></math>, que no es <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>10</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         Presionar una vez [1], dos veces [0000] y una vez [00].
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Dos veces la tecla [0000] agregan <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow></m:math> ceros y una vez la tecla [00] agrega <m:math><m:mn>2</m:mn></m:math> ceros más. En total se agregan <m:math><m:mrow><m:mn>8</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math> ceros, por lo que se escribe un 1 seguido de 10 ceros, es decir, <m:math><m:msup><m:mn>10</m:mn><m:mn>10</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Dos veces la tecla [0000] agregan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>8</mn></mrow></math> ceros y una vez la tecla [00] agrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> ceros más. En total se agregan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>10</mn></mrow></math> ceros, por lo que se escribe un 1 seguido de 10 ceros, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>10</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
         Presionar una vez [1], una vez [0000] y una vez [00].
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Una vez la tecla [0000] agrega <m:math><m:mn>4</m:mn></m:math> ceros y una vez la tecla [00] agrega <m:math><m:mn>2</m:mn></m:math> ceros. En total se agregan <m:math><m:mrow><m:mn>4</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math> ceros, así que se obtiene un 1 seguido de 6 ceros, es decir, <m:math><m:msup><m:mn>10</m:mn><m:mn>6</m:mn></m:msup></m:math>, que no es <m:math><m:msup><m:mn>10</m:mn><m:mn>10</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Una vez la tecla [0000] agrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> ceros y una vez la tecla [00] agrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> ceros. En total se agregan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>6</mn></mrow></math> ceros, así que se obtiene un 1 seguido de 6 ceros, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>6</mn></msup></math>, que no es <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>10</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
         Presionar una vez [1] y cuatro veces [00].
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Cuatro veces la tecla [00] agregan <m:math><m:mrow><m:mn>4</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow></m:math> ceros. Entonces se escribe un 1 seguido de 8 ceros, es decir, <m:math><m:msup><m:mn>10</m:mn><m:mn>8</m:mn></m:msup></m:math>, que no es <m:math><m:msup><m:mn>10</m:mn><m:mn>10</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Cuatro veces la tecla [00] agregan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>8</mn></mrow></math> ceros. Entonces se escribe un 1 seguido de 8 ceros, es decir, <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>8</mn></msup></math>, que no es <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>10</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -53,7 +53,7 @@
         <ol>
           <li>
             <p><strong>Paso 1: Interpretar el número pedido</strong></p>
-            <p>El número <m:math><m:msup><m:mn>10</m:mn><m:mn>10</m:mn></m:msup></m:math> es un 1 seguido de 10 ceros.</p>
+            <p>El número <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>10</mn></msup></math> es un 1 seguido de 10 ceros.</p>
           </li>
           <li>
             <p><strong>Paso 2: Relacionar cada tecla con la cantidad de ceros que agrega</strong></p>
@@ -61,10 +61,10 @@
           </li>
           <li>
             <p><strong>Paso 3: Revisar cada alternativa</strong></p>
-            <p><em>Opción A:</em> tres veces [0000]. Cantidad de ceros: <m:math><m:mrow><m:mn>3</m:mn><m:mo>×</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>12</m:mn></m:mrow></m:math>. Se obtiene <m:math><m:msup><m:mn>10</m:mn><m:mn>12</m:mn></m:msup></m:math>.</p>
-            <p><em>Opción B:</em> dos veces [0000] y una vez [00]. Cantidad de ceros: <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow></m:math> y luego <m:math><m:mrow><m:mn>8</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>10</m:mn></m:mrow></m:math>. Se obtiene <m:math><m:msup><m:mn>10</m:mn><m:mn>10</m:mn></m:msup></m:math>.</p>
-            <p><em>Opción C:</em> una vez [0000] y una vez [00]. Cantidad de ceros: <m:math><m:mrow><m:mn>4</m:mn><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math>. Se obtiene <m:math><m:msup><m:mn>10</m:mn><m:mn>6</m:mn></m:msup></m:math>.</p>
-            <p><em>Opción D:</em> cuatro veces [00]. Cantidad de ceros: <m:math><m:mrow><m:mn>4</m:mn><m:mo>×</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>8</m:mn></m:mrow></m:math>. Se obtiene <m:math><m:msup><m:mn>10</m:mn><m:mn>8</m:mn></m:msup></m:math>.</p>
+            <p><em>Opción A:</em> tres veces [0000]. Cantidad de ceros: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>12</mn></mrow></math>. Se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>12</mn></msup></math>.</p>
+            <p><em>Opción B:</em> dos veces [0000] y una vez [00]. Cantidad de ceros: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>8</mn></mrow></math> y luego <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>10</mn></mrow></math>. Se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>10</mn></msup></math>.</p>
+            <p><em>Opción C:</em> una vez [0000] y una vez [00]. Cantidad de ceros: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>6</mn></mrow></math>. Se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>6</mn></msup></math>.</p>
+            <p><em>Opción D:</em> cuatro veces [00]. Cantidad de ceros: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>8</mn></mrow></math>. Se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>10</mn><mn>8</mn></msup></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Comparar con lo pedido</strong></p>

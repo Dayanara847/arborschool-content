@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q40_v5" title="Q40_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q40_v5" title="Q40_v5" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -6,9 +6,9 @@
   </qti-response-declaration>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>En una piscina se modela la cantidad de agua (en litros) en función del tiempo (en minutos) mediante la expresión 
-      <m:math>
-        <m:mi>P</m:mi><m:mo>(</m:mo><m:mi>t</m:mi><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>180</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mi>t</m:mi>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>P</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>180</mn><mo>+</mo><mn>6</mn><mi>t</mi>
+      </math>,
       donde <mi>t</mi> representa los minutos transcurridos desde que se abre la llave de entrada.
     </p>
     <p>La administración quiere colocar un cartel que describa cómo cambia la cantidad de agua mientras la llave está abierta. ¿Cuál de las siguientes frases es coherente con ese modelo?</p>

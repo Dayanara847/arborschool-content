@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q58_v3" title="Q58_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q58_v3" title="Q58_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -8,55 +8,55 @@
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration>
   <qti-item-body>
-    <p>En una plaza hay dibujadas dos fuentes circulares pequeñas y dos fuentes circulares grandes. Cada una de las fuentes pequeñas tiene un perímetro de <m:math><m:mn>8</m:mn><m:mi>π</m:mi><m:mi>m</m:mi></m:math> y cada una de las fuentes grandes tiene un perímetro de <m:math><m:mn>12</m:mn><m:mi>π</m:mi><m:mi>m</m:mi></m:math>. Se quiere conocer el área total ocupada por las cuatro fuentes para calcular la cantidad de baldosas que se deben comprar.</p>
+    <p>En una plaza hay dibujadas dos fuentes circulares pequeñas y dos fuentes circulares grandes. Cada una de las fuentes pequeñas tiene un perímetro de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mi>π</mi><mi>m</mi></math> y cada una de las fuentes grandes tiene un perímetro de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn><mi>π</mi><mi>m</mi></math>. Se quiere conocer el área total ocupada por las cuatro fuentes para calcular la cantidad de baldosas que se deben comprar.</p>
     <p>¿Cuál es el área total que se necesita conocer?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mn>52</m:mn>
-          <m:mi>π</m:mi>
-          <m:msup>
-            <m:mi>m</m:mi>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Para cada fuente pequeña, <m:math><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>8</m:mn><m:mi>π</m:mi></m:mrow></m:math>, por lo tanto <m:math><m:mrow><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math> y su área es <m:math><m:mrow><m:mi>π</m:mi><m:msup><m:mi>r</m:mi><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>16</m:mn><m:mi>π</m:mi></m:mrow></m:math>. Para cada fuente grande, <m:math><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>12</m:mn><m:mi>π</m:mi></m:mrow></m:math>, entonces <m:math><m:mrow><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math> y su área es <m:math><m:mrow><m:mi>π</m:mi><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>36</m:mn><m:mi>π</m:mi></m:mrow></m:math>. El total de las cuatro fuentes es <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>16</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>36</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>32</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>72</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>104</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>, no <m:math><m:mrow><m:mn>52</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>52</mn>
+          <mi>π</mi>
+          <msup>
+            <mi>m</mi>
+            <mn>2</mn>
+          </msup>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Para cada fuente pequeña, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>π</mi><mi>r</mi><mo>=</mo><mn>8</mn><mi>π</mi></mrow></math>, por lo tanto <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>4</mn></mrow></math> y su área es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mo>=</mo><mi>π</mi><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn><mi>π</mi></mrow></math>. Para cada fuente grande, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>π</mi><mi>r</mi><mo>=</mo><mn>12</mn><mi>π</mi></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>6</mn></mrow></math> y su área es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>π</mi><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>36</mn><mi>π</mi></mrow></math>. El total de las cuatro fuentes es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>16</mn><mi>π</mi><mo>+</mo><mn>2</mn><mo>×</mo><mn>36</mn><mi>π</mi><mo>=</mo><mn>32</mn><mi>π</mi><mo>+</mo><mn>72</mn><mi>π</mi><mo>=</mo><mn>104</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>52</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mn>104</m:mn>
-          <m:mi>π</m:mi>
-          <m:msup>
-            <m:mi>m</m:mi>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En una circunferencia, <m:math><m:mrow><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mi>π</m:mi><m:mi>r</m:mi></m:mrow></m:math>. Para cada fuente pequeña, <m:math><m:mrow><m:mn>8</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mi>π</m:mi><m:mi>r</m:mi></m:mrow></m:math>, entonces <m:math><m:mrow><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math> y su área es <m:math><m:mrow><m:mi>π</m:mi><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>16</m:mn><m:mi>π</m:mi></m:mrow></m:math>. Como hay dos, aportan <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>16</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>32</m:mn><m:mi>π</m:mi></m:mrow></m:math>. Para cada fuente grande, <m:math><m:mrow><m:mn>12</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mi>π</m:mi><m:mi>r</m:mi></m:mrow></m:math>, entonces <m:math><m:mrow><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math> y su área es <m:math><m:mrow><m:mi>π</m:mi><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>36</m:mn><m:mi>π</m:mi></m:mrow></m:math>. Como hay dos, aportan <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>36</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>72</m:mn><m:mi>π</m:mi></m:mrow></m:math>. El área total es <m:math><m:mrow><m:mn>32</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>72</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>104</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>104</mn>
+          <mi>π</mi>
+          <msup>
+            <mi>m</mi>
+            <mn>2</mn>
+          </msup>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! En una circunferencia, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi></mrow></math>. Para cada fuente pequeña, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mi>π</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>4</mn></mrow></math> y su área es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>π</mi><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn><mi>π</mi></mrow></math>. Como hay dos, aportan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>16</mn><mi>π</mi><mo>=</mo><mn>32</mn><mi>π</mi></mrow></math>. Para cada fuente grande, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mi>π</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>6</mn></mrow></math> y su área es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>π</mi><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>36</mn><mi>π</mi></mrow></math>. Como hay dos, aportan <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>36</mn><mi>π</mi><mo>=</mo><mn>72</mn><mi>π</mi></mrow></math>. El área total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>32</mn><mi>π</mi><mo>+</mo><mn>72</mn><mi>π</mi><mo>=</mo><mn>104</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mn>208</m:mn>
-          <m:mi>π</m:mi>
-          <m:msup>
-            <m:mi>m</m:mi>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El área de una fuente pequeña es <m:math><m:mrow><m:mi>π</m:mi><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>16</m:mn><m:mi>π</m:mi></m:mrow></m:math> y el de una fuente grande es <m:math><m:mrow><m:mi>π</m:mi><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>36</m:mn><m:mi>π</m:mi></m:mrow></m:math>. Como hay dos de cada tipo, el total es <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>16</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>36</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>32</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>72</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>104</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>, no <m:math><m:mrow><m:mn>208</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>208</mn>
+          <mi>π</mi>
+          <msup>
+            <mi>m</mi>
+            <mn>2</mn>
+          </msup>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El área de una fuente pequeña es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>π</mi><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn><mi>π</mi></mrow></math> y el de una fuente grande es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>π</mi><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>36</mn><mi>π</mi></mrow></math>. Como hay dos de cada tipo, el total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>16</mn><mi>π</mi><mo>+</mo><mn>2</mn><mo>×</mo><mn>36</mn><mi>π</mi><mo>=</mo><mn>32</mn><mi>π</mi><mo>+</mo><mn>72</mn><mi>π</mi><mo>=</mo><mn>104</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>208</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mn>416</m:mn>
-          <m:mi>π</m:mi>
-          <m:msup>
-            <m:mi>m</m:mi>
-            <m:mn>2</m:mn>
-          </m:msup>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. A partir de los perímetros, los radios son <m:math><m:mrow><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math> para cada fuente pequeña y <m:math><m:mrow><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math> para cada fuente grande. Entonces las áreas son <m:math><m:mrow><m:mn>16</m:mn><m:mi>π</m:mi></m:mrow></m:math> y <m:math><m:mrow><m:mn>36</m:mn><m:mi>π</m:mi></m:mrow></m:math>, respectivamente. Sumando las cuatro fuentes se obtiene <m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>16</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>36</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>104</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>, no <m:math><m:mrow><m:mn>416</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>416</mn>
+          <mi>π</mi>
+          <msup>
+            <mi>m</mi>
+            <mn>2</mn>
+          </msup>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. A partir de los perímetros, los radios son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>4</mn></mrow></math> para cada fuente pequeña y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>6</mn></mrow></math> para cada fuente grande. Entonces las áreas son <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>16</mn><mi>π</mi></mrow></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>36</mn><mi>π</mi></mrow></math>, respectivamente. Sumando las cuatro fuentes se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>16</mn><mi>π</mi><mo>+</mo><mn>2</mn><mo>×</mo><mn>36</mn><mi>π</mi><mo>=</mo><mn>104</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>416</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -65,44 +65,44 @@
         <ol>
           <li>
             <p><strong>Relacionar perímetro y radio</strong></p>
-            <p>En una circunferencia se cumple <m:math><m:mrow><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mi>π</m:mi><m:mi>r</m:mi></m:mrow></m:math>.</p>
+            <p>En una circunferencia se cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Calcular el radio de cada fuente pequeña</strong></p>
-            <p>Como su perímetro es <m:math><m:mrow><m:mn>8</m:mn><m:mi>π</m:mi><m:mi>m</m:mi></m:mrow></m:math>, se tiene:</p>
-            <p><m:math><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>8</m:mn><m:mi>π</m:mi></m:mrow></m:math></p>
-            <p>Dividiendo por <m:math><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:math> resulta:</p>
-            <p><m:math><m:mrow><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:mrow></m:math></p>
+            <p>Como su perímetro es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mi>π</mi><mi>m</mi></mrow></math>, se tiene:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>π</mi><mi>r</mi><mo>=</mo><mn>8</mn><mi>π</mi></mrow></math></p>
+            <p>Dividiendo por <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>π</mi></mrow></math> resulta:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>4</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Calcular el área de cada fuente pequeña</strong></p>
-            <p>El área de un círculo es <m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mi>r</m:mi><m:mn>2</m:mn></m:msup></m:mrow></m:math>.</p>
+            <p>El área de un círculo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></mrow></math>.</p>
             <p>Entonces, para una fuente pequeña:</p>
-            <p><m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>16</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mi>π</mi><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math></p>
             <p>Como hay dos fuentes pequeñas:</p>
-            <p><m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>16</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>32</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>16</mn><mi>π</mi><mo>=</mo><mn>32</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math></p>
           </li>
           <li>
             <p><strong>Calcular el radio de cada fuente grande</strong></p>
-            <p>Como su perímetro es <m:math><m:mrow><m:mn>12</m:mn><m:mi>π</m:mi><m:mi>m</m:mi></m:mrow></m:math>, se tiene:</p>
-            <p><m:math><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>12</m:mn><m:mi>π</m:mi></m:mrow></m:math></p>
-            <p>Dividiendo por <m:math><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:math> resulta:</p>
-            <p><m:math><m:mrow><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>6</m:mn></m:mrow></m:math></p>
+            <p>Como su perímetro es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mi>π</mi><mi>m</mi></mrow></math>, se tiene:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>π</mi><mi>r</mi><mo>=</mo><mn>12</mn><mi>π</mi></mrow></math></p>
+            <p>Dividiendo por <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>π</mi></mrow></math> resulta:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi><mo>=</mo><mn>6</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Calcular el área de cada fuente grande</strong></p>
             <p>Para una fuente grande:</p>
-            <p><m:math><m:mrow><m:mi>A</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mn>6</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>36</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>=</mo><mi>π</mi><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>36</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math></p>
             <p>Como hay dos fuentes grandes:</p>
-            <p><m:math><m:mrow><m:mn>2</m:mn><m:mo>×</m:mo><m:mn>36</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>72</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>×</mo><mn>36</mn><mi>π</mi><mo>=</mo><mn>72</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math></p>
           </li>
           <li>
             <p><strong>Sumar las áreas de las cuatro fuentes</strong></p>
-            <p><m:math><m:mrow><m:mn>32</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>72</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>104</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>32</mn><mi>π</mi><mo>+</mo><mn>72</mn><mi>π</mi><mo>=</mo><mn>104</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math></p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El área total ocupada por las cuatro fuentes es <m:math><m:mrow><m:mn>104</m:mn><m:mi>π</m:mi></m:mrow></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup></m:math>. La alternativa correcta es la <strong>B</strong>.</p>
+            <p>El área total ocupada por las cuatro fuentes es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>104</mn><mi>π</mi></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>2</mn></msup></math>. La alternativa correcta es la <strong>B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

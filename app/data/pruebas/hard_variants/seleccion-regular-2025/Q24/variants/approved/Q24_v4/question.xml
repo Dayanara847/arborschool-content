@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q24_v4" title="Q24_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q24_v4" title="Q24_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,70 +14,70 @@
   <qti-item-body>
     <p>
       Se considera un terreno rectangular cuyo largo es 
-      <m:math>
-        <m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>x</mi><mo>+</mo><mn>5</mn>
+      </math>
       metros. Se sabe que el área se puede expresar también como el producto 
-      <m:math>
-        <m:mrow>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-          <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>k</m:mi><m:mo>)</m:mo>
-        </m:mrow>
-      </m:math>, donde 
-      <m:math>
-        <m:mi>k</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+          <mo>(</mo><mi>x</mi><mo>+</mo><mi>k</mi><mo>)</mo>
+        </mrow>
+      </math>, donde 
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>k</mi>
+      </math>
       es un número entero, y que numéricamente el área está dada por 
-      <m:math>
-        <m:mrow>
-          <m:mi>A</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo><m:mo>=</m:mo>
-          <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-          <m:mo>-</m:mo><m:mn>3</m:mn><m:mi>x</m:mi>
-          <m:mo>-</m:mo><m:mn>40</m:mn>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>
+          <msup><mi>x</mi><mn>2</mn></msup>
+          <mo>-</mo><mn>3</mn><mi>x</mi>
+          <mo>-</mo><mn>40</mn>
+        </mrow>
+      </math>.
       
       
       
       
       ¿Cuál podría ser el valor de 
-      <m:math>
-        <m:mi>k</m:mi>
-      </m:math>?
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>k</mi>
+      </math>?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mo>-</m:mo><m:mn>2</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>k</m:mi><m:mo>=</m:mo><m:mrow><m:mo>-</m:mo><m:mn>2</m:mn></m:mrow></m:math>, entonces <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>10</m:mn></m:mrow></m:math>. Ese resultado no coincide con <m:math><m:mrow><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>40</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>-</mo><mn>2</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><mrow><mo>-</mo><mn>2</mn></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>2</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>10</mn></mrow></math>. Ese resultado no coincide con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>40</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mo>-</m:mo><m:mn>8</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si <m:math><m:mi>k</m:mi><m:mo>=</m:mo><m:mrow><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow></m:math>, entonces <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>8</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:mn>8</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>40</m:mn><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>40</m:mn></m:mrow></m:math>, que coincide exactamente con el área dada.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>-</mo><mn>8</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><mrow><mo>-</mo><mn>8</mn></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>8</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>5</mn><mi>x</mi><mo>-</mo><mn>40</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>40</mn></mrow></math>, que coincide exactamente con el área dada.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mn>8</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>8</m:mn></m:math>, entonces <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:mn>13</m:mn><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>40</m:mn></m:mrow></m:math>. Ese polinomio no es igual a <m:math><m:mrow><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:mn>3</m:mn><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>40</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>8</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><mn>8</mn></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>13</mn><mi>x</mi><mo>+</mo><mn>40</mn></mrow></math>. Ese polinomio no es igual a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>3</mn><mi>x</mi><mo>-</mo><mn>40</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mo>-</m:mo><m:mn>5</m:mn>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>k</m:mi><m:mo>=</m:mo><m:mrow><m:mo>-</m:mo><m:mn>5</m:mn></m:mrow></m:math>, entonces <m:math><m:mrow><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:mn>25</m:mn></m:mrow></m:math>. Ese resultado no tiene término <m:math><m:mrow><m:mi>x</m:mi></m:mrow></m:math> y además el término independiente es <m:math><m:mrow><m:mo>-</m:mo><m:mn>25</m:mn></m:mrow></m:math>, no <m:math><m:mrow><m:mo>-</m:mo><m:mn>40</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>-</mo><mn>5</mn>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi><mo>=</mo><mrow><mo>-</mo><mn>5</mn></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>5</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>25</mn></mrow></math>. Ese resultado no tiene término <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math> y además el término independiente es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>25</mn></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>40</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -88,119 +88,119 @@
             <p><strong>Paso 1: Expresar el área como producto</strong></p>
             <p>Del enunciado, el área también se puede escribir como:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>k</m:mi><m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mi>k</mi><mo>)</mo>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Desarrollar el producto</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>k</m:mi><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mi>x</m:mi><m:mi>x</m:mi>
-                  <m:mo>+</m:mo><m:mi>x</m:mi><m:mi>k</m:mi>
-                  <m:mo>+</m:mo><m:mn>5</m:mn><m:mi>x</m:mi>
-                  <m:mo>+</m:mo><m:mn>5</m:mn><m:mi>k</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mi>k</mi><mo>)</mo>
+                  <mo>=</mo>
+                  <mi>x</mi><mi>x</mi>
+                  <mo>+</mo><mi>x</mi><mi>k</mi>
+                  <mo>+</mo><mn>5</mn><mi>x</mi>
+                  <mo>+</mo><mn>5</mn><mi>k</mi>
+                </mrow>
+              </math>
             </p>
             <p>
               Entonces:
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo>
-                  <m:mo>(</m:mo><m:mi>x</m:mi><m:mo>+</m:mo><m:mi>k</m:mi><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo>
-                  <m:mrow><m:mo>(</m:mo><m:mi>k</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>5</m:mn><m:mi>k</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo>
+                  <mo>(</mo><mi>x</mi><mo>+</mo><mi>k</mi><mo>)</mo>
+                  <mo>=</mo>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                  <mo>+</mo>
+                  <mrow><mo>(</mo><mi>k</mi><mo>+</mo><mn>5</mn><mo>)</mo></mrow>
+                  <mi>x</mi>
+                  <mo>+</mo>
+                  <mn>5</mn><mi>k</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Comparar con el área dada</strong></p>
             <p>El enunciado dice que:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>A</m:mi><m:mo>(</m:mo><m:mi>x</m:mi><m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:msup><m:mi>x</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>-</m:mo><m:mn>3</m:mn><m:mi>x</m:mi>
-                  <m:mo>-</m:mo><m:mn>40</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>A</mi><mo>(</mo><mi>x</mi><mo>)</mo>
+                  <mo>=</mo>
+                  <msup><mi>x</mi><mn>2</mn></msup>
+                  <mo>-</mo><mn>3</mn><mi>x</mi>
+                  <mo>-</mo><mn>40</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por igualdad de polinomios, deben coincidir los coeficientes correspondientes:</p>
             <p>
-              Coeficiente de <m:math><m:mi>x</m:mi></m:math>:
-              <m:math>
-                <m:mrow>
-                  <m:mi>k</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mrow><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow>
-                </m:mrow>
-              </m:math>
+              Coeficiente de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>:
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>k</mi><mo>+</mo><mn>5</mn><mo>=</mo><mrow><mo>-</mo><mn>3</mn></mrow>
+                </mrow>
+              </math>
             </p>
             <p>
               Término independiente:
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn><m:mi>k</m:mi><m:mo>=</m:mo><m:mrow><m:mo>-</m:mo><m:mn>40</m:mn></m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn><mi>k</mi><mo>=</mo><mrow><mo>-</mo><mn>40</mn></mrow>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
-            <p><strong>Paso 4: Resolver para </strong><m:math><m:mi>k</m:mi></m:math></p>
+            <p><strong>Paso 4: Resolver para </strong><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math></p>
             <p>Usando la primera ecuación:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>k</m:mi><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mrow><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>k</mi><mo>+</mo><mn>5</mn><mo>=</mo><mrow><mo>-</mo><mn>3</mn></mrow>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>k</m:mi><m:mo>=</m:mo><m:mrow><m:mo>-</m:mo><m:mn>3</m:mn></m:mrow><m:mo>-</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mrow><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>k</mi><mo>=</mo><mrow><mo>-</mo><mn>3</mn></mrow><mo>-</mo><mn>5</mn><mo>=</mo><mrow><mo>-</mo><mn>8</mn></mrow>
+                </mrow>
+              </math>
             </p>
             <p>Verificamos con la segunda ecuación:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn><m:mi>k</m:mi><m:mo>=</m:mo><m:mrow><m:mo>-</m:mo><m:mn>40</m:mn></m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn><mi>k</mi><mo>=</mo><mrow><mo>-</mo><mn>40</mn></mrow>
+                </mrow>
+              </math>
               , entonces
-              <m:math>
-                <m:mrow>
-                  <m:mi>k</m:mi><m:mo>=</m:mo><m:mrow><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>k</mi><mo>=</mo><mrow><mo>-</mo><mn>8</mn></mrow>
+                </mrow>
+              </math>
               porque
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn><m:mo>·</m:mo><m:mrow><m:mo>(</m:mo><m:mrow><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow><m:mo>)</m:mo></m:mrow><m:mo>=</m:mo><m:mrow><m:mo>-</m:mo><m:mn>40</m:mn></m:mrow>
-                </m:mrow>
-              </m:math>.
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn><mo>·</mo><mrow><mo>(</mo><mrow><mo>-</mo><mn>8</mn></mrow><mo>)</mo></mrow><mo>=</mo><mrow><mo>-</mo><mn>40</mn></mrow>
+                </mrow>
+              </math>.
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El valor que podría tomar <m:math><m:mi>k</m:mi></m:math> es <m:math><m:mrow><m:mo>-</m:mo><m:mn>8</m:mn></m:mrow></m:math>, que corresponde a la alternativa B.</p>
+            <p>El valor que podría tomar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>-</mo><mn>8</mn></mrow></math>, que corresponde a la alternativa B.</p>
           </li>
         </ol>
       </qti-content-body>

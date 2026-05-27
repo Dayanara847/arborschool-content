@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v2" title="Q18_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v2" title="Q18_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -15,44 +15,44 @@
     <p>En un fondo solidario, el aporte de Carla, representado por p, corresponde al 20 % del monto total reunido, representado por k. ¿Cuál de las siguientes expresiones permite obtener el valor de k a partir de p?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mi>k</m:mi>
-          <m:mo>=</m:mo>
-          <m:mn>20</m:mn>
-          <m:mo>·</m:mo>
-          <m:mi>p</m:mi>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>p</m:mi></m:math> es el 20 % de <m:math><m:mi>k</m:mi></m:math>, entonces <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>0,20</m:mn><m:mo>·</m:mo><m:mi>k</m:mi></m:mrow></m:math>. Despejando, <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mfrac><m:mi>p</m:mi><m:mn>0,20</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>. Esta opción propone <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>20</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>, pero <m:math><m:mrow><m:mn>20</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math> no es igual a <m:math><m:mrow><m:mn>5</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>. Por ejemplo, si <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>100</m:mn></m:mrow></m:math>, esta opción da <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>2000</m:mn></m:mrow></m:math>, y como el 20 % de <m:math><m:mn>2000</m:mn></m:math> es <m:math><m:mn>400</m:mn></m:math>, no se obtiene <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>100</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>k</mi>
+          <mo>=</mo>
+          <mn>20</mn>
+          <mo>·</mo>
+          <mi>p</mi>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> es el 20 % de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>0,20</mn><mo>·</mo><mi>k</mi></mrow></math>. Despejando, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mfrac><mi>p</mi><mn>0,20</mn></mfrac><mo>=</mo><mn>5</mn><mo>·</mo><mi>p</mi></mrow></math>. Esta opción propone <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mn>20</mn><mo>·</mo><mi>p</mi></mrow></math>, pero <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mo>·</mo><mi>p</mi></mrow></math> no es igual a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>·</mo><mi>p</mi></mrow></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>100</mn></mrow></math>, esta opción da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mn>2000</mn></mrow></math>, y como el 20 % de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2000</mn></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>400</mn></math>, no se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>100</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mi>k</m:mi>
-          <m:mo>=</m:mo>
-          <m:mn>5</m:mn>
-          <m:mo>·</m:mo>
-          <m:mi>p</m:mi>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si el aporte de Carla es el 20 % del total, entonces <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>0,20</m:mn><m:mo>·</m:mo><m:mi>k</m:mi></m:mrow></m:math>. Al despejar, <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mfrac><m:mi>p</m:mi><m:mn>0,20</m:mn></m:mfrac><m:mo>=</m:mo><m:mfrac><m:mi>p</m:mi><m:mrow><m:mfrac><m:mn>1</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow></m:mfrac><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>. Por lo tanto, la expresión correcta para obtener <m:math><m:mi>k</m:mi></m:math> a partir de <m:math><m:mi>p</m:mi></m:math> es <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>k</mi>
+          <mo>=</mo>
+          <mn>5</mn>
+          <mo>·</mo>
+          <mi>p</mi>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Si el aporte de Carla es el 20 % del total, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>0,20</mn><mo>·</mo><mi>k</mi></mrow></math>. Al despejar, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mfrac><mi>p</mi><mn>0,20</mn></mfrac><mo>=</mo><mfrac><mi>p</mi><mrow><mfrac><mn>1</mn><mn>5</mn></mfrac></mrow></mfrac><mo>=</mo><mn>5</mn><mo>·</mo><mi>p</mi></mrow></math>. Por lo tanto, la expresión correcta para obtener <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math> a partir de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mn>5</mn><mo>·</mo><mi>p</mi></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mi>k</m:mi>
-          <m:mo>=</m:mo>
-          <m:mn>0,20</m:mn>
-          <m:mo>·</m:mo>
-          <m:mi>p</m:mi>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>p</m:mi></m:math> es el 20 % de <m:math><m:mi>k</m:mi></m:math>, entonces <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>0,20</m:mn><m:mo>·</m:mo><m:mi>k</m:mi></m:mrow></m:math>. Para obtener <m:math><m:mi>k</m:mi></m:math> a partir de <m:math><m:mi>p</m:mi></m:math> hay que dividir por <m:math><m:mn>0,20</m:mn></m:math>, no multiplicar por <m:math><m:mn>0,20</m:mn></m:math>. Así, <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mfrac><m:mi>p</m:mi><m:mn>0,20</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>. Esta opción propone <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>0,20</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>. Por ejemplo, si <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>100</m:mn></m:mrow></m:math>, esta opción da <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:mrow></m:math>, y el 20 % de <m:math><m:mn>20</m:mn></m:math> es <m:math><m:mn>4</m:mn></m:math>, no <m:math><m:mn>100</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>k</mi>
+          <mo>=</mo>
+          <mn>0,20</mn>
+          <mo>·</mo>
+          <mi>p</mi>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> es el 20 % de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>0,20</mn><mo>·</mo><mi>k</mi></mrow></math>. Para obtener <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math> a partir de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> hay que dividir por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,20</mn></math>, no multiplicar por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,20</mn></math>. Así, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mfrac><mi>p</mi><mn>0,20</mn></mfrac><mo>=</mo><mn>5</mn><mo>·</mo><mi>p</mi></mrow></math>. Esta opción propone <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mn>0,20</mn><mo>·</mo><mi>p</mi></mrow></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>100</mn></mrow></math>, esta opción da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mn>20</mn></mrow></math>, y el 20 % de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mi>k</m:mi>
-          <m:mo>=</m:mo>
-          <m:mi>p</m:mi>
-          <m:mo>+</m:mo>
-          <m:mn>20</m:mn>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mi>p</m:mi></m:math> es el 20 % de <m:math><m:mi>k</m:mi></m:math>, la relación correcta es <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>0,20</m:mn><m:mo>·</m:mo><m:mi>k</m:mi></m:mrow></m:math>, y al despejar resulta <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>. Esta opción propone <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mi>p</m:mi><m:mo>+</m:mo><m:mn>20</m:mn></m:mrow></m:math>, pero eso no asegura que <m:math><m:mi>p</m:mi></m:math> sea el 20 % de <m:math><m:mi>k</m:mi></m:math>. Por ejemplo, si <m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>100</m:mn></m:mrow></m:math>, esta opción da <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>120</m:mn></m:mrow></m:math>, y el 20 % de <m:math><m:mn>120</m:mn></m:math> es <m:math><m:mn>24</m:mn></m:math>, no <m:math><m:mn>100</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>k</mi>
+          <mo>=</mo>
+          <mi>p</mi>
+          <mo>+</mo>
+          <mn>20</mn>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> es el 20 % de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math>, la relación correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>0,20</mn><mo>·</mo><mi>k</mi></mrow></math>, y al despejar resulta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mn>5</mn><mo>·</mo><mi>p</mi></mrow></math>. Esta opción propone <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mi>p</mi><mo>+</mo><mn>20</mn></mrow></math>, pero eso no asegura que <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> sea el 20 % de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math>. Por ejemplo, si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>100</mn></mrow></math>, esta opción da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mn>120</mn></mrow></math>, y el 20 % de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>120</mn></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>24</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -61,28 +61,28 @@
         <ol>
           <li>
             <p><strong>Identificar la relación entre el aporte y el total</strong></p>
-            <p>El enunciado dice que el aporte de Carla, representado por <m:math><m:mi>p</m:mi></m:math>, corresponde al 20 % del monto total reunido, representado por <m:math><m:mi>k</m:mi></m:math>.</p>
+            <p>El enunciado dice que el aporte de Carla, representado por <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math>, corresponde al 20 % del monto total reunido, representado por <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math>.</p>
             <p>Eso se traduce en:</p>
-            <p><m:math><m:mrow><m:mi>p</m:mi><m:mo>=</m:mo><m:mn>0,20</m:mn><m:mo>·</m:mo><m:mi>k</m:mi></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>=</mo><mn>0,20</mn><mo>·</mo><mi>k</mi></mrow></math></p>
           </li>
           <li>
             <p><strong>Despejar el valor de k</strong></p>
-            <p>Para obtener <m:math><m:mi>k</m:mi></m:math> a partir de <m:math><m:mi>p</m:mi></m:math>, dividimos ambos lados por <m:math><m:mn>0,20</m:mn></m:math>:</p>
-            <p><m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mfrac><m:mi>p</m:mi><m:mn>0,20</m:mn></m:mfrac></m:mrow></m:math></p>
+            <p>Para obtener <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>k</mi></math> a partir de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math>, dividimos ambos lados por <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,20</mn></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mfrac><mi>p</mi><mn>0,20</mn></mfrac></mrow></math></p>
           </li>
           <li>
             <p><strong>Calcular la división</strong></p>
-            <p>Como <m:math><m:mrow><m:mn>0,20</m:mn><m:mo>=</m:mo><m:mfrac><m:mn>1</m:mn><m:mn>5</m:mn></m:mfrac></m:mrow></m:math>, entonces dividir por <m:math><m:mfrac><m:mn>1</m:mn><m:mn>5</m:mn></m:mfrac></m:math> equivale a multiplicar por 5:</p>
-            <p><m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mfrac><m:mi>p</m:mi><m:mn>0,20</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math></p>
+            <p>Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,20</mn><mo>=</mo><mfrac><mn>1</mn><mn>5</mn></mfrac></mrow></math>, entonces dividir por <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>1</mn><mn>5</mn></mfrac></math> equivale a multiplicar por 5:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mfrac><mi>p</mi><mn>0,20</mn></mfrac><mo>=</mo><mn>5</mn><mo>·</mo><mi>p</mi></mrow></math></p>
           </li>
           <li>
             <p><strong>Comparar con las alternativas</strong></p>
-            <p>La expresión obtenida es <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>.</p>
+            <p>La expresión obtenida es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mn>5</mn><mo>·</mo><mi>p</mi></mrow></math>.</p>
             <p>Esa corresponde a la alternativa B.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La respuesta correcta es <strong>ChoiceB</strong>: <m:math><m:mrow><m:mi>k</m:mi><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mi>p</m:mi></m:mrow></m:math>.</p>
+            <p>La respuesta correcta es <strong>ChoiceB</strong>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mn>5</mn><mo>·</mo><mi>p</mi></mrow></math>.</p>
           </li>
         </ol>
       </qti-content-body>

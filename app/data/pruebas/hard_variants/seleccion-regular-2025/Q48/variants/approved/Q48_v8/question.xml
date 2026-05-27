@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q48_v8" title="Q48_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q48_v8" title="Q48_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceD</qti-value>
@@ -9,18 +9,18 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       Los números 
-      <m:math>
-        <m:mrow>
-          <m:mn>70</m:mn><m:mo>,</m:mo>
-          <m:mn>70</m:mn><m:mo>,</m:mo>
-          <m:mn>70</m:mn><m:mo>,</m:mo>
-          <m:mn>78</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>70</mn><mo>,</mo>
+          <mn>70</mn><mo>,</mo>
+          <mn>70</mn><mo>,</mo>
+          <mn>78</mn>
+        </mrow>
+      </math>
       y un quinto número tienen un promedio de 
-      <m:math>
-        <m:mn>73</m:mn>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mn>73</mn>
+      </math>.
       
       ¿Cuál de los siguientes valores podría ser ese quinto número para que se cumpla dicho promedio?
     </p>
@@ -39,81 +39,81 @@
         <ol>
           <li>
             <p><strong>Paso 1: Calcular la suma total que deben tener los 5 números</strong></p>
-            <p>Si el promedio es <m:math><m:mn>73</m:mn></m:math> y hay <m:math><m:mn>5</m:mn></m:math> números, entonces la suma total debe ser:</p>
+            <p>Si el promedio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>73</mn></math> y hay <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> números, entonces la suma total debe ser:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>73</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>365</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn>
+                  <mo>×</mo>
+                  <mn>73</mn>
+                  <mo>=</mo>
+                  <mn>365</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Sumar los 4 números conocidos</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>70</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>70</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>70</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>78</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>288</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>70</mn>
+                  <mo>+</mo>
+                  <mn>70</mn>
+                  <mo>+</mo>
+                  <mn>70</mn>
+                  <mo>+</mo>
+                  <mn>78</mn>
+                  <mo>=</mo>
+                  <mn>288</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Encontrar el quinto número</strong></p>
-            <p>El quinto número debe completar la suma total de <m:math><m:mn>365</m:mn></m:math>, por lo tanto:</p>
+            <p>El quinto número debe completar la suma total de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>365</mn></math>, por lo tanto:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>365</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>288</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>77</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>365</mn>
+                  <mo>−</mo>
+                  <mn>288</mn>
+                  <mo>=</mo>
+                  <mn>77</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>288</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>77</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>365</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>288</mn>
+                  <mo>+</mo>
+                  <mn>77</mn>
+                  <mo>=</mo>
+                  <mn>365</mn>
+                </mrow>
+              </math>
             </p>
             <p>Ahora comprobamos el promedio:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>365</m:mn>
-                  <m:mo>÷</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>73</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>365</mn>
+                  <mo>÷</mo>
+                  <mn>5</mn>
+                  <mo>=</mo>
+                  <mn>73</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>El quinto número debe ser <m:math><m:mn>77</m:mn></m:math>, por lo tanto la alternativa correcta es la <strong>D</strong>.</p>
+            <p>El quinto número debe ser <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>77</mn></math>, por lo tanto la alternativa correcta es la <strong>D</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

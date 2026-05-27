@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q53_v9" title="Q53_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q53_v9" title="Q53_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -12,57 +12,57 @@
     </qti-default-value>
   </qti-outcome-declaration>
   <qti-item-body>
-    <p>Se define en el plano una transformación <m:math><m:mi>F</m:mi></m:math> que consiste en una reflexión respecto del eje <m:math><m:mi>Y</m:mi></m:math> seguida de una traslación según el vector <m:math><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Se considera el punto <m:math><m:mrow><m:mi>Q</m:mi><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</p>
-    <p>¿Cuál de los siguientes puntos es la imagen de <m:math><m:mi>Q</m:mi></m:math> mediante la transformación <m:math><m:mi>F</m:mi></m:math>?</p>
+    <p>Se define en el plano una transformación <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>F</mi></math> que consiste en una reflexión respecto del eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Y</mi></math> seguida de una traslación según el vector <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math>. Se considera el punto <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Q</mi><mo>(</mo><mo>-</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>.</p>
+    <p>¿Cuál de los siguientes puntos es la imagen de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Q</mi></math> mediante la transformación <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>F</mi></math>?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>2</m:mn>
-            <m:mo>,</m:mo>
-            <m:mn>1</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al reflejar <m:math><m:mrow><m:mi>Q</m:mi><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math> respecto del eje <m:math><m:mi>Y</m:mi></m:math>, se obtiene <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Pero luego falta aplicar la traslación <m:math><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:math>: <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>+</m:mo><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Por eso <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math> no es la imagen final.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>2</mn>
+            <mo>,</mo>
+            <mn>1</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Al reflejar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Q</mi><mo>(</mo><mo>-</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math> respecto del eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Y</mi></math>, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>. Pero luego falta aplicar la traslación <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>)</mo><mo>+</mo><mo>(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>5</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math>. Por eso <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math> no es la imagen final.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>5</m:mn>
-            <m:mo>,</m:mo>
-            <m:mn>5</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Primero, la reflexión de <m:math><m:mrow><m:mi>Q</m:mi><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math> respecto del eje <m:math><m:mi>Y</m:mi></m:math> es <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Después, al trasladar por el vector <m:math><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:math>, se obtiene <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>+</m:mo><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>5</mn>
+            <mo>,</mo>
+            <mn>5</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Primero, la reflexión de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Q</mi><mo>(</mo><mo>-</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math> respecto del eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Y</mi></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>. Después, al trasladar por el vector <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math>, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>)</mo><mo>+</mo><mo>(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>5</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mn>1</m:mn>
-            <m:mo>,</m:mo>
-            <m:mn>5</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La reflexión respecto del eje <m:math><m:mi>Y</m:mi></m:math> cambia el signo de la coordenada <m:math><m:mi>x</m:mi></m:math>, pero no el de <m:math><m:mi>y</m:mi></m:math>. Así, <m:math><m:mrow><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math> pasa a <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Luego, al sumar el vector <m:math><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:math>, queda <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Por eso <m:math><m:mrow><m:mo>(</m:mo><m:mn>1</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math> no coincide con la imagen.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mn>1</mn>
+            <mo>,</mo>
+            <mn>5</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. La reflexión respecto del eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Y</mi></math> cambia el signo de la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, pero no el de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math>. Así, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math> pasa a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>. Luego, al sumar el vector <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math>, queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>+</mo><mn>4</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>5</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math>. Por eso <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math> no coincide con la imagen.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mo>(</m:mo>
-            <m:mo>-</m:mo>
-            <m:mn>1</m:mn>
-            <m:mo>,</m:mo>
-            <m:mn>5</m:mn>
-            <m:mo>)</m:mo>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Después de reflejar <m:math><m:mrow><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math> respecto del eje <m:math><m:mi>Y</m:mi></m:math>, se obtiene <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>. Luego, la traslación por <m:math><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:math> da <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math>. La coordenada <m:math><m:mi>x</m:mi></m:math> final es <m:math><m:mn>5</m:mn></m:math>, no <m:math><m:mo>-</m:mo><m:mn>1</m:mn></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mo>(</mo>
+            <mo>-</mo>
+            <mn>1</mn>
+            <mo>,</mo>
+            <mn>5</mn>
+            <mo>)</mo>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Después de reflejar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mo>-</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math> respecto del eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Y</mi></math>, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>. Luego, la traslación por <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math> da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>+</mo><mn>4</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>5</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math>. La coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> final es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>-</mo><mn>1</mn></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -70,23 +70,23 @@
         <p><strong>Resolución paso a paso</strong></p>
         <ol>
           <li>
-            <p><strong>Paso 1: Aplicar la reflexión respecto del eje <m:math><m:mi>Y</m:mi></m:math></strong></p>
-            <p>Reflejar un punto respecto del eje <m:math><m:mi>Y</m:mi></m:math> cambia el signo de la coordenada <m:math><m:mi>x</m:mi></m:math> y mantiene igual la coordenada <m:math><m:mi>y</m:mi></m:math>.</p>
-            <p>Entonces, desde <m:math><m:mrow><m:mi>Q</m:mi><m:mo>(</m:mo><m:mo>-</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math> se obtiene <m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</p>
+            <p><strong>Paso 1: Aplicar la reflexión respecto del eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Y</mi></math></strong></p>
+            <p>Reflejar un punto respecto del eje <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Y</mi></math> cambia el signo de la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> y mantiene igual la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math>.</p>
+            <p>Entonces, desde <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Q</mi><mo>(</mo><mo>-</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math> se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>.</p>
           </li>
           <li>
-            <p><strong>Paso 2: Aplicar la traslación según el vector <m:math><m:mrow><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:math></strong></p>
-            <p>Trasladar por ese vector significa sumar <m:math><m:mn>3</m:mn></m:math> a la coordenada <m:math><m:mi>x</m:mi></m:math> y <m:math><m:mn>4</m:mn></m:math> a la coordenada <m:math><m:mi>y</m:mi></m:math>.</p>
-            <p><m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>)</m:mo><m:mo>+</m:mo><m:mo>(</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>)</m:mo></m:mrow></m:math></p>
-            <p><m:math><m:mrow><m:mo>(</m:mo><m:mn>2</m:mn><m:mo>+</m:mo><m:mn>3</m:mn><m:mo>,</m:mo><m:mn>1</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math></p>
+            <p><strong>Paso 2: Aplicar la traslación según el vector <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math></strong></p>
+            <p>Trasladar por ese vector significa sumar <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> a la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> a la coordenada <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>y</mi></math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>)</mo><mo>+</mo><mo>(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>+</mo><mn>4</mn><mo>)</mo></mrow></math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>+</mo><mn>4</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>5</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Comparar con las alternativas</strong></p>
-            <p>La imagen final de <m:math><m:mi>Q</m:mi></m:math> es <m:math><m:mrow><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</p>
+            <p>La imagen final de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Q</mi></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>5</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La alternativa correcta es <strong>ChoiceB</strong>, que corresponde al punto <m:math><m:mrow><m:mo>(</m:mo><m:mn>5</m:mn><m:mo>,</m:mo><m:mn>5</m:mn><m:mo>)</m:mo></m:mrow></m:math>.</p>
+            <p>La alternativa correcta es <strong>ChoiceB</strong>, que corresponde al punto <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>5</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math>.</p>
           </li>
         </ol>
       </qti-content-body>

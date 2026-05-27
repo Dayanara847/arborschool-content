@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q61_v8" title="Q61_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q61_v8" title="Q61_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -9,21 +9,21 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       Considera el siguiente grupo de datos (temperaturas máximas diarias, en °C):
-      <m:math>
-        <m:mrow>
-          <m:mn>5</m:mn><m:mo>,</m:mo>
-          <m:mn>6</m:mn><m:mo>,</m:mo>
-          <m:mn>7</m:mn><m:mo>,</m:mo>
-          <m:mn>7</m:mn><m:mo>,</m:mo>
-          <m:mn>9</m:mn><m:mo>,</m:mo>
-          <m:mn>10</m:mn><m:mo>,</m:mo>
-          <m:mn>12</m:mn><m:mo>,</m:mo>
-          <m:mn>13</m:mn><m:mo>,</m:mo>
-          <m:mn>15</m:mn><m:mo>,</m:mo>
-          <m:mn>17</m:mn><m:mo>,</m:mo>
-          <m:mn>18</m:mn>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>5</mn><mo>,</mo>
+          <mn>6</mn><mo>,</mo>
+          <mn>7</mn><mo>,</mo>
+          <mn>7</mn><mo>,</mo>
+          <mn>9</mn><mo>,</mo>
+          <mn>10</mn><mo>,</mo>
+          <mn>12</mn><mo>,</mo>
+          <mn>13</mn><mo>,</mo>
+          <mn>15</mn><mo>,</mo>
+          <mn>17</mn><mo>,</mo>
+          <mn>18</mn>
+        </mrow>
+      </math>.
       El diagrama correcto debe mostrar exactamente el mismo valor mínimo y el mismo valor máximo que el conjunto de datos y, además, representar adecuadamente la mediana y los cuartiles. ¿Cuál de los siguientes diagramas de cajón representa a este grupo de datos?
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
@@ -56,88 +56,88 @@
             <p><strong>Paso 1: Ordenar y contar los datos</strong></p>
             <p>Los datos ya están ordenados:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn><m:mo>,</m:mo>
-                  <m:mn>6</m:mn><m:mo>,</m:mo>
-                  <m:mn>7</m:mn><m:mo>,</m:mo>
-                  <m:mn>7</m:mn><m:mo>,</m:mo>
-                  <m:mn>9</m:mn><m:mo>,</m:mo>
-                  <m:mn>10</m:mn><m:mo>,</m:mo>
-                  <m:mn>12</m:mn><m:mo>,</m:mo>
-                  <m:mn>13</m:mn><m:mo>,</m:mo>
-                  <m:mn>15</m:mn><m:mo>,</m:mo>
-                  <m:mn>17</m:mn><m:mo>,</m:mo>
-                  <m:mn>18</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn><mo>,</mo>
+                  <mn>6</mn><mo>,</mo>
+                  <mn>7</mn><mo>,</mo>
+                  <mn>7</mn><mo>,</mo>
+                  <mn>9</mn><mo>,</mo>
+                  <mn>10</mn><mo>,</mo>
+                  <mn>12</mn><mo>,</mo>
+                  <mn>13</mn><mo>,</mo>
+                  <mn>15</mn><mo>,</mo>
+                  <mn>17</mn><mo>,</mo>
+                  <mn>18</mn>
+                </mrow>
+              </math>
             </p>
             <p>Hay 11 datos.</p>
           </li>
           <li>
             <p><strong>Paso 2: Identificar mínimo y máximo</strong></p>
             <p>El valor mínimo es el menor dato:</p>
-            <p><m:math><m:mrow><m:mi>mínimo</m:mi><m:mo>=</m:mo><m:mn>5</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>mínimo</mi><mo>=</mo><mn>5</mn></mrow></math></p>
             <p>El valor máximo es el mayor dato:</p>
-            <p><m:math><m:mrow><m:mi>máximo</m:mi><m:mo>=</m:mo><m:mn>18</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>máximo</mi><mo>=</mo><mn>18</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular la mediana</strong></p>
             <p>Como hay 11 datos, la mediana es el dato que queda al centro, es decir, el 6.º valor.</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>mediana</m:mi><m:mo>=</m:mo><m:mn>10</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>mediana</mi><mo>=</mo><mn>10</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Calcular el cuartil inferior</strong></p>
             <p>Se toman los datos que quedan a la izquierda de la mediana:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn><m:mo>,</m:mo>
-                  <m:mn>6</m:mn><m:mo>,</m:mo>
-                  <m:mn>7</m:mn><m:mo>,</m:mo>
-                  <m:mn>7</m:mn><m:mo>,</m:mo>
-                  <m:mn>9</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn><mo>,</mo>
+                  <mn>6</mn><mo>,</mo>
+                  <mn>7</mn><mo>,</mo>
+                  <mn>7</mn><mo>,</mo>
+                  <mn>9</mn>
+                </mrow>
+              </math>
             </p>
             <p>La mediana de esos 5 datos es el 3.er valor:</p>
-            <p><m:math><m:mrow><m:mi>Q1</m:mi><m:mo>=</m:mo><m:mn>7</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Q1</mi><mo>=</mo><mn>7</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 5: Calcular el cuartil superior</strong></p>
             <p>Se toman los datos que quedan a la derecha de la mediana:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>12</m:mn><m:mo>,</m:mo>
-                  <m:mn>13</m:mn><m:mo>,</m:mo>
-                  <m:mn>15</m:mn><m:mo>,</m:mo>
-                  <m:mn>17</m:mn><m:mo>,</m:mo>
-                  <m:mn>18</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>12</mn><mo>,</mo>
+                  <mn>13</mn><mo>,</mo>
+                  <mn>15</mn><mo>,</mo>
+                  <mn>17</mn><mo>,</mo>
+                  <mn>18</mn>
+                </mrow>
+              </math>
             </p>
             <p>La mediana de esos 5 datos es el 3.er valor:</p>
-            <p><m:math><m:mrow><m:mi>Q3</m:mi><m:mo>=</m:mo><m:mn>15</m:mn></m:mrow></m:math></p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Q3</mi><mo>=</mo><mn>15</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 6: Formar el resumen de cinco números</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>5</m:mn><m:mo>,</m:mo>
-                  <m:mn>7</m:mn><m:mo>,</m:mo>
-                  <m:mn>10</m:mn><m:mo>,</m:mo>
-                  <m:mn>15</m:mn><m:mo>,</m:mo>
-                  <m:mn>18</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>5</mn><mo>,</mo>
+                  <mn>7</mn><mo>,</mo>
+                  <mn>10</mn><mo>,</mo>
+                  <mn>15</mn><mo>,</mo>
+                  <mn>18</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces el diagrama correcto debe tener bigote izquierdo en 5, borde izquierdo de la caja en 7, mediana en 10, borde derecho de la caja en 15 y bigote derecho en 18.</p>
           </li>

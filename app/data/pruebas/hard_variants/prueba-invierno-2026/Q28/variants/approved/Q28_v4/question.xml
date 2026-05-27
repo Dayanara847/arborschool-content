@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q28_v4" title="Q28_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q28_v4" title="Q28_v4" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -18,20 +18,20 @@
       Arena: 3 sacos<br />
       Cemento: 2 sacos<br />
       Esto corresponde a la razón
-      <m:math>
-        <m:mrow>
-          <m:mn>3</m:mn><m:mo>:</m:mo><m:mn>2</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>3</mn><mo>:</mo><mn>2</mn>
+        </mrow>
+      </math>
       (arena : cemento).
     </p>
     <p>
       Se desea preparar una mezcla usando
-      <m:math>
-        <m:mrow>
-          <m:mn>8</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mn>8</mn>
+        </mrow>
+      </math>
       sacos de cemento, manteniendo la misma proporción de arena y cemento indicada en la ficha.
       
       ¿Cuál de las siguientes combinaciones de <em>(cemento, arena)</em> mantiene la proporción recomendada?
@@ -65,11 +65,11 @@
             <p><strong>Paso 1: Identificar la proporción dada</strong></p>
             <p>La ficha indica:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mo>:</m:mo><m:mn>2</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mo>:</mo><mn>2</mn>
+                </mrow>
+              </math>
               = arena : cemento
             </p>
             <p>Eso significa que por cada 2 sacos de cemento se usan 3 sacos de arena.</p>
@@ -79,11 +79,11 @@
             <p>La mezcla base usa 2 sacos de cemento y el problema pide 8 sacos de cemento.</p>
             <p>Calculamos por cuánto se multiplicó el cemento:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>8</m:mn><m:mo>÷</m:mo><m:mn>2</m:mn><m:mo>=</m:mo><m:mn>4</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>8</mn><mo>÷</mo><mn>2</mn><mo>=</mo><mn>4</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces toda la razón debe multiplicarse por 4.</p>
           </li>
@@ -91,11 +91,11 @@
             <p><strong>Paso 3: Calcular la cantidad de arena</strong></p>
             <p>Si la arena original es 3 sacos, entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn><m:mo>×</m:mo><m:mn>4</m:mn><m:mo>=</m:mo><m:mn>12</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>12</mn>
+                </mrow>
+              </math>
             </p>
             <p>Se necesitan 12 sacos de arena.</p>
           </li>

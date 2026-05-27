@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v17" title="Q18_v17" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q18_v17" title="Q18_v17" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,101 +14,101 @@
   <qti-item-body>
     <p>Una factura de servicio de internet muestra el siguiente resumen:</p>
     <p>(1) Costo antes de impuestos: 
-      <m:math>
-        <m:mi>C</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>C</mi>
+      </math>
       (desconocido)</p>
     <p>(2) Impuesto al valor agregado (20 % de 
-      <m:math>
-        <m:mi>C</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>C</mi>
+      </math>
       ): 
-      <m:math>
-        <m:mi>I</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>I</mi>
+      </math>
     </p>
     <p>(3) Total a pagar: 
-      <m:math>
-        <m:mrow>
-          <m:mi>C</m:mi>
-          <m:mo>+</m:mo>
-          <m:mi>I</m:mi>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mi>C</mi>
+          <mo>+</mo>
+          <mi>I</mi>
+        </mrow>
+      </math>
     </p>
     <p>Si 
-      <m:math>
-        <m:mi>I</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>I</mi>
+      </math>
       representa el monto del impuesto cobrado, ¿cuál de las siguientes expresiones permite calcular el costo antes de impuestos 
-      <m:math>
-        <m:mi>C</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>C</mi>
+      </math>
       en función de 
-      <m:math>
-        <m:mi>I</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>I</mi>
+      </math>
       ?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:mi>C</m:mi>
-            <m:mo>=</m:mo>
-            <m:mfrac>
-              <m:mi>I</m:mi>
-              <m:mn>20</m:mn>
-            </m:mfrac>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mrow><m:mi>I</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:mrow></m:math>, esta opción da <m:math><m:mrow><m:mi>C</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>20</m:mn><m:mn>20</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>. Pero como el impuesto es 20 % de <m:math><m:mi>C</m:mi></m:math>, debe cumplirse <m:math><m:mrow><m:mi>I</m:mi><m:mo>=</m:mo><m:mn>0,2</m:mn><m:mi>C</m:mi></m:mrow></m:math>. Con <m:math><m:mrow><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>, se obtiene <m:math><m:mrow><m:mi>I</m:mi><m:mo>=</m:mo><m:mn>0,2</m:mn></m:mrow></m:math>, no <m:math><m:mrow><m:mi>I</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>C</mi>
+            <mo>=</mo>
+            <mfrac>
+              <mi>I</mi>
+              <mn>20</mn>
+            </mfrac>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>I</mi><mo>=</mo><mn>20</mn></mrow></math>, esta opción da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>=</mo><mfrac><mn>20</mn><mn>20</mn></mfrac><mo>=</mo><mn>1</mn></mrow></math>. Pero como el impuesto es 20 % de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi></math>, debe cumplirse <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>I</mi><mo>=</mo><mn>0,2</mn><mi>C</mi></mrow></math>. Con <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>=</mo><mn>1</mn></mrow></math>, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>I</mi><mo>=</mo><mn>0,2</mn></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>I</mi><mo>=</mo><mn>20</mn></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mrow>
-            <m:mi>C</m:mi>
-            <m:mo>=</m:mo>
-            <m:mfrac>
-              <m:mrow>
-                <m:mn>100</m:mn>
-                <m:mo>·</m:mo>
-                <m:mi>I</m:mi>
-              </m:mrow>
-              <m:mn>20</m:mn>
-            </m:mfrac>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Como <m:math><m:mrow><m:mi>I</m:mi><m:mo>=</m:mo><m:mn>20</m:mn><m:mo>%</m:mo><m:mi>C</m:mi></m:mrow></m:math>, entonces <m:math><m:mrow><m:mi>I</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>20</m:mn><m:mn>100</m:mn></m:mfrac><m:mi>C</m:mi></m:mrow></m:math>. Despejando, <m:math><m:mrow><m:mi>C</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>100</m:mn><m:mo>·</m:mo><m:mi>I</m:mi></m:mrow><m:mn>20</m:mn></m:mfrac></m:mrow></m:math>, que además es igual a <m:math><m:mrow><m:mn>5</m:mn><m:mi>I</m:mi></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>C</mi>
+            <mo>=</mo>
+            <mfrac>
+              <mrow>
+                <mn>100</mn>
+                <mo>·</mo>
+                <mi>I</mi>
+              </mrow>
+              <mn>20</mn>
+            </mfrac>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>I</mi><mo>=</mo><mn>20</mn><mo>%</mo><mi>C</mi></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>I</mi><mo>=</mo><mfrac><mn>20</mn><mn>100</mn></mfrac><mi>C</mi></mrow></math>. Despejando, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>=</mo><mfrac><mrow><mn>100</mn><mo>·</mo><mi>I</mi></mrow><mn>20</mn></mfrac></mrow></math>, que además es igual a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mi>I</mi></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mrow>
-            <m:mi>C</m:mi>
-            <m:mo>=</m:mo>
-            <m:mfrac>
-              <m:mi>I</m:mi>
-              <m:mn>80</m:mn>
-            </m:mfrac>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mrow><m:mi>I</m:mi><m:mo>=</m:mo><m:mn>80</m:mn></m:mrow></m:math>, esta opción da <m:math><m:mrow><m:mi>C</m:mi><m:mo>=</m:mo><m:mfrac><m:mn>80</m:mn><m:mn>80</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math>. Pero el 20 % de <m:math><m:mrow><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>1</m:mn></m:mrow></m:math> es <m:math><m:mrow><m:mn>0,2</m:mn></m:mrow></m:math>, no <m:math><m:mrow><m:mi>I</m:mi><m:mo>=</m:mo><m:mn>80</m:mn></m:mrow></m:math>. Por lo tanto, esta expresión no calcula correctamente <m:math><m:mi>C</m:mi></m:math> en función de <m:math><m:mi>I</m:mi></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>C</mi>
+            <mo>=</mo>
+            <mfrac>
+              <mi>I</mi>
+              <mn>80</mn>
+            </mfrac>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>I</mi><mo>=</mo><mn>80</mn></mrow></math>, esta opción da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>=</mo><mfrac><mn>80</mn><mn>80</mn></mfrac><mo>=</mo><mn>1</mn></mrow></math>. Pero el 20 % de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>=</mo><mn>1</mn></mrow></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0,2</mn></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>I</mi><mo>=</mo><mn>80</mn></mrow></math>. Por lo tanto, esta expresión no calcula correctamente <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi></math> en función de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>I</mi></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:mi>C</m:mi>
-            <m:mo>=</m:mo>
-            <m:mfrac>
-              <m:mrow>
-                <m:mn>100</m:mn>
-                <m:mo>·</m:mo>
-                <m:mi>I</m:mi>
-              </m:mrow>
-              <m:mn>80</m:mn>
-            </m:mfrac>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <m:math><m:mrow><m:mi>I</m:mi><m:mo>=</m:mo><m:mn>80</m:mn></m:mrow></m:math>, esta opción entrega <m:math><m:mrow><m:mi>C</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>100</m:mn><m:mo>·</m:mo><m:mn>80</m:mn></m:mrow><m:mn>80</m:mn></m:mfrac><m:mo>=</m:mo><m:mn>100</m:mn></m:mrow></m:math>. Entonces el 20 % de <m:math><m:mrow><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>100</m:mn></m:mrow></m:math> es <m:math><m:mrow><m:mn>20</m:mn></m:mrow></m:math>, no <m:math><m:mrow><m:mi>I</m:mi><m:mo>=</m:mo><m:mn>80</m:mn></m:mrow></m:math>. Así, esta expresión no satisface la relación dada.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <mi>C</mi>
+            <mo>=</mo>
+            <mfrac>
+              <mrow>
+                <mn>100</mn>
+                <mo>·</mo>
+                <mi>I</mi>
+              </mrow>
+              <mn>80</mn>
+            </mfrac>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>I</mi><mo>=</mo><mn>80</mn></mrow></math>, esta opción entrega <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>=</mo><mfrac><mrow><mn>100</mn><mo>·</mo><mn>80</mn></mrow><mn>80</mn></mfrac><mo>=</mo><mn>100</mn></mrow></math>. Entonces el 20 % de <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>=</mo><mn>100</mn></mrow></math> es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn></mrow></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>I</mi><mo>=</mo><mn>80</mn></mrow></math>. Así, esta expresión no satisface la relación dada.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -117,117 +117,117 @@
         <ol>
           <li>
             <p><strong>Paso 1: Escribir la relación entre el impuesto y el costo antes de impuestos</strong></p>
-            <p>El enunciado dice que el impuesto <m:math><m:mi>I</m:mi></m:math> corresponde al 20 % del costo antes de impuestos <m:math><m:mi>C</m:mi></m:math>.</p>
+            <p>El enunciado dice que el impuesto <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>I</mi></math> corresponde al 20 % del costo antes de impuestos <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi></math>.</p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>I</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>20</m:mn>
-                  <m:mo>%</m:mo>
-                  <m:mi>C</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>I</mi>
+                  <mo>=</mo>
+                  <mn>20</mn>
+                  <mo>%</mo>
+                  <mi>C</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Convertir el porcentaje a fracción</strong></p>
             <p>Recordemos que:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>20</m:mn>
-                  <m:mo>%</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>20</m:mn>
-                    <m:mn>100</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>20</mn>
+                  <mo>%</mo>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>20</mn>
+                    <mn>100</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>I</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mn>20</m:mn>
-                    <m:mn>100</m:mn>
-                  </m:mfrac>
-                  <m:mi>C</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>I</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mn>20</mn>
+                    <mn>100</mn>
+                  </mfrac>
+                  <mi>C</mi>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
-            <p><strong>Paso 3: Despejar <m:math><m:mi>C</m:mi></m:math></strong></p>
-            <p>Multiplicamos ambos lados por <m:math><m:mfrac><m:mn>100</m:mn><m:mn>20</m:mn></m:mfrac></m:math> para dejar sola a la variable <m:math><m:mi>C</m:mi></m:math>:</p>
+            <p><strong>Paso 3: Despejar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi></math></strong></p>
+            <p>Multiplicamos ambos lados por <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mn>100</mn><mn>20</mn></mfrac></math> para dejar sola a la variable <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi></math>:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>C</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>100</m:mn>
-                      <m:mo>·</m:mo>
-                      <m:mi>I</m:mi>
-                    </m:mrow>
-                    <m:mn>20</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>C</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mn>100</mn>
+                      <mo>·</mo>
+                      <mi>I</mi>
+                    </mrow>
+                    <mn>20</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar la expresión obtenida</strong></p>
             <p>La fracción puede simplificarse:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mfrac>
-                    <m:mn>100</m:mn>
-                    <m:mn>20</m:mn>
-                  </m:mfrac>
-                  <m:mo>=</m:mo>
-                  <m:mn>5</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mfrac>
+                    <mn>100</mn>
+                    <mn>20</mn>
+                  </mfrac>
+                  <mo>=</mo>
+                  <mn>5</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces también se puede escribir:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>C</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>5</m:mn>
-                  <m:mi>I</m:mi>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>C</mi>
+                  <mo>=</mo>
+                  <mn>5</mn>
+                  <mi>I</mi>
+                </mrow>
+              </math>
             </p>
-            <p>Comprobación con un valor: si <m:math><m:mrow><m:mi>I</m:mi><m:mo>=</m:mo><m:mn>20</m:mn></m:mrow></m:math>, entonces <m:math><m:mrow><m:mi>C</m:mi><m:mo>=</m:mo><m:mn>5</m:mn><m:mo>·</m:mo><m:mn>20</m:mn><m:mo>=</m:mo><m:mn>100</m:mn></m:mrow></m:math>. El 20 % de 100 es 20, así que la relación se cumple.</p>
+            <p>Comprobación con un valor: si <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>I</mi><mo>=</mo><mn>20</mn></mrow></math>, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>=</mo><mn>5</mn><mo>·</mo><mn>20</mn><mo>=</mo><mn>100</mn></mrow></math>. El 20 % de 100 es 20, así que la relación se cumple.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La expresión correcta para calcular el costo antes de impuestos en función de <m:math><m:mi>I</m:mi></m:math> es:</p>
+            <p>La expresión correcta para calcular el costo antes de impuestos en función de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>I</mi></math> es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>C</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mfrac>
-                    <m:mrow>
-                      <m:mn>100</m:mn>
-                      <m:mo>·</m:mo>
-                      <m:mi>I</m:mi>
-                    </m:mrow>
-                    <m:mn>20</m:mn>
-                  </m:mfrac>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>C</mi>
+                  <mo>=</mo>
+                  <mfrac>
+                    <mrow>
+                      <mn>100</mn>
+                      <mo>·</mo>
+                      <mi>I</mi>
+                    </mrow>
+                    <mn>20</mn>
+                  </mfrac>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, la alternativa correcta es <strong>ChoiceB</strong>.</p>
           </li>

@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q21_v1" title="Potencias_base_negativa_justificacion" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q21_v1" title="Potencias_base_negativa_justificacion" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,20 +14,20 @@
   <qti-item-body>
     <p>Se sabe que la siguiente igualdad es verdadera:</p>
     <p>
-      <m:math>
-        <m:mrow>
-          <m:msup>
-            <m:mrow>
-              <m:mo>(</m:mo>
-              <m:mn>-3</m:mn>
-              <m:mo>)</m:mo>
-            </m:mrow>
-            <m:mn>4</m:mn>
-          </m:msup>
-          <m:mo>=</m:mo>
-          <m:mn>81</m:mn>
-        </m:mrow>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <msup>
+            <mrow>
+              <mo>(</mo>
+              <mn>-3</mn>
+              <mo>)</mo>
+            </mrow>
+            <mn>4</mn>
+          </msup>
+          <mo>=</mo>
+          <mn>81</mn>
+        </mrow>
+      </math>
     </p>
     <p>
       ¿Cuál de las siguientes explicaciones justifica correctamente que el resultado sea positivo?
@@ -59,124 +59,124 @@
             <p><strong>Paso 1: Interpretar correctamente la potencia</strong></p>
             <p>La expresión</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mrow>
-                      <m:mo>(</m:mo>
-                      <m:mn>-3</m:mn>
-                      <m:mo>)</m:mo>
-                    </m:mrow>
-                    <m:mn>4</m:mn>
-                  </m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mrow>
+                      <mo>(</mo>
+                      <mn>-3</mn>
+                      <mo>)</mo>
+                    </mrow>
+                    <mn>4</mn>
+                  </msup>
+                </mrow>
+              </math>
             </p>
             <p>significa multiplicar la base por sí misma 4 veces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mrow>
-                      <m:mo>(</m:mo>
-                      <m:mn>-3</m:mn>
-                      <m:mo>)</m:mo>
-                    </m:mrow>
-                    <m:mn>4</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>-3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>·</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>-3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>·</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>-3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>·</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>-3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mrow>
+                      <mo>(</mo>
+                      <mn>-3</mn>
+                      <mo>)</mo>
+                    </mrow>
+                    <mn>4</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>-3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>·</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>-3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>·</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>-3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>·</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>-3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Analizar el signo</strong></p>
             <p>Hay 4 factores negativos, y 4 es un número par. Se pueden formar dos parejas:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>-3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>·</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>-3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mn>9</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>-3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>·</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>-3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <mn>9</mn>
+                </mrow>
+              </math>
             </p>
             <p>y nuevamente</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>-3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>·</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>-3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mn>9</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>-3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>·</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>-3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <mn>9</mn>
+                </mrow>
+              </math>
             </p>
             <p>Cada pareja da un resultado positivo.</p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular el valor total</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mrow>
-                      <m:mo>(</m:mo>
-                      <m:mn>-3</m:mn>
-                      <m:mo>)</m:mo>
-                    </m:mrow>
-                    <m:mn>4</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>9</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>9</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>81</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mrow>
+                      <mo>(</mo>
+                      <mn>-3</mn>
+                      <mo>)</mo>
+                    </mrow>
+                    <mn>4</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <mn>9</mn>
+                  <mo>·</mo>
+                  <mn>9</mn>
+                  <mo>=</mo>
+                  <mn>81</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces el resultado es positivo.</p>
           </li>
@@ -189,44 +189,44 @@
             <p><strong>Conclusión</strong></p>
             <p>La explicación correcta es la <strong>opción B</strong>, porque</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mrow>
-                      <m:mo>(</m:mo>
-                      <m:mn>-3</m:mn>
-                      <m:mo>)</m:mo>
-                    </m:mrow>
-                    <m:mn>4</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>-3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>·</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>-3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>·</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>-3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>·</m:mo>
-                  <m:mrow>
-                    <m:mo>(</m:mo>
-                    <m:mn>-3</m:mn>
-                    <m:mo>)</m:mo>
-                  </m:mrow>
-                  <m:mo>=</m:mo>
-                  <m:mn>81</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mrow>
+                      <mo>(</mo>
+                      <mn>-3</mn>
+                      <mo>)</mo>
+                    </mrow>
+                    <mn>4</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>-3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>·</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>-3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>·</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>-3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>·</mo>
+                  <mrow>
+                    <mo>(</mo>
+                    <mn>-3</mn>
+                    <mo>)</mo>
+                  </mrow>
+                  <mo>=</mo>
+                  <mn>81</mn>
+                </mrow>
+              </math>
             </p>
             <p>y el signo es positivo por haber un número par de factores negativos.</p>
           </li>

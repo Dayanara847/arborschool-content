@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q46_v3" title="Q46_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q46_v3" title="Q46_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -18,74 +18,74 @@
       <qti-prompt>Selecciona la expresión que representa correctamente la longitud del pasamanos.</qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mrow>
-            <m:msup>
-              <m:mn>0,8</m:mn>
-              <m:mn>2</m:mn>
-            </m:msup>
-            <m:mo>+</m:mo>
-            <m:msup>
-              <m:mn>1,2</m:mn>
-              <m:mn>2</m:mn>
-            </m:msup>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esa expresión calcula <m:math><m:mrow><m:msup><m:mn>0,8</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>1,2</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>0,64</m:mn><m:mo>+</m:mo><m:mn>1,44</m:mn><m:mo>=</m:mo><m:mn>2,08</m:mn></m:mrow></m:math>, que corresponde al cuadrado de la longitud de la rampa, no a la longitud misma. Para obtener la longitud del pasamanos se debe extraer la raíz cuadrada: <m:math><m:msqrt><m:mn>2,08</m:mn></m:msqrt></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <msup>
+              <mn>0,8</mn>
+              <mn>2</mn>
+            </msup>
+            <mo>+</mo>
+            <msup>
+              <mn>1,2</mn>
+              <mn>2</mn>
+            </msup>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Esa expresión calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>0,8</mn><mn>2</mn></msup><mo>+</mo><msup><mn>1,2</mn><mn>2</mn></msup><mo>=</mo><mn>0,64</mn><mo>+</mo><mn>1,44</mn><mo>=</mo><mn>2,08</mn></mrow></math>, que corresponde al cuadrado de la longitud de la rampa, no a la longitud misma. Para obtener la longitud del pasamanos se debe extraer la raíz cuadrada: <math xmlns="http://www.w3.org/1998/Math/MathML"><msqrt><mn>2,08</mn></msqrt></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:msqrt>
-            <m:mrow>
-              <m:msup>
-                <m:mn>0,8</m:mn>
-                <m:mn>2</m:mn>
-              </m:msup>
-              <m:mo>+</m:mo>
-              <m:msup>
-                <m:mn>1,2</m:mn>
-                <m:mn>2</m:mn>
-              </m:msup>
-            </m:mrow>
-          </m:msqrt>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La rampa es la hipotenusa de un triángulo rectángulo con catetos 0,8 m y 1,2 m. Por el teorema de Pitágoras, su longitud es <m:math><m:mrow><m:msqrt><m:mrow><m:msup><m:mn>0,8</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>1,2</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:msqrt><m:mo>=</m:mo><m:msqrt><m:mrow><m:mn>0,64</m:mn><m:mo>+</m:mo><m:mn>1,44</m:mn></m:mrow></m:msqrt><m:mo>=</m:mo><m:msqrt><m:mn>2,08</m:mn></m:msqrt></m:mrow></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msqrt>
+            <mrow>
+              <msup>
+                <mn>0,8</mn>
+                <mn>2</mn>
+              </msup>
+              <mo>+</mo>
+              <msup>
+                <mn>1,2</mn>
+                <mn>2</mn>
+              </msup>
+            </mrow>
+          </msqrt>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! La rampa es la hipotenusa de un triángulo rectángulo con catetos 0,8 m y 1,2 m. Por el teorema de Pitágoras, su longitud es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mrow><msup><mn>0,8</mn><mn>2</mn></msup><mo>+</mo><msup><mn>1,2</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>0,64</mn><mo>+</mo><mn>1,44</mn></mrow></msqrt><mo>=</mo><msqrt><mn>2,08</mn></msqrt></mrow></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:msqrt>
-            <m:mrow>
-              <m:msup>
-                <m:mn>1,2</m:mn>
-                <m:mn>2</m:mn>
-              </m:msup>
-              <m:mo>-</m:mo>
-              <m:msup>
-                <m:mn>0,8</m:mn>
-                <m:mn>2</m:mn>
-              </m:msup>
-            </m:mrow>
-          </m:msqrt>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esa expresión da <m:math><m:mrow><m:msqrt><m:mrow><m:msup><m:mn>1,2</m:mn><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:msup><m:mn>0,8</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:msqrt><m:mo>=</m:mo><m:msqrt><m:mrow><m:mn>1,44</m:mn><m:mo>-</m:mo><m:mn>0,64</m:mn></m:mrow></m:msqrt><m:mo>=</m:mo><m:msqrt><m:mn>0,8</m:mn></m:msqrt></m:mrow></m:math>. Pero en un triángulo rectángulo, si se busca la hipotenusa y se conocen los dos catetos, se suman sus cuadrados, no se restan. La longitud del pasamanos debe calcularse con <m:math><m:msqrt><m:mrow><m:msup><m:mn>0,8</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>1,2</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:msqrt></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <msqrt>
+            <mrow>
+              <msup>
+                <mn>1,2</mn>
+                <mn>2</mn>
+              </msup>
+              <mo>-</mo>
+              <msup>
+                <mn>0,8</mn>
+                <mn>2</mn>
+              </msup>
+            </mrow>
+          </msqrt>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Esa expresión da <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msqrt><mrow><msup><mn>1,2</mn><mn>2</mn></msup><mo>-</mo><msup><mn>0,8</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>1,44</mn><mo>-</mo><mn>0,64</mn></mrow></msqrt><mo>=</mo><msqrt><mn>0,8</mn></msqrt></mrow></math>. Pero en un triángulo rectángulo, si se busca la hipotenusa y se conocen los dos catetos, se suman sus cuadrados, no se restan. La longitud del pasamanos debe calcularse con <math xmlns="http://www.w3.org/1998/Math/MathML"><msqrt><mrow><msup><mn>0,8</mn><mn>2</mn></msup><mo>+</mo><msup><mn>1,2</mn><mn>2</mn></msup></mrow></msqrt></math>.</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mrow>
-            <m:msup>
-              <m:mn>1,2</m:mn>
-              <m:mn>2</m:mn>
-            </m:msup>
-            <m:mo>-</m:mo>
-            <m:msup>
-              <m:mn>0,8</m:mn>
-              <m:mn>2</m:mn>
-            </m:msup>
-          </m:mrow>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esa expresión calcula <m:math><m:mrow><m:msup><m:mn>1,2</m:mn><m:mn>2</m:mn></m:msup><m:mo>-</m:mo><m:msup><m:mn>0,8</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>1,44</m:mn><m:mo>-</m:mo><m:mn>0,64</m:mn><m:mo>=</m:mo><m:mn>0,8</m:mn></m:mrow></m:math>. Ese resultado no representa la longitud de la rampa. Para hallar la hipotenusa de un triángulo rectángulo con catetos 1,2 m y 0,8 m, se usa <m:math><m:msqrt><m:mrow><m:msup><m:mn>1,2</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>0,8</m:mn><m:mn>2</m:mn></m:msup></m:mrow></m:msqrt></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mrow>
+            <msup>
+              <mn>1,2</mn>
+              <mn>2</mn>
+            </msup>
+            <mo>-</mo>
+            <msup>
+              <mn>0,8</mn>
+              <mn>2</mn>
+            </msup>
+          </mrow>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Esa expresión calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>1,2</mn><mn>2</mn></msup><mo>-</mo><msup><mn>0,8</mn><mn>2</mn></msup><mo>=</mo><mn>1,44</mn><mo>-</mo><mn>0,64</mn><mo>=</mo><mn>0,8</mn></mrow></math>. Ese resultado no representa la longitud de la rampa. Para hallar la hipotenusa de un triángulo rectángulo con catetos 1,2 m y 0,8 m, se usa <math xmlns="http://www.w3.org/1998/Math/MathML"><msqrt><mrow><msup><mn>1,2</mn><mn>2</mn></msup><mo>+</mo><msup><mn>0,8</mn><mn>2</mn></msup></mrow></msqrt></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -100,78 +100,78 @@
           </li>
           <li>
             <p><strong>Aplicar el teorema de Pitágoras</strong></p>
-            <p>Si <m:math><m:mi>h</m:mi></m:math> es la longitud de la rampa, entonces:</p>
+            <p>Si <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi></math> es la longitud de la rampa, entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup><m:mi>h</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>=</m:mo>
-                  <m:msup><m:mn>1,2</m:mn><m:mn>2</m:mn></m:msup>
-                  <m:mo>+</m:mo>
-                  <m:msup><m:mn>0,8</m:mn><m:mn>2</m:mn></m:msup>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup><mi>h</mi><mn>2</mn></msup>
+                  <mo>=</mo>
+                  <msup><mn>1,2</mn><mn>2</mn></msup>
+                  <mo>+</mo>
+                  <msup><mn>0,8</mn><mn>2</mn></msup>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Calcular los cuadrados</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup><m:mn>1,2</m:mn><m:mn>2</m:mn></m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>1,44</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup><mn>1,2</mn><mn>2</mn></msup>
+                  <mo>=</mo>
+                  <mn>1,44</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup><m:mn>0,8</m:mn><m:mn>2</m:mn></m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,64</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup><mn>0,8</mn><mn>2</mn></msup>
+                  <mo>=</mo>
+                  <mn>0,64</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup><m:mi>h</m:mi><m:mn>2</m:mn></m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>1,44</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>0,64</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>2,08</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup><mi>h</mi><mn>2</mn></msup>
+                  <mo>=</mo>
+                  <mn>1,44</mn>
+                  <mo>+</mo>
+                  <mn>0,64</mn>
+                  <mo>=</mo>
+                  <mn>2,08</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Despejar la longitud de la rampa</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>h</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:msqrt>
-                    <m:mn>2,08</m:mn>
-                  </m:msqrt>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>h</mi>
+                  <mo>=</mo>
+                  <msqrt>
+                    <mn>2,08</mn>
+                  </msqrt>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, la expresión correcta es:</p>
             <p>
-              <m:math>
-                <m:msqrt>
-                  <m:mrow>
-                    <m:msup><m:mn>0,8</m:mn><m:mn>2</m:mn></m:msup>
-                    <m:mo>+</m:mo>
-                    <m:msup><m:mn>1,2</m:mn><m:mn>2</m:mn></m:msup>
-                  </m:mrow>
-                </m:msqrt>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <msqrt>
+                  <mrow>
+                    <msup><mn>0,8</mn><mn>2</mn></msup>
+                    <mo>+</mo>
+                    <msup><mn>1,2</mn><mn>2</mn></msup>
+                  </mrow>
+                </msqrt>
+              </math>
             </p>
           </li>
           <li>

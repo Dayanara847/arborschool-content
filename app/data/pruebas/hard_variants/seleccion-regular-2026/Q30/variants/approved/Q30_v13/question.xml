@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q30_v13" title="Q30_v13" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q30_v13" title="Q30_v13" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -9,13 +9,13 @@
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
     <p>
       En la etiqueta de un jugo en polvo se indica que la cantidad S de azúcar, en kilogramos, necesaria para preparar V litros de jugo se obtiene mediante la expresión
-      <m:math>
-        <m:mi>S</m:mi>
-        <m:mo>=</m:mo>
-        <m:mn>0,08</m:mn>
-        <m:mo>·</m:mo>
-        <m:mi>V</m:mi>
-      </m:math>,
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>S</mi>
+        <mo>=</mo>
+        <mn>0,08</mn>
+        <mo>·</mo>
+        <mi>V</mi>
+      </math>,
       donde V es el volumen de jugo preparado, en litros.
     </p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
@@ -34,94 +34,94 @@
           <li>
             <p><strong>Paso 1: Leer la expresión algebraica</strong></p>
             <p>El modelo es:</p>
-            <m:math>
-              <m:mi>S</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>0,08</m:mn>
-              <m:mo>·</m:mo>
-              <m:mi>V</m:mi>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mi>S</mi>
+              <mo>=</mo>
+              <mn>0,08</mn>
+              <mo>·</mo>
+              <mi>V</mi>
+            </math>
             <p>Aquí, <strong>S</strong> es la cantidad de azúcar en kilogramos y <strong>V</strong> es el volumen de jugo en litros.</p>
           </li>
           <li>
             <p><strong>Paso 2: Interpretar el coeficiente 0,08</strong></p>
             <p>En una expresión de la forma</p>
-            <m:math>
-              <m:mi>S</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>0,08</m:mn>
-              <m:mo>·</m:mo>
-              <m:mi>V</m:mi>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mi>S</mi>
+              <mo>=</mo>
+              <mn>0,08</mn>
+              <mo>·</mo>
+              <mi>V</mi>
+            </math>
             <p>el número 0,08 indica cuántos kilogramos de azúcar se usan por cada 1 litro de jugo.</p>
             <p>Entonces:</p>
-            <m:math>
-              <m:mn>0,08</m:mn>
-              <m:mo>=</m:mo>
-              <m:mn>0,08</m:mn>
-              <m:mtext> kg por litro</m:mtext>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mn>0,08</mn>
+              <mo>=</mo>
+              <mn>0,08</mn>
+              <mtext> kg por litro</mtext>
+            </math>
           </li>
           <li>
             <p><strong>Paso 3: Convertir a gramos</strong></p>
             <p>Como 1 kilogramo = 1 000 gramos, se tiene:</p>
-            <m:math>
-              <m:mn>0,08</m:mn>
-              <m:mtext> kg</m:mtext>
-              <m:mo>=</m:mo>
-              <m:mn>80</m:mn>
-              <m:mtext> g</m:mtext>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mn>0,08</mn>
+              <mtext> kg</mtext>
+              <mo>=</mo>
+              <mn>80</mn>
+              <mtext> g</mtext>
+            </math>
             <p>Por lo tanto, por cada litro de jugo se agregan 80 gramos de azúcar.</p>
           </li>
           <li>
             <p><strong>Paso 4: Verificar las alternativas</strong></p>
             <p><strong>Alternativa A:</strong> dice “por cada litro de jugo se agregan 80 gramos de azúcar”. Coincide exactamente con la interpretación anterior.</p>
             <p><strong>Alternativa B:</strong> para 10 litros, el modelo entrega</p>
-            <m:math>
-              <m:mi>S</m:mi>
-              <m:mo>=</m:mo>
-              <m:mn>0,08</m:mn>
-              <m:mo>·</m:mo>
-              <m:mn>10</m:mn>
-              <m:mo>=</m:mo>
-              <m:mn>0,8</m:mn>
-              <m:mtext> kg</m:mtext>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mi>S</mi>
+              <mo>=</mo>
+              <mn>0,08</mn>
+              <mo>·</mo>
+              <mn>10</mn>
+              <mo>=</mo>
+              <mn>0,8</mn>
+              <mtext> kg</mtext>
+            </math>
             <p>y</p>
-            <m:math>
-              <m:mn>0,8</m:mn>
-              <m:mtext> kg</m:mtext>
-              <m:mo>=</m:mo>
-              <m:mn>800</m:mn>
-              <m:mtext> g</m:mtext>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mn>0,8</mn>
+              <mtext> kg</mtext>
+              <mo>=</mo>
+              <mn>800</mn>
+              <mtext> g</mtext>
+            </math>
             <p>No son 0,8 gramos.</p>
             <p><strong>Alternativa C:</strong> si se usa 1 gramo de azúcar, entonces</p>
-            <m:math>
-              <m:mn>1</m:mn>
-              <m:mtext> g</m:mtext>
-              <m:mo>=</m:mo>
-              <m:mn>0,001</m:mn>
-              <m:mtext> kg</m:mtext>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mn>1</mn>
+              <mtext> g</mtext>
+              <mo>=</mo>
+              <mn>0,001</mn>
+              <mtext> kg</mtext>
+            </math>
             <p>y por el modelo</p>
-            <m:math>
-              <m:mi>V</m:mi>
-              <m:mo>=</m:mo>
-              <m:mfrac>
-                <m:mi>S</m:mi>
-                <m:mn>0,08</m:mn>
-              </m:mfrac>
-              <m:mo>=</m:mo>
-              <m:mfrac>
-                <m:mn>0,001</m:mn>
-                <m:mn>0,08</m:mn>
-              </m:mfrac>
-              <m:mo>=</m:mo>
-              <m:mn>0,0125</m:mn>
-              <m:mtext> L</m:mtext>
-            </m:math>
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <mi>V</mi>
+              <mo>=</mo>
+              <mfrac>
+                <mi>S</mi>
+                <mn>0,08</mn>
+              </mfrac>
+              <mo>=</mo>
+              <mfrac>
+                <mn>0,001</mn>
+                <mn>0,08</mn>
+              </mfrac>
+              <mo>=</mo>
+              <mn>0,0125</mn>
+              <mtext> L</mtext>
+            </math>
             <p>No son 0,08 litros.</p>
             <p><strong>Alternativa D:</strong> el coeficiente representa una razón en kilogramos por litro, no un porcentaje del volumen.</p>
           </li>

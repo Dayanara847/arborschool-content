@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q30_v8" title="Q30_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q30_v8" title="Q30_v8" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -14,13 +14,13 @@
   <qti-item-body>
     <p>Para cierta marca de alimentos, la cantidad diaria C de kilogramos de comida que debe comer un gato adulto se modela mediante la expresión:</p>
     <p>
-      <m:math>
-        <m:mi>C</m:mi>
-        <m:mo>=</m:mo>
-        <m:mn>0,03</m:mn>
-        <m:mo>·</m:mo>
-        <m:mi>m</m:mi>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mi>C</mi>
+        <mo>=</mo>
+        <mn>0,03</mn>
+        <mo>·</mo>
+        <mi>m</mi>
+      </math>
     </p>
     <p>En este modelo, m representa la masa del gato, en kilogramos. Un veterinario quiere escribir una recomendación sobre cómo ajustar la ración cuando un gato engorda y propone las siguientes posibles instrucciones.</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
@@ -38,37 +38,37 @@
             <p><strong>Paso 1: Interpretar el coeficiente del modelo</strong></p>
             <p>El modelo es:</p>
             <p>
-              <m:math>
-                <m:mi>C</m:mi>
-                <m:mo>=</m:mo>
-                <m:mn>0,03</m:mn>
-                <m:mo>·</m:mo>
-                <m:mi>m</m:mi>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mi>C</mi>
+                <mo>=</mo>
+                <mn>0,03</mn>
+                <mo>·</mo>
+                <mi>m</mi>
+              </math>
             </p>
             <p>El coeficiente <strong>0,03</strong> indica cuánto cambia la cantidad diaria de comida cuando la masa del gato aumenta en 1 kg.</p>
             <p>Entonces, por cada 1 kg adicional de masa, la ración diaria aumenta:</p>
             <p>
-              <m:math>
-                <m:mn>0,03</m:mn>
-                <m:mo>&#xA0;</m:mo>
-                <m:mtext>kg</m:mtext>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mn>0,03</mn>
+                <mo>&#xA0;</mo>
+                <mtext>kg</mtext>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular el aumento de ración para 4 kg</strong></p>
             <p>Si la masa aumenta 4 kg, el aumento de ración es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,03</m:mn>
-                  <m:mo>·</m:mo>
-                  <m:mn>4</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0,12</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,03</mn>
+                  <mo>·</mo>
+                  <mn>4</mn>
+                  <mo>=</mo>
+                  <mn>0,12</mn>
+                </mrow>
+              </math>
             </p>
             <p>Por lo tanto, la ración diaria debe aumentar <strong>0,12 kg</strong>.</p>
           </li>
@@ -76,31 +76,31 @@
             <p><strong>Paso 3: Convertir a gramos</strong></p>
             <p>Como:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>1</m:mn>
-                  <m:mo>&#xA0;</m:mo>
-                  <m:mtext>kg</m:mtext>
-                  <m:mo>=</m:mo>
-                  <m:mn>1000</m:mn>
-                  <m:mo>&#xA0;</m:mo>
-                  <m:mtext>g</m:mtext>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>1</mn>
+                  <mo>&#xA0;</mo>
+                  <mtext>kg</mtext>
+                  <mo>=</mo>
+                  <mn>1000</mn>
+                  <mo>&#xA0;</mo>
+                  <mtext>g</mtext>
+                </mrow>
+              </math>
             </p>
             <p>entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>0,12</m:mn>
-                  <m:mo>&#xA0;</m:mo>
-                  <m:mtext>kg</m:mtext>
-                  <m:mo>=</m:mo>
-                  <m:mn>120</m:mn>
-                  <m:mo>&#xA0;</m:mo>
-                  <m:mtext>g</m:mtext>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>0,12</mn>
+                  <mo>&#xA0;</mo>
+                  <mtext>kg</mtext>
+                  <mo>=</mo>
+                  <mn>120</mn>
+                  <mo>&#xA0;</mo>
+                  <mtext>g</mtext>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

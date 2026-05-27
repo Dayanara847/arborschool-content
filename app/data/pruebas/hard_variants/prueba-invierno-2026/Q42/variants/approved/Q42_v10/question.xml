@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q42_v10" title="Q42_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q42_v10" title="Q42_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -10,7 +10,7 @@
   <qti-item-body>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       <qti-prompt>
-        Se tiene un patio rectangular en el que el largo mide 6 metros menos que el triple del ancho. Si el área del patio es de <m:math><m:mn>189</m:mn></m:math> m², ¿cuál es el perímetro del patio?
+        Se tiene un patio rectangular en el que el largo mide 6 metros menos que el triple del ancho. Si el área del patio es de <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>189</mn></math> m², ¿cuál es el perímetro del patio?
       </qti-prompt>
       
       <qti-simple-choice identifier="ChoiceA">68m<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. Si el ancho es x, entonces el largo es 3x − 6 y el área cumple x(3x − 6) = 189. De ahí se obtiene 3x² − 6x − 189 = 0, luego x² − 2x − 63 = 0, por lo que x = 9 (se descarta x = −7). Así, el largo es 21 y el perímetro es 2(9 + 21) = 60 m. Por eso 68 m no corresponde al patio.</qti-feedback-inline></qti-simple-choice>
@@ -26,169 +26,169 @@
         <ol>
           <li>
             <p><strong>Definir las medidas del rectángulo</strong></p>
-            <p>Sea <m:math><m:mi>x</m:mi></m:math> el ancho del patio, en metros.</p>
+            <p>Sea <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math> el ancho del patio, en metros.</p>
             <p>Como el largo mide 6 metros menos que el triple del ancho, el largo es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn>
+                  <mi>x</mi>
+                  <mo>−</mo>
+                  <mn>6</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Plantear la ecuación del área</strong></p>
             <p>El área de un rectángulo es ancho por largo. Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>(</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>189</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                  <mo>(</mo>
+                  <mn>3</mn>
+                  <mi>x</mi>
+                  <mo>−</mo>
+                  <mn>6</mn>
+                  <mo>)</mo>
+                  <mo>=</mo>
+                  <mn>189</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Desarrollar y simplificar</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>(</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>189</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                  <mo>(</mo>
+                  <mn>3</mn>
+                  <mi>x</mi>
+                  <mo>−</mo>
+                  <mn>6</mn>
+                  <mo>)</mo>
+                  <mo>=</mo>
+                  <mn>189</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn>
-                  <m:msup>
-                    <m:mi>x</m:mi>
-                    <m:mn>2</m:mn>
-                  </m:msup>
-                  <m:mo>−</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>189</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn>
+                  <msup>
+                    <mi>x</mi>
+                    <mn>2</mn>
+                  </msup>
+                  <mo>−</mo>
+                  <mn>6</mn>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mn>189</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn>
-                  <m:msup>
-                    <m:mi>x</m:mi>
-                    <m:mn>2</m:mn>
-                  </m:msup>
-                  <m:mo>−</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mn>189</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn>
+                  <msup>
+                    <mi>x</mi>
+                    <mn>2</mn>
+                  </msup>
+                  <mo>−</mo>
+                  <mn>6</mn>
+                  <mi>x</mi>
+                  <mo>−</mo>
+                  <mn>189</mn>
+                  <mo>=</mo>
+                  <mn>0</mn>
+                </mrow>
+              </math>
             </p>
             <p>Dividiendo toda la ecuación por 3:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mi>x</m:mi>
-                    <m:mn>2</m:mn>
-                  </m:msup>
-                  <m:mo>−</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mi>x</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mn>63</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>0</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mi>x</mi>
+                    <mn>2</mn>
+                  </msup>
+                  <mo>−</mo>
+                  <mn>2</mn>
+                  <mi>x</mi>
+                  <mo>−</mo>
+                  <mn>63</mn>
+                  <mo>=</mo>
+                  <mn>0</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Resolver la ecuación cuadrática</strong></p>
             <p>Factorizamos:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mo>(</m:mo>
-                  <m:mi>x</m:mi>
-                  <m:mo>−</m:mo>
-                  <m:mn>9</m:mn>
-                  <m:mo>)</m:mo>
-                  <m:mo>(</m:mo>
-                  <m:mi>x</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mn>7</m:mn>
-                  <m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>0</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mo>(</mo>
+                  <mi>x</mi>
+                  <mo>−</mo>
+                  <mn>9</mn>
+                  <mo>)</mo>
+                  <mo>(</mo>
+                  <mi>x</mi>
+                  <mo>+</mo>
+                  <mn>7</mn>
+                  <mo>)</mo>
+                  <mo>=</mo>
+                  <mn>0</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mn>9</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mn>9</mn>
+                </mrow>
+              </math>
               o
-              <m:math>
-                <m:mrow>
-                  <m:mi>x</m:mi>
-                  <m:mo>=</m:mo>
-                  <m:mo>−</m:mo>
-                  <m:mn>7</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mi>x</mi>
+                  <mo>=</mo>
+                  <mo>−</mo>
+                  <mn>7</mn>
+                </mrow>
+              </math>
             </p>
-            <p>Como una medida no puede ser negativa, se descarta <m:math><m:mrow><m:mi>x</m:mi><m:mo>=</m:mo><m:mo>−</m:mo><m:mn>7</m:mn></m:mrow></m:math>. Por lo tanto, el ancho es 9 m.</p>
+            <p>Como una medida no puede ser negativa, se descarta <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mo>−</mo><mn>7</mn></mrow></math>. Por lo tanto, el ancho es 9 m.</p>
           </li>
           <li>
             <p><strong>Calcular el largo</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn>
-                  <m:mo>(</m:mo>
-                  <m:mn>9</m:mn>
-                  <m:mo>)</m:mo>
-                  <m:mo>−</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>27</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>21</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn>
+                  <mo>(</mo>
+                  <mn>9</mn>
+                  <mo>)</mo>
+                  <mo>−</mo>
+                  <mn>6</mn>
+                  <mo>=</mo>
+                  <mn>27</mn>
+                  <mo>−</mo>
+                  <mn>6</mn>
+                  <mo>=</mo>
+                  <mn>21</mn>
+                </mrow>
+              </math>
             </p>
             <p>El largo es 21 m.</p>
           </li>
@@ -196,36 +196,36 @@
             <p><strong>Calcular el perímetro</strong></p>
             <p>El perímetro de un rectángulo es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn>
-                  <m:mo>(</m:mo>
-                  <m:mi>ancho</m:mi>
-                  <m:mo>+</m:mo>
-                  <m:mi>largo</m:mi>
-                  <m:mo>)</m:mo>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn>
+                  <mo>(</mo>
+                  <mi>ancho</mi>
+                  <mo>+</mo>
+                  <mi>largo</mi>
+                  <mo>)</mo>
+                </mrow>
+              </math>
             </p>
             <p>Sustituyendo:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>2</m:mn>
-                  <m:mo>(</m:mo>
-                  <m:mn>9</m:mn>
-                  <m:mo>+</m:mo>
-                  <m:mn>21</m:mn>
-                  <m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>2</m:mn>
-                  <m:mo>(</m:mo>
-                  <m:mn>30</m:mn>
-                  <m:mo>)</m:mo>
-                  <m:mo>=</m:mo>
-                  <m:mn>60</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>2</mn>
+                  <mo>(</mo>
+                  <mn>9</mn>
+                  <mo>+</mo>
+                  <mn>21</mn>
+                  <mo>)</mo>
+                  <mo>=</mo>
+                  <mn>2</mn>
+                  <mo>(</mo>
+                  <mn>30</mn>
+                  <mo>)</mo>
+                  <mo>=</mo>
+                  <mn>60</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>

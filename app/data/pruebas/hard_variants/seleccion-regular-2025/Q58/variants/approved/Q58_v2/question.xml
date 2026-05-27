@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q58_v2" title="Q58_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q58_v2" title="Q58_v2" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -7,158 +7,158 @@
   <qti-outcome-declaration identifier="FEEDBACK" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SOLUTION" cardinality="single" base-type="identifier"/>
   <qti-outcome-declaration identifier="SCORE" cardinality="single" base-type="float"><qti-default-value><qti-value>0</qti-value></qti-default-value></qti-outcome-declaration><qti-item-body>
-    <p>En una plaza se colocan cuatro jardineras circulares de distintos tamaños. Sus perímetros son: Jardinera A: <m:math><m:mn>6</m:mn><m:mi>π</m:mi></m:math> m, Jardinera B: <m:math><m:mn>8</m:mn><m:mi>π</m:mi></m:math> m, Jardinera C: <m:math><m:mn>10</m:mn><m:mi>π</m:mi></m:math> m y Jardinera D: <m:math><m:mn>4</m:mn><m:mi>π</m:mi></m:math> m.</p>
+    <p>En una plaza se colocan cuatro jardineras circulares de distintos tamaños. Sus perímetros son: Jardinera A: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mi>π</mi></math> m, Jardinera B: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mi>π</mi></math> m, Jardinera C: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn><mi>π</mi></math> m y Jardinera D: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mi>π</mi></math> m.</p>
     <p>Se desea conocer el área total ocupada por las superficies circulares de las jardineras para instalar pasto sintético. ¿Cuál de las siguientes expresiones representa correctamente el área total a cubrir?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="false" max-choices="1">
       
       <qti-simple-choice identifier="ChoiceA">
-        <m:math>
-          <m:mi>π</m:mi>
-          <m:mo>(</m:mo>
-          <m:msup>
-            <m:mrow><m:mn>6</m:mn><m:mi>π</m:mi></m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-          <m:mo>+</m:mo>
-          <m:msup>
-            <m:mrow><m:mn>8</m:mn><m:mi>π</m:mi></m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-          <m:mo>+</m:mo>
-          <m:msup>
-            <m:mrow><m:mn>10</m:mn><m:mi>π</m:mi></m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-          <m:mo>+</m:mo>
-          <m:msup>
-            <m:mrow><m:mn>4</m:mn><m:mi>π</m:mi></m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-          <m:mo>)</m:mo>
-          <m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El área de un círculo es <m:math><m:mi>A</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mi>r</m:mi><m:mn>2</m:mn></m:msup></m:math>, pero aquí se usan directamente los perímetros como si fueran radios. Por ejemplo, para la jardinera A, si el perímetro es <m:math><m:mn>6</m:mn><m:mi>π</m:mi></m:math> m, entonces <m:math><m:mi>r</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>6</m:mn><m:mi>π</m:mi></m:mrow><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:mfrac><m:mo>=</m:mo><m:mn>3</m:mn></m:math> m y su área es <m:math><m:mi>π</m:mi><m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>9</m:mn><m:mi>π</m:mi></m:math> m², no <m:math><m:mi>π</m:mi><m:msup><m:mrow><m:mn>6</m:mn><m:mi>π</m:mi></m:mrow><m:mn>2</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>π</mi>
+          <mo>(</mo>
+          <msup>
+            <mrow><mn>6</mn><mi>π</mi></mrow>
+            <mn>2</mn>
+          </msup>
+          <mo>+</mo>
+          <msup>
+            <mrow><mn>8</mn><mi>π</mi></mrow>
+            <mn>2</mn>
+          </msup>
+          <mo>+</mo>
+          <msup>
+            <mrow><mn>10</mn><mi>π</mi></mrow>
+            <mn>2</mn>
+          </msup>
+          <mo>+</mo>
+          <msup>
+            <mrow><mn>4</mn><mi>π</mi></mrow>
+            <mn>2</mn>
+          </msup>
+          <mo>)</mo>
+          <msup><mi>m</mi><mn>2</mn></msup>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El área de un círculo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>A</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></math>, pero aquí se usan directamente los perímetros como si fueran radios. Por ejemplo, para la jardinera A, si el perímetro es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mi>π</mi></math> m, entonces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi><mo>=</mo><mfrac><mrow><mn>6</mn><mi>π</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><mo>=</mo><mn>3</mn></math> m y su área es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn><mi>π</mi></math> m², no <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><msup><mrow><mn>6</mn><mi>π</mi></mrow><mn>2</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
-        <m:math>
-          <m:mi>π</m:mi>
-          <m:mo>(</m:mo>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac>
-                <m:mrow><m:mn>6</m:mn><m:mi>π</m:mi></m:mrow>
-                <m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow>
-              </m:mfrac>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-          <m:mo>+</m:mo>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac>
-                <m:mrow><m:mn>8</m:mn><m:mi>π</m:mi></m:mrow>
-                <m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow>
-              </m:mfrac>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-          <m:mo>+</m:mo>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac>
-                <m:mrow><m:mn>10</m:mn><m:mi>π</m:mi></m:mrow>
-                <m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow>
-              </m:mfrac>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-          <m:mo>+</m:mo>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac>
-                <m:mrow><m:mn>4</m:mn><m:mi>π</m:mi></m:mrow>
-                <m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow>
-              </m:mfrac>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-          <m:mo>)</m:mo>
-          <m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Como el perímetro de un círculo cumple <m:math><m:mi>P</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mi>π</m:mi><m:mi>r</m:mi></m:math>, en cada jardinera el radio es <m:math><m:mi>r</m:mi><m:mo>=</m:mo><m:mfrac><m:mi>P</m:mi><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:mfrac></m:math>. Entonces el área total es <m:math><m:mi>π</m:mi><m:mo>(</m:mo><m:msup><m:mrow><m:mfrac><m:mrow><m:mn>6</m:mn><m:mi>π</m:mi></m:mrow><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:mfrac></m:mrow><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mrow><m:mfrac><m:mrow><m:mn>8</m:mn><m:mi>π</m:mi></m:mrow><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:mfrac></m:mrow><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mrow><m:mfrac><m:mrow><m:mn>10</m:mn><m:mi>π</m:mi></m:mrow><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:mfrac></m:mrow><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mrow><m:mfrac><m:mrow><m:mn>4</m:mn><m:mi>π</m:mi></m:mrow><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:mfrac></m:mrow><m:mn>2</m:mn></m:msup><m:mo>)</m:mo></m:math>. Al simplificar: <m:math><m:mi>π</m:mi><m:mo>(</m:mo><m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>5</m:mn><m:mn>2</m:mn></m:msup><m:mo>+</m:mo><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>π</m:mi><m:mo>(</m:mo><m:mn>9</m:mn><m:mo>+</m:mo><m:mn>16</m:mn><m:mo>+</m:mo><m:mn>25</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>54</m:mn><m:mi>π</m:mi></m:math> m².</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>π</mi>
+          <mo>(</mo>
+          <msup>
+            <mrow>
+              <mfrac>
+                <mrow><mn>6</mn><mi>π</mi></mrow>
+                <mrow><mn>2</mn><mi>π</mi></mrow>
+              </mfrac>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+          <mo>+</mo>
+          <msup>
+            <mrow>
+              <mfrac>
+                <mrow><mn>8</mn><mi>π</mi></mrow>
+                <mrow><mn>2</mn><mi>π</mi></mrow>
+              </mfrac>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+          <mo>+</mo>
+          <msup>
+            <mrow>
+              <mfrac>
+                <mrow><mn>10</mn><mi>π</mi></mrow>
+                <mrow><mn>2</mn><mi>π</mi></mrow>
+              </mfrac>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+          <mo>+</mo>
+          <msup>
+            <mrow>
+              <mfrac>
+                <mrow><mn>4</mn><mi>π</mi></mrow>
+                <mrow><mn>2</mn><mi>π</mi></mrow>
+              </mfrac>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+          <mo>)</mo>
+          <msup><mi>m</mi><mn>2</mn></msup>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! Como el perímetro de un círculo cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi></math>, en cada jardinera el radio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi><mo>=</mo><mfrac><mi>P</mi><mrow><mn>2</mn><mi>π</mi></mrow></mfrac></math>. Entonces el área total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><mo>(</mo><msup><mrow><mfrac><mrow><mn>6</mn><mi>π</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mfrac><mrow><mn>8</mn><mi>π</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mfrac><mrow><mn>10</mn><mi>π</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mfrac><mrow><mn>4</mn><mi>π</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac></mrow><mn>2</mn></msup><mo>)</mo></math>. Al simplificar: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><mo>(</mo><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mn>4</mn><mn>2</mn></msup><mo>+</mo><msup><mn>5</mn><mn>2</mn></msup><mo>+</mo><msup><mn>2</mn><mn>2</mn></msup><mo>)</mo><mo>=</mo><mi>π</mi><mo>(</mo><mn>9</mn><mo>+</mo><mn>16</mn><mo>+</mo><mn>25</mn><mo>+</mo><mn>4</mn><mo>)</mo><mo>=</mo><mn>54</mn><mi>π</mi></math> m².</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceC">
-        <m:math>
-          <m:mi>π</m:mi>
-          <m:mo>(</m:mo>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac>
-                <m:mrow><m:mn>6</m:mn><m:mi>π</m:mi></m:mrow>
-                <m:mi>π</m:mi>
-              </m:mfrac>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-          <m:mo>+</m:mo>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac>
-                <m:mrow><m:mn>8</m:mn><m:mi>π</m:mi></m:mrow>
-                <m:mi>π</m:mi>
-              </m:mfrac>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-          <m:mo>+</m:mo>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac>
-                <m:mrow><m:mn>10</m:mn><m:mi>π</m:mi></m:mrow>
-                <m:mi>π</m:mi>
-              </m:mfrac>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-          <m:mo>+</m:mo>
-          <m:msup>
-            <m:mrow>
-              <m:mfrac>
-                <m:mrow><m:mn>4</m:mn><m:mi>π</m:mi></m:mrow>
-                <m:mi>π</m:mi>
-              </m:mfrac>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-          <m:mo>)</m:mo>
-          <m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si el perímetro es <m:math><m:mi>P</m:mi></m:math>, el radio se obtiene con <m:math><m:mi>r</m:mi><m:mo>=</m:mo><m:mfrac><m:mi>P</m:mi><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:mfrac></m:math>, no con <m:math><m:mfrac><m:mi>P</m:mi><m:mi>π</m:mi></m:mfrac></m:math>. Por ejemplo, para <m:math><m:mi>P</m:mi><m:mo>=</m:mo><m:mn>8</m:mn><m:mi>π</m:mi></m:math> m, el radio correcto es <m:math><m:mfrac><m:mrow><m:mn>8</m:mn><m:mi>π</m:mi></m:mrow><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:mfrac><m:mo>=</m:mo><m:mn>4</m:mn></m:math> m, pero esta opción usa <m:math><m:mfrac><m:mrow><m:mn>8</m:mn><m:mi>π</m:mi></m:mrow><m:mi>π</m:mi></m:mfrac><m:mo>=</m:mo><m:mn>8</m:mn></m:math>. Así, para esa jardinera calcula <m:math><m:mi>π</m:mi><m:msup><m:mn>8</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>64</m:mn><m:mi>π</m:mi></m:math> m², cuando el área correcta es <m:math><m:mi>π</m:mi><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>16</m:mn><m:mi>π</m:mi></m:math> m².</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>π</mi>
+          <mo>(</mo>
+          <msup>
+            <mrow>
+              <mfrac>
+                <mrow><mn>6</mn><mi>π</mi></mrow>
+                <mi>π</mi>
+              </mfrac>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+          <mo>+</mo>
+          <msup>
+            <mrow>
+              <mfrac>
+                <mrow><mn>8</mn><mi>π</mi></mrow>
+                <mi>π</mi>
+              </mfrac>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+          <mo>+</mo>
+          <msup>
+            <mrow>
+              <mfrac>
+                <mrow><mn>10</mn><mi>π</mi></mrow>
+                <mi>π</mi>
+              </mfrac>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+          <mo>+</mo>
+          <msup>
+            <mrow>
+              <mfrac>
+                <mrow><mn>4</mn><mi>π</mi></mrow>
+                <mi>π</mi>
+              </mfrac>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+          <mo>)</mo>
+          <msup><mi>m</mi><mn>2</mn></msup>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si el perímetro es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi></math>, el radio se obtiene con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi><mo>=</mo><mfrac><mi>P</mi><mrow><mn>2</mn><mi>π</mi></mrow></mfrac></math>, no con <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mi>P</mi><mi>π</mi></mfrac></math>. Por ejemplo, para <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>=</mo><mn>8</mn><mi>π</mi></math> m, el radio correcto es <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>8</mn><mi>π</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><mo>=</mo><mn>4</mn></math> m, pero esta opción usa <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mn>8</mn><mi>π</mi></mrow><mi>π</mi></mfrac><mo>=</mo><mn>8</mn></math>. Así, para esa jardinera calcula <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><msup><mn>8</mn><mn>2</mn></msup><mo>=</mo><mn>64</mn><mi>π</mi></math> m², cuando el área correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn><mi>π</mi></math> m².</qti-feedback-inline>
       </qti-simple-choice>
       
       <qti-simple-choice identifier="ChoiceD">
-        <m:math>
-          <m:mi>π</m:mi>
-          <m:mo>(</m:mo>
-          <m:msup>
-            <m:mrow>
-              <m:mo>(</m:mo>
-              <m:mn>6</m:mn><m:mi>π</m:mi>
-              <m:mo>+</m:mo>
-              <m:mn>8</m:mn><m:mi>π</m:mi>
-              <m:mo>+</m:mo>
-              <m:mn>10</m:mn><m:mi>π</m:mi>
-              <m:mo>+</m:mo>
-              <m:mn>4</m:mn><m:mi>π</m:mi>
-              <m:mo>)</m:mo>
-            </m:mrow>
-            <m:mn>2</m:mn>
-          </m:msup>
-          <m:mo>)</m:mo>
-          <m:msup><m:mi>m</m:mi><m:mn>2</m:mn></m:msup>
-        </m:math>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Sumar los perímetros y luego elevar al cuadrado no entrega la suma de las áreas. Los perímetros suman <m:math><m:mn>6</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>8</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>10</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>28</m:mn><m:mi>π</m:mi></m:math>, y esta opción representa <m:math><m:mi>π</m:mi><m:msup><m:mrow><m:mo>(</m:mo><m:mn>28</m:mn><m:mi>π</m:mi><m:mo>)</m:mo></m:mrow><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>784</m:mn><m:msup><m:mi>π</m:mi><m:mn>3</m:mn></m:msup></m:math>, que no corresponde a la suma de áreas. El área total correcta es <m:math><m:mn>54</m:mn><m:mi>π</m:mi></m:math> m², obtenida sumando <m:math><m:mn>9</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>16</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>25</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mi>π</m:mi></m:math>.</qti-feedback-inline>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mi>π</mi>
+          <mo>(</mo>
+          <msup>
+            <mrow>
+              <mo>(</mo>
+              <mn>6</mn><mi>π</mi>
+              <mo>+</mo>
+              <mn>8</mn><mi>π</mi>
+              <mo>+</mo>
+              <mn>10</mn><mi>π</mi>
+              <mo>+</mo>
+              <mn>4</mn><mi>π</mi>
+              <mo>)</mo>
+            </mrow>
+            <mn>2</mn>
+          </msup>
+          <mo>)</mo>
+          <msup><mi>m</mi><mn>2</mn></msup>
+        </math>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Sumar los perímetros y luego elevar al cuadrado no entrega la suma de las áreas. Los perímetros suman <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mi>π</mi><mo>+</mo><mn>8</mn><mi>π</mi><mo>+</mo><mn>10</mn><mi>π</mi><mo>+</mo><mn>4</mn><mi>π</mi><mo>=</mo><mn>28</mn><mi>π</mi></math>, y esta opción representa <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><msup><mrow><mo>(</mo><mn>28</mn><mi>π</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>784</mn><msup><mi>π</mi><mn>3</mn></msup></math>, que no corresponde a la suma de áreas. El área total correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>54</mn><mi>π</mi></math> m², obtenida sumando <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn><mi>π</mi><mo>+</mo><mn>16</mn><mi>π</mi><mo>+</mo><mn>25</mn><mi>π</mi><mo>+</mo><mn>4</mn><mi>π</mi></math>.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -167,30 +167,30 @@
         <ol>
           <li>
             <p><strong>Paso 1: Relacionar perímetro y radio</strong></p>
-            <p>En un círculo, el perímetro cumple <m:math><m:mi>P</m:mi><m:mo>=</m:mo><m:mn>2</m:mn><m:mi>π</m:mi><m:mi>r</m:mi></m:math>. Entonces, para cada jardinera, el radio es <m:math><m:mi>r</m:mi><m:mo>=</m:mo><m:mfrac><m:mi>P</m:mi><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:mfrac></m:math>.</p>
+            <p>En un círculo, el perímetro cumple <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>P</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi></math>. Entonces, para cada jardinera, el radio es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi><mo>=</mo><mfrac><mi>P</mi><mrow><mn>2</mn><mi>π</mi></mrow></mfrac></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular el radio de cada jardinera</strong></p>
-            <p>Jardinera A: <m:math><m:mi>r</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>6</m:mn><m:mi>π</m:mi></m:mrow><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:mfrac><m:mo>=</m:mo><m:mn>3</m:mn></m:math> m</p>
-            <p>Jardinera B: <m:math><m:mi>r</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>8</m:mn><m:mi>π</m:mi></m:mrow><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:mfrac><m:mo>=</m:mo><m:mn>4</m:mn></m:math> m</p>
-            <p>Jardinera C: <m:math><m:mi>r</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>10</m:mn><m:mi>π</m:mi></m:mrow><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:mfrac><m:mo>=</m:mo><m:mn>5</m:mn></m:math> m</p>
-            <p>Jardinera D: <m:math><m:mi>r</m:mi><m:mo>=</m:mo><m:mfrac><m:mrow><m:mn>4</m:mn><m:mi>π</m:mi></m:mrow><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:mfrac><m:mo>=</m:mo><m:mn>2</m:mn></m:math> m</p>
+            <p>Jardinera A: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi><mo>=</mo><mfrac><mrow><mn>6</mn><mi>π</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><mo>=</mo><mn>3</mn></math> m</p>
+            <p>Jardinera B: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi><mo>=</mo><mfrac><mrow><mn>8</mn><mi>π</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><mo>=</mo><mn>4</mn></math> m</p>
+            <p>Jardinera C: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi><mo>=</mo><mfrac><mrow><mn>10</mn><mi>π</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><mo>=</mo><mn>5</mn></math> m</p>
+            <p>Jardinera D: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi><mo>=</mo><mfrac><mrow><mn>4</mn><mi>π</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><mo>=</mo><mn>2</mn></math> m</p>
           </li>
           <li>
             <p><strong>Paso 3: Escribir el área de cada jardinera</strong></p>
-            <p>Como el área de un círculo es <m:math><m:mi>A</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mi>r</m:mi><m:mn>2</m:mn></m:msup></m:math>, se obtiene:</p>
-            <p>Jardinera A: <m:math><m:mi>π</m:mi><m:msup><m:mn>3</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>9</m:mn><m:mi>π</m:mi></m:math> m²</p>
-            <p>Jardinera B: <m:math><m:mi>π</m:mi><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>16</m:mn><m:mi>π</m:mi></m:math> m²</p>
-            <p>Jardinera C: <m:math><m:mi>π</m:mi><m:msup><m:mn>5</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>25</m:mn><m:mi>π</m:mi></m:math> m²</p>
-            <p>Jardinera D: <m:math><m:mi>π</m:mi><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mo>=</m:mo><m:mn>4</m:mn><m:mi>π</m:mi></m:math> m²</p>
+            <p>Como el área de un círculo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>A</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></math>, se obtiene:</p>
+            <p>Jardinera A: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn><mi>π</mi></math> m²</p>
+            <p>Jardinera B: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn><mi>π</mi></math> m²</p>
+            <p>Jardinera C: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn><mi>π</mi></math> m²</p>
+            <p>Jardinera D: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn><mi>π</mi></math> m²</p>
           </li>
           <li>
             <p><strong>Paso 4: Sumar las áreas</strong></p>
-            <p><m:math><m:mn>9</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>16</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>25</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>4</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:mo>(</m:mo><m:mn>9</m:mn><m:mo>+</m:mo><m:mn>16</m:mn><m:mo>+</m:mo><m:mn>25</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mi>π</m:mi><m:mo>(</m:mo><m:mn>54</m:mn><m:mo>)</m:mo><m:mo>=</m:mo><m:mn>54</m:mn><m:mi>π</m:mi></m:math> m²</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn><mi>π</mi><mo>+</mo><mn>16</mn><mi>π</mi><mo>+</mo><mn>25</mn><mi>π</mi><mo>+</mo><mn>4</mn><mi>π</mi><mo>=</mo><mi>π</mi><mo>(</mo><mn>9</mn><mo>+</mo><mn>16</mn><mo>+</mo><mn>25</mn><mo>+</mo><mn>4</mn><mo>)</mo><mo>=</mo><mi>π</mi><mo>(</mo><mn>54</mn><mo>)</mo><mo>=</mo><mn>54</mn><mi>π</mi></math> m²</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La expresión correcta debe usar, en cada caso, el radio calculado como <m:math><m:mfrac><m:mi>P</m:mi><m:mrow><m:mn>2</m:mn><m:mi>π</m:mi></m:mrow></m:mfrac></m:math> y luego elevarlo al cuadrado dentro de <m:math><m:mi>π</m:mi><m:msup><m:mi>r</m:mi><m:mn>2</m:mn></m:msup></m:math>. Por eso, la alternativa correcta es la <strong>B</strong>.</p>
+            <p>La expresión correcta debe usar, en cada caso, el radio calculado como <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mi>P</mi><mrow><mn>2</mn><mi>π</mi></mrow></mfrac></math> y luego elevarlo al cuadrado dentro de <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></math>. Por eso, la alternativa correcta es la <strong>B</strong>.</p>
           </li>
         </ol>
       </qti-content-body>

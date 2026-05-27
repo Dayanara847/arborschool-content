@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q23_v10" title="Q23_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q23_v10" title="Q23_v10" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -22,16 +22,16 @@
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         Calcular el valor de 
-        <m:math>
-          <m:mn>2080000</m:mn>
-          <m:mo>·</m:mo>
-          <m:mfrac>
-            <m:mn>100</m:mn>
-            <m:mrow>
-              <m:mn>104</m:mn><m:mo>,</m:mo><m:mn>5</m:mn>
-            </m:mrow>
-          </m:mfrac>
-        </m:math>
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <mn>2080000</mn>
+          <mo>·</mo>
+          <mfrac>
+            <mn>100</mn>
+            <mrow>
+              <mn>104</mn><mo>,</mo><mn>5</mn>
+            </mrow>
+          </mfrac>
+        </math>
         para obtener la producción de 2020.
       </qti-simple-choice>
       

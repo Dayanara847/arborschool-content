@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q60_v3" title="Q60_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q60_v3" title="Q60_v3" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceB</qti-value>
@@ -20,39 +20,39 @@
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
       <qti-simple-choice identifier="ChoiceA">
         <p>El volumen total del silo es 
-          <m:math>
-            <m:mn>160</m:mn><m:mo>π</m:mo><m:mo> </m:mo>
-            <m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>160</mn><mo>π</mo><mo> </mo>
+            <msup><mi>m</mi><mn>3</mn></msup>
+          </math>.
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El cilindro inferior tiene radio <m:math><m:mn>4</m:mn><m:mi>m</m:mi></m:math> y altura <m:math><m:mn>10</m:mn><m:mi>m</m:mi></m:math>, por lo que su volumen es <m:math><m:mi>π</m:mi><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>×</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>160</m:mn><m:mi>π</m:mi></m:math>. Pero falta sumar el cilindro superior, cuyo volumen es <m:math><m:mi>π</m:mi><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mo>×</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>20</m:mn><m:mi>π</m:mi></m:math>. Entonces el volumen total es <m:math><m:mn>160</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>20</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>180</m:mn><m:mi>π</m:mi></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">Incorrecto. El cilindro inferior tiene radio <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mi>m</mi></math> y altura <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn><mi>m</mi></math>, por lo que su volumen es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><msup><mn>4</mn><mn>2</mn></msup><mo>×</mo><mn>10</mn><mo>=</mo><mn>160</mn><mi>π</mi></math>. Pero falta sumar el cilindro superior, cuyo volumen es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><mn>5</mn><mo>=</mo><mn>20</mn><mi>π</mi></math>. Entonces el volumen total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>160</mn><mi>π</mi><mo>+</mo><mn>20</mn><mi>π</mi><mo>=</mo><mn>180</mn><mi>π</mi></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceB">
         <p>El volumen total del silo es 
-          <m:math>
-            <m:mn>180</m:mn><m:mo>π</m:mo><m:mo> </m:mo>
-            <m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>180</mn><mo>π</mo><mo> </mo>
+            <msup><mi>m</mi><mn>3</mn></msup>
+          </math>.
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El volumen del cilindro inferior es <m:math><m:mi>V</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mi>r</m:mi><m:mn>2</m:mn></m:msup><m:mi>h</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>×</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>160</m:mn><m:mi>π</m:mi></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>. El volumen del cilindro superior es <m:math><m:mi>V</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mo>×</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>20</m:mn><m:mi>π</m:mi></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>. Al sumar, se obtiene <m:math><m:mn>160</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>20</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>180</m:mn><m:mi>π</m:mi></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">¡Correcto! El volumen del cilindro inferior es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi><mo>=</mo><mi>π</mi><msup><mn>4</mn><mn>2</mn></msup><mo>×</mo><mn>10</mn><mo>=</mo><mn>160</mn><mi>π</mi></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>. El volumen del cilindro superior es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>=</mo><mi>π</mi><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><mn>5</mn><mo>=</mo><mn>20</mn><mi>π</mi></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>. Al sumar, se obtiene <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>160</mn><mi>π</mi><mo>+</mo><mn>20</mn><mi>π</mi><mo>=</mo><mn>180</mn><mi>π</mi></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceC">
         <p>El volumen total del silo es 
-          <m:math>
-            <m:mn>640</m:mn><m:mo>π</m:mo><m:mo> </m:mo>
-            <m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>640</mn><mo>π</mo><mo> </mo>
+            <msup><mi>m</mi><mn>3</mn></msup>
+          </math>.
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El volumen del cilindro inferior es <m:math><m:mi>π</m:mi><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>×</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>160</m:mn><m:mi>π</m:mi></m:math> y el del cilindro superior es <m:math><m:mi>π</m:mi><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mo>×</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>20</m:mn><m:mi>π</m:mi></m:math>. Por lo tanto, el total es <m:math><m:mn>160</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>20</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>180</m:mn><m:mi>π</m:mi></m:math>, no <m:math><m:mn>640</m:mn><m:mi>π</m:mi></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. El volumen del cilindro inferior es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><msup><mn>4</mn><mn>2</mn></msup><mo>×</mo><mn>10</mn><mo>=</mo><mn>160</mn><mi>π</mi></math> y el del cilindro superior es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><mn>5</mn><mo>=</mo><mn>20</mn><mi>π</mi></math>. Por lo tanto, el total es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>160</mn><mi>π</mi><mo>+</mo><mn>20</mn><mi>π</mi><mo>=</mo><mn>180</mn><mi>π</mi></math>, no <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>640</mn><mi>π</mi></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>.</qti-feedback-inline>
       </qti-simple-choice>
       <qti-simple-choice identifier="ChoiceD">
         <p>El volumen total del silo es 
-          <m:math>
-            <m:mn>720</m:mn><m:mo>π</m:mo><m:mo> </m:mo>
-            <m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup>
-          </m:math>.
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <mn>720</mn><mo>π</mo><mo> </mo>
+            <msup><mi>m</mi><mn>3</mn></msup>
+          </math>.
         </p>
-        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Con los datos del esquema, los radios son <m:math><m:mn>4</m:mn><m:mi>m</m:mi></m:math> y <m:math><m:mn>2</m:mn><m:mi>m</m:mi></m:math>. Entonces los volúmenes son <m:math><m:mn>160</m:mn><m:mi>π</m:mi></m:math> y <m:math><m:mn>20</m:mn><m:mi>π</m:mi></m:math>, respectivamente. La suma correcta es <m:math><m:mn>180</m:mn><m:mi>π</m:mi></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>. Como <m:math><m:mn>180</m:mn><m:mi>π</m:mi><m:mo>≠</m:mo><m:mn>720</m:mn><m:mi>π</m:mi></m:math>, esta afirmación no es correcta.</qti-feedback-inline>
+        <qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Con los datos del esquema, los radios son <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mi>m</mi></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mi>m</mi></math>. Entonces los volúmenes son <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>160</mn><mi>π</mi></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn><mi>π</mi></math>, respectivamente. La suma correcta es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>180</mn><mi>π</mi></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>. Como <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>180</mn><mi>π</mi><mo>≠</mo><mn>720</mn><mi>π</mi></math>, esta afirmación no es correcta.</qti-feedback-inline>
       </qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
@@ -67,22 +67,22 @@
           </li>
           <li>
             <p><strong>Paso 2: Calcular el volumen del cilindro inferior</strong></p>
-            <p>La fórmula del volumen de un cilindro es <m:math><m:mi>V</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mi>r</m:mi><m:mn>2</m:mn></m:msup><m:mi>h</m:mi></m:math>.</p>
-            <p>Sustituyendo <m:math><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>4</m:mn></m:math> y <m:math><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>10</m:mn></m:math>:</p>
-            <p><m:math><m:mi>V</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mn>4</m:mn><m:mn>2</m:mn></m:msup><m:mo>×</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mi>π</m:mi><m:mo>×</m:mo><m:mn>16</m:mn><m:mo>×</m:mo><m:mn>10</m:mn><m:mo>=</m:mo><m:mn>160</m:mn><m:mi>π</m:mi></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>.</p>
+            <p>La fórmula del volumen de un cilindro es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi></math>.</p>
+            <p>Sustituyendo <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi><mo>=</mo><mn>4</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi><mo>=</mo><mn>10</mn></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>=</mo><mi>π</mi><msup><mn>4</mn><mn>2</mn></msup><mo>×</mo><mn>10</mn><mo>=</mo><mi>π</mi><mo>×</mo><mn>16</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>160</mn><mi>π</mi></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>.</p>
           </li>
           <li>
             <p><strong>Paso 3: Calcular el volumen del cilindro superior</strong></p>
-            <p>Usamos la misma fórmula con <m:math><m:mi>r</m:mi><m:mo>=</m:mo><m:mn>2</m:mn></m:math> y <m:math><m:mi>h</m:mi><m:mo>=</m:mo><m:mn>5</m:mn></m:math>:</p>
-            <p><m:math><m:mi>V</m:mi><m:mo>=</m:mo><m:mi>π</m:mi><m:msup><m:mn>2</m:mn><m:mn>2</m:mn></m:msup><m:mo>×</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mi>π</m:mi><m:mo>×</m:mo><m:mn>4</m:mn><m:mo>×</m:mo><m:mn>5</m:mn><m:mo>=</m:mo><m:mn>20</m:mn><m:mi>π</m:mi></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>.</p>
+            <p>Usamos la misma fórmula con <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi><mo>=</mo><mn>2</mn></math> y <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>h</mi><mo>=</mo><mn>5</mn></math>:</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mo>=</mo><mi>π</mi><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><mn>5</mn><mo>=</mo><mi>π</mi><mo>×</mo><mn>4</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>20</mn><mi>π</mi></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>.</p>
           </li>
           <li>
             <p><strong>Paso 4: Sumar ambos volúmenes</strong></p>
-            <p><m:math><m:mi>V</m:mi><m:mi>total</m:mi><m:mo>=</m:mo><m:mn>160</m:mn><m:mi>π</m:mi><m:mo>+</m:mo><m:mn>20</m:mn><m:mi>π</m:mi><m:mo>=</m:mo><m:mn>180</m:mn><m:mi>π</m:mi></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>.</p>
+            <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>V</mi><mi>total</mi><mo>=</mo><mn>160</mn><mi>π</mi><mo>+</mo><mn>20</mn><mi>π</mi><mo>=</mo><mn>180</mn><mi>π</mi></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
-            <p>La afirmación correcta es que el volumen total del silo es <m:math><m:mn>180</m:mn><m:mi>π</m:mi></m:math> <m:math><m:msup><m:mi>m</m:mi><m:mn>3</m:mn></m:msup></m:math>, que corresponde a la alternativa B.</p>
+            <p>La afirmación correcta es que el volumen total del silo es <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>180</mn><mi>π</mi></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>m</mi><mn>3</mn></msup></math>, que corresponde a la alternativa B.</p>
           </li>
         </ol>
       </qti-content-body>

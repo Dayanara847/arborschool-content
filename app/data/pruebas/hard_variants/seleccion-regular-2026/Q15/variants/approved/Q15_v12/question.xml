@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v12" title="Q15_v12" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q15_v12" title="Q15_v12" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -10,14 +10,14 @@
     <p>En un juego se aplica un procedimiento a un número para transformarlo.</p>
     <p>Para el número 3, el procedimiento está representado por la expresión:</p>
     <p>
-      <m:math>
-        <m:msup>
-          <m:mn>3</m:mn>
-          <m:mn>4</m:mn>
-        </m:msup>
-        <m:mo>−</m:mo>
-        <m:mn>6</m:mn>
-      </m:math>
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <msup>
+          <mn>3</mn>
+          <mn>4</mn>
+        </msup>
+        <mo>−</mo>
+        <mn>6</mn>
+      </math>
     </p>
     <p>¿Cuál de las siguientes descripciones corresponde exactamente a la expresión anterior?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
@@ -37,98 +37,98 @@
             <p><strong>Paso 1: Interpretar la potencia</strong></p>
             <p>La expresión dada es:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mn>3</m:mn>
-                    <m:mn>4</m:mn>
-                  </m:msup>
-                  <m:mo>−</m:mo>
-                  <m:mn>6</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mn>3</mn>
+                    <mn>4</mn>
+                  </msup>
+                  <mo>−</mo>
+                  <mn>6</mn>
+                </mrow>
+              </math>
             </p>
             <p>El exponente 4 indica que el número 3 se multiplica por sí mismo cuatro veces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mn>3</m:mn>
-                    <m:mn>4</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>3</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mn>3</mn>
+                    <mn>4</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <mn>3</mn>
+                  <mo>×</mo>
+                  <mn>3</mn>
+                  <mo>×</mo>
+                  <mn>3</mn>
+                  <mo>×</mo>
+                  <mn>3</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 2: Calcular la potencia</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>3</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>9</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>3</mn>
+                  <mo>×</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mn>9</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>9</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>27</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>9</mn>
+                  <mo>×</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mn>27</mn>
+                </mrow>
+              </math>
             </p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>27</m:mn>
-                  <m:mo>×</m:mo>
-                  <m:mn>3</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>81</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>27</mn>
+                  <mo>×</mo>
+                  <mn>3</mn>
+                  <mo>=</mo>
+                  <mn>81</mn>
+                </mrow>
+              </math>
             </p>
             <p>Entonces:</p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:msup>
-                    <m:mn>3</m:mn>
-                    <m:mn>4</m:mn>
-                  </m:msup>
-                  <m:mo>=</m:mo>
-                  <m:mn>81</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <msup>
+                    <mn>3</mn>
+                    <mn>4</mn>
+                  </msup>
+                  <mo>=</mo>
+                  <mn>81</mn>
+                </mrow>
+              </math>
             </p>
           </li>
           <li>
             <p><strong>Paso 3: Restar 6 al resultado</strong></p>
             <p>
-              <m:math>
-                <m:mrow>
-                  <m:mn>81</m:mn>
-                  <m:mo>−</m:mo>
-                  <m:mn>6</m:mn>
-                  <m:mo>=</m:mo>
-                  <m:mn>75</m:mn>
-                </m:mrow>
-              </m:math>
+              <math xmlns="http://www.w3.org/1998/Math/MathML">
+                <mrow>
+                  <mn>81</mn>
+                  <mo>−</mo>
+                  <mn>6</mn>
+                  <mo>=</mo>
+                  <mn>75</mn>
+                </mrow>
+              </math>
             </p>
             <p>Esto muestra que el procedimiento es: primero multiplicar 3 por sí mismo cuatro veces y luego disminuir el resultado en 6 unidades.</p>
           </li>

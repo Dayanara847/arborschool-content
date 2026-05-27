@@ -1,4 +1,4 @@
-<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:m="http://www.w3.org/1998/Math/MathML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q44_v9" title="Q44_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
+<qti-assessment-item xmlns="http://www.imsglobal.org/xsd/imsqtiasi_v3p0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" identifier="Q44_v9" title="Q44_v9" time-dependent="false" adaptive="false" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsqtiasi_v3p0 https://purl.imsglobal.org/spec/qti/v3p0/schema/xsd/imsqti_asiv3p0_v1p0.xsd">
   <qti-response-declaration identifier="RESPONSE" cardinality="single" base-type="identifier">
     <qti-correct-response>
       <qti-value>ChoiceA</qti-value>
@@ -12,30 +12,30 @@
     </qti-default-value>
   </qti-outcome-declaration>
   <qti-item-body>
-    <p>Cuatro estudiantes deben rendir cuatro pruebas en un semestre. Cada uno ya tiene tres notas y aún les falta la cuarta nota, que representarán por <m:math><m:mi>x</m:mi></m:math>.</p>
+    <p>Cuatro estudiantes deben rendir cuatro pruebas en un semestre. Cada uno ya tiene tres notas y aún les falta la cuarta nota, que representarán por <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>.</p>
     <p>Se sabe que, para uno de estos estudiantes, el promedio de sus cuatro notas se puede escribir como 
-      <m:math>
-        <m:mrow>
-          <m:mfrac>
-            <m:mrow>
-              <m:mn>17</m:mn>
-              <m:mo>+</m:mo>
-              <m:mi>x</m:mi>
-            </m:mrow>
-            <m:mn>4</m:mn>
-          </m:mfrac>
-        </m:mrow>
-      </m:math>.
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mfrac>
+            <mrow>
+              <mn>17</mn>
+              <mo>+</mo>
+              <mi>x</mi>
+            </mrow>
+            <mn>4</mn>
+          </mfrac>
+        </mrow>
+      </math>.
     </p>
     <p>Las situaciones A, B, C y D se describen en las siguientes alternativas. ¿En cuál de ellas se podría escribir ese promedio?</p>
     <qti-choice-interaction response-identifier="RESPONSE" shuffle="true" max-choices="1">
-      <qti-simple-choice identifier="ChoiceA">Situación A: las notas ya obtenidas son 4, 5 y 8.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Si las tres notas son 4, 5 y 8, entonces su suma es <m:math><m:mrow><m:mn>4</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>17</m:mn></m:mrow></m:math>. Al agregar la cuarta nota <m:math><m:mi>x</m:mi></m:math>, el promedio de las cuatro notas es <m:math><m:mrow><m:mfrac><m:mrow><m:mn>17</m:mn><m:mo>+</m:mo><m:mi>x</m:mi></m:mrow><m:mn>4</m:mn></m:mfrac></m:mrow></m:math>, exactamente como indica el enunciado.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceA">Situación A: las notas ya obtenidas son 4, 5 y 8.<qti-feedback-inline identifier="FB_ChoiceA" outcome-identifier="FEEDBACK">¡Correcto! Si las tres notas son 4, 5 y 8, entonces su suma es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>17</mn></mrow></math>. Al agregar la cuarta nota <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, el promedio de las cuatro notas es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>17</mn><mo>+</mo><mi>x</mi></mrow><mn>4</mn></mfrac></mrow></math>, exactamente como indica el enunciado.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceB">Situación B: las notas ya obtenidas son 3, 4 y 8.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Si las tres notas son 3, 4 y 8, entonces su suma es <m:math><m:mrow><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>15</m:mn></m:mrow></m:math>. Por lo tanto, el promedio sería <m:math><m:mrow><m:mfrac><m:mrow><m:mn>15</m:mn><m:mo>+</m:mo><m:mi>x</m:mi></m:mrow><m:mn>4</m:mn></m:mfrac></m:mrow></m:math> y no <m:math><m:mrow><m:mfrac><m:mrow><m:mn>17</m:mn><m:mo>+</m:mo><m:mi>x</m:mi></m:mrow><m:mn>4</m:mn></m:mfrac></m:mrow></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceB">Situación B: las notas ya obtenidas son 3, 4 y 8.<qti-feedback-inline identifier="FB_ChoiceB" outcome-identifier="FEEDBACK">Incorrecto. Si las tres notas son 3, 4 y 8, entonces su suma es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>15</mn></mrow></math>. Por lo tanto, el promedio sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>15</mn><mo>+</mo><mi>x</mi></mrow><mn>4</mn></mfrac></mrow></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>17</mn><mo>+</mo><mi>x</mi></mrow><mn>4</mn></mfrac></mrow></math>.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceC">Situación C: las notas ya obtenidas son 6, 4 y 6.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si las tres notas son 6, 4 y 6, entonces su suma es <m:math><m:mrow><m:mn>6</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>16</m:mn></m:mrow></m:math>. Por lo tanto, el promedio sería <m:math><m:mrow><m:mfrac><m:mrow><m:mn>16</m:mn><m:mo>+</m:mo><m:mi>x</m:mi></m:mrow><m:mn>4</m:mn></m:mfrac></m:mrow></m:math> y no <m:math><m:mrow><m:mfrac><m:mrow><m:mn>17</m:mn><m:mo>+</m:mo><m:mi>x</m:mi></m:mrow><m:mn>4</m:mn></m:mfrac></m:mrow></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceC">Situación C: las notas ya obtenidas son 6, 4 y 6.<qti-feedback-inline identifier="FB_ChoiceC" outcome-identifier="FEEDBACK">Incorrecto. Si las tres notas son 6, 4 y 6, entonces su suma es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>16</mn></mrow></math>. Por lo tanto, el promedio sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>16</mn><mo>+</mo><mi>x</mi></mrow><mn>4</mn></mfrac></mrow></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>17</mn><mo>+</mo><mi>x</mi></mrow><mn>4</mn></mfrac></mrow></math>.</qti-feedback-inline></qti-simple-choice>
       
-      <qti-simple-choice identifier="ChoiceD">Situación D: las notas ya obtenidas son 5, 5 y 8.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si las tres notas son 5, 5 y 8, entonces su suma es <m:math><m:mrow><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>18</m:mn></m:mrow></m:math>. Por lo tanto, el promedio sería <m:math><m:mrow><m:mfrac><m:mrow><m:mn>18</m:mn><m:mo>+</m:mo><m:mi>x</m:mi></m:mrow><m:mn>4</m:mn></m:mfrac></m:mrow></m:math> y no <m:math><m:mrow><m:mfrac><m:mrow><m:mn>17</m:mn><m:mo>+</m:mo><m:mi>x</m:mi></m:mrow><m:mn>4</m:mn></m:mfrac></m:mrow></m:math>.</qti-feedback-inline></qti-simple-choice>
+      <qti-simple-choice identifier="ChoiceD">Situación D: las notas ya obtenidas son 5, 5 y 8.<qti-feedback-inline identifier="FB_ChoiceD" outcome-identifier="FEEDBACK">Incorrecto. Si las tres notas son 5, 5 y 8, entonces su suma es <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>18</mn></mrow></math>. Por lo tanto, el promedio sería <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>18</mn><mo>+</mo><mi>x</mi></mrow><mn>4</mn></mfrac></mrow></math> y no <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>17</mn><mo>+</mo><mi>x</mi></mrow><mn>4</mn></mfrac></mrow></math>.</qti-feedback-inline></qti-simple-choice>
     </qti-choice-interaction>
     <qti-feedback-block identifier="show" outcome-identifier="SOLUTION" show-hide="show">
       <qti-content-body>
@@ -44,20 +44,20 @@
           <li>
             <p><strong>Paso 1: Interpretar la expresión del promedio</strong></p>
             <p>El promedio de cuatro notas se obtiene sumando las cuatro notas y dividiendo por 4.</p>
-            <p>En el enunciado, el promedio está escrito como <m:math><m:mrow><m:mfrac><m:mrow><m:mn>17</m:mn><m:mo>+</m:mo><m:mi>x</m:mi></m:mrow><m:mn>4</m:mn></m:mfrac></m:mrow></m:math>.</p>
-            <p>Esto significa que la suma de las tres notas ya obtenidas debe ser <m:math><m:mn>17</m:mn></m:math>, y la cuarta nota es <m:math><m:mi>x</m:mi></m:math>.</p>
+            <p>En el enunciado, el promedio está escrito como <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>17</mn><mo>+</mo><mi>x</mi></mrow><mn>4</mn></mfrac></mrow></math>.</p>
+            <p>Esto significa que la suma de las tres notas ya obtenidas debe ser <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>17</mn></math>, y la cuarta nota es <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>.</p>
           </li>
           <li>
             <p><strong>Paso 2: Revisar cada alternativa</strong></p>
-            <p><em>Situación A:</em> <m:math><m:mrow><m:mn>4</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>17</m:mn></m:mrow></m:math></p>
-            <p><em>Situación B:</em> <m:math><m:mrow><m:mn>3</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>15</m:mn></m:mrow></m:math></p>
-            <p><em>Situación C:</em> <m:math><m:mrow><m:mn>6</m:mn><m:mo>+</m:mo><m:mn>4</m:mn><m:mo>+</m:mo><m:mn>6</m:mn><m:mo>=</m:mo><m:mn>16</m:mn></m:mrow></m:math></p>
-            <p><em>Situación D:</em> <m:math><m:mrow><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>5</m:mn><m:mo>+</m:mo><m:mn>8</m:mn><m:mo>=</m:mo><m:mn>18</m:mn></m:mrow></m:math></p>
+            <p><em>Situación A:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>17</mn></mrow></math></p>
+            <p><em>Situación B:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>15</mn></mrow></math></p>
+            <p><em>Situación C:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>16</mn></mrow></math></p>
+            <p><em>Situación D:</em> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>18</mn></mrow></math></p>
           </li>
           <li>
             <p><strong>Paso 3: Comparar con la expresión dada</strong></p>
-            <p>Solo la situación A tiene suma igual a <m:math><m:mn>17</m:mn></m:math>.</p>
-            <p>Entonces, al agregar la cuarta nota <m:math><m:mi>x</m:mi></m:math>, el promedio queda <m:math><m:mrow><m:mfrac><m:mrow><m:mn>17</m:mn><m:mo>+</m:mo><m:mi>x</m:mi></m:mrow><m:mn>4</m:mn></m:mfrac></m:mrow></m:math>.</p>
+            <p>Solo la situación A tiene suma igual a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>17</mn></math>.</p>
+            <p>Entonces, al agregar la cuarta nota <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi></math>, el promedio queda <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>17</mn><mo>+</mo><mi>x</mi></mrow><mn>4</mn></mfrac></mrow></math>.</p>
           </li>
           <li>
             <p><strong>Conclusión</strong></p>
